@@ -320,3 +320,115 @@ audit: aggiorna matrice confronto — [componente] [sorgenti coinvolte]
 | _(altri da aggiungere progressivamente)_ | | |
 
 > Per aggiungere nuovi Node IDs: usare Figma inspector (cmd+click sul componente → copia link → estrarre ID dall'URL) oppure API `GET /files/{id}/nodes`.
+
+---
+
+## Appendice B — Figma Audit (2026-04-03)
+
+### Risultati audit API per componenti "da verificare"
+
+Audit eseguito tramite API Figma sul file `QWgXy1MfSjIrA8SHMT6Snk`. Di seguito i risultati per i 3 componenti segnati 🔍 nella matrice.
+
+---
+
+#### Visual Object ✅ TROVATO in Figma
+
+**Pagina Figma:** `Moduli` + sezione `.atoms`
+
+| Node ID | Tipo | Nome Figma | Dimensioni | Note |
+|---------|------|-----------|-----------|------|
+| `4362:186591` | COMPONENT_SET | `mod-visual-minimal` | 1303×400px | Modulo con 3 varianti |
+| `4348:182122` | COMPONENT | `type=single` | 1303×230px | 1 colonna |
+| `4362:186561` | COMPONENT | `type=double` | 1303×400px | 2 colonne (652px ciascuna) |
+| `4670:120679` | COMPONENT | `type=triple` | 1303×400px | 3 colonne (434px ciascuna) |
+| `7127:16334` | COMPONENT_SET | `mod-visual-accent` | 1303×400px | 1 variante `Property 1=Default` |
+| `4348:182078` | COMPONENT_SET | `.atom-visual-accent-element` | 1294×1020px | Con breakpoint xs/lg |
+| `4348:182107` | COMPONENT | `breakpoint=xs` | 1214×500px | Mobile |
+| `4348:182079` | COMPONENT | `breakpoint=lg` | 1214×400px | Desktop |
+| `4362:186252` | COMPONENT | `.atom-badge` | 176×176px | Bollino circolare (accent) |
+| `4348:182131` | COMPONENT | `.atom-visual-multiple-element` | 476×320px | Colonna multi-visual |
+
+**Struttura interna `mod-visual-accent` (dalla API):**
+- Frame `row` [1303×400] → `IMAGE_FILL` (immagine sfondo full-width)
+  - Frame `container` [960×400] (centrato nel row)
+    - Frame `col` [320×400] → testo (Text + CTAs)
+  - Instance `.atom-badge` [176×176] → ELLIPSE bg + 2 TEXT + 1 icona pillastri/998-green
+
+**Delta Kit ↔ Figma (visual):**
+- Kit HTML: immagine tramite `background-image` CSS
+- Figma: `IMAGE_FILL` sul frame `row` — allineato
+- Kit: `.data-pi-overlay` per l'overlay
+- Figma: overlay non esplicito (applicato tramite colore layer in Figma)
+- Dimensioni frame Figma `breakpoint=lg`: **1214×400px** → Kit usa `min-height: 400px; width: 100%` — ✅ allineato
+- Dimensioni `breakpoint=xs`: **1214×500px** — verifica che il Kit abbia un override mobile per l'altezza
+
+---
+
+#### Masonry ✅ TROVATO in Figma (pagina `Moduli`)
+
+| Node ID | Tipo | Nome Figma | Dimensioni | Note |
+|---------|------|-----------|-----------|------|
+| `7127:17378` | COMPONENT_SET | `mod-masonry-gallery` | 928×1062px | 1 variante `Property 1=Default` |
+| `4892:176158` | COMPONENT | `Property 1=Default` | 928×1062px | Layout 3 colonne su frame 928px |
+
+**Struttura interna `mod-masonry-gallery`:**
+- `row` [928×80] → `comp-intestazione-fascia` (header sezione con logo + sottotitolo)
+- `row` [928×800] → 3 SLOT colonne da 293px ciascuna
+  - **Col 1** [293×671]: mix 16:9 (293×165) + 1:1 (293×293) + 16:9 large (440×248)
+  - **Col 2** [293×800]: mix 1:1 (293×293) + 1:1 large (440×440) + 16:9 (293×165)
+  - **Col 3** [293×671]: mix 16:9 + 1:1 + 1:1 large + 16:9
+- `row` [928×38] → `standard-button` CTA (es. "Sfoglia la gallery")
+
+**Delta Kit ↔ Figma (masonry):**
+- Figma: layout a **3 colonne** slot da 293px su frame 928px
+- Kit: `.masonry` su griglia Bootstrap, larghezze colonne via `col-*`
+- Figma mostra mix di aspect-ratio **16:9** (293×165) e **1:1** (293×293 / 440×440)
+- Figma ha una **CTA in fondo** alla gallery (`standard-button`) — verificare se il Kit prevede questo bottone
+- Frame totale Figma **928px** → corrisponde a breakpoint `lg` (≥992px con container 960px)
+
+---
+
+#### Box-Rack ⚠️ NON TROVATO come componente autonomo in Figma
+
+Risultato audit: nessun frame/component denominato `box-rack`, `box rack`, `bollino`, `award`, o `rack` trovato nelle pagine `Componenti ⚙️`, `Moduli`, `WIP 🚧`.
+
+**Ipotesi:**
+1. Il pattern box-rack è un **layout pattern locale** (solo nel Kit HTML) senza un componente Figma dedicato
+2. Il bollino circolare è rappresentato in Figma dall'atom `.atom-badge` (Node `4362:186252`, 176×176px) — ma come componente atomico, non come "box-rack"
+3. Il pattern è definito nel **Kit HTML** (`code-html-ui-box-rack.html`) e non ha un corrispettivo Figma come pattern completo
+
+**Delta:** 
+- ❌ Box-rack come modulo/sezione → **non in Figma** (da creare come pattern documentation in Figma WIP se necessario)
+- ✅ `.atom-badge` bollino circolare → presente in Figma `4362:186252`
+
+---
+
+### Matrice copertura aggiornata (dopo audit)
+
+| Componente/Area | F Figma | Aggiornamento |
+|----------------|---------|--------------|
+| **Visual Object** | ✅ confermato | Node IDs disponibili: `4362:186591`, `7127:16334`, `4348:182078` |
+| **Masonry** | ✅ confermato | Node ID: `7127:17378` — struttura 3 col, 928px |
+| **Box-rack** | ❌ pattern assente | Solo `.atom-badge` (`4362:186252`) come componente isolato |
+
+### Node IDs aggiornati
+
+| Componente | Pagina Figma | Node ID |
+|------------|-------------|---------|
+| Form input (placeholder) | Componenti ⚙️ | `7525:124817` |
+| Form input (value) | Componenti ⚙️ | `7525:124816` |
+| Form label | Componenti ⚙️ | `7527:10656` |
+| mod-visual-minimal | Moduli → sez-principale | `4362:186591` |
+| mod-visual-minimal type=single | Moduli | `4348:182122` |
+| mod-visual-minimal type=double | Moduli | `4362:186561` |
+| mod-visual-minimal type=triple | Moduli | `4670:120679` |
+| mod-visual-accent | Moduli → sez-principale | `7127:16334` |
+| .atom-visual-accent-element (lg) | .atoms | `4348:182079` |
+| .atom-visual-accent-element (xs) | .atoms | `4348:182107` |
+| .atom-badge (bollino) | .atoms | `4362:186252` |
+| mod-masonry-gallery | Moduli → sez-principale | `7127:17378` |
+| mod-masonry-gallery Default | Moduli | `4892:176158` |
+| .atom-visual-multiple-element | .atoms | `4348:182131` |
+
+> **Audit eseguito:** 2026-04-03 via API `GET /files/{id}/nodes` con depth 2-5
+
