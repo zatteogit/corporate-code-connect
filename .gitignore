@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Playwright
+.playwright-cli/
+
+# User data — file raw pesanti (pptx, eml, docx, png originali)
+# I file processed (Markdown) vengono tenuti in versione
+user-data/archived/
+user-data/mail/
+user-data/ppt/
+user-data/*.pptx
+user-data/*.docx
+user-data/*.xlsx
+user-data/*.png
+user-data/*.jpg
+user-data/*.pdf
+
+# Node (se usato per build)
+node_modules/
+.npm/
+
+# Env / secrets
+.env
+.env.*
+*.key
