@@ -692,3 +692,84 @@ Nella pagina Governance rimane (al 26/03/2026) l'impostazione "card Manager in c
 **Decisione (25/03/2026):** aggiunto nuovo **flag CMS** per nascondere completamente il sottotitolo della card comunicato. Il flag è separato dall'ellipsis e indipendente da esso.
 
 Questa configurazione è disponibile nel CMS Hugo, non richiede modifiche al kit HTML.
+
+---
+
+## 13. Card Picture _(aggiornato 2026-04-03 da kit docs)_
+
+La variante **picture** garantisce visualizzazione immagini uniforme e accattivante tramite **tecniche di mascheramento** (clip-path o overflow hidden), mantenendo un'altezza predefinita indipendentemente dal layout.
+
+- **Classe**: `.card-picture`
+- **Focus immagine**: ritagli applicati proporzionalmente sui lati destro e sinistro — il soggetto rimane sempre centrato
+- **Uso tipico**: contenuti dove l'immagine è l'elemento primario
+
+### Dimensioni immagine card-picture
+
+| Viewport (media query) | Suffisso file | Formato | Dimensioni (px) |
+|------------------------|--------------|---------|-----------------|
+| all | _(standard)_ | jpg/webp | 636×315 |
+| `(-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi)` | @2x | jpg/webp | 1272×630 |
+
+---
+
+## 14. Card Portrait _(aggiornato 2026-04-03 da kit docs)_
+
+Le `.card-portrait` sono progettate per contenuti con orientamento verticale: profili personali, descrizioni di prodotti, contenuti visivi con testo descrittivo.
+
+### Elementi della card portrait
+
+| Elemento | Classe/Attributo | Note |
+|----------|-----------------|------|
+| Immagine di sfondo | `style="background-image: url(...)"` | Vincolata a ratio tramite `.ratio-*` |
+| Overlay | _(classe overlay)_ | Ombra/filtro sopra sfondo per leggibilità |
+| Corpo | `.card-body` | Titolo (che può coincidere col link) + testo descrittivo |
+| Extra opzionale | `.card-header` o `.card-footer` | `.btn-cta` — posizionabile in alto a sinistra o in basso a destra |
+| Area cliccabile | `.stretched-link` sul link | Estende l'area clickable all'intera card |
+
+### Dimensioni immagine card-portrait @1x
+
+| Configurazione | Aspect Ratio | Suffisso | Formato | Dimensioni (px) |
+|---------------|-------------|---------|---------|-----------------|
+| `.ratio-2x3` | 2:3 | _(standard)_ | jpg/webp | 400×600 |
+| `.ratio-4x5` | 4:5 | _(standard)_ | jpg/webp | 400×500 |
+| `.ratio-9x10` | 9:10 | _(standard)_ | jpg/webp | 450×500 |
+
+### Dimensioni immagine card-portrait @2x (Retina)
+
+| Configurazione | Aspect Ratio | Suffisso | Formato | Dimensioni (px) |
+|---------------|-------------|---------|---------|-----------------|
+| `.ratio-2x3` | 2:3 | @2x | jpg/webp | 800×1200 |
+| `.ratio-4x5` | 4:5 | @2x | jpg/webp | 800×1000 |
+| `.ratio-9x10` | 9:10 | @2x | jpg/webp | 900×1000 |
+
+> **Nota:** `.ratio-9x10` è stato aggiunto il 24/11/2025 (v1.2) — solo come variabile CSS `$aspect-ratios`.
+
+---
+
+## 15. Card Icon _(aggiornato 2026-04-03 da kit docs)_
+
+La variante **icon** mette in evidenza informazioni sintetiche attraverso icone prominenti. Ideale per metriche, dati, risultati in modo chiaro e visivamente accattivante.
+
+- **Classe**: `.card-icon`
+- **Struttura visiva**: icona centrata → titolo → descrizione (gerarchia top-down)
+- **Dimensioni icone supportate**: `icon-xl`, `icon-l`
+- **Uso tipico**: sub-home, riepiloghi visivi, sezioni infografiche
+
+### Aggiornamenti v1.2 (27/01/2026)
+
+- ❌ Rimossa classe `.card-text` per la descrizione → sostituita con `.fst-italic`
+- ❌ Rimossa classe `.caption` per la descrizione
+- ✅ Aggiunta casistica con titolo `.h3`
+
+---
+
+## 16. Release history cards _(da kit docs)_
+
+| Data | Versione | Modifica |
+|------|----------|---------|
+| 03/04/2026 | 1.2.1 | Card Simple Reactive: rimossa classe `.btn-sm` dalla config con titolo linkato |
+| 26/02/2026 | 1.2 | Aggiornati titoli card (eccetto card-icon): aggiunta classe `.h4` per aggiornamento tipografico |
+| 27/01/2026 | 1.2 | Card Icon: rimossa `.card-text` e `.caption`; aggiunta casistica titolo `.h3` |
+| 27/01/2026 | 1.2 | Documentazione Card Portrait aggiornata (dimensioni export @1x e @2x) |
+| 24/11/2025 | 1.2 | Aggiunta config `.ratio-9x10` alle Card Portrait (solo variabile CSS `$aspect-ratios`) |
+| 16/06/2025 | 1.0 | Rilascio iniziale |
