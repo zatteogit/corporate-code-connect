@@ -731,6 +731,297 @@ Le classi generate dal mixin (es. `.same-height`, `.same-height-sm`, ecc.) vengo
 
 ---
 
+## Visual Object _(aggiornato 2026-04-03 da kit docs)_
+
+Il **visual object** è una fascia visiva a sfondo immagine con overlay e contenuto (titolo + CTA). Si declina in 2 configurazioni:
+
+| Variante | Classe | Dimensioni immagine | Layout contenuto |
+|----------|--------|--------------------|--------------------|
+| **Minimal** | `.mode-minimal` | 1728×400px | Colonna singola full-width, testo in `col-md-9 col-xl-6` |
+| **Multi** | `.mode-multi` | 864×400px per slot | Colonne affiancate (2 col-md-6, o 3 col-xl-4) |
+
+Entrambe hanno altezza predefinita **400px**.
+
+### Variante minimal
+
+```html
+<section class="section section-visual">
+  <div class="section-wrap">
+    <div class="visual mode-minimal">
+      <div class="row g-0">
+        <div class="col-12">
+          <div class="visual-object visual-overlay"
+               data-pi-overlay="dark"
+               style="background-image: url('/dist/assets/core/images/foto/nome.jpg');"
+               data-bs-theme="dark">
+            <div class="visual-body">
+              <div class="container">
+                <div class="row">
+                  <div class="col-12 col-md-9 col-lg-7 col-xl-6">
+                    <div class="visual-wrap">
+                      <h2 class="visual-title h2 fw-semibold">Titolo sezione</h2>
+                    </div>
+                    <div class="visual-wrap">
+                      <div class="btn-container mb-3">
+                        <a href="#" class="btn btn-icon btn-primary">
+                          <span class="icon"><svg><!-- freccia --></svg></span>
+                          Label CTA
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+### Variante multi (2 colonne)
+
+```html
+<section class="section section-visual">
+  <div class="section-wrap">
+    <div class="visual mode-multi">
+      <div class="row g-0">
+        <div class="col-12 col-md-6">
+          <div class="visual-object visual-overlay"
+               data-pi-overlay="dark"
+               style="background-image: url('...');"
+               data-bs-theme="dark">
+            <div class="visual-body">…</div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="visual-object visual-overlay"
+               data-pi-overlay="light"
+               style="background-image: url('...');">
+            <div class="visual-body">…</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+**Attributi data chiave:**
+
+| Attributo | Valori | Funzione |
+|-----------|--------|----------|
+| `data-pi-overlay` | `dark` / `light` / `primary-accent` | Tipo di overlay semi-trasparente sull'immagine |
+| `data-bs-theme` | `dark` / `light` | Colore del testo nel visual body |
+
+> **Nota:** `data-pi-overlay` e `data-bs-theme` sono indipendenti. È possibile avere overlay dark con testo light (vedi variante multi con `data-pi-overlay="light"` + `data-bs-theme="light"` sul titolo e `data-bs-theme="dark"` sulla CTA).
+
+---
+
+## Box-Rack _(aggiornato 2026-04-03 da kit docs)_
+
+Il **box-rack** è un contenitore flessibile per racchiudere loghi, premi, riconoscimenti e bollini istituzionali. Non è un componente con classi autonome — si costruisce combinando classi Bootstrap Flexbox.
+
+### Pattern 1 — Premio orizzontale (logo + testo + CTA)
+
+```html
+<div class="box-rack border d-flex flex-row gap-2">
+  <!-- Logo / immagine (dimensione fissa) -->
+  <div class="box-wrap d-flex align-items-center flex-shrink-0">
+    <img class="img-fluid" alt="Top Employers"
+         src="/dist/assets/core/images/loghi/logo-top-employers.png"
+         srcset="/dist/assets/core/images/loghi/logo-top-employers@2x.png 2x">
+  </div>
+  <!-- Testo (cresce per occupare lo spazio disponibile) -->
+  <div class="box-wrap d-flex flex-grow-1 align-items-center">
+    <span>Descrizione del premio</span>
+  </div>
+  <!-- CTA freccia (dimensione fissa, allineata in basso) -->
+  <div class="box-wrap d-flex align-items-end flex-shrink-0">
+    <a href="#" class="stretched-link" title="lorem ipsum">
+      <span class="icon icon-blue">
+        <svg><use href="sprite.svg#001b-arrow-forward-m"></use></svg>
+      </span>
+    </a>
+  </div>
+</div>
+```
+
+### Pattern 2 — Bollino circolare
+
+```html
+<div class="box-rack d-inline-flex rounded-circle shadow"
+     style="width: 168px; height: 168px;">
+  <div class="box-wrap d-flex flex-column align-items-center justify-content-center gap-1"
+       style="aspect-ratio: 1/1;">
+    <div class="box-wrap d-flex align-items-center flex-shrink-0">
+      <img src="/dist/assets/core/images/generic/icon-pilastri-green.svg"
+           style="width: 3rem; height: 3rem;" alt="Transizione Green">
+    </div>
+    <div class="box-wrap d-flex align-items-center">
+      <span class="h4 m-0 text-center text_neutral_40">Transizione Green</span>
+    </div>
+    <div class="box-wrap d-flex align-items-center flex-shrink-0">
+      <a href="#" class="stretched-link" title="lorem ipsum">Scopri</a>
+    </div>
+  </div>
+</div>
+```
+
+### Pattern 3 — Logo certificazione (semplice)
+
+```html
+<div class="box-rack border d-flex justify-content-center align-items-center">
+  <div class="box-wrap d-flex">
+    <img class="img-fluid" alt="Top Employers 2023"
+         src="/dist/assets/core/images/loghi/logo-top-employers-italy.png">
+  </div>
+</div>
+```
+
+**Aggiornamenti CMS (mar 2026):**
+- Background color: non più obbligatorio
+- Testo e CTA: non più obbligatori
+- Background: scelta tra colore OPPURE immagine (mutualmente esclusivi)
+
+---
+
+## Contextual Object _(aggiornato 2026-04-03 da kit docs)_
+
+Gli **contextual-object** sono componenti della spalla laterale, pensati per ospitare navigazione contestuale, strumenti di condivisione e contenuti addizionali.
+
+### Tipi di contextual-object
+
+| Classe | Funzione |
+|--------|----------|
+| `.contextual-menu-items` | Menu contestuale di sezione — navigazione tra contenuti correlati |
+| `.contextual-share` | Strumenti di condivisione social e accessibilità |
+| `.contextual-object` (generico) | Wrapper per contenuti addizionali (contatti, link, info) |
+
+### Wrapper `.contextual-wrap`
+
+```html
+<div class="contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4">
+  <!-- i contextual-object vanno qui, nell'ordine desiderato -->
+</div>
+```
+
+`flex-lg-column-reverse` inverte l'ordine degli oggetti su desktop — utile per mostrare prima il menu e poi i tool di share su lg+ (pur essendo nel DOM in ordine inverso).
+
+### Struttura `.contextual-menu-items`
+
+```html
+<div class="contextual-object contextual-menu-items">
+  <div class="mb-4">
+    <!-- Label solo per screen reader -->
+    <span class="visually-hidden">Menu della sezione</span>
+
+    <!-- Trigger accordion su mobile (hidden su lg+) -->
+    <div class="d-lg-none border-bottom border-lg-none">
+      <button class="btn btn-icon btn-link collapsed"
+              type="button"
+              aria-controls="collapse-menu-01"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-menu-01"
+              aria-expanded="true">
+        Educazione finanziaria
+        <span class="icon">
+          <svg><use href="sprite.svg#007a-expand-more-m"></use></svg>
+        </span>
+      </button>
+    </div>
+
+    <!-- Titolo visibile su desktop (hidden su mobile) -->
+    <h2 class="h4 fw-medium d-none d-lg-block">Educazione finanziaria</h2>
+    <span class="visually-hidden">:</span>
+  </div>
+
+  <nav aria-label="Menu contestuale sezione">
+    <ul id="collapse-menu-01"
+        class="collapse d-lg-block list-unstyled w-100 m-0">
+      <li class="mt-0 mb-4 border-white border-start border-3 ps-3 fs-11">
+        <a class="link-underline link-underline-opacity-0" href="#">Convegni web svolti</a>
+      </li>
+      <!-- voce attiva -->
+      <li class="mt-4 mb-4 border-white border-start border-3 ps-3 fs-11 contextual-menu-item-active">
+        <a class="link-underline link-underline-opacity-0" href="#">Guide ai momenti della vita</a>
+      </li>
+      <!-- altre voci... -->
+    </ul>
+  </nav>
+</div>
+```
+
+**Pattern comportamentale responsive:**
+- **Mobile:** elenco collassato, espandibile via button Bootstrap collapse
+- **Desktop (lg+):** elenco sempre visibile, button nascosto, titolo visibile
+
+**Classi voci menu:**
+- `fs-11` (font-size small), `border-start border-3 border-white ps-3` (indicatore laterale)
+- `.contextual-menu-item-active` — voce corrente (evidenziata)
+
+**Aggiornamento v1.2 (19/02/2026):** sostituite classi `fs-8` → `fs-11` sulle singole voci; sostituita classe titolo `h3` → `h4` sull'etichetta sezione menu.
+
+---
+
+## Masonry _(aggiornato 2026-04-03 da kit docs)_
+
+Il **masonry** è un layout a griglia "muro di mattoni" per gallerie di immagini con altezze miste. Richiede la libreria **Masonry.pkgd.js** + **ImagesLoaded.pkgd.js** (flag SSI `masonry_resources = "on"`).
+
+### Attivazione SSI
+
+```html
+<!--#set var="masonry_resources" value="on" -->
+<!--#include virtual="/dist/includes/utilities/head-tag.shtml" -->
+```
+
+### Struttura HTML
+
+```html
+<div class="row masonry gap-1">
+  <div class="col-sm-6 col-lg-4 mb-4">
+    <img class="img-fluid rounded-3"
+         src="/dist/assets/core/images/foto/foto-16-9.jpg"
+         srcset="/dist/assets/core/images/foto/foto-16-9@2x.jpg 2x"
+         alt="Descrizione immagine">
+  </div>
+  <div class="col-sm-6 col-lg-4 mb-4">
+    <img class="img-fluid rounded-3" src="..."> <!-- immagine 4:3 -->
+  </div>
+  <div class="col-sm-6 col-lg-4 mb-4">
+    <img class="img-fluid rounded-3" src="..."> <!-- immagine 3:4 (verticale) -->
+  </div>
+  <!-- 10+ immagini totali tipicamente -->
+</div>
+```
+
+**Classe attivante:** `.masonry` sul contenitore `.row`. Masonry.js viene inizializzato automaticamente da `start-script.js` su tutti i `.masonry`.
+
+### Formati immagine supportati (dal kit)
+
+| Aspect Ratio | Formato | Dimensione @1x | Dimensione @2x |
+|-------------|---------|----------------|----------------|
+| 1:1 | jpg/webp | 518×518 | 1036×1036 |
+| 4:3 | jpg/webp | 518×388 | 1036×776 |
+| 3:4 | jpg/webp | 518×690 | 1036×1380 |
+| 16:9 | jpg/webp | 518×291 | 1036×582 |
+
+La varietà di proporzioni è intenzionale — Masonry.js risolve le sovrapposizioni calcolando le posizioni reali post-layout.
+
+### Dipendenze JS
+
+```
+masonry_resources = "on" attiva:
+  ├── masonry.pkgd.min.js      ← libreria layout
+  └── imagesloaded.pkgd.min.js ← garantisce calcolo altezze dopo caricamento img
+```
+
+`ImagesLoaded` è necessario perché Masonry deve calcolare le altezze **dopo** che le immagini sono caricate, altrimenti il layout sarebbe scorretto.
+
+---
+
 ## Delta Kit ↔ Figma
 
 | Componente | Kit HTML (SoT) | Figma | Azione |
@@ -744,3 +1035,8 @@ Le classi generate dal mixin (es. `.same-height`, `.same-height-sm`, ecc.) vengo
 | Ripple animation | Presente, 1100ms, `cubic-bezier(0.165, 0.840, 0.440, 1.000)` | Non rappresentabile in Figma | Note nel componente Figma |
 | Nav-tabs gap | `gap: 3rem` fisso tra le voci | Da verificare | Allineare spaziatura Figma |
 | scroll-content-x | Pattern container per scroll tab | Da verificare | Verificare se documentato |
+| Visual mode-minimal | 1728×400px, overlay dark/light | Da verificare | Verificare dimensione immagine in Figma |
+| Visual mode-multi | 864×400px per slot, 2-3 colonne | Da verificare | Verificare layout multi in Figma |
+| Box-rack bollino | `.rounded-circle` 168×168px inline-flex | Probabilmente assente | Documentare come pattern in Figma |
+| Masonry | Classe `.masonry` + libreria Masonry.js | Non rappresentabile | Note implementative nel Figma |
+| Contextual collapse mobile | Menu collassa su mobile, sempre visibile su lg+ | Da verificare | Documentare comportamento responsive |
