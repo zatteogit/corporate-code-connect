@@ -2,7 +2,7 @@
 
 > **Progetto:** Design System & Component Library per posteitaliane.it
 > **Gestito da:** Kipi — Core-Knowledge Keeper
-> **Ultimo aggiornamento:** 2026-04-03 — 4 capitoli aggiunti (Buttons, Form, Fascia, Modale) ✔️
+> **Ultimo aggiornamento:** 2026-04-03 — aggiunti Timeline + Tabs da kit docs; path migrati a posteit-digital-corporate/
 
 ---
 
@@ -32,6 +32,8 @@
 | 03g | [Form Components](03-components/form-components.md) | ✅ complete | 2026-04-03 (nuovo) |
 | 03h | [Intestazione Fascia](03-components/intestazione-fascia.md) | ✅ complete | 2026-04-03 |
 | 03i | [Modale](03-components/modale.md) | ✅ complete | 2026-04-03 (nuovo) |
+| 03j | [Timeline](03-components/timeline.md) | ✅ complete | 2026-04-03 (nuovo — da kit docs) |
+| 03k | [Tabs](03-components/tabs.md) | ✅ complete | 2026-04-03 (nuovo — da kit docs) |
 | 04a | [Page Types](04-pages/page-types.md) | ✅ complete | 2026-04-03 |
 | 04b | [Templates](04-pages/templates.md) | ✅ complete | 2026-04-03 |
 | 05a | [SCSS Architecture](05-assets/scss-architecture.md) | ✅ complete | 2026-04-03 |

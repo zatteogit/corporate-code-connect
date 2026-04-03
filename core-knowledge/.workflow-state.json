@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "project": "posteitaliane-corporate-ds",
-  "last_run": "2026-04-03T18:35:00Z",
+  "last_run": "2026-04-03T18:52:00Z",
   "active_workflow": null,
-  "last_completed_step": "workflow-4-update-foglia-templates-tables-content-modules",
+  "last_completed_step": "workflow-2-kit-docs-scan-timeline-tabs",
   "chapters": {
     "00-overview/project-overview.md": "complete",
     "00-overview/live-site-audit.md": "complete",
@@ -26,6 +26,8 @@
     "03-components/form-components.md": "complete",
     "03-components/intestazione-fascia.md": "complete",
     "03-components/modale.md": "complete",
+    "03-components/timeline.md": "complete",
+    "03-components/tabs.md": "complete",
     "03-components/tables.md": "complete",
     "04-pages/page-types.md": "complete",
     "04-pages/templates.md": "complete",
