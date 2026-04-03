@@ -856,3 +856,127 @@ Pattern per elenchi di file scaricabili (PDF, documenti) all'interno di una `.co
 - Potenziali estensioni: `.list-file-xls`, `.list-file-doc` (non confermate nel kit, solo `.pdf` osservata)
 
 > ⚠️ **SCSS da verificare:** la classe `.list-file` e `.list-file-pdf` non è stata trovata in `_base-element.scss` nella scansione corrente. Probabilmente definita in `_utilities.scss` o tramite classe Bootstrap `list-unstyled` + stile immagine in `_base-element.scss` nella sezione responsive. Da verificare prima dell'uso.
+
+---
+
+## 18. Varianti `.content` e pattern tipografici _(aggiornato 2026-04-03 da kit docs)_
+
+Il blocco `.content` supporta queste varianti modificatrici, tutte documentate ufficialmente in `ui-content.shtml`:
+
+| Classe | Funzione |
+|--------|----------|
+| `.content` | Corpo testo standard — p, ul, h3, h4 con stili DS |
+| `.content.lead` | Testo introduttivo più grande (`.lead` BS5 applicato ai `<p>`) |
+| `.content.fs-base` | Testo secondario/note in dimensione base ridotta |
+| `.content.content-evidence` | Testo evidenza con collapse "mostra altro" incorporato |
+
+### Uso tipico in pagina
+
+```html
+<!-- Dateline / metadati -->
+<div class="content">
+  <span class="caption">Roma, 21 Febbraio 2025 - 11:30</span>
+</div>
+
+<!-- Lead (testo introduttivo) -->
+<div class="content lead">
+  <p>Testo introduttivo più grande del corpo.</p>
+</div>
+
+<!-- Corpo principale -->
+<div class="content">
+  <h3>Sottotitolo sezione</h3>
+  <p>Paragrafo normale.</p>
+  <ul>
+    <li>Voce lista</li>
+  </ul>
+</div>
+
+<!-- Testo secondario -->
+<div class="content fs-base">
+  <p>Note o testo di servizio in dimensione ridotta.</p>
+</div>
+```
+
+### `.content-evidence` con collapse
+
+Pattern per content con espansione "mostra altro" (PI-collapse):
+
+```html
+<div class="content content-evidence">
+  <p>Testo sempre visibile (abstract)...</p>
+  <div class="collapse" id="collapse-content">
+    <p>Testo espandibile nascosto di default.</p>
+  </div>
+  <div class="btn-container mt-3">
+    <button type="button"
+            class="btn btn-sm btn-icon btn-link collapsed"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapse-content"
+            aria-expanded="false"
+            aria-controls="collapse-content">
+      <span class="icon"><svg><!-- expand-more --></svg></span>
+      mostra altro
+    </button>
+  </div>
+</div>
+```
+
+> **Uso tipico:** sezioni "Chi siamo" o pagine istituzionali dove il testo è lungo e si vuole ridurre l'altezza iniziale della pagina.
+
+---
+
+## 19. Blockquote _(aggiornato 2026-04-03 da kit docs)_
+
+Il blockquote usa il markup Bootstrap 5 standard con `<figure>` e `<figcaption>`:
+
+```html
+<figure class="text-start">
+  <blockquote class="blockquote">
+    <p>Il testo della citazione va qui. Può essere lungo più righe.</p>
+  </blockquote>
+  <figcaption class="blockquote-footer">
+    <cite title="Nome Autore">Nome Autore</cite>
+  </figcaption>
+</figure>
+```
+
+**Note:**
+- `.text-start` sul `<figure>` (default) — usare `.text-center` o `.text-end` per varianti di allineamento
+- `<cite title="...">` — attributo `title` per accessibilità screen reader
+- Il `.blockquote-footer` è una classe Bootstrap 5 che genera il trattino long-dash davanti all'autore
+- Lo SCSS del DS potrebbe aggiungere un `border-start` colorato — verificare in `_base-element.scss`
+
+---
+
+## 20. Section e sfondo _(aggiornato 2026-04-03 da kit docs)_
+
+Dalla documentazione ufficiale `ui-content.shtml`, il sistema di sfondo delle sezioni:
+
+| Classe | `data-bs-theme` | Colore | Uso |
+|--------|----------------|--------|-----|
+| _(nessuna)_ | `light` | `$color_white` | Layout standard, massima leggibilità |
+| `.bg-primary` | `dark` | `$color_primary_25` (#03338f) | Sfondo blu istituzionale — tassativamente richiede tema dark |
+| `.bg-primary-light` | `light` | `$color_primary_95` | Variante blu molto chiara — distacco visivo leggero |
+| `.bg-neutral` | `light` | `$color_neutral_97` | Grigio neutro — sezioni di servizio o separatori |
+| `.bg-pattern` | `light` / `dark` | — | Pattern o immagine di sfondo — richiede tema corretto per visibilità contenuto |
+
+```html
+<!-- Sezione su sfondo istituzionale blu -->
+<section class="section bg-primary" data-bs-theme="dark">
+  <div class="section-wrap">
+    <div class="container">
+      <!-- contenuto con testo bianco (auto via data-bs-theme="dark") -->
+    </div>
+  </div>
+</section>
+
+<!-- Sezione su sfondo grigio neutro -->
+<section class="section bg-neutral" data-bs-theme="light">
+  <div class="section-wrap">
+    <div class="container"><!-- contenuto --></div>
+  </div>
+</section>
+```
+
+> **Regola critica:** `.bg-primary` **richiede sempre** `data-bs-theme="dark"` — senza di esso il testo rimane nero su sfondo blu scuro (illeggibile).

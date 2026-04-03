@@ -500,3 +500,164 @@ Il toggle play/pause è strutturato con `d-none`/`d-flex` per alternare lo stato
 | Autoplay | Commentato nel kit, non funzionale | Non presente in Figma |
 | Gallery thumbs | Nascoste sotto md | Verificare che la variante mobile sia documentata in Figma |
 | `swiper-cover01` (04b) | Classe custom non documentata | Assente da Figma |
+
+---
+
+## 11. Markup gallery ufficiale + JS Options _(aggiornato 2026-04-03 da kit docs)_
+
+### Struttura HTML gallery (`.swiper-gallery`)
+
+Il pattern swiper-gallery introduce un **secondo swiper come thumbs** (miniature) sincronizzato con quello principale.
+
+```html
+<section id="swiper-gallery001"
+         class="section swiper-container swiper-gallery position-relative"
+         aria-roledescription="carousel"
+         aria-label="Titolo gallery">
+
+  <!-- Swiper principale -->
+  <div class="swiper swiper-preview card-set" data-pi-position="default"
+       thumbs-swiper=".swiper-thumbs">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="d-flex flex-column align-items-center flex-grow-1">
+          <div class="ratio ratio-16x9 rounded-3 bg-neutral">
+            <div class="d-flex align-items-center justify-content-center h-100">
+              <img aria-labelledby="caption-gal-01"
+                   src="/dist/assets/core/images/foto/foto-landscape-01.jpg"
+                   class="img-fluid rounded-3 mh-100">
+            </div>
+          </div>
+          <span id="caption-gal-01" class="d-block text-center mt-4">Didascalia slide 1</span>
+        </div>
+      </div>
+      <!-- altri slides... -->
+    </div>
+  </div>
+
+  <!-- Thumbs (visibili solo su md+) -->
+  <div class="d-none d-md-flex swiper swiper-thumbs" data-pi-position="default">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="ratio ratio-16x9 rounded-3 bg-neutral">
+          <div class="d-flex align-items-center justify-content-center rounded-3 overflow-hidden">
+            <img aria-labelledby="caption-gal-01"
+                 src="/dist/assets/core/images/foto/foto-landscape-01-thumb.jpg"
+                 class="rounded-3 w-100 h-100 object-fit-cover">
+          </div>
+        </div>
+      </div>
+      <!-- altri thumbs... -->
+    </div>
+  </div>
+
+  <!-- Controlli -->
+  <div class="d-flex flex-column-reverse align-content-center flex-wrap flex-md-row
+               justify-content-between row-gap-4 position-relative">
+    <div class="swiper-pagination"></div>
+    <div class="swiper-action d-flex justify-content-end gap-2">
+      <div class="d-flex gap-2" role="region" aria-label="Controlli Carosello gallery">
+        <button class="swiper-btn swiper-btn-prev btn btn-cta btn-sm btn-primary-accent"
+                aria-label="Slide precendente"><span class="icon">...</span></button>
+        <button class="swiper-btn swiper-btn-next btn btn-cta btn-sm btn-primary-accent"
+                aria-label="Slide successiva"><span class="icon">...</span></button>
+      </div>
+    </div>
+  </div>
+
+</section>
+```
+
+**Differenze dalla gallery rispetto al carosello standard:**
+- `swiper-gallery` classe sul `<section>` (anziché solo `swiper-container`)
+- `swiper-preview` sul swiper principale + attributo `thumbs-swiper=".swiper-thumbs"` per la sincronizzazione
+- Mini-swiper `.swiper-thumbs` — `d-none d-md-flex` (nascosto su mobile)
+- Immagini in `.ratio.ratio-16x9` con `object-fit-cover` per uniformare altezze
+- Didascalie nella slide tramite `<span>` con `id` + `aria-labelledby` sulla `<img>`
+- Nessun bottone autoplay nella gallery
+
+### JS Options standard derivato dal kit
+
+```js
+document.addEventListener("DOMContentLoaded", function () {
+  const args = {
+    slidesPerView: 1,
+    spaceBetween: 24,
+    watchSlidesProgress: true,
+
+    pagination: {
+      el: ".swiper-pagination",
+      dynamicBullets: true,
+      clickable: false,
+    },
+
+    a11y: swiper_lang_it,   // variabile globale definita da start-script.js
+
+    keyboard: { enabled: true },
+
+    navigation: {
+      nextEl: ".swiper-btn-next",
+      prevEl: ".swiper-btn-prev",
+    },
+
+    breakpoints: {
+      768: { slidesPerView: 2 },
+      992: { slidesPerView: 3 },
+    },
+
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: true,
+    },
+
+    on: {
+      afterInit: function (swiper) {
+        // Play/Pause control
+        const swiper_container_id = document
+          .querySelector("#" + this.slidesEl.getAttribute("id"))
+          .closest(".swiper-container")
+          .getAttribute("id");
+
+        const controlBtn = document.querySelector(
+          "#" + swiper_container_id + " .swiper-btn-autoplay"
+        );
+        controlBtn.setAttribute("aria-controls", this.slidesEl.getAttribute("id"));
+
+        controlBtn.addEventListener("click", function () {
+          if (this.getAttribute("aria-pressed") === "true" || !this.getAttribute("aria-pressed")) {
+            swiper.autoplay.stop();
+            this.querySelector(".swiper-btn-play").classList.replace("d-none", "d-flex");
+            this.querySelector(".swiper-btn-pause").classList.replace("d-flex", "d-none");
+            this.setAttribute("aria-pressed", "false");
+          } else {
+            swiper.autoplay.start();
+            this.querySelector(".swiper-btn-play").classList.replace("d-flex", "d-none");
+            this.querySelector(".swiper-btn-pause").classList.replace("d-none", "d-flex");
+            this.setAttribute("aria-pressed", "true");
+          }
+        });
+      },
+    },
+  };
+
+  const swiper = new Swiper("#swiper001 .swiper", args);
+});
+```
+
+**Proprietà chiave:**
+
+| Proprietà | Valore | Note |
+|-----------|--------|------|
+| `slidesPerView` | 1 → 2 → 3 | breakpoints 768/992 |
+| `spaceBetween` | 24px | gap fisso tra slide |
+| `dynamicBullets` | `true` | pallini che si comprimono |
+| `clickable` (pagination) | `false` | paginazione non cliccabile |
+| `a11y` | `swiper_lang_it` | oggetto globale IT da start-script.js |
+| `autoplay.delay` | 4000ms | |
+| `disableOnInteraction` | `true` | autoplay si ferma su interazione |
+
+### Release history carousel _(da kit docs)_
+
+| Data | Versione | Nota |
+|------|----------|------|
+| 16/06/2025 | 1.0 | Rilascio iniziale |

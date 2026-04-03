@@ -226,8 +226,6 @@ La modale è presente in Figma nel file `UI-Library---Corporate` ma **non è sta
 
 ---
 
-## 7. Delta Kit ↔ Figma
-
 | # | Area | Kit SCSS | Figma | Azione |
 |---|------|---------|-------|--------|
 | 1 | Override padding header | ✅ `3rem top, 1.5rem laterali` | Da verificare | Verificare corrispondenza esatta |
@@ -235,3 +233,120 @@ La modale è presente in Figma nel file `UI-Library---Corporate` ma **non è sta
 | 3 | `btn-close` posizione assoluta | ✅ `absolute top/right: 1.5rem` | Da verificare | Verifica |
 | 4 | Modale video | ❌ Nessun template HTML nel kit | ✅ Osservato in produzione | Aggiungere pattern HTML nella documentazione (già fatto sopra) |
 | 5 | File HTML template | ❌ Non esiste `modale.html` nel kit | — | Valutare se creare un include SSI dedicato |
+
+---
+
+## 8. Markup ufficiale da kit docs _(aggiornato 2026-04-03)_
+
+Il kit docs (`ui-modal.shtml`) fornisce 2 esempi ufficiali di modale.
+
+### Modale con contenuto testuale (pattern kit)
+
+```html
+<!-- Trigger -->
+<button type="button" class="btn btn-primary"
+        data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Modale con contenuto
+</button>
+
+<!-- Modale modal-xl con content-heading in header -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="row">
+        <div class="col-12 col-lg-10 offset-lg-1">
+
+          <div class="modal-header">
+            <!-- content-heading con separator come header della modale -->
+            <div class="content-heading separator w-100">
+              <span class="caption">Lorem ipsum</span>
+              <h2 class="heading fw-medium">Principi ispiratori</h2>
+            </div>
+            <button type="button" class="btn-close"
+                    data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <div class="modal-body">
+            <!-- lead -->
+            <div class="content lead">
+              <p>Testo introduttivo lead.</p>
+            </div>
+            <!-- corpo normale -->
+            <div class="content">
+              <h3>Lorem ipsum</h3>
+              <p>Testo corpo.</p>
+            </div>
+            <!-- testo secondario fs-base -->
+            <div class="content fs-base">
+              <p>Testo secondario piccolo.</p>
+              <ul>
+                <li>Voce lista</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-sm btn-primary">Cta Label</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+**Pattern osservato:**
+- Il layout del contenuto interno usa colonna `col-lg-10 offset-lg-1` — rientro 10/12 centrato su desktop
+- L'`h2` in header è il titolo della modale (non `<h5 class="modal-title">`) — pattern DS corporate
+- `content-heading separator` inserito nel modal-header al posto del titolo Bootstrap standard
+
+### Modale con immagine/gallery
+
+```html
+<div class="modal fade" id="exampleModal2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="row">
+        <div class="col-12">
+          <div class="modal-header">
+            <div class="content-heading text-center w-100">
+              <h2 class="heading fw-medium">Titolo gallery</h2>
+            </div>
+            <button type="button" class="btn-close"
+                    data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="content">
+              <img class="img-fluid rounded-3" src="..." alt="...">
+            </div>
+            <div class="content text-center fs-base">
+              <p>Didascalia immagine.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+### Varianti comportamentali BS5 supportate
+
+| Classe / Attributo | Effetto | Uso tipico |
+|--------------------|---------|------------|
+| `.modal-dialog-centered` | Centrata verticalmente | Standard DS corporate |
+| `.modal-dialog-scrollable` | Scroll del contenuto interno | Modali con testo lungo |
+| `.modal-sm` / `.modal-lg` / `.modal-xl` | Larghezza | sm=300px, lg=800px, xl=1140px |
+| `.fade` | Transizione dissolvenza | Sempre presente nel DS |
+| `data-bs-backdrop="static"` | Disabilita chiusura su click esterno / ESC | Conferme obbligatorie |
+| `.modal-fullscreen` | Fullscreen 100% | Gallery, mappe, video |
+| `.modal-fullscreen-md-down` | Fullscreen solo sotto md | — |
+
+---
+
+## 9. Release history _(da kit docs)_
+
+| Data | Versione | Nota |
+|------|----------|------|
+| 16/06/2025 | 1.0 | Rilascio iniziale |
