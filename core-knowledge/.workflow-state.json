@@ -1,13 +1,15 @@
 {
   "schema_version": "1.0",
   "project": "posteitaliane-corporate-ds",
-  "last_run": "2026-04-03T18:52:00Z",
+  "last_run": "2026-04-03T17:26:00Z",
   "active_workflow": null,
-  "last_completed_step": "workflow-2-kit-docs-scan-timeline-tabs",
+  "last_completed_step": "workflow-5-status — source-comparison + struttura-kit + batch3-4 kit-docs",
   "chapters": {
     "00-overview/project-overview.md": "complete",
     "00-overview/live-site-audit.md": "complete",
     "00-overview/asis-audit.md": "complete",
+    "00-overview/struttura-kit.md": "complete",
+    "00-overview/source-comparison.md": "complete",
     "01-foundations/design-tokens.md": "complete",
     "01-foundations/typography.md": "complete",
     "01-foundations/color-system.md": "complete",
