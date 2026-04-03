@@ -2,7 +2,7 @@
 
 > **Progetto:** Design System & Component Library per posteitaliane.it
 > **Gestito da:** Kipi — Core-Knowledge Keeper
-> **Ultimo aggiornamento:** 2026-04-03 — aggiunta matrice confronto multi-sorgente (Figma · As-Is · Kit · Docs · KB)
+> **Ultimo aggiornamento:** 2026-04-03 — glossario concordanza naming Figma·RU·Kit
 
 ---
 
@@ -15,6 +15,7 @@
 | 00c | [As-Is Audit — produzione WCS](00-overview/asis-audit.md) | ✅ complete | 2026-04-03 (nuova) |
 | 00d | [Struttura Kit: Layout→Template→Moduli→Componenti](00-overview/struttura-kit.md) | ✅ complete | 2026-04-03 (nuova — da kit docs) |
 | 00e | [Matrice Confronto Multi-Sorgente](00-overview/source-comparison.md) | ✅ complete | 2026-04-03 (nuova) |
+| 00f | [Glossario Concordanza Naming](00-overview/naming-concordance.md) | ✅ complete | 2026-04-03 (nuova) |
 | 01a | [Design Tokens](01-foundations/design-tokens.md) | ✅ complete | 2026-04-03 |
 | 01b | [Typography](01-foundations/typography.md) | ✅ complete | 2026-04-03 |
 | 01c | [Color System](01-foundations/color-system.md) | ✅ complete | 2026-04-03 |
