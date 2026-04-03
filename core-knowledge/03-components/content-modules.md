@@ -980,3 +980,182 @@ Dalla documentazione ufficiale `ui-content.shtml`, il sistema di sfondo delle se
 ```
 
 > **Regola critica:** `.bg-primary` **richiede sempre** `data-bs-theme="dark"` — senza di esso il testo rimane nero su sfondo blu scuro (illeggibile).
+
+---
+
+## 21. Variante split-column evidence _(aggiunto 2026-04-03 — audit G3)_
+
+Il pattern **`.content-evidence` in layout split 50/50** affianca testo e immagine su desktop, con fallback responsive su mobile.
+
+### Struttura (da `code-html-ui-content-evidence-case-01.html`)
+
+```html
+<div class="section-wrap">
+  <div class="container">
+    <div class="row g-6">
+      <!-- Colonna testo (sinistra su desktop) -->
+      <div class="col-12 col-lg-6 d-flex flex-column justify-content-center">
+        <div class="row g-4">
+          <div class="col-12">
+            <div class="content-heading separator">
+              <span class="caption">Caption</span>
+              <h2 class="heading fw-medium">Titolo</h2>
+            </div>
+          </div>
+          <!-- Immagine visibile SOLO su mobile (< lg) -->
+          <div class="col-12 d-lg-none">
+            <img class="img-fluid rounded-3" src="..." alt="...">
+          </div>
+          <div class="col-12">
+            <div class="content content-evidence">
+              <p>Testo sempre visibile...</p>
+              <div class="collapse" id="collapse-content">
+                <p>Testo espandibile.</p>
+              </div>
+              <div class="btn-container mt-3 mt-lg-4">
+                <button type="button"
+                        class="btn btn-sm btn-icon btn-link collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse-content"
+                        aria-expanded="false">
+                  <span class="icon"><svg><!-- expand-more --></svg></span>
+                  mostra altro
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="btn-container">
+              <a href="#" class="btn btn-sm btn-icon btn-primary-accent">
+                <span class="icon"><svg><!-- arrow-forward --></svg></span>
+                Label CTA
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Colonna immagine (destra, SOLO su desktop ≥ lg) -->
+      <div class="col-12 col-lg-6 d-none d-lg-flex flex-column justify-content-center">
+        <div class="d-flex align-items-center h-100">
+          <img class="img-fluid rounded-3" src="..." alt="...">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+### Variante case-02: immagine a sinistra
+
+Nel `case-02` l'ordine delle colonne è invertito nel DOM: l'immagine desktop è nella **prima** `col-lg-6` e il testo nella seconda. Questo riproduce l'alternanza visiva nelle pagine con più sezioni evidence consecutive.
+
+### Pattern responsive chiave
+
+| Breakpoint | Comportamento |
+|-----------|--------------|
+| `< lg` (mobile/tablet) | L'immagine nel div `d-lg-none` è visibile sopra il testo; l'immagine desktop `d-none d-lg-flex` è nascosta |
+| `≥ lg` (desktop) | L'immagine mobile è nascosta (`d-lg-none`); l'immagine desktop è visibile in colonna affiancata |
+
+> **Nota:** L'immagine è **duplicata nel DOM** (una per mobile, una per desktop) per ottenere posizionamento diverso senza JavaScript.
+
+---
+
+## 22. Module-intro-concept-photo varianti tema _(aggiunto 2026-04-03 — audit G4)_
+
+Il modulo `module-intro-concept-photo` ha 3 varianti tema (dark, gradient, light) che differiscono per la classe applicata alla `<section>` genitore:
+
+| Variante | Classe section | `data-bs-theme` | Fonte |
+|----------|---------------|-----------------|-------|
+| **dark** | `.module-intro-concept-photo` | `dark` | `code-html-ui-module-intro-concept-photo-case-dark.html` |
+| **gradient** | `.module-intro-concept-photo` | _(gradient overlay)_ | `code-html-ui-module-intro-concept-photo-case-gradient.html` |
+| **light** | `.module-intro-concept-photo` | `light` | `code-html-ui-module-intro-concept-photo-case-light.html` |
+
+### Struttura comune (da case-dark)
+
+```html
+<div class="section-wrap">
+  <div class="container">
+    <div class="row">
+      <!-- Colonna testo (5 col md, 4 col xxl) -->
+      <div class="col-md-5 col-xxl-4">
+        <div class="module-wrap pb-5">
+          <ol class="breadcrumb d-none d-sm-block breadcrumb-sm-trim-a">
+            <!-- breadcrumb con icona SVG inline -->
+          </ol>
+          <div class="module">
+            <div class="row">
+              <div class="col-12">
+                <div class="module-heading">
+                  <h1 class="heading h2">Titolo pagina</h1>
+                  <div class="content mt-3">
+                    <span class="fs-9 fw-medium">Sottotitolo</span>
+                  </div>
+                </div>
+                <div class="btn-container mt-4">
+                  <a href="#" class="btn btn-sm btn-icon btn-secondary">
+                    <span class="icon"><svg><!-- arrow-forward --></svg></span>
+                    CTA label
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Colonna immagine (7 col md, 8 col xxl) -->
+      <div class="col-md-7 col-xxl-8">
+        <div class="img-module">
+          <div class="picture-wrap">
+            <picture>
+              <source media="(min-width: 992px)" srcset="...2000x470.webp" type="image/webp" />
+              <source media="(min-width: 768px)" srcset="...991x470.webp" type="image/webp" />
+              <source media="(max-width: 767px)" srcset="...768x220.webp" type="image/webp" />
+              <img loading="lazy" src="...991x470.webp" alt="..." />
+            </picture>
+          </div>
+        </div>
+      </div>
+      <!-- Box-rack sotto l'immagine (full-width) -->
+      <div class="col-12 position-relative">
+        <div class="rack-module">
+          <div class="rack-wrap">
+            <div class="box-rack d-flex flex-row gap-2">
+              <div class="box-wrap d-flex align-items-center flex-shrink-0">
+                <img class="img-fluid" alt="Badge" src="...logo.png" srcset="...logo@2x.png 2x"/>
+              </div>
+              <div class="box-wrap d-flex align-items-center">
+                <span>Testo descrittivo del badge</span>
+              </div>
+              <div class="box-wrap d-flex align-items-end flex-shrink-0">
+                <a href="#" class="stretched-link">
+                  <span class="icon icon-blue"><svg><!-- arrow-forward --></svg></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+### Differenza tra varianti
+
+| Elemento | Dark | Gradient | Light |
+|----------|------|---------|-------|
+| Testo heading | bianco (via `data-bs-theme="dark"`) | bianco (gradient overlay) | scuro (default) |
+| `.caption` in module-heading | ❌ assente | ✅ `<span class="caption">Caption</span>` | ❌ assente |
+| CTA button | `.btn-secondary` | `.btn-secondary` | `.btn-secondary` |
+| Immagine responsive | `<picture>` 3 `<source>` | `<picture>` 3 `<source>` | `<picture>` 3 `<source>` |
+| Box-rack | ✅ presente | ✅ presente | ✅ presente |
+
+### Dimensioni immagini per concept-photo
+
+| Breakpoint | Media query | Dimensioni |
+|-----------|------------|-----------|
+| Desktop ≥992px | `(min-width: 992px)` | 2000×470px |
+| Tablet ≥768px | `(min-width: 768px)` | 991×470px |
+| Mobile <768px | `(max-width: 767px)` | 768×220px |
+
+> **Nota:** Il box-rack è integrato nel modulo `concept-photo` come figlio di `.col-12.position-relative` — è l'unico contesto in cui il box-rack compare come parte integrante di un modulo, confermando che non ha un componente Figma autonomo (vedi audit Figma in `source-comparison.md`).

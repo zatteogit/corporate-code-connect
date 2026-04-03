@@ -1020,6 +1020,72 @@ masonry_resources = "on" attiva:
 
 `ImagesLoaded` è necessario perché Masonry deve calcolare le altezze **dopo** che le immagini sono caricate, altrimenti il layout sarebbe scorretto.
 
+### JS init Masonry _(aggiunto 2026-04-03 — audit G1)_
+
+Snippet ufficiale da `code-js-ui-masonry.html`:
+
+```js
+document.addEventListener("DOMContentLoaded", function() {
+    // init Masonry
+    var masonry = document.querySelector('.masonry');
+
+    var gallery = new Masonry(masonry, {
+      percentPosition : true
+    });
+
+    // layout Masonry after each image loads
+    imagesLoaded( masonry ).on( 'progress', function() {
+      gallery.layout();
+    });
+});
+```
+
+| Opzione | Valore | Note |
+|---------|--------|------|
+| `percentPosition` | `true` | Usa percentuali per il posizionamento (necessario con colonne Bootstrap `col-*`) |
+| `imagesLoaded.on('progress')` | callback `gallery.layout()` | Ricalcola il layout progressivamente ad ogni immagine caricata |
+
+---
+
+### Scrollable-Button Swiper config _(aggiunto 2026-04-03 — audit G2)_
+
+Snippet ufficiale da `code-js-ui-scrollablebutton-opt-swiper.html`:
+
+```js
+document.addEventListener("DOMContentLoaded", function () {
+    const args = {
+        slidesPerView: 'auto',
+        spaceBetween: 16,
+        watchSlidesProgress: true,
+
+        a11y: swiper_lang_it,
+
+        keyboard: {
+            enabled: true,
+        },
+
+        // Navigation arrows
+        navigation: {
+            nextEl: '.swiper-btn-next',
+            prevEl: '.swiper-btn-prev',
+        }
+    }
+
+    const swiper = new Swiper('#swiper-scroll-buttons001 .swiper', args);
+});
+```
+
+| Opzione | Valore | Note |
+|---------|--------|------|
+| `slidesPerView` | `'auto'` | Ogni slide occupa la sua larghezza naturale |
+| `spaceBetween` | `16` | 16px gap tra i bottoni (= `$spacer-2`) |
+| `watchSlidesProgress` | `true` | Traccia visibilità parziale degli slide per styling |
+| `a11y` | `swiper_lang_it` | Label italiano per screen reader |
+| `keyboard.enabled` | `true` | Navigazione da tastiera Arrow keys |
+| `navigation` | `.swiper-btn-next` / `.swiper-btn-prev` | Frecce esterne allo slider |
+
+> **Pattern tipico:** utilizzato nelle sezioni con molti bottoni/filtri (es. tab scrollabili quando sono troppe per una riga). L'ID univoco è necessario quando più instanze coesistono nella stessa pagina.
+
 ---
 
 ## Delta Kit ↔ Figma
@@ -1035,8 +1101,8 @@ masonry_resources = "on" attiva:
 | Ripple animation | Presente, 1100ms, `cubic-bezier(0.165, 0.840, 0.440, 1.000)` | Non rappresentabile in Figma | Note nel componente Figma |
 | Nav-tabs gap | `gap: 3rem` fisso tra le voci | Da verificare | Allineare spaziatura Figma |
 | scroll-content-x | Pattern container per scroll tab | Da verificare | Verificare se documentato |
-| Visual mode-minimal | 1728×400px, overlay dark/light | Da verificare | Verificare dimensione immagine in Figma |
-| Visual mode-multi | 864×400px per slot, 2-3 colonne | Da verificare | Verificare layout multi in Figma |
-| Box-rack bollino | `.rounded-circle` 168×168px inline-flex | Probabilmente assente | Documentare come pattern in Figma |
-| Masonry | Classe `.masonry` + libreria Masonry.js | Non rappresentabile | Note implementative nel Figma |
+| Visual mode-minimal | 1728×400px, overlay dark/light | ✅ Figma: 1303×400px (`mod-visual-minimal`) | Frame Figma a breakpoint lg |
+| Visual mode-multi | 864×400px per slot, 2-3 colonne | ✅ Figma: `type=double` 652px, `type=triple` 434px | Allineato |
+| Box-rack bollino | `.rounded-circle` 168×168px inline-flex | ⚠️ Solo `.atom-badge` (atom isolato, non pattern completo) | Kit-only pattern |
+| Masonry | Classe `.masonry` + libreria Masonry.js | ✅ Figma: `mod-masonry-gallery` (7127:17378) | Allineato |
 | Contextual collapse mobile | Menu collassa su mobile, sempre visibile su lg+ | Da verificare | Documentare comportamento responsive |
