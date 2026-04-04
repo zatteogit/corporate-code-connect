@@ -24,13 +24,13 @@
 | 01a | [Design Tokens](01-foundations/design-tokens.md) | ✅ complete | 2026-04-03 |
 | 01b | [Typography](01-foundations/typography.md) | ✅ complete | 2026-04-03 |
 | 01c | [Color System](01-foundations/color-system.md) | ✅ complete | 2026-04-03 |
-| 01d | [Spacing & Grid](01-foundations/spacing-grid.md) | ✅ complete | 2026-04-03 |
-| 01e | [Border Radius](01-foundations/border-radius.md) | ✅ complete | 2026-04-03 |
-| 01f | [Icons](01-foundations/icons.md) | ✅ complete | 2026-04-03 |
-| 02a | [Grid System](02-layout/grid-system.md) | ✅ complete | 2026-04-03 |
-| 02b | [Header](02-layout/header.md) | ✅ complete | 2026-04-03 |
-| 02c | [Footer](02-layout/footer.md) | ✅ complete | 2026-04-03 |
-| 02d | [Navigation](02-layout/navigation.md) | ✅ complete | 2026-04-03 |
+| 01d | [Grid, Containers & Breakpoints](01-foundations/grid-and-layout.md) | ✅ complete | 2026-04-04 |
+| 01e | [Spacing & Utilities](01-foundations/spacing-and-utilities.md) | ✅ complete | 2026-04-04 |
+| 01f | [Border Radius](01-foundations/border-radius.md) | ✅ complete | 2026-04-03 |
+| 01g | [Icons](01-foundations/icons.md) | ✅ complete | 2026-04-03 |
+| 02a | [Header](02-layout/header.md) | ✅ complete | 2026-04-03 |
+| 02b | [Footer](02-layout/footer.md) | ✅ complete | 2026-04-03 |
+| 02c | [Navigation](02-layout/navigation.md) | ✅ complete | 2026-04-03 |
 | 03a | [Cards](03-components/cards.md) | ✅ complete | 2026-04-03 |
 | 03b | [Carousels](03-components/carousels.md) | ✅ complete | 2026-04-03 |
 | 03c | [Content Modules](03-components/content-modules.md) | ✅ complete | 2026-04-03 |
