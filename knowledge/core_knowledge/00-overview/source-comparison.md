@@ -33,7 +33,7 @@ Questo documento definisce le **5 sorgenti canoniche** del progetto, le coordina
 | **A** | As-Is — `www.posteitaliane.it` (WCS) | Produzione attuale | Isofunzionalità da rispettare |
 | **K** | To-Be Kit — `posteit-digital-corporate/` | HTML/SCSS/JS kit | Fonte di verità implementativa |
 | **D** | Docs Kit — `posteit-digital-corporate/docs/` | Documentazione ufficiale | Specifiche comportamentali |
-| **C** | Core-Knowledge — `core-knowledge/` | Knowledge base Kipi | Sintesi e delta documentali |
+| **C** | Core-Knowledge — `knowledge/core_knowledge/` | Knowledge base Kipi | Sintesi e delta documentali |
 
 > **Gerarchia di autorità:**
 > - Per comportamento UI: **K** (kit) è SoT
@@ -76,7 +76,7 @@ curl -H "X-Figma-Token: ***FIGMA-TOKEN-RIMOSSO***" \
 |-------|--------|
 | **URL** | `https://www.posteitaliane.it` |
 | **Stack** | OpenText WCS + Vignette CMS |
-| **Audit esistente** | `core-knowledge/00-overview/asis-audit.md` |
+| **Audit esistente** | `knowledge/core_knowledge/00-overview/asis-audit.md` |
 | **Data audit** | 03/04/2026 |
 | **Pagine campione** | Homepage, Sub-home Investitori, Foglia comunicati, Foglia educazione finanziaria |
 
@@ -151,8 +151,8 @@ curl -H "X-Figma-Token: ***FIGMA-TOKEN-RIMOSSO***" \
 
 | Campo | Valore |
 |-------|--------|
-| **Path locale** | `/Users/matteo/dev/corporate/core-knowledge/` |
-| **Indice** | `core-knowledge/index.md` |
+| **Path locale** | `/Users/matteo/dev/corporate/knowledge/core_knowledge/` |
+| **Indice** | `knowledge/core_knowledge/index.md` |
 | **Capitoli** | 40 (al 2026-04-03) |
 | **Copertura** | Fondazioni, Layout, Componenti, Pagine, Assets, Docs-site |
 
@@ -279,7 +279,7 @@ grep -n "COMPONENTE" /Users/matteo/dev/corporate/posteit-digital-corporate/docs/
 
 ```bash
 # Cerca nel core-knowledge
-grep -rn "nome-componente" /Users/matteo/dev/corporate/core-knowledge/
+grep -rn "nome-componente" /Users/matteo/dev/corporate/knowledge/core_knowledge/
 ```
 
 ### Step 5 — Verificare l'as-is
@@ -297,7 +297,7 @@ Navigare `https://www.posteitaliane.it` per la pagina corrispondente e verificar
 | Classe CSS nel kit non trovata in Figma | Figma | Aggiungere annotazione o variante Figma |
 | Classe CSS in Figma non trovata nel kit SCSS | Kit | Implementare stile mancante |
 | Comportamento as-is non replicato nel kit | Kit | Valutare se discontinuità intenzionale o bug |
-| Release history kit > ultima nota in KB | KB (core-knowledge) | Aggiornare capitolo KB |
+| Release history kit > ultima nota in KB | KB (knowledge/core_knowledge) | Aggiornare capitolo KB |
 | Pagina to-be diversa da pagina docs kit | Docs o Kit | Verificare da quale versione diverge |
 | Figma con variante che docs non menziona | Docs | Aggiungere sezione docs o nota KB |
 

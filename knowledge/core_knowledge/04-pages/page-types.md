@@ -14,7 +14,7 @@ source-files:
   - posteit-digital-corporate/dist/pages/comunicati.shtml
   - posteit-digital-corporate/dist/pages/foglia-comunicati.shtml
   - posteit-digital-corporate/dist/pages/foglia-manager.shtml
-  - core-knowledge/00-overview/live-site-audit.md
+  - knowledge/core_knowledge/00-overview/live-site-audit.md
 figma-source: "UI-Library---Corporate (QWgXy1MfSjIrA8SHMT6Snk)"
 ---
 
