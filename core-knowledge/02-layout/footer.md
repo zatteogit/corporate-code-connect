@@ -18,6 +18,8 @@ figma-source: "UI-Library---Corporate (QWgXy1MfSjIrA8SHMT6Snk) · sez-footer · 
 
 ## Sommario
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 Il footer del DS Corporate è un elemento `<footer id="footer">` composto da due sezioni obbligatorie incluse via SSI: **section-footer-info** (informazioni societarie + social/logo) e **section-footer-extra** (copyright + link legali). Esistono due varianti del blocco info: quella base (`footer-section-info.html`) e quella con immagine aggiuntiva (`footer-section-info-with-image.html`).
 
 ---

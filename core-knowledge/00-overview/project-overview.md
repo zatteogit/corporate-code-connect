@@ -20,6 +20,16 @@ figma-source: "UI-Library---Corporate (QWgXy1MfSjIrA8SHMT6Snk)"
 
 Il **Design System (DS) / Kit Corporate** è la libreria di componenti HTML, SCSS e JavaScript realizzata per supportare il restyling del sito **posteitaliane.it** (iniziativa PRJ0038340). Fornisce i building block — token di design, componenti UI, include HTML, pagine di esempio — che vengono poi consumati dal CMS Hugo per comporre le pagine del sito corporate.
 
+> [!IMPORTANT]
+> **Il kit è costruito interamente su Bootstrap 5.** Non è un framework CSS custom: è una **personalizzazione e estensione di Bootstrap 5** (via SCSS override). Il pattern architetturale è:
+>
+> 1. **`_variables.scss`** — sovrascrive le variabili Bootstrap _prima_ dell'import (colori, font, spacing, border-radius)
+> 2. **`core.scss`** — importa Bootstrap 5 completo (`@import "bootstrap"`)
+> 3. **`_base-element.scss`** — aggiunge stili custom DS _dopo_ l'import (componenti custom come `.visual-object`, `.card-simple`, `.contextual-object`)
+>
+> Tutte le classi Bootstrap 5 standard (`.container`, `.row`, `.col-*`, `.btn`, `.form-control`, `.modal`, `.accordion`, `.nav-tabs`, `.table`, `.d-*`, `.flex-*`, `.text-*`, `.bg-*`, `data-bs-*`) sono **disponibili e attivamente usate**. Il DS è un layer sopra Bootstrap, non un sostituto.
+
+
 ## Table of Contents
 
 - [Contesto di Progetto](#contesto-di-progetto)

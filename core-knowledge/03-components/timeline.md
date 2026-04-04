@@ -16,6 +16,8 @@ kit-docs-release:
 
 ## Sommario
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 La **timeline** è un elemento grafico e interattivo progettato per rappresentare una sequenza di eventi in ordine cronologico. Presenta uno stile moderno e intuitivo, ottimizzato per la navigabilità. **Supporta esclusivamente card simple** come contenuto degli elementi. Il layout è a doppia colonna (alternata sinistra/destra) su viewport ≥ md, colonna singola su mobile.
 
 ---

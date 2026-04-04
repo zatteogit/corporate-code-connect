@@ -36,6 +36,8 @@ figma-tokens-confirmed:
 
 ## Sommario
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 L'header del DS Corporate è un elemento `<header class="sticky">` composto da un wrapper di posizionamento (`.sticky-wrap`) che contiene due sezioni principali include via SSI: la **fedbar** (barra portali superiore) e la **navbar** (barra logo + hamburger + ricerca). Nelle pagine con menu di navigazione drill-down si aggiunge una terza sezione (`.section-drilldown-menu`) anch'essa dentro l'header ma fuori dal `.sticky-wrap`. Il comportamento sticky è gestito via JS con trasformazioni CSS.
 
 ---

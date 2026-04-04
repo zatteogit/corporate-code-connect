@@ -25,6 +25,8 @@ figma-nodes:
 
 ## Summary
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 `comp-intestazione-fascia` è il componente di intestazione di sezione trasversale al DS Corporate. Appare quasi in tutti i moduli (tabelle, cardset, content-evidence, intro-boxed, lancio, ecc.) per titolare visivamente una sezione di pagina. È composto da un separatore decorativo giallo (`$color_secondary_87`, 3rem × 0.5rem) + label opzionale `.caption` + titolo `.heading`. Sei varianti coprono allineamento (left/center), presenza di sfondo, e tipo (full / mini / tabs / dropdown).
 
 ## Table of Contents

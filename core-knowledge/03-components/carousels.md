@@ -33,6 +33,8 @@ figma-nodes:
 
 ## Sommario
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 Il Design System Corporate utilizza **Swiper.js** come libreria carousel, non il componente nativo Bootstrap. Ogni istanza Swiper è inizializzata via JavaScript in un file `*-opt.html` separato dall'HTML del markup (`*-{lettera}.html`). Il sistema conta 7 tipi di carosello numerati (00–06) più una variante galleria fotografica. Tutti condividono una configurazione base comune e si differenziano per tipo di carta contenuta, numero di slide visibili, e meccanismo di layout interno (slide singola vs. grid multi-riga).
 
 ---

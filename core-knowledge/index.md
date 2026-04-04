@@ -2,7 +2,12 @@
 
 > **Progetto:** Design System & Component Library per posteitaliane.it
 > **Gestito da:** Kipi — Core-Knowledge Keeper
-> **Ultimo aggiornamento:** 2026-04-03 — glossario concordanza naming Figma·RU·Kit
+> **Ultimo aggiornamento:** 2026-04-04 — rafforzata documentazione Bootstrap 5
+
+---
+
+> [!IMPORTANT]
+> **L'intero kit HTML è costruito su Bootstrap 5.** Ogni componente del DS — grid, tipografia, form, modal, accordion, tabs, card, utilities — è un **override o estensione di Bootstrap 5**, non un sistema custom. Le classi Bootstrap (`.container`, `.row`, `.col-*`, `.btn`, `.form-control`, `.modal`, `.accordion`, `.nav-tabs`, `.table`, ecc.) sono la base; il DS aggiunge stili custom tramite `_variables.scss` (override pre-import) e `_base-element.scss` (estensioni post-import). Se una classe BS5 esiste, il kit la usa — non la reinventa.
 
 ---
 

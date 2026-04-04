@@ -18,6 +18,8 @@ figma-source: "UI-Library---Corporate (QWgXy1MfSjIrA8SHMT6Snk)"
 
 ## Sommario
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 Il layer JavaScript del DS Corporate è composto da tre file custom più un set di vendor. L'architettura è modulare per responsabilità: `utilita.js` contiene funzioni di utility riutilizzabili, `poste-it.js` contiene le interazioni specifiche del DS, e `start-script.js` orchestra il ciclo di vita della pagina agganciandosi agli eventi `load`, `DOMContentLoaded`, `resize` e `scroll`. Il caricamento è condizionale tramite flag SSI.
 
 ---

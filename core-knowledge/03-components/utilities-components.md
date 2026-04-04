@@ -21,6 +21,8 @@ figma-nodes:
 
 ## Sommario
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 Questo capitolo documenta tutti i componenti Bootstrap riutilizzati o estesi nel DS Corporate: accordion, breadcrumb (con mixin `breadcrumb-trim`), paginazione, badge/tag, pulsanti (varianti colore, dimensioni, pattern `btn-icon` e `btn-cta`), modal, nav-tabs, collapse custom (`pi-collapse`), skiplink e gestione del focus. Le sorgenti primarie sono `_base-element.scss` e `_utilities.scss`.
 
 ---

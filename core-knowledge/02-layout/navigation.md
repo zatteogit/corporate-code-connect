@@ -34,6 +34,8 @@ figma-nodes:
 
 ## Sommario
 
+> **Nota architetturale:** Questo componente è basato su Bootstrap 5. Le classi BS5 standard sono la base; il DS aggiunge override e personalizzazioni tramite `_variables.scss` e `_base-element.scss`.
+
 Il DS Corporate usa un **drilldown menu a tre layer** come pattern principale di navigazione globale. È un pannello fisso (`position: fixed`) che scorre verticalmente dentro `<header>`, aperto dall'hamburger button della navbar. I tre layer si affiancano orizzontalmente su desktop (lg+) e si sovrappongono sequenzialmente su mobile. Completano il sistema di navigazione: il **breadcrumb** (nei moduli intro delle pagine foglia) e la **navigation spalla** inline nel layout foglia. Non sono stati trovati include separati per `panel-menu` o `offcanvas-business` nel kit corrente.
 
 ---
