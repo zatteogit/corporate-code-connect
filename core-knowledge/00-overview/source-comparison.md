@@ -383,7 +383,7 @@ Audit eseguito tramite API Figma sul file `QWgXy1MfSjIrA8SHMT6Snk`. Di seguito i
 - Figma: layout a **3 colonne** slot da 293px su frame 928px
 - Kit: `.masonry` su griglia Bootstrap, larghezze colonne via `col-*`
 - Figma mostra mix di aspect-ratio **16:9** (293×165) e **1:1** (293×293 / 440×440)
-- Figma ha una **CTA in fondo** alla gallery (`standard-button`) — verificare se il Kit prevede questo bottone
+- **NOTA CTA:** Figma mostra una CTA in fondo alla gallery. Questo **non è un delta**: in architettura Kit, i bottoni (`.btn-container`) sono elementi modulari che possono essere accodati a piacimento alla fine di qualsiasi modulo generico (masonry inclusa).
 - Frame totale Figma **928px** → corrisponde a breakpoint `lg` (≥992px con container 960px)
 
 ---
