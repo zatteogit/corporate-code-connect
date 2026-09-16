@@ -39,6 +39,7 @@ Il **Design System (DS) / Kit Corporate** è la libreria di componenti HTML, SCS
 - [Principi di Design](#principi-di-design)
 - [Relazione Figma ↔ Codice](#relazione-figma--codice)
 - [Vincoli e Requisiti Chiave](#vincoli-e-requisiti-chiave)
+- [Gap Analysis (Aprile 2026)](#gap-analysis-aprile-2026)
 - [Versioning](#versioning)
 
 ---
@@ -279,6 +280,20 @@ I contenuti nei moduli del sito possono essere gestiti in quattro modalità dist
 
 ---
 
+## Gap Analysis (Aprile 2026)
+
+L'artefatto formale di *Super Gap-Analysis* (Aprile 2026) ha incrociato **Requisiti Executive**, **Specifiche Figma** e **UI-Kit (As-Is)**, cristallizzando i focus critici e le divergenze tutt'ora in pendenza:
+
+1. **Backend / Servizi**: Il search engine (Noovle) è bloccato sui certificati server, lasciando monche le funzionalità di ricerca interne.
+2. **Data Viz (Infografiche)**: Apache ECharts perde il rendering in blocchi lazy come l'Accordion; la mappa geografica è stata ufficialmente scorporata, e lo scope sull'accessibilità delle infografiche è slittato fuori dal corrente progetto.
+3. **Automazione Dati**: Il flusso di dati nei moduli resta sbilanciato sul manual-entry redazionale (anziché API JSON come da concept), disallineando le aspettative.
+4. **Editor CMS (Hugo)**: La griglia di fallback è erroneamente impostata su 12 colonne anziché 10; le tabelle WYSIWYG importano spam-tags esterni e perdono le caption in top senza override forzato manuale della classe `.caption-top`.
+5. **Design Tokens**: I ghost button Figma ("Primary-Transparent") non matchano semanticamente con lo SCSS (che li mappa su `.btn-tertiary`), e il Color Token primario differisce cromaticamente tra i due layer (`#00297a` vs `#03338f`).
+
+*Vedi l'artefatto testuale `gap-analysis.md` per l'esteso della review.*
+
+---
+
 ## Versioning
 
 ### Timeline di Progetto
@@ -327,10 +342,12 @@ Based on Bootstrap v 5.x
 | 03/03/2026 | **UIKIT 1.2 installato in BS** + `html-kit-corporate_1.2.tar.gz` distribuito |
 | 05/03/2026 | Freeze WCS 12:00–18:00 (prolungato al giorno dopo) |
 | 12/03/2026 | Freeze WCS 08:00–18:00 — installazione BS Nuovo Portale Corporate |
-| 18/03/2026 | **Freeze della release** (da questo punto: solo hotfix ammessi) |
-| ~20/03/2026 | **Go-live in Produzione/BS** |
+| 18/03/2026 | **Freeze iniziale** (solo hotfix) |
+| ~20/03/2026 | Go-live in Produzione/BS |
 | 26/03/2026 | Nota Midolo: OPA Poste su TIM — il sito è ancora più strategico, accelerare |
 | 30/03/2026 | Terzo slot freeze richiesto da Canale Parola (esercizio) |
+| 08/04/2026 | **Collaudo tabelle ed editor**: completata sistemazione; integrazione UIKit in corso |
+| 09/04/2026 | **Nuovo Freeze della release** (per collaudo UiKit); sollecito certificati motore di ricerca Noovle |
 
 **Ambienti:** Sviluppo → Collaudo (Col) → Certificazione (Cert) → Business Simulation (BS) → Produzione
 

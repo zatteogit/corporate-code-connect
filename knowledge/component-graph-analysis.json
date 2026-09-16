@@ -1,0 +1,333 @@
+{
+  "merged": {
+    "pages": 13,
+    "pagesCounted": 13,
+    "pagesDiscounted": [],
+    "instances": 25888,
+    "componentsDeclared": 99,
+    "distinctEdges": 304,
+    "remoteTargets": 64
+  },
+  "orphans": [
+    {
+      "component": ".atom-4_3img-placeholder",
+      "declaredOn": [
+        "Componenti ⚙️"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": ".atom-4_5img-placeholder",
+      "declaredOn": [
+        "Componenti ⚙️"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "utility-safari-navigation-bar-ipad",
+      "declaredOn": [
+        "Componenti ⚙️"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "ico-quote",
+      "declaredOn": [
+        "Componenti ⚙️"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "doc/section-heading",
+      "declaredOn": [
+        "WIP - Showcase"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "doc/text-block",
+      "declaredOn": [
+        "WIP - Showcase"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "doc/example-plate",
+      "declaredOn": [
+        "WIP - Showcase"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "doc/do-card",
+      "declaredOn": [
+        "WIP - Showcase"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "doc/dont-card",
+      "declaredOn": [
+        "WIP - Showcase"
+      ],
+      "usesOnIgnoredPages": 0
+    },
+    {
+      "component": "doc/callout",
+      "declaredOn": [
+        "WIP - Showcase"
+      ],
+      "usesOnIgnoredPages": 0
+    }
+  ],
+  "keptAliveOnlyBy": [],
+  "pageLevelOnly": [
+    {
+      "component": "mod-header",
+      "uses": 305
+    },
+    {
+      "component": "comp-card-simple-reactive",
+      "uses": 299
+    },
+    {
+      "component": "mod-cardset-carousel",
+      "uses": 255
+    },
+    {
+      "component": "mod-footer",
+      "uses": 223
+    },
+    {
+      "component": "mod-cardset-rows",
+      "uses": 204
+    },
+    {
+      "component": "mod-visual-minimal",
+      "uses": 178
+    },
+    {
+      "component": "mod-intro-boxed",
+      "uses": 162
+    },
+    {
+      "component": ".atom-nav-menu-heading",
+      "uses": 136
+    },
+    {
+      "component": "mod-lancio",
+      "uses": 129
+    },
+    {
+      "component": "mod-cardset-columns",
+      "uses": 106
+    },
+    {
+      "component": "mod-visual-accent",
+      "uses": 84
+    },
+    {
+      "component": "mod-intro-background",
+      "uses": 82
+    },
+    {
+      "component": "utility-safari-navigation-bar-iphone",
+      "uses": 60
+    },
+    {
+      "component": "comp-input-field",
+      "uses": 58
+    },
+    {
+      "component": ".main-menu-items",
+      "uses": 49
+    },
+    {
+      "component": "mod-infografica",
+      "uses": 44
+    },
+    {
+      "component": "comp-card-icon",
+      "uses": 38
+    },
+    {
+      "component": "comp-select",
+      "uses": 37
+    },
+    {
+      "component": "comp-card-mini",
+      "uses": 36
+    },
+    {
+      "component": "mod-widget-utility",
+      "uses": 28
+    },
+    {
+      "component": "mod-v-steps",
+      "uses": 22
+    },
+    {
+      "component": "mod-accordion",
+      "uses": 21
+    },
+    {
+      "component": "comp-input-search",
+      "uses": 20
+    },
+    {
+      "component": ".atom-ul",
+      "uses": 19
+    },
+    {
+      "component": "mod-widget-foto",
+      "uses": 17
+    }
+  ],
+  "ghostMains": [
+    {
+      "component": "atom-text-block-element",
+      "uses": 90,
+      "consumedBy": [
+        "mod-gallery",
+        ".atom-intro-boxed-element",
+        ".atom-intro-abstract"
+      ]
+    },
+    {
+      "component": "comp-card-simple-text/none/none",
+      "uses": 28,
+      "consumedBy": []
+    },
+    {
+      "component": "comp-card-icon/large/64",
+      "uses": 25,
+      "consumedBy": []
+    },
+    {
+      "component": "comp-card-icon/medium/64",
+      "uses": 18,
+      "consumedBy": []
+    },
+    {
+      "component": "comp-navigazione-rail/Default",
+      "uses": 9,
+      "consumedBy": []
+    },
+    {
+      "component": "atom-card-carousel-controls/false/true/xs/false",
+      "uses": 7,
+      "consumedBy": []
+    },
+    {
+      "component": "atom-navigazione-rail",
+      "uses": 7,
+      "consumedBy": []
+    },
+    {
+      "component": "x/atom-more",
+      "uses": 3,
+      "consumedBy": [
+        "mod-tabella"
+      ]
+    },
+    {
+      "component": "posteitaliane",
+      "uses": 2,
+      "consumedBy": [
+        "comp-header-main"
+      ]
+    },
+    {
+      "component": "x/atom-card-columns/lg",
+      "uses": 2,
+      "consumedBy": []
+    },
+    {
+      "component": "atom-dots/1/7",
+      "uses": 2,
+      "consumedBy": []
+    },
+    {
+      "component": ".atom-9_10img-placeholder",
+      "uses": 1,
+      "consumedBy": [
+        "comp-card-simple-reactive"
+      ]
+    },
+    {
+      "component": "Polis",
+      "uses": 1,
+      "consumedBy": []
+    }
+  ],
+  "cycles": [],
+  "tiers": {
+    "checked": false,
+    "reason": "no ladder configured. Figma has no tier field; set CONFIG.tiers (name regexes) or mark tiers with page names. Deriving a ladder from name shapes would be guessing."
+  },
+  "fanIn": {
+    "top": [
+      [
+        "comp-standard-button",
+        41
+      ],
+      [
+        "base/001b-arrow-forward-m",
+        28
+      ],
+      [
+        "comp-intestazione-fascia",
+        12
+      ],
+      [
+        ".atom-pill",
+        8
+      ],
+      [
+        "base/007a-expand-more-m",
+        8
+      ],
+      [
+        ".atom-dots",
+        7
+      ],
+      [
+        ".atom-dot",
+        7
+      ],
+      [
+        "008b-navigate-before-m",
+        7
+      ],
+      [
+        "008a-navigate-next-m",
+        7
+      ],
+      [
+        ".atoms-rail-controls",
+        6
+      ],
+      [
+        ".atom-16_9img-placeholder",
+        6
+      ],
+      [
+        "dettaglio/057a-pause-m",
+        6
+      ],
+      [
+        ".atom-autoplay-control",
+        5
+      ],
+      [
+        ".atom-1_1ico-placeholder",
+        5
+      ],
+      [
+        "base/008b-navigate-next-m",
+        5
+      ]
+    ],
+    "consumedByNothing": 48
+  }
+}

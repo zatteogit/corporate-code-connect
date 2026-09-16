@@ -350,3 +350,13 @@ Il kit docs (`ui-modal.shtml`) fornisce 2 esempi ufficiali di modale.
 | Data | Versione | Nota |
 |------|----------|------|
 | 16/06/2025 | 1.0 | Rilascio iniziale |
+
+---
+
+## 10. Regole Specifiche di Progetto (Education)
+
+_(Aggiornamento 02/04/2026)_
+
+Nelle modali delle sezioni Education destinate a contenere videopillole o podcast:
+- È previsto l'inserimento di una **CTA esplicita al Glossario** in tutte le modali di **Educazione Digitale** ed **Educazione Finanziaria**.
+- Le modali per le altre sezioni (Sostenibilità, Connecting Business) al momento **non presentano** il glossario, che non verrà implementato a breve.

@@ -1,0 +1,2228 @@
+{
+  "generatedAt": "2026-07-27",
+  "scope": "All active non-backup pages. Empty separator pages omitted from override census.",
+  "coverage": {
+    "graphPages": 13,
+    "contentPages": 9,
+    "overrideComplete": 8,
+    "blocked": [
+      "WIP 🚧"
+    ],
+    "blockedDetails": {
+      "WIP 🚧": "Three read-only attempts, including a minimal top-level inventory, returned HTTP 504. Graph coverage remains available."
+    }
+  },
+  "verifiedFindings": {
+    "headerGridCarrier": {
+      "status": "false_positive_same_value_override",
+      "verifiedAt": "2026-07-27",
+      "figmaAnnotationNodeId": "4292:50148",
+      "style": {
+        "name": "grid-container",
+        "id": "S:bc4c982f8cd5e450700ad23238d8fad19b346e02,"
+      },
+      "sourceCarriers": [
+        "4292:39841",
+        "3725:4261",
+        "3741:39060"
+      ],
+      "bindings": {
+        "count": {
+          "variable": "BS/grid/column-count",
+          "id": "VariableID:2019:3"
+        },
+        "gutterSize": {
+          "variable": "BS/grid/gutter",
+          "id": "VariableID:2019:2"
+        },
+        "offset": {
+          "variable": "BS/container/margin",
+          "id": "VariableID:2026:22"
+        }
+      },
+      "codeParity": {
+        "source": "html kit/dist/assets/vendor/bootstrap/scss/_variables.scss",
+        "breakpoints": {
+          "sm": 576,
+          "md": 768,
+          "lg": 992,
+          "xl": 1200,
+          "xxl": 1400
+        },
+        "containerMaxWidths": {
+          "sm": 540,
+          "md": 720,
+          "lg": 960,
+          "xl": 1140,
+          "xxl": 1320
+        },
+        "columns": 12,
+        "gutterPx": 24
+      },
+      "examplePage": {
+        "mod-header": "97/97 instances; 194 same-style entries",
+        "comp-header-main": "99/99 instances; 99 same-style entries",
+        "comp-header-barra-federata": "97/97 instances; 97 same-style entries"
+      },
+      "allActiveNonBackup": {
+        "mod-header": {
+          "instances": 305,
+          "withGridOverride": 305,
+          "sameStyleEntriesVerified": 552,
+          "differentStyleEntries": 0,
+          "unresolvableProxyEntries": 8
+        },
+        "comp-header-main": {
+          "instances": 315,
+          "withGridOverride": 313,
+          "sameStyleEntriesVerified": 313,
+          "differentStyleEntries": 0,
+          "unresolvableProxyEntries": 0
+        },
+        "comp-header-barra-federata": {
+          "instances": 323,
+          "withGridOverride": 268,
+          "sameStyleEntriesVerified": 263,
+          "differentStyleEntries": 0,
+          "unresolvableProxyEntries": 5
+        }
+      },
+      "remediation": "No component reset applied. Clone tests showed that resetOverrides/removeOverrides also remove meaningful text, visibility, reaction, fill, binding, and component-property customizations. The census must treat same-style gridStyleId entries as non-divergent.",
+      "geometryVerification": "Six representative headers across Pagine di esempio, Template, and Menu retained their recorded width, height, text content, and text geometry; only the Spec annotation changed."
+    },
+    "simpleTextLegacyCanary": {
+      "status": "blocked_direct_swap",
+      "verifiedAt": "2026-07-27",
+      "figmaAnnotationNodeId": "4428:56110",
+      "legacyMain": {
+        "id": "7868:70926",
+        "name": "comp-card-simple-text/none/none",
+        "parent": null,
+        "liveInstances": 24
+      },
+      "representativeInstance": {
+        "id": "9136:106843",
+        "page": "Pagine di esempio",
+        "width": 1296,
+        "height": 174,
+        "rootPropertyCount": 10,
+        "overrideFieldCounts": {
+          "characters": 3,
+          "fills": 5,
+          "styledTextSegments": 3,
+          "visible": 3,
+          "componentProperties": 2
+        }
+      },
+      "targets": [
+        {
+          "id": "4158:37041",
+          "variant": "elevation=default, margin=default",
+          "width": 1296,
+          "height": 154,
+          "render": "non-empty"
+        },
+        {
+          "id": "10186:72784",
+          "variant": "elevation=none, margin=default",
+          "width": 1296,
+          "height": 154,
+          "render": "empty"
+        },
+        {
+          "id": "10186:72894",
+          "variant": "elevation=none, margin=none",
+          "width": 1296,
+          "height": 154,
+          "render": "non-empty"
+        }
+      ],
+      "commonAfterSwap": {
+        "heightDelta": -20,
+        "rootPropertyCount": 6,
+        "overrideFieldCounts": {
+          "characters": 1,
+          "fills": 11,
+          "styledTextSegments": 1,
+          "visible": 2,
+          "componentProperties": 3
+        }
+      },
+      "apiLimitation": "The parentless legacy main exposes no traversable descendants through the Plugin API; its isolated screenshot is a transparent 1x1 PNG despite a declared 1296x174 bounding box. Automatic source-to-target visual equivalence cannot be certified.",
+      "cleanup": "The off-canvas holder and all three temporary clones were removed; no live instance was migrated.",
+      "remediation": "Do not swap live instances. First create a variant or adapter that preserves the ten-property legacy contract, then repeat the canary with separate content, visibility, paint, reaction, property, and geometry verification. HTML/CSS remain read-only; the stale Code Connect mapping is documented in Figma."
+    },
+    "navigationRailLegacyCanary": {
+      "status": "blocked_direct_swap",
+      "verifiedAt": "2026-07-27",
+      "figmaAnnotationNodeId": "8172:123265",
+      "legacyMain": {
+        "id": "2837:7537",
+        "name": "comp-navigazione-rail/Default",
+        "parent": null,
+        "liveInstances": 9
+      },
+      "representativeInstance": {
+        "id": "4930:95920",
+        "page": "Pagine di esempio",
+        "width": 1296,
+        "height": 194,
+        "texts": [
+          "Media gallery",
+          "Foto",
+          "Video"
+        ],
+        "reactions": 2,
+        "rootProperties": [
+          "has-search",
+          "has-arrows",
+          "has-headings"
+        ],
+        "overrideFieldCounts": {
+          "componentProperties": 12,
+          "visible": 4,
+          "fills": 15,
+          "fontSize": 2,
+          "height": 1,
+          "width": 1
+        }
+      },
+      "cloneBeforeSwap": {
+        "width": 1296,
+        "height": 178,
+        "heightDeltaFromOriginal": -16,
+        "textYDelta": -16
+      },
+      "targets": [
+        {
+          "id": "8172:123264",
+          "variant": "overflow=false",
+          "width": 1296,
+          "height": 80,
+          "heightDeltaFromOriginal": -114,
+          "missingLegacyTexts": 3,
+          "introducedPlaceholderTexts": 5,
+          "reactions": 0
+        },
+        {
+          "id": "8172:123263",
+          "variant": "overflow=true",
+          "width": 1296,
+          "height": 94,
+          "heightDeltaFromOriginal": -100,
+          "missingLegacyTexts": 3,
+          "introducedPlaceholderTexts": 8,
+          "reactions": 1
+        }
+      ],
+      "propertyMismatch": "Legacy has-search and has-arrows have no target in the current row-slot/has-headings/overflow contract.",
+      "overrideLoss": "After either swap, componentProperties, visible, fills, and fontSize override fields disappear; only root width and height remain.",
+      "cleanup": "The off-canvas holder and both temporary clones were removed; no live instance was migrated.",
+      "remediation": "Do not swap live instances. Create a legacy-compatible variant or adapter before retrying. The missing verified HTML/SCSS implementation remains documented in the preserved Figma HTML annotation."
+    },
+    "cardIconLegacyCanary": {
+      "status": "not_lossless",
+      "verifiedAt": "2026-07-27",
+      "figmaAnnotationNodeId": "2572:2459",
+      "liveCounts": {
+        "large": 56,
+        "medium": 24,
+        "total": 80
+      },
+      "large": {
+        "legacyMain": {
+          "id": "2572:2445",
+          "name": "comp-card-icon/large/64",
+          "parent": null
+        },
+        "liveInstanceProfiles": 13,
+        "representativeClones": 13,
+        "holders": [
+          "17058:1965",
+          "17058:113435"
+        ],
+        "target": {
+          "id": "4510:218434",
+          "variant": "size=large, img type=icon"
+        },
+        "componentProperty": "All 56 live instances expose has-CTA=false; the value survived all representative swaps.",
+        "fontSizeOverrides": "Only 4 of 56 live instances have an explicit fontSize override.",
+        "content": "Accessible text values, observed override field classes, component property values, and reactions survived in all profiles where the Plugin API exposed them.",
+        "geometry": "For the majority without a font-size override, the inherited title changes from 28px to 32px, title height increases by 6px, paragraph y moves about -2px, and clone root height usually decreases by 2px.",
+        "assessment": "Direct migration is blocked because the current target changes title typography for most live instances."
+      },
+      "medium": {
+        "legacyMain": {
+          "id": "4409:19052",
+          "name": "comp-card-icon/medium/64",
+          "parent": null
+        },
+        "representativeInstanceId": "13194:463289",
+        "target": {
+          "id": "4510:218444",
+          "variant": "size=medium, img type=icon"
+        },
+        "originalSize": [
+          416,
+          178
+        ],
+        "cloneBeforeSwapSize": [
+          416,
+          145
+        ],
+        "afterSwapSize": [
+          416,
+          198
+        ],
+        "content": "Both legacy text values and observed override field classes survived the swap.",
+        "geometry": "Texts moved 53-56px versus the pre-swap clone; the isolated original screenshot was unavailable through the API.",
+        "assessment": "Direct migration is not certified."
+      },
+      "codeContract": {
+        "maxWidthPx": 378,
+        "paddingPx": 16,
+        "gapPx": 16,
+        "iconPx": {
+          "L": 64,
+          "XL": 96
+        },
+        "titlePx": {
+          "h3": 24,
+          "h2": 28
+        },
+        "description": "italic 16/24"
+      },
+      "cleanup": "Both off-canvas holders and all 93 temporary nodes were removed and their absence was verified in a separate read; no live instance was migrated.",
+      "countNote": "Earlier 59/36 values represented a different snapshot; getInstancesAsync returned 56/24 during this live canary.",
+      "remediation": "Create code-aligned, legacy-compatible variants or adapters, then repeat the canary. Large must preserve the legacy 28px title contract; medium needs a full geometry parity pass."
+    },
+    "orphanClassification": {
+      "status": "verified_live",
+      "verifiedAt": "2026-07-27",
+      "unpublishedZeroInstance": [
+        {
+          "id": "16826:44711",
+          "name": ".atom-4_3img-placeholder",
+          "annotation": "Remove only after confirming the placeholder is no longer needed."
+        },
+        {
+          "id": "5705:121409",
+          "name": ".atom-4_5img-placeholder",
+          "annotation": "Remove only after confirming the placeholder is no longer needed."
+        }
+      ],
+      "publishedZeroLocalInstance": [
+        {
+          "id": "2261:11434",
+          "name": "utility-safari-navigation-bar-ipad",
+          "annotation": "Check external library consumers before deprecation."
+        },
+        {
+          "id": "2572:3850",
+          "name": "ico-quote",
+          "annotation": "Check external library consumers before deprecation."
+        }
+      ]
+    },
+    "priorityDetachedClassification": {
+      "status": "verified_live",
+      "verifiedAt": "2026-07-27",
+      "template": {
+        "status": "false_positive",
+        "details": "Three icon frames are descendants of instances; nine lg frames are intentional root boards."
+      },
+      "components": {
+        "status": "false_positive",
+        "details": "Matches are component source internals, instance descendants, or actual instances."
+      },
+      "wipShowcase": {
+        "status": "documentation_scaffold",
+        "details": "callout, do-card, and dont-card are documentation layout frames."
+      },
+      "menu": {
+        "status": "out_of_scope_snapshot",
+        "count": 50,
+        "sectionId": "13586:19332",
+        "sectionName": "su pagine non a perimetro",
+        "figmaAnnotationNodeId": "13586:19333",
+        "remediation": "Keep as reference only; do not use as active templates."
+      },
+      "rfa2025": {
+        "status": "detached_prototype_debt",
+        "count": 12,
+        "sectionId": "15436:43482",
+        "sectionName": "Header/Menu",
+        "figmaAnnotationNodeId": "15427:114107",
+        "remediation": "Replace detached copies with current instances before reuse."
+      }
+    }
+  },
+  "pages": [
+    {
+      "page": "Cover",
+      "instances": 2,
+      "frames": 13,
+      "instanceToFrame": 0.15,
+      "remote": 2,
+      "noMain": 0,
+      "loose": 2,
+      "candidateCount": 0,
+      "candidates": [],
+      "detachedCount": 0,
+      "detachedByName": []
+    },
+    {
+      "page": "Moduli",
+      "instances": 378,
+      "frames": 664,
+      "instanceToFrame": 0.57,
+      "remote": 70,
+      "noMain": 0,
+      "loose": 0,
+      "candidateCount": 27,
+      "candidates": [
+        {
+          "component": ".atom-v-steps",
+          "field": "boundVariables",
+          "share": 1,
+          "instances": "13/13",
+          "avgNodesTouched": 1.9
+        },
+        {
+          "component": "comp-card-portrait",
+          "field": "height",
+          "share": 1,
+          "instances": "14/14",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-portrait",
+          "field": "width",
+          "share": 1,
+          "instances": "14/14",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-intestazione-fascia",
+          "field": "height",
+          "share": 1,
+          "instances": "17/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-intestazione-fascia",
+          "field": "width",
+          "share": 1,
+          "instances": "17/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-simple-text",
+          "field": "height",
+          "share": 1,
+          "instances": "17/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-simple-text",
+          "field": "width",
+          "share": 1,
+          "instances": "17/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-accordion-element",
+          "field": "height",
+          "share": 1,
+          "instances": "15/15",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-accordion-element",
+          "field": "width",
+          "share": 1,
+          "instances": "15/15",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-table-row",
+          "field": "height",
+          "share": 1,
+          "instances": "20/20",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-table-row",
+          "field": "width",
+          "share": 1,
+          "instances": "20/20",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-v-steps",
+          "field": "height",
+          "share": 1,
+          "instances": "13/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-v-steps",
+          "field": "width",
+          "share": 1,
+          "instances": "13/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-portrait",
+          "field": "boundVariables",
+          "share": 0.93,
+          "instances": "13/14",
+          "avgNodesTouched": 2.2
+        },
+        {
+          "component": ".atom-accordion-element",
+          "field": "primaryAxisSizingMode",
+          "share": 0.93,
+          "instances": "14/15",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "strokes",
+          "share": 0.91,
+          "instances": "10/11",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-simple-text",
+          "field": "minHeight",
+          "share": 0.88,
+          "instances": "15/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-simple-text",
+          "field": "minWidth",
+          "share": 0.88,
+          "instances": "15/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-portrait",
+          "field": "fills",
+          "share": 0.79,
+          "instances": "11/14",
+          "avgNodesTouched": 1.8
+        },
+        {
+          "component": ".atom-v-steps",
+          "field": "counterAxisSizingMode",
+          "share": 0.77,
+          "instances": "10/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-v-steps",
+          "field": "counterAxisAlignItems",
+          "share": 0.69,
+          "instances": "9/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-v-steps",
+          "field": "layoutAlign",
+          "share": 0.69,
+          "instances": "9/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-simple-text",
+          "field": "primaryAxisAlignItems",
+          "share": 0.65,
+          "instances": "11/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-portrait",
+          "field": "componentProperties",
+          "share": 0.64,
+          "instances": "9/14",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-simple-text",
+          "field": "primaryAxisSizingMode",
+          "share": 0.53,
+          "instances": "9/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-16_9img-placeholder",
+          "field": "boundVariables",
+          "share": 0.53,
+          "instances": "9/17",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-portrait",
+          "field": "visible",
+          "share": 0.5,
+          "instances": "7/14",
+          "avgNodesTouched": 1
+        }
+      ],
+      "detachedCount": 0,
+      "detachedByName": []
+    },
+    {
+      "page": "Template",
+      "instances": 4341,
+      "frames": 7897,
+      "instanceToFrame": 0.55,
+      "remote": 1043,
+      "noMain": 0,
+      "loose": 4341,
+      "candidateCount": 158,
+      "candidates": [
+        {
+          "component": "mod-cardset-columns",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 29.2
+        },
+        {
+          "component": "mod-footer",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 21
+        },
+        {
+          "component": "mod-cardset-carousel",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "32/32",
+          "avgNodesTouched": 19.4
+        },
+        {
+          "component": "comp-footer-main",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 18
+        },
+        {
+          "component": "mod-infografica",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "15/15",
+          "avgNodesTouched": 17.9
+        },
+        {
+          "component": "mod-header",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 17.7
+        },
+        {
+          "component": ".atom-PST-card",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "15/15",
+          "avgNodesTouched": 15.9
+        },
+        {
+          "component": "mod-intro-boxed",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "30/30",
+          "avgNodesTouched": 13.1
+        },
+        {
+          "component": ".atom-intro-boxed-element",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "30/30",
+          "avgNodesTouched": 12.1
+        },
+        {
+          "component": "comp-header-main",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 10.5
+        },
+        {
+          "component": "mod-lancio",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "28/28",
+          "avgNodesTouched": 9.6
+        },
+        {
+          "component": ".atom-breadcrumbs",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "22/22",
+          "avgNodesTouched": 8
+        },
+        {
+          "component": "comp-header-barra-federata",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 7.2
+        },
+        {
+          "component": ".atom-v-steps",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "46/46",
+          "avgNodesTouched": 6.7
+        },
+        {
+          "component": "mod-visual-minimal",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "30/30",
+          "avgNodesTouched": 6.3
+        },
+        {
+          "component": "mod-cardset-rows",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 6
+        },
+        {
+          "component": "mod-widget-utility",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 6
+        },
+        {
+          "component": "mod-cardset-columns",
+          "field": "fills",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 5.5
+        },
+        {
+          "component": "mod-cardset-carousel",
+          "field": "fills",
+          "share": 1,
+          "instances": "32/32",
+          "avgNodesTouched": 5.2
+        },
+        {
+          "component": ".atom-main-headings",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 4.9
+        },
+        {
+          "component": "mod-header",
+          "field": "fills",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 4.5
+        },
+        {
+          "component": "comp-header-main",
+          "field": "fills",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 4.5
+        },
+        {
+          "component": ".atom-main-menu-item",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "72/72",
+          "avgNodesTouched": 3.2
+        },
+        {
+          "component": "Poste Italiane",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "54/54",
+          "avgNodesTouched": 3
+        },
+        {
+          "component": "mod-cardset-columns",
+          "field": "itemSpacing",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 3
+        },
+        {
+          "component": "comp-footer-bottom",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 3
+        },
+        {
+          "component": ".atom-visual-multiple-element",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "17/17",
+          "avgNodesTouched": 2.6
+        },
+        {
+          "component": "mod-header",
+          "field": "gridStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": ".atom-top-menu-item",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": ".atom-top-menu-action",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": "Poste Italiane",
+          "field": "fills",
+          "share": 1,
+          "instances": "54/54",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": ".atom-intestazione-tab-item",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "54/54",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": "mod-footer",
+          "field": "fills",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": "comp-footer-main",
+          "field": "fills",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": "mod-footer",
+          "field": "height",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 1.5
+        },
+        {
+          "component": "mod-footer",
+          "field": "width",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 1.5
+        },
+        {
+          "component": "mod-footer",
+          "field": "boundVariables",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 1.5
+        },
+        {
+          "component": ".atom-v-steps",
+          "field": "boundVariables",
+          "share": 1,
+          "instances": "46/46",
+          "avgNodesTouched": 1.4
+        },
+        {
+          "component": "mod-intro-boxed",
+          "field": "height",
+          "share": 1,
+          "instances": "30/30",
+          "avgNodesTouched": 1.3
+        },
+        {
+          "component": "mod-intro-boxed",
+          "field": "width",
+          "share": 1,
+          "instances": "30/30",
+          "avgNodesTouched": 1.3
+        },
+        {
+          "component": "mod-infografica",
+          "field": "itemSpacing",
+          "share": 1,
+          "instances": "15/15",
+          "avgNodesTouched": 1.2
+        },
+        {
+          "component": ".atom-PST-card",
+          "field": "itemSpacing",
+          "share": 1,
+          "instances": "15/15",
+          "avgNodesTouched": 1.2
+        },
+        {
+          "component": "mod-footer",
+          "field": "componentProperties",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 1.1
+        },
+        {
+          "component": "mod-header",
+          "field": "height",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "mod-header",
+          "field": "width",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-header-barra-federata",
+          "field": "gridStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/007a-expand-more-m",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "64/64",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/083-language",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-header-main",
+          "field": "gridStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/034a-menu-m",
+          "field": "fillStyleId",
+          "share": 1,
+          "instances": "36/36",
+          "avgNodesTouched": 1
+        }
+      ],
+      "detachedCount": 12,
+      "detachedByName": [
+        [
+          "lg",
+          9
+        ],
+        [
+          "007a-expand-more-m",
+          3
+        ]
+      ]
+    },
+    {
+      "page": "Menu",
+      "instances": 2927,
+      "frames": 4991,
+      "instanceToFrame": 0.59,
+      "remote": 1010,
+      "noMain": 0,
+      "loose": 2901,
+      "candidateCount": 48,
+      "candidates": [
+        {
+          "component": "mod-header",
+          "field": "reactions",
+          "share": 1,
+          "instances": "70/70",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": "comp-header-main",
+          "field": "reactions",
+          "share": 1,
+          "instances": "69/69",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": "mod-header",
+          "field": "gridStyleId",
+          "share": 1,
+          "instances": "70/70",
+          "avgNodesTouched": 1.4
+        },
+        {
+          "component": ".main-menu-items",
+          "field": "height",
+          "share": 1,
+          "instances": "38/38",
+          "avgNodesTouched": 1.2
+        },
+        {
+          "component": ".main-menu-items",
+          "field": "width",
+          "share": 1,
+          "instances": "38/38",
+          "avgNodesTouched": 1.2
+        },
+        {
+          "component": "mod-header",
+          "field": "height",
+          "share": 1,
+          "instances": "70/70",
+          "avgNodesTouched": 1.1
+        },
+        {
+          "component": "mod-header",
+          "field": "width",
+          "share": 1,
+          "instances": "70/70",
+          "avgNodesTouched": 1.1
+        },
+        {
+          "component": "utility-safari-navigation-bar-iphone",
+          "field": "height",
+          "share": 1,
+          "instances": "34/34",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "utility-safari-navigation-bar-iphone",
+          "field": "layoutPositioning",
+          "share": 1,
+          "instances": "34/34",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "utility-safari-navigation-bar-iphone",
+          "field": "width",
+          "share": 1,
+          "instances": "34/34",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-header-main",
+          "field": "gridStyleId",
+          "share": 1,
+          "instances": "69/69",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/009a-close-m",
+          "field": "fills",
+          "share": 1,
+          "instances": "71/71",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-menu-heading",
+          "field": "height",
+          "share": 1,
+          "instances": "120/120",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-menu-heading",
+          "field": "reactions",
+          "share": 1,
+          "instances": "120/120",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-menu-heading",
+          "field": "width",
+          "share": 1,
+          "instances": "120/120",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "height",
+          "share": 1,
+          "instances": "32/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "width",
+          "share": 1,
+          "instances": "32/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "atom-nav-v-li",
+          "field": "componentProperties",
+          "share": 1,
+          "instances": "39/39",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "mod-header",
+          "field": "visible",
+          "share": 0.99,
+          "instances": "69/70",
+          "avgNodesTouched": 2.1
+        },
+        {
+          "component": "comp-header-main",
+          "field": "visible",
+          "share": 0.99,
+          "instances": "68/69",
+          "avgNodesTouched": 2
+        },
+        {
+          "component": "mod-header",
+          "field": "fills",
+          "share": 0.99,
+          "instances": "69/70",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "mod-header",
+          "field": "boundVariables",
+          "share": 0.99,
+          "instances": "69/70",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-header-main",
+          "field": "fills",
+          "share": 0.99,
+          "instances": "68/69",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-header-main",
+          "field": "boundVariables",
+          "share": 0.99,
+          "instances": "68/69",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".main-menu-items",
+          "field": "componentProperties",
+          "share": 0.97,
+          "instances": "37/38",
+          "avgNodesTouched": 4
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "bottomLeftRadius",
+          "share": 0.94,
+          "instances": "30/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "bottomRightRadius",
+          "share": 0.94,
+          "instances": "30/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "boundVariables",
+          "share": 0.94,
+          "instances": "30/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "cornerRadius",
+          "share": 0.94,
+          "instances": "30/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "counterAxisSizingMode",
+          "share": 0.94,
+          "instances": "30/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "topLeftRadius",
+          "share": 0.94,
+          "instances": "30/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "topRightRadius",
+          "share": 0.94,
+          "instances": "30/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "Poste Italiane",
+          "field": "visible",
+          "share": 0.91,
+          "instances": "68/75",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-card-mini",
+          "field": "layoutAlign",
+          "share": 0.91,
+          "instances": "29/32",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".main-menu-items",
+          "field": "reactions",
+          "share": 0.84,
+          "instances": "32/38",
+          "avgNodesTouched": 2.3
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "reactions",
+          "share": 0.8,
+          "instances": "629/785",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-pill",
+          "field": "height",
+          "share": 0.75,
+          "instances": "15/20",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-pill",
+          "field": "width",
+          "share": 0.75,
+          "instances": "15/20",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-pill",
+          "field": "paddingTop",
+          "share": 0.75,
+          "instances": "15/20",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-pill",
+          "field": "fills",
+          "share": 0.75,
+          "instances": "15/20",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "height",
+          "share": 0.72,
+          "instances": "563/785",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "width",
+          "share": 0.72,
+          "instances": "563/785",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-intestazione-fascia",
+          "field": "componentProperties",
+          "share": 0.63,
+          "instances": "10/16",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "mod-header",
+          "field": "explicitVariableModes",
+          "share": 0.57,
+          "instances": "40/70",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-menu-item",
+          "field": "reactions",
+          "share": 0.51,
+          "instances": "71/140",
+          "avgNodesTouched": 1.4
+        },
+        {
+          "component": ".atom-main-menu-item",
+          "field": "boundVariables",
+          "share": 0.5,
+          "instances": "70/140",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-menu-item",
+          "field": "fills",
+          "share": 0.5,
+          "instances": "70/140",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-menu-item",
+          "field": "visible",
+          "share": 0.5,
+          "instances": "70/140",
+          "avgNodesTouched": 1
+        }
+      ],
+      "detachedCount": 50,
+      "detachedByName": [
+        [
+          "comp-card-mini",
+          8
+        ],
+        [
+          ".atom-1_1ico-placeholder",
+          8
+        ],
+        [
+          "pilastri/997-innovazione",
+          8
+        ],
+        [
+          ".atom-main-menu-item",
+          6
+        ],
+        [
+          "base/008b-navigate-before-m",
+          5
+        ],
+        [
+          "mod-header",
+          4
+        ],
+        [
+          "comp-header-main",
+          4
+        ],
+        [
+          "mod-footer",
+          2
+        ],
+        [
+          "comp-footer-bottom",
+          2
+        ],
+        [
+          "mod-cardset-carousel",
+          2
+        ],
+        [
+          "mod-intro-background",
+          1
+        ]
+      ]
+    },
+    {
+      "page": "Componenti ⚙️",
+      "instances": 1089,
+      "frames": 1543,
+      "instanceToFrame": 0.71,
+      "remote": 444,
+      "noMain": 0,
+      "loose": 21,
+      "candidateCount": 56,
+      "candidates": [
+        {
+          "component": "dettaglio/000a-placeholder-c",
+          "field": "fills",
+          "share": 1,
+          "instances": "24/24",
+          "avgNodesTouched": 1.2
+        },
+        {
+          "component": ".atom-breadcrumbs",
+          "field": "height",
+          "share": 1,
+          "instances": "11/11",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-breadcrumbs",
+          "field": "width",
+          "share": 1,
+          "instances": "11/11",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-headings",
+          "field": "height",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-headings",
+          "field": "width",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "height",
+          "share": 1,
+          "instances": "22/22",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "width",
+          "share": 1,
+          "instances": "22/22",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-thumbnail",
+          "field": "height",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-thumbnail",
+          "field": "width",
+          "share": 1,
+          "instances": "18/18",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/000a-placeholder-c",
+          "field": "boundVariables",
+          "share": 1,
+          "instances": "24/24",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/000a-placeholder-c",
+          "field": "targetAspectRatio",
+          "share": 1,
+          "instances": "24/24",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-input-feedback-icon",
+          "field": "cornerRadius",
+          "share": 1,
+          "instances": "30/30",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-radio-item",
+          "field": "counterAxisSizingMode",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-radio-item",
+          "field": "height",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-radio-item",
+          "field": "width",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-radio-item",
+          "field": "layoutGrow",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-radio-item",
+          "field": "textAutoResize",
+          "share": 1,
+          "instances": "12/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-checkbox-item",
+          "field": "counterAxisSizingMode",
+          "share": 1,
+          "instances": "13/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-checkbox-item",
+          "field": "height",
+          "share": 1,
+          "instances": "13/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-checkbox-item",
+          "field": "width",
+          "share": 1,
+          "instances": "13/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/007a-expand-more-m",
+          "field": "boundVariables",
+          "share": 0.93,
+          "instances": "37/40",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/007a-expand-more-m",
+          "field": "targetAspectRatio",
+          "share": 0.93,
+          "instances": "37/40",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/007a-expand-more-m",
+          "field": "fills",
+          "share": 0.93,
+          "instances": "37/40",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-dots",
+          "field": "height",
+          "share": 0.92,
+          "instances": "12/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-dots",
+          "field": "width",
+          "share": 0.92,
+          "instances": "12/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-radio-item",
+          "field": "layoutAlign",
+          "share": 0.92,
+          "instances": "11/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "strokes",
+          "share": 0.91,
+          "instances": "20/22",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/002a-edit-m",
+          "field": "fills",
+          "share": 0.9,
+          "instances": "9/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-checkbox-item",
+          "field": "layoutGrow",
+          "share": 0.85,
+          "instances": "11/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-checkbox-item",
+          "field": "textAutoResize",
+          "share": 0.85,
+          "instances": "11/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-checkbox-item",
+          "field": "layoutAlign",
+          "share": 0.85,
+          "instances": "11/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-pill-button",
+          "field": "height",
+          "share": 0.81,
+          "instances": "13/16",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-pill-button",
+          "field": "width",
+          "share": 0.81,
+          "instances": "13/16",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/042a-panorama-m",
+          "field": "height",
+          "share": 0.8,
+          "instances": "8/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/042a-panorama-m",
+          "field": "width",
+          "share": 0.8,
+          "instances": "8/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/042a-panorama-m",
+          "field": "fills",
+          "share": 0.8,
+          "instances": "8/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-dot",
+          "field": "name",
+          "share": 0.74,
+          "instances": "100/135",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/042a-panorama-m",
+          "field": "constrainProportions",
+          "share": 0.7,
+          "instances": "7/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/042a-panorama-m",
+          "field": "layoutPositioning",
+          "share": 0.7,
+          "instances": "7/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "dettaglio/042a-panorama-m",
+          "field": "targetAspectRatio",
+          "share": 0.7,
+          "instances": "7/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/002a-edit-m",
+          "field": "boundVariables",
+          "share": 0.7,
+          "instances": "7/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/002a-edit-m",
+          "field": "targetAspectRatio",
+          "share": 0.7,
+          "instances": "7/10",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-headings",
+          "field": "primaryAxisSizingMode",
+          "share": 0.67,
+          "instances": "8/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-headings",
+          "field": "boundVariables",
+          "share": 0.67,
+          "instances": "8/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-radio-item",
+          "field": "primaryAxisSizingMode",
+          "share": 0.67,
+          "instances": "8/12",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "base/001b-arrow-forward-m",
+          "field": "fills",
+          "share": 0.62,
+          "instances": "117/189",
+          "avgNodesTouched": 1.5
+        },
+        {
+          "component": ".atom-checkbox-item",
+          "field": "primaryAxisSizingMode",
+          "share": 0.62,
+          "instances": "8/13",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-standard-button",
+          "field": "height",
+          "share": 0.58,
+          "instances": "102/175",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": "comp-standard-button",
+          "field": "width",
+          "share": 0.58,
+          "instances": "102/175",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-main-headings",
+          "field": "counterAxisSizingMode",
+          "share": 0.58,
+          "instances": "7/12",
+          "avgNodesTouched": 1
+        }
+      ],
+      "detachedCount": 12,
+      "detachedByName": [
+        [
+          "base/008b-navigate-before-m",
+          8
+        ],
+        [
+          "007a-expand-more-m",
+          3
+        ],
+        [
+          "007b-expand-less-m",
+          1
+        ]
+      ]
+    },
+    {
+      "page": "RFA 2025",
+      "instances": 90,
+      "frames": 309,
+      "instanceToFrame": 0.29,
+      "remote": 28,
+      "noMain": 0,
+      "loose": 90,
+      "candidateCount": 2,
+      "candidates": [
+        {
+          "component": ".atom-nav-v-li",
+          "field": "reactions",
+          "share": 0.91,
+          "instances": "10/11",
+          "avgNodesTouched": 1
+        },
+        {
+          "component": ".atom-nav-v-li",
+          "field": "componentProperties",
+          "share": 0.64,
+          "instances": "7/11",
+          "avgNodesTouched": 1
+        }
+      ],
+      "detachedCount": 12,
+      "detachedByName": [
+        [
+          ".atom-main-menu-item",
+          4
+        ],
+        [
+          "mod-header",
+          3
+        ],
+        [
+          "077a-share-m",
+          2
+        ],
+        [
+          "mod-footer",
+          2
+        ],
+        [
+          "comp-footer-bottom",
+          1
+        ]
+      ]
+    },
+    {
+      "page": "WIP - Showcase",
+      "instances": 435,
+      "frames": 1553,
+      "instanceToFrame": 0.28,
+      "remote": 143,
+      "noMain": 0,
+      "loose": 435,
+      "candidateCount": 0,
+      "candidates": [],
+      "detachedCount": 3,
+      "detachedByName": [
+        [
+          "callout",
+          1
+        ],
+        [
+          "do-card",
+          1
+        ],
+        [
+          "dont-card",
+          1
+        ]
+      ]
+    }
+  ],
+  "example": {
+    "page": {
+      "id": "4504:144591",
+      "name": "Pagine di esempio",
+      "topLevels": 19,
+      "boards": 18,
+      "annotation": ".atom-main-headings",
+      "instancesAll": 8501,
+      "instancesBoards": 8498,
+      "componentFamilies": 111,
+      "local": 6238,
+      "remote": 2263,
+      "noMain": 0,
+      "overrideReadErrors": 0,
+      "compositionInstancesBoards": 1891,
+      "rawFramesBoards": 10168,
+      "candidatePairsShareGte05Floor10": 171
+    },
+    "boards": [
+      {
+        "name": "Applicazioni",
+        "id": "9901:103158",
+        "i": 64,
+        "ci": 32,
+        "rf": 4884,
+        "r": 0.007,
+        "remote": 8
+      },
+      {
+        "name": "Polis",
+        "id": "13194:136861",
+        "i": 310,
+        "ci": 107,
+        "rf": 1089,
+        "r": 0.098,
+        "remote": 74
+      },
+      {
+        "name": "Glossario",
+        "id": "9048:128939",
+        "i": 393,
+        "ci": 305,
+        "rf": 936,
+        "r": 0.326,
+        "remote": 248
+      },
+      {
+        "name": "Pagina di Cortesia",
+        "id": "16719:117663",
+        "i": 1,
+        "ci": 1,
+        "rf": 3,
+        "r": 0.333,
+        "remote": 1
+      },
+      {
+        "name": "Foglia - Codice Etico",
+        "id": "4504:145070",
+        "i": 333,
+        "ci": 44,
+        "rf": 126,
+        "r": 0.349,
+        "remote": 105
+      },
+      {
+        "name": "Comunicati Stampa",
+        "id": "9136:101168",
+        "i": 298,
+        "ci": 45,
+        "rf": 128,
+        "r": 0.352,
+        "remote": 83
+      },
+      {
+        "name": "Casina Poste",
+        "id": "13194:194918",
+        "i": 272,
+        "ci": 62,
+        "rf": 173,
+        "r": 0.358,
+        "remote": 77
+      },
+      {
+        "name": "Subhome - Sostenibilità",
+        "id": "4511:55475",
+        "i": 513,
+        "ci": 58,
+        "rf": 153,
+        "r": 0.379,
+        "remote": 140
+      },
+      {
+        "name": "Foglia - Database finanziario",
+        "id": "4881:96211",
+        "i": 630,
+        "ci": 61,
+        "rf": 160,
+        "r": 0.381,
+        "remote": 126
+      },
+      {
+        "name": "Subhome - Investitori",
+        "id": "4504:144592",
+        "i": 943,
+        "ci": 68,
+        "rf": 171,
+        "r": 0.398,
+        "remote": 226
+      },
+      {
+        "name": "Subhome - Carriere",
+        "id": "4504:144832",
+        "i": 440,
+        "ci": 72,
+        "rf": 175,
+        "r": 0.411,
+        "remote": 107
+      },
+      {
+        "name": "Subhome - Media",
+        "id": "4930:90217",
+        "i": 696,
+        "ci": 72,
+        "rf": 168,
+        "r": 0.429,
+        "remote": 179
+      },
+      {
+        "name": "Dettaglio - I nostri manager",
+        "id": "4700:74117",
+        "i": 219,
+        "ci": 57,
+        "rf": 129,
+        "r": 0.442,
+        "remote": 58
+      },
+      {
+        "name": "Subhome - Governance",
+        "id": "4664:130132",
+        "i": 715,
+        "ci": 85,
+        "rf": 191,
+        "r": 0.445,
+        "remote": 189
+      },
+      {
+        "name": "Foglia - Customer Experience",
+        "id": "4545:231062",
+        "i": 487,
+        "ci": 134,
+        "rf": 287,
+        "r": 0.467,
+        "remote": 152
+      },
+      {
+        "name": "Cerca",
+        "id": "9136:106766",
+        "i": 853,
+        "ci": 516,
+        "rf": 1083,
+        "r": 0.476,
+        "remote": 218
+      },
+      {
+        "name": "Home",
+        "id": "4545:166488",
+        "i": 1112,
+        "ci": 78,
+        "rf": 158,
+        "r": 0.494,
+        "remote": 228
+      },
+      {
+        "name": "La Storia di Poste",
+        "id": "12364:114554",
+        "i": 219,
+        "ci": 94,
+        "rf": 154,
+        "r": 0.61,
+        "remote": 43
+      }
+    ],
+    "candidates": [
+      {
+        "c": "comp-header-main",
+        "f": "gridStyleId",
+        "n": 99,
+        "k": 99,
+        "s": 1,
+        "avg": 1,
+        "b": 16
+      },
+      {
+        "c": "mod-header",
+        "f": "gridStyleId",
+        "n": 97,
+        "k": 97,
+        "s": 1,
+        "avg": 2,
+        "b": 16
+      },
+      {
+        "c": "comp-header-barra-federata",
+        "f": "gridStyleId",
+        "n": 97,
+        "k": 97,
+        "s": 1,
+        "avg": 1,
+        "b": 16
+      },
+      {
+        "c": "mod-cardset-carousel",
+        "f": "width+height",
+        "n": 133,
+        "k": 133,
+        "s": 1,
+        "avg": 1,
+        "b": 13
+      },
+      {
+        "c": "mod-cardset-rows",
+        "f": "width+height",
+        "n": 104,
+        "k": 104,
+        "s": 1,
+        "avg": 1,
+        "b": 12
+      },
+      {
+        "c": "mod-cardset-columns",
+        "f": "visible",
+        "n": 29,
+        "k": 29,
+        "s": 1,
+        "avg": 12.79,
+        "b": 5
+      },
+      {
+        "c": "mod-cardset-rows",
+        "f": "visible",
+        "n": 104,
+        "k": 99,
+        "s": 0.9519,
+        "avg": 6.66,
+        "b": 12
+      },
+      {
+        "c": "mod-intro-boxed",
+        "f": "visible",
+        "n": 56,
+        "k": 54,
+        "s": 0.9643,
+        "avg": 3.19,
+        "b": 11
+      },
+      {
+        "c": "mod-footer",
+        "f": "primaryAxisSizingMode",
+        "n": 97,
+        "k": 95,
+        "s": 0.9794,
+        "avg": 1,
+        "b": 16
+      },
+      {
+        "c": "comp-card-simple-text",
+        "f": "visible",
+        "n": 394,
+        "k": 321,
+        "s": 0.8147,
+        "avg": 2.06,
+        "b": 13
+      },
+      {
+        "c": "comp-card-simple-text",
+        "f": "minWidth+minHeight",
+        "n": 394,
+        "k": 273,
+        "s": 0.6929,
+        "avg": 1,
+        "b": 13
+      },
+      {
+        "c": "dettaglio/076a-description-m-primary33",
+        "f": "fills+boundVariables",
+        "n": 58,
+        "k": 58,
+        "s": 1,
+        "avg": 2,
+        "b": 2,
+        "remote": 58
+      },
+      {
+        "c": ".atom-v-steps",
+        "f": "letterSpacing",
+        "n": 33,
+        "k": 20,
+        "s": 0.6061,
+        "avg": 1,
+        "b": 2
+      },
+      {
+        "c": ".atom-v-steps",
+        "f": "lineHeight",
+        "n": 33,
+        "k": 19,
+        "s": 0.5758,
+        "avg": 1,
+        "b": 2
+      },
+      {
+        "c": ".atom-v-steps",
+        "f": "fontSize",
+        "n": 33,
+        "k": 17,
+        "s": 0.5152,
+        "avg": 1,
+        "b": 2
+      }
+    ],
+    "detached": {
+      "method": "name-matched only",
+      "total": 2003,
+      "boards": [
+        {
+          "name": "Applicazioni",
+          "id": "9901:103158",
+          "n": 1452,
+          "top": [
+            [
+              "base/001b-arrow-forward-m",
+              498
+            ],
+            [
+              ".atom-pill",
+              284
+            ],
+            [
+              "tgposte",
+              77
+            ],
+            [
+              "comp-card-simple-text",
+              71
+            ],
+            [
+              "base/017a-file-download-m",
+              48
+            ]
+          ]
+        },
+        {
+          "name": "Glossario",
+          "id": "9048:128939",
+          "n": 264,
+          "top": [
+            [
+              "001b-arrow-forward-m",
+              260
+            ],
+            [
+              "atom-text-block-element",
+              4
+            ]
+          ]
+        },
+        {
+          "name": "Polis",
+          "id": "13194:136861",
+          "n": 216,
+          "top": [
+            [
+              "base/001b-arrow-forward-m",
+              148
+            ],
+            [
+              "comp-card-simple-reactive",
+              36
+            ],
+            [
+              "comp-card-icon",
+              16
+            ]
+          ]
+        },
+        {
+          "name": "Cerca",
+          "id": "9136:106766",
+          "n": 59,
+          "top": [
+            [
+              "comp-card-simple-text",
+              57
+            ],
+            [
+              "dettaglio/option",
+              2
+            ]
+          ]
+        },
+        {
+          "name": "Comunicati Stampa",
+          "id": "9136:101168",
+          "n": 6
+        },
+        {
+          "name": "La Storia di Poste",
+          "id": "12364:114554",
+          "n": 3
+        },
+        {
+          "name": "Casina Poste",
+          "id": "13194:194918",
+          "n": 3
+        }
+      ]
+    }
+  },
+  "wip": {
+    "page": "WIP 🚧",
+    "status": "blocked",
+    "reason": "Figma HTTP 504 on two read-only inventory attempts, including a minimal top-level id/name/type query",
+    "graphContext": {
+      "instances": 8116,
+      "pageUseTargets": 129,
+      "declaredComponents": 1,
+      "edges": 4
+    },
+    "boardsAudited": "0/61"
+  }
+}

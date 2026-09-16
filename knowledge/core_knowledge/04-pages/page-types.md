@@ -450,7 +450,7 @@ Per le aree/pagine che rimangono su WCS, è in analisi la possibilità di manten
 - "Podcast di Educazione Finanziaria" (3ª collana, 7 podcast)
 - "A scuola di economia" (3º percorso, 6 guide studenti scuola secondaria)
 
-⚠️ **Open point critico:** scrolling su iframe guide "A scuola di economia" da risolvere prima del lancio (gestito via `postMessage` — vedi `05-assets/javascript.md`).
+✅ **Risoluzione iframe:** Il problema di calcolo altezza / scrolling sull'iframe delle guide "A scuola di economia" è stato risolto e completato con successo (SAL 25/03/2026), gestito via `postMessage` (vedi `05-assets/javascript.md`).
 
 ### Navigazione Education
 
@@ -475,7 +475,7 @@ Per le aree/pagine che rimangono su WCS, è in analisi la possibilità di manten
 
 **Larghezza:** sempre **large/12** indipendentemente dalla modalità grid/carousel
 
-**Immagini per voce:** non disponibili al lancio (workaround editoriale)
+**Immagini per voce:** non disponibili al lancio iniziale (workaround editoriale) ma integrate in seguito. Al 07/04/2026 sono statti confermati gli inserimenti dei relativi **poster video** per la gallery (inclusi 1955-primo spot e lotteria-libretti) e le immagini per gli articoli specifici (es. elettrizzante-il-nuovo-telegrafo).
 
 ### Gallery
 

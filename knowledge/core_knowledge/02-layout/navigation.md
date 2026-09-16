@@ -516,6 +516,7 @@ Il breadcrumb è integrato nei **moduli intro** delle pagine foglia — non è u
 - `d-none d-sm-block` — il breadcrumb è **nascosto su xs mobile** (< 576px)
 - Il primo `<li>` usa un'icona SVG inline (chevron-left, fill `#646568` = neutral 40) prima del testo — non è un'icona sprite
 - I `<li>` successivi usano `::before { content: "\2022" }` (bullet • via CSS) come separatore
+- **Troncamento Voci (aggiornamento 18/03/2026):** Per direttiva editoriale ratificata, **devono essere omesse dalla visualizzazione del breadcrumb la primissima voce** (HP root) e **l'ultima voce** (relativa alla pagina corrente che l'utente sta visualizzando).
 
 ### Classi breadcrumb
 

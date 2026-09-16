@@ -1,0 +1,2486 @@
+[
+  {
+    "census": "graph",
+    "page": "Cover",
+    "pageId": "2644:3879",
+    "declared": [],
+    "instances": 2,
+    "noMain": 0,
+    "remoteTargets": [
+      "cover-main",
+      "Poste Italiane"
+    ],
+    "edges": [],
+    "pageUses": {
+      "cover-main": 1,
+      "Poste Italiane": 1
+    }
+  },
+  {
+    "census": "graph",
+    "page": "---",
+    "pageId": "4504:160953",
+    "declared": [],
+    "instances": 0,
+    "noMain": 0,
+    "remoteTargets": [],
+    "edges": [],
+    "pageUses": {}
+  },
+  {
+    "census": "graph",
+    "page": "Moduli",
+    "pageId": "4292:29517",
+    "declared": [
+      "mod-footer",
+      "mod-widget-foto",
+      "mod-cardset-rows",
+      "mod-cardset-carousel",
+      "mod-cardset-columns",
+      "mod-lancio",
+      "mod-accordion",
+      "mod-tabella",
+      "mod-masonry-gallery",
+      "mod-v-steps",
+      "mod-infografica",
+      "mod-gallery",
+      "mod-visual-accent",
+      "mod-visual-minimal",
+      "mod-nav-v",
+      "mod-widget-utility",
+      "mod-intro-boxed",
+      "mod-intro-background",
+      "mod-header"
+    ],
+    "instances": 378,
+    "noMain": 0,
+    "remoteTargets": [
+      "Poste Italiane",
+      "base/001b-arrow-forward-m",
+      "base/085-copy",
+      "008b-navigate-before-m",
+      "008a-navigate-next-m",
+      "base/007a-expand-more-m",
+      "dettaglio/019a-plus-m",
+      "dettaglio/020a-minus-m",
+      "007a-expand-more-m",
+      "dettaglio/043a-video-library-m",
+      "dettaglio/057a-pause-m",
+      "pilastri/998-green",
+      "base/008b-navigate-next-m",
+      "base/017a-file-download-m",
+      "base/077a-share-m",
+      "dettaglio/056a-play-arrow-m",
+      "base/083-language",
+      "base/034a-menu-m",
+      "base/025a-search-m"
+    ],
+    "edges": [
+      [
+        "mod-footer",
+        "comp-footer-main",
+        2
+      ],
+      [
+        "mod-footer",
+        "Poste Italiane",
+        2
+      ],
+      [
+        "mod-footer",
+        "comp-footer-bottom",
+        2
+      ],
+      [
+        "mod-widget-foto",
+        "comp-card-portrait",
+        1
+      ],
+      [
+        "mod-cardset-rows",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-cardset-rows",
+        "comp-card-simple-text",
+        6
+      ],
+      [
+        "mod-cardset-rows",
+        ".atom-pill",
+        3
+      ],
+      [
+        "mod-cardset-rows",
+        "comp-standard-button",
+        4
+      ],
+      [
+        "mod-cardset-rows",
+        "base/001b-arrow-forward-m",
+        4
+      ],
+      [
+        "mod-cardset-rows",
+        ".atom-card-carousel-controls",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        ".atom-cardset-bg",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        "comp-card-portrait",
+        4
+      ],
+      [
+        "mod-cardset-carousel",
+        "comp-standard-button",
+        6
+      ],
+      [
+        "mod-cardset-carousel",
+        "base/085-copy",
+        3
+      ],
+      [
+        "mod-cardset-carousel",
+        ".atom-card-carousel-controls",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        ".atom-dots",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        ".atom-dot",
+        5
+      ],
+      [
+        "mod-cardset-carousel",
+        ".atoms-rail-controls",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        "008b-navigate-before-m",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        "008a-navigate-next-m",
+        1
+      ],
+      [
+        "mod-cardset-carousel",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        "mod-cardset-columns",
+        "comp-intestazione-fascia",
+        5
+      ],
+      [
+        "mod-cardset-columns",
+        ".atom-intestazione-tab-item",
+        3
+      ],
+      [
+        "mod-cardset-columns",
+        ".atom-cardset-bg",
+        1
+      ],
+      [
+        "mod-cardset-columns",
+        "comp-card-simple-text",
+        8
+      ],
+      [
+        "mod-cardset-columns",
+        ".atom-pill",
+        6
+      ],
+      [
+        "mod-cardset-columns",
+        "comp-standard-button",
+        9
+      ],
+      [
+        "mod-cardset-columns",
+        "base/001b-arrow-forward-m",
+        7
+      ],
+      [
+        "mod-cardset-columns",
+        ".atom-card-carousel-controls",
+        1
+      ],
+      [
+        "mod-cardset-columns",
+        ".atom-dots",
+        1
+      ],
+      [
+        "mod-cardset-columns",
+        ".atom-dot",
+        5
+      ],
+      [
+        "mod-cardset-columns",
+        ".atoms-rail-controls",
+        1
+      ],
+      [
+        "mod-cardset-columns",
+        "008b-navigate-before-m",
+        1
+      ],
+      [
+        "mod-cardset-columns",
+        "008a-navigate-next-m",
+        1
+      ],
+      [
+        "mod-lancio",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-lancio",
+        "comp-standard-button",
+        4
+      ],
+      [
+        "mod-lancio",
+        "base/007a-expand-more-m",
+        1
+      ],
+      [
+        "mod-lancio",
+        "base/001b-arrow-forward-m",
+        3
+      ],
+      [
+        "mod-lancio",
+        "comp-card-simple-text",
+        3
+      ],
+      [
+        "mod-lancio",
+        ".atom-pill",
+        2
+      ],
+      [
+        "mod-accordion",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-accordion",
+        ".atom-accordion-element",
+        15
+      ],
+      [
+        "mod-accordion",
+        "comp-standard-button",
+        5
+      ],
+      [
+        "mod-accordion",
+        "dettaglio/019a-plus-m",
+        4
+      ],
+      [
+        "mod-accordion",
+        "dettaglio/020a-minus-m",
+        1
+      ],
+      [
+        "mod-tabella",
+        "comp-intestazione-fascia",
+        4
+      ],
+      [
+        "mod-tabella",
+        ".atom-table-heading",
+        4
+      ],
+      [
+        "mod-tabella",
+        ".atom-table-row",
+        20
+      ],
+      [
+        "mod-tabella",
+        "x/atom-more",
+        4
+      ],
+      [
+        "mod-tabella",
+        "comp-standard-button",
+        4
+      ],
+      [
+        "mod-tabella",
+        "007a-expand-more-m",
+        4
+      ],
+      [
+        "mod-masonry-gallery",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-masonry-gallery",
+        "comp-card-portrait",
+        9
+      ],
+      [
+        "mod-masonry-gallery",
+        ".atom-16_9img-placeholder",
+        5
+      ],
+      [
+        "mod-masonry-gallery",
+        "comp-standard-button",
+        4
+      ],
+      [
+        "mod-masonry-gallery",
+        "base/085-copy",
+        3
+      ],
+      [
+        "mod-masonry-gallery",
+        ".atom-1_1img-placeholder",
+        3
+      ],
+      [
+        "mod-masonry-gallery",
+        "dettaglio/043a-video-library-m",
+        1
+      ],
+      [
+        "mod-v-steps",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-v-steps",
+        ".atom-v-steps",
+        13
+      ],
+      [
+        "mod-v-steps",
+        ".atom-v-steps-indicator",
+        7
+      ],
+      [
+        "mod-v-steps",
+        ".atom-16_9img-placeholder",
+        4
+      ],
+      [
+        "mod-v-steps",
+        "comp-standard-button",
+        8
+      ],
+      [
+        "mod-v-steps",
+        "base/001b-arrow-forward-m",
+        8
+      ],
+      [
+        "mod-infografica",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-infografica",
+        ".atom-PST-card",
+        1
+      ],
+      [
+        "mod-infografica",
+        ".atom-PST-graph",
+        1
+      ],
+      [
+        "mod-infografica",
+        ".atom-stock-pill",
+        1
+      ],
+      [
+        "mod-infografica",
+        "comp-standard-button",
+        8
+      ],
+      [
+        "mod-infografica",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        "mod-gallery",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "mod-gallery",
+        ".atom-16_9img-placeholder",
+        8
+      ],
+      [
+        "mod-gallery",
+        "atom-text-block-element",
+        2
+      ],
+      [
+        "mod-gallery",
+        "comp-standard-button",
+        4
+      ],
+      [
+        "mod-gallery",
+        "dettaglio/043a-video-library-m",
+        1
+      ],
+      [
+        "mod-gallery",
+        ".atom-card-carousel-controls",
+        1
+      ],
+      [
+        "mod-gallery",
+        ".atom-thumbnail",
+        6
+      ],
+      [
+        "mod-gallery",
+        ".atom-dots",
+        1
+      ],
+      [
+        "mod-gallery",
+        ".atom-dot",
+        5
+      ],
+      [
+        "mod-gallery",
+        ".atoms-rail-controls",
+        1
+      ],
+      [
+        "mod-gallery",
+        ".atom-autoplay-control",
+        1
+      ],
+      [
+        "mod-gallery",
+        "dettaglio/057a-pause-m",
+        1
+      ],
+      [
+        "mod-gallery",
+        "008b-navigate-before-m",
+        1
+      ],
+      [
+        "mod-gallery",
+        "008a-navigate-next-m",
+        1
+      ],
+      [
+        "mod-visual-accent",
+        ".atom-visual-accent-element",
+        1
+      ],
+      [
+        "mod-visual-accent",
+        "comp-standard-button",
+        1
+      ],
+      [
+        "mod-visual-accent",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        "mod-visual-accent",
+        ".atom-badge",
+        1
+      ],
+      [
+        "mod-visual-accent",
+        ".atom-1_1ico-placeholder",
+        1
+      ],
+      [
+        "mod-visual-accent",
+        "pilastri/998-green",
+        1
+      ],
+      [
+        "mod-visual-minimal",
+        "comp-standard-button",
+        7
+      ],
+      [
+        "mod-visual-minimal",
+        "base/001b-arrow-forward-m",
+        2
+      ],
+      [
+        "mod-visual-minimal",
+        ".atom-visual-multiple-element",
+        5
+      ],
+      [
+        "mod-nav-v",
+        ".atom-nav-v-element",
+        1
+      ],
+      [
+        "mod-nav-v",
+        ".atom-nav-v-heading",
+        1
+      ],
+      [
+        "mod-nav-v",
+        ".atom-nav-v-li",
+        11
+      ],
+      [
+        "mod-nav-v",
+        "base/008b-navigate-next-m",
+        1
+      ],
+      [
+        "mod-nav-v",
+        ".atom-widget-allegati",
+        1
+      ],
+      [
+        "mod-nav-v",
+        "comp-standard-button",
+        1
+      ],
+      [
+        "mod-nav-v",
+        "base/017a-file-download-m",
+        1
+      ],
+      [
+        "mod-widget-utility",
+        "comp-standard-button",
+        2
+      ],
+      [
+        "mod-widget-utility",
+        "base/077a-share-m",
+        1
+      ],
+      [
+        "mod-widget-utility",
+        "dettaglio/056a-play-arrow-m",
+        1
+      ],
+      [
+        "mod-intro-boxed",
+        ".atom-intro-boxed-element",
+        1
+      ],
+      [
+        "mod-intro-boxed",
+        ".atom-breadcrumbs",
+        1
+      ],
+      [
+        "mod-intro-boxed",
+        ".atom-pill",
+        3
+      ],
+      [
+        "mod-intro-boxed",
+        ".atom-main-headings",
+        1
+      ],
+      [
+        "mod-intro-boxed",
+        "comp-standard-button",
+        1
+      ],
+      [
+        "mod-intro-boxed",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        "mod-intro-background",
+        ".atom-intro-photo-element",
+        1
+      ],
+      [
+        "mod-intro-background",
+        ".atom-main-headings",
+        1
+      ],
+      [
+        "mod-intro-background",
+        "comp-standard-button",
+        3
+      ],
+      [
+        "mod-intro-background",
+        "base/001b-arrow-forward-m",
+        2
+      ],
+      [
+        "mod-intro-background",
+        ".atom-autoplay-control",
+        1
+      ],
+      [
+        "mod-intro-background",
+        "dettaglio/057a-pause-m",
+        1
+      ],
+      [
+        "mod-intro-background",
+        ".atom-dots",
+        1
+      ],
+      [
+        "mod-intro-background",
+        ".atom-dot",
+        5
+      ],
+      [
+        "mod-intro-background",
+        ".atom-card-overlay",
+        1
+      ],
+      [
+        "mod-header",
+        "comp-header-barra-federata",
+        2
+      ],
+      [
+        "mod-header",
+        ".atom-top-menu-item",
+        1
+      ],
+      [
+        "mod-header",
+        "base/007a-expand-more-m",
+        1
+      ],
+      [
+        "mod-header",
+        ".atom-stock-pill",
+        1
+      ],
+      [
+        "mod-header",
+        ".atom-top-menu-action",
+        1
+      ],
+      [
+        "mod-header",
+        "base/083-language",
+        1
+      ],
+      [
+        "mod-header",
+        "comp-header-main",
+        2
+      ],
+      [
+        "mod-header",
+        ".atom-main-menu-item",
+        4
+      ],
+      [
+        "mod-header",
+        "base/034a-menu-m",
+        2
+      ],
+      [
+        "mod-header",
+        "Poste Italiane",
+        1
+      ],
+      [
+        "mod-header",
+        "base/025a-search-m",
+        2
+      ]
+    ],
+    "pageUses": {}
+  },
+  {
+    "census": "graph",
+    "page": "Template",
+    "pageId": "4490:7288",
+    "declared": [],
+    "instances": 4341,
+    "noMain": 0,
+    "remoteTargets": [
+      "base/007a-expand-more-m",
+      "base/083-language",
+      "base/034a-menu-m",
+      "Poste Italiane",
+      "base/025a-search-m",
+      "base/001b-arrow-forward-m",
+      "dettaglio/057a-pause-m",
+      "008b-navigate-before-m",
+      "008a-navigate-next-m",
+      "pilastri/998-green",
+      "base/085-copy",
+      "dettaglio/043a-video-library-m",
+      "dettaglio/019a-plus-m",
+      "dettaglio/020a-minus-m",
+      "tgposte",
+      "base/077a-share-m",
+      "dettaglio/056a-play-arrow-m",
+      "base/008b-navigate-next-m",
+      "base/017a-file-download-m",
+      "dettaglio/009a-close-m",
+      "base/001a-arrow-back-m"
+    ],
+    "edges": [],
+    "pageUses": {
+      "mod-header": 36,
+      "comp-header-barra-federata": 36,
+      ".atom-top-menu-item": 36,
+      "base/007a-expand-more-m": 64,
+      ".atom-top-menu-action": 36,
+      "base/083-language": 36,
+      "comp-header-main": 36,
+      ".atom-main-menu-item": 72,
+      "base/034a-menu-m": 36,
+      "Poste Italiane": 54,
+      "base/025a-search-m": 36,
+      "mod-intro-boxed": 30,
+      ".atom-intro-boxed-element": 30,
+      ".atom-breadcrumbs": 22,
+      ".atom-pill": 277,
+      ".atom-main-headings": 36,
+      "comp-standard-button": 944,
+      "base/001b-arrow-forward-m": 518,
+      "comp-intestazione-fascia": 167,
+      "mod-infografica": 15,
+      ".atom-PST-card": 15,
+      ".atom-PST-graph": 15,
+      ".atom-stock-pill": 30,
+      "mod-cardset-carousel": 32,
+      ".atom-cardset-bg": 42,
+      "comp-card-simple-text": 211,
+      ".atom-card-carousel-controls": 71,
+      ".atom-dots": 59,
+      ".atom-dot": 295,
+      ".atoms-rail-controls": 53,
+      ".atom-autoplay-control": 24,
+      "dettaglio/057a-pause-m": 24,
+      "008b-navigate-before-m": 53,
+      "008a-navigate-next-m": 52,
+      "mod-visual-minimal": 30,
+      ".atom-visual-multiple-element": 17,
+      "mod-visual-accent": 5,
+      ".atom-visual-accent-element": 5,
+      ".atom-badge": 5,
+      ".atom-1_1ico-placeholder": 5,
+      "pilastri/998-green": 5,
+      "mod-lancio": 28,
+      "mod-cardset-columns": 18,
+      ".atom-intestazione-tab-item": 54,
+      "mod-cardset-rows": 18,
+      "mod-masonry-gallery": 6,
+      "comp-card-portrait": 57,
+      "base/085-copy": 18,
+      "dettaglio/043a-video-library-m": 9,
+      "mod-v-steps": 6,
+      ".atom-v-steps": 46,
+      ".atom-v-steps-indicator": 46,
+      ".atom-16_9img-placeholder": 51,
+      "mod-accordion": 18,
+      ".atom-accordion-element": 90,
+      "dettaglio/019a-plus-m": 72,
+      "dettaglio/020a-minus-m": 18,
+      "mod-footer": 18,
+      "comp-footer-main": 18,
+      "comp-footer-bottom": 18,
+      "x/atom-card-columns/lg": 2,
+      "tgposte": 7,
+      "mod-nav-v": 6,
+      ".atom-nav-v-element": 6,
+      ".atom-nav-v-heading": 6,
+      "mod-widget-utility": 12,
+      "base/077a-share-m": 12,
+      "dettaglio/056a-play-arrow-m": 12,
+      ".atom-nav-v-li": 33,
+      "base/008b-navigate-next-m": 3,
+      ".atom-widget-allegati": 9,
+      "base/017a-file-download-m": 9,
+      "mod-widget-foto": 3,
+      "mod-gallery": 3,
+      "atom-text-block-element": 3,
+      ".atom-thumbnail": 18,
+      "dettaglio/009a-close-m": 3,
+      "base/001a-arrow-back-m": 2,
+      "mod-intro-background": 6,
+      ".atom-intro-photo-element": 6,
+      ".atom-card-overlay": 6
+    }
+  },
+  {
+    "census": "graph",
+    "page": "Pagine di esempio",
+    "pageId": "4504:144591",
+    "declared": [],
+    "instances": 8501,
+    "noMain": 0,
+    "remoteTargets": [
+      "base/007a-expand-more-m",
+      "tgposte",
+      "base/083-language",
+      "base/034a-menu-m",
+      "Poste Italiane",
+      "base/025a-search-m",
+      "base/001b-arrow-forward-m",
+      "dettaglio/013a-today-m",
+      "008b-navigate-before-m",
+      "008a-navigate-next-m",
+      "pilastri/998-green",
+      "base/017a-file-download-m",
+      "dettaglio/057a-pause-m",
+      "base/077a-share-m",
+      "dettaglio/056a-play-arrow-m",
+      "pilastri/995-valore",
+      "pilastri/996-experience",
+      "dettaglio/081a-group-m",
+      "dettaglio/079a-thumb-up-m",
+      "base/085-copy",
+      "dettaglio/073a-photo-camera-m",
+      "dettaglio/043a-video-library-m",
+      "dettaglio/option",
+      "base/009a-close-small",
+      "dettaglio/009a-close-m",
+      "dettaglio/012a-calendar-month-m",
+      "dettaglio/swap_vert",
+      "dettaglio/076a-description-m-primary33",
+      "Base",
+      "007a-expand-more-m",
+      "dettaglio/022a-folder-open-m",
+      "dettaglio/019a-plus-m",
+      "dettaglio/020a-minus-m"
+    ],
+    "edges": [],
+    "pageUses": {
+      "mod-header": 97,
+      "comp-header-barra-federata": 97,
+      ".atom-top-menu-item": 97,
+      "base/007a-expand-more-m": 147,
+      "tgposte": 82,
+      ".atom-stock-pill": 60,
+      ".atom-top-menu-action": 97,
+      "base/083-language": 97,
+      "comp-header-main": 99,
+      ".atom-main-menu-item": 198,
+      "base/034a-menu-m": 99,
+      "Poste Italiane": 197,
+      "base/025a-search-m": 109,
+      "mod-intro-boxed": 56,
+      ".atom-intro-boxed-element": 56,
+      ".atom-main-headings": 100,
+      "comp-standard-button": 1414,
+      "base/001b-arrow-forward-m": 940,
+      "mod-cardset-rows": 104,
+      "comp-intestazione-fascia": 326,
+      "comp-card-simple-text": 394,
+      ".atom-pill": 529,
+      ".atom-card-carousel-controls": 92,
+      "mod-infografica": 7,
+      ".atom-PST-card": 7,
+      ".atom-PST-graph": 7,
+      "mod-cardset-columns": 29,
+      ".atom-cardset-bg": 122,
+      "dettaglio/013a-today-m": 40,
+      ".atom-dots": 107,
+      ".atom-dot": 541,
+      ".atoms-rail-controls": 108,
+      "008b-navigate-before-m": 96,
+      "008a-navigate-next-m": 100,
+      "mod-v-steps": 8,
+      ".atom-v-steps": 33,
+      ".atom-v-steps-indicator": 33,
+      "mod-cardset-carousel": 133,
+      "mod-visual-accent": 51,
+      ".atom-visual-accent-element": 35,
+      ".atom-badge": 13,
+      ".atom-1_1ico-placeholder": 10,
+      "pilastri/998-green": 10,
+      "mod-footer": 97,
+      "comp-footer-main": 97,
+      "comp-footer-bottom": 97,
+      "mod-lancio": 57,
+      "base/017a-file-download-m": 82,
+      "utility-safari-navigation-bar-iphone": 23,
+      ".atom-autoplay-control": 34,
+      "dettaglio/057a-pause-m": 33,
+      ".atom-breadcrumbs": 32,
+      "mod-widget-foto": 5,
+      "comp-card-portrait": 60,
+      "mod-widget-utility": 7,
+      "base/077a-share-m": 7,
+      "dettaglio/056a-play-arrow-m": 51,
+      ".atom-widget-allegati": 8,
+      "mod-visual-minimal": 54,
+      "mod-intro-background": 36,
+      ".atom-intro-photo-element": 36,
+      ".atom-card-overlay": 22,
+      "comp-card-icon/medium/64": 18,
+      "comp-card-icon": 6,
+      "pilastri/995-valore": 3,
+      "pilastri/996-experience": 13,
+      "atom-dots/1/7": 2,
+      "comp-card-simple-reactive": 82,
+      "comp-card-icon/large/64": 2,
+      "dettaglio/081a-group-m": 1,
+      "dettaglio/079a-thumb-up-m": 1,
+      "base/085-copy": 15,
+      ".atom-visual-multiple-element": 18,
+      ".atom-intestazione-tab-item": 35,
+      "atom-card-carousel-controls/false/true/xs/false": 6,
+      "comp-navigazione-rail/Default": 7,
+      "dettaglio/073a-photo-camera-m": 10,
+      "mod-masonry-gallery": 7,
+      "dettaglio/043a-video-library-m": 8,
+      "mod-gallery": 8,
+      ".atom-16_9img-placeholder": 25,
+      ".atom-1_1img-placeholder": 1,
+      ".atom-intro-abstract": 7,
+      "atom-text-block-element": 61,
+      "comp-navigazione-rail": 11,
+      "comp-pill-button": 72,
+      "dettaglio/option": 16,
+      "comp-input-search": 10,
+      "base/009a-close-small": 2,
+      "comp-card-simple-text/none/none": 28,
+      "comp-navigazione-pager": 9,
+      "posteitaliane": 2,
+      "dettaglio/009a-close-m": 4,
+      "comp-select": 25,
+      "comp-input-field": 26,
+      "dettaglio/012a-calendar-month-m": 12,
+      "dettaglio/swap_vert": 6,
+      "dettaglio/076a-description-m-primary33": 58,
+      "Base": 2,
+      "mod-tabella": 1,
+      ".atom-table-heading": 1,
+      ".atom-table-row": 5,
+      "x/atom-more": 1,
+      "007a-expand-more-m": 1,
+      "atom-navigazione-rail": 6,
+      "dettaglio/022a-folder-open-m": 1,
+      ".atom-v-steps-squircle": 5,
+      ".atom-accordion-element": 20,
+      "dettaglio/019a-plus-m": 16,
+      "dettaglio/020a-minus-m": 4,
+      ".atom-thumbnail": 6
+    }
+  },
+  {
+    "census": "graph",
+    "page": "Menu",
+    "pageId": "13194:219962",
+    "declared": [
+      ".main-menu-items",
+      "main-menu-items-xs"
+    ],
+    "instances": 2927,
+    "noMain": 0,
+    "remoteTargets": [
+      "base/007a-expand-more-m",
+      "tgposte",
+      "base/001a-arrow-back-m",
+      "Poste Italiane",
+      "dettaglio/009a-close-m",
+      "base/025a-search-m",
+      "base/008b-navigate-next-m",
+      "base/001b-arrow-forward-m",
+      "base/083-language",
+      "pilastri/997-innovazione",
+      "base/008b-navigate-before-m",
+      "atom-nav-v-li",
+      "base/034a-menu-m",
+      "dettaglio/057a-pause-m",
+      "base/085-copy",
+      "008b-navigate-before-m",
+      "008a-navigate-next-m",
+      "base/017a-file-download-m",
+      "dettaglio/012a-calendar-month-m",
+      "atom-cardset-controls",
+      "atom-CTA-button",
+      "001b-arrow-forward-m",
+      "atom-v-step"
+    ],
+    "edges": [
+      [
+        ".main-menu-items",
+        ".atom-nav-v-li",
+        7
+      ],
+      [
+        ".main-menu-items",
+        "base/008b-navigate-next-m",
+        6
+      ],
+      [
+        "main-menu-items-xs",
+        ".atom-nav-v-li",
+        7
+      ],
+      [
+        "main-menu-items-xs",
+        "base/008b-navigate-next-m",
+        6
+      ]
+    ],
+    "pageUses": {
+      "comp-header-barra-federata": 77,
+      ".atom-top-menu-item": 80,
+      "base/007a-expand-more-m": 73,
+      "tgposte": 41,
+      ".atom-stock-pill": 43,
+      "base/001a-arrow-back-m": 3,
+      "Poste Italiane": 75,
+      "comp-footer-main": 4,
+      ".atom-main-menu-item": 140,
+      "mod-footer": 4,
+      "comp-footer-bottom": 4,
+      "utility-safari-navigation-bar-iphone": 34,
+      "mod-header": 70,
+      "comp-header-main": 69,
+      "dettaglio/009a-close-m": 71,
+      "base/025a-search-m": 69,
+      ".atom-pill": 20,
+      ".main-menu-items": 38,
+      ".atom-nav-v-li": 771,
+      "base/008b-navigate-next-m": 318,
+      "comp-standard-button": 119,
+      "base/001b-arrow-forward-m": 146,
+      ".atom-nav-menu-heading": 120,
+      ".atom-top-menu-action": 62,
+      "base/083-language": 62,
+      "comp-card-mini": 32,
+      ".atom-1_1ico-placeholder": 29,
+      "pilastri/997-innovazione": 30,
+      "base/008b-navigate-before-m": 30,
+      "atom-nav-v-li": 39,
+      ".atom-2_3img-placeholder": 2,
+      "base/034a-menu-m": 2,
+      "mod-intro-background": 1,
+      ".atom-intro-photo-element": 1,
+      ".atom-main-headings": 2,
+      ".atom-autoplay-control": 1,
+      "dettaglio/057a-pause-m": 1,
+      ".atom-dots": 7,
+      ".atom-dot": 47,
+      ".atom-card-overlay": 1,
+      "comp-intestazione-fascia": 16,
+      "atom-text-block-element": 5,
+      "mod-infografica": 2,
+      ".atom-PST-card": 2,
+      ".atom-PST-graph": 2,
+      "mod-cardset-carousel": 8,
+      ".atom-cardset-bg": 8,
+      "comp-card-portrait": 23,
+      "base/085-copy": 15,
+      ".atom-card-carousel-controls": 8,
+      ".atoms-rail-controls": 5,
+      "008b-navigate-before-m": 5,
+      "008a-navigate-next-m": 5,
+      "mod-visual-minimal": 2,
+      "mod-visual-accent": 2,
+      "mod-cardset-columns": 2,
+      "comp-card-simple-text": 5,
+      "base/017a-file-download-m": 5,
+      "mod-v-steps": 2,
+      ".atom-v-steps": 9,
+      ".atom-v-steps-indicator": 10,
+      "dettaglio/012a-calendar-month-m": 2,
+      ".atom-video-placeholder": 6,
+      "main-menu-items-xs": 2,
+      ".atom-visual-multiple-element": 2,
+      "atom-cardset-controls": 1,
+      "atom-CTA-button": 2,
+      "001b-arrow-forward-m": 2,
+      ".atom-16_9img-placeholder": 3,
+      "atom-v-step": 1,
+      "x/atom-more": 1
+    }
+  },
+  {
+    "census": "graph",
+    "page": "---",
+    "pageId": "4427:55855",
+    "declared": [],
+    "instances": 0,
+    "noMain": 0,
+    "remoteTargets": [],
+    "edges": [],
+    "pageUses": {}
+  },
+  {
+    "census": "graph",
+    "page": "Componenti ⚙️",
+    "pageId": "2203:3156",
+    "declared": [
+      "comp-header-main",
+      "comp-header-barra-federata",
+      "comp-footer-main",
+      "comp-footer-bottom",
+      "comp-card-simple-text",
+      "comp-card-icon",
+      "comp-card-simple-reactive",
+      "comp-card-portrait",
+      "comp-card-mini",
+      "comp-card-logo",
+      "comp-card-link",
+      "comp-navigazione-pager",
+      "comp-navigazione-rail",
+      ".atom-table-heading",
+      ".atom-table-row",
+      ".atom-PST-card",
+      ".atom-PST-graph",
+      ".atom-visual-accent-element",
+      ".atom-badge",
+      ".atom-visual-multiple-element",
+      ".atom-intro-boxed-element",
+      ".atom-intro-photo-element",
+      ".atom-breadcrumbs",
+      ".atom-main-headings",
+      ".atom-card-overlay",
+      ".atom-intro-abstract",
+      ".atom-intestazione-tab-item",
+      ".atom-cardset-bg",
+      ".atom-nav-v-element",
+      ".atom-nav-menu-heading",
+      ".atom-nav-v-heading",
+      ".atom-nav-v-li",
+      ".atom-widget-allegati",
+      ".atom-stock-pill",
+      ".atom-card-carousel-controls",
+      ".atom-thumbnail",
+      ".atom-dots",
+      ".atom-dot",
+      ".atoms-rail-controls",
+      ".atom-autoplay-control",
+      ".atom-accordion-element",
+      ".atom-ul",
+      ".atom-video-placeholder",
+      ".atom-16_9img-placeholder",
+      ".atom-4_3img-placeholder",
+      ".atom-1_1img-placeholder",
+      ".atom-4_5img-placeholder",
+      ".atom-2_3img-placeholder",
+      ".atom-1_1ico-placeholder",
+      ".atom-v-steps",
+      ".atom-v-steps-indicator",
+      ".atom-v-steps-squircle",
+      ".atom-top-menu-item",
+      ".atom-main-menu-item",
+      ".atom-top-menu-action",
+      ".atom-selection-element",
+      ".atom-radio-item",
+      ".atom-checkbox-item",
+      ".atom-input-feedback-icon",
+      ".atom-pill",
+      "utility-safari-navigation-bar-ipad",
+      "utility-safari-navigation-bar-iphone",
+      "ico-quote",
+      "ico-price-sensitive",
+      "comp-input-field",
+      "comp-input-search",
+      "comp-select",
+      "comp-selection",
+      "comp-text-area",
+      "comp-pill-button",
+      "comp-standard-button",
+      "comp-intestazione-fascia"
+    ],
+    "instances": 1098,
+    "noMain": 0,
+    "remoteTargets": [
+      "base/034a-menu-m",
+      "Poste Italiane",
+      "base/025a-search-m",
+      "base/007a-expand-more-m",
+      "tgposte",
+      "base/083-language",
+      "base/001b-arrow-forward-m",
+      "base/085-copy",
+      "dettaglio/042a-panorama-m",
+      "008b-navigate-before-m",
+      "008a-navigate-next-m",
+      "dettaglio/option",
+      "pilastri/998-green",
+      "dettaglio/057a-pause-m",
+      "base/007b-expand-less-m",
+      "base/008b-navigate-next-m",
+      "base/017a-file-download-m",
+      "base/008b-navigate-before-m",
+      "dettaglio/056a-play-arrow-m",
+      "dettaglio/019a-plus-m",
+      "dettaglio/020a-minus-m",
+      "dettaglio/000a-placeholder-c",
+      "dettaglio/009a-close-m",
+      "dettaglio/010a-check-m",
+      "dettaglio/004b-warning-2-m",
+      "base/018a-file-upload-m",
+      "dettaglio/076a-description-m",
+      "base/077a-share-m",
+      "base/002a-edit-m",
+      "dettaglio/083a-mail-m",
+      "dettaglio/083a-read-mail-m",
+      "dettaglio/014a-edit-calendar-m",
+      "dettaglio/012a-calendar-month-m",
+      "dettaglio/013a-today-m",
+      "dettaglio/022a-folder-open-m",
+      "dettaglio/043a-video-library-m",
+      "dettaglio/073a-photo-camera-m",
+      "base/028a-help-m",
+      "base/036a-delete-m",
+      "base/009a-close-small"
+    ],
+    "edges": [
+      [
+        "comp-header-main",
+        ".atom-main-menu-item",
+        4
+      ],
+      [
+        "comp-header-main",
+        "base/034a-menu-m",
+        2
+      ],
+      [
+        "comp-header-main",
+        "Poste Italiane",
+        1
+      ],
+      [
+        "comp-header-main",
+        "base/025a-search-m",
+        2
+      ],
+      [
+        "comp-header-main",
+        "posteitaliane",
+        1
+      ],
+      [
+        "comp-header-barra-federata",
+        ".atom-top-menu-item",
+        5
+      ],
+      [
+        "comp-header-barra-federata",
+        "base/007a-expand-more-m",
+        1
+      ],
+      [
+        "comp-header-barra-federata",
+        "tgposte",
+        1
+      ],
+      [
+        "comp-header-barra-federata",
+        ".atom-stock-pill",
+        1
+      ],
+      [
+        "comp-header-barra-federata",
+        ".atom-top-menu-action",
+        1
+      ],
+      [
+        "comp-header-barra-federata",
+        "base/083-language",
+        1
+      ],
+      [
+        "comp-footer-main",
+        "Poste Italiane",
+        4
+      ],
+      [
+        "comp-card-simple-text",
+        "tgposte",
+        3
+      ],
+      [
+        "comp-card-simple-text",
+        ".atom-pill",
+        6
+      ],
+      [
+        "comp-card-simple-text",
+        "comp-standard-button",
+        9
+      ],
+      [
+        "comp-card-simple-text",
+        "base/001b-arrow-forward-m",
+        4
+      ],
+      [
+        "comp-card-icon",
+        ".atom-1_1ico-placeholder",
+        2
+      ],
+      [
+        "comp-card-icon",
+        "base/083-language",
+        2
+      ],
+      [
+        "comp-card-icon",
+        "comp-standard-button",
+        4
+      ],
+      [
+        "comp-card-icon",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        "comp-card-simple-reactive",
+        "tgposte",
+        2
+      ],
+      [
+        "comp-card-simple-reactive",
+        ".atom-pill",
+        4
+      ],
+      [
+        "comp-card-simple-reactive",
+        "comp-standard-button",
+        9
+      ],
+      [
+        "comp-card-simple-reactive",
+        "base/001b-arrow-forward-m",
+        4
+      ],
+      [
+        "comp-card-simple-reactive",
+        ".atom-9_10img-placeholder",
+        1
+      ],
+      [
+        "comp-card-portrait",
+        "comp-standard-button",
+        16
+      ],
+      [
+        "comp-card-portrait",
+        "base/085-copy",
+        5
+      ],
+      [
+        "comp-card-portrait",
+        "base/001b-arrow-forward-m",
+        6
+      ],
+      [
+        "comp-card-mini",
+        "comp-standard-button",
+        6
+      ],
+      [
+        "comp-card-mini",
+        "base/001b-arrow-forward-m",
+        3
+      ],
+      [
+        "comp-card-mini",
+        ".atom-1_1ico-placeholder",
+        1
+      ],
+      [
+        "comp-card-mini",
+        "dettaglio/042a-panorama-m",
+        1
+      ],
+      [
+        "comp-card-mini",
+        ".atom-2_3img-placeholder",
+        2
+      ],
+      [
+        "comp-card-link",
+        "tgposte",
+        1
+      ],
+      [
+        "comp-card-link",
+        "dettaglio/042a-panorama-m",
+        1
+      ],
+      [
+        "comp-card-link",
+        "ico-price-sensitive",
+        1
+      ],
+      [
+        "comp-card-link",
+        "comp-standard-button",
+        12
+      ],
+      [
+        "comp-card-link",
+        "base/001b-arrow-forward-m",
+        12
+      ],
+      [
+        "comp-navigazione-pager",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        "comp-navigazione-pager",
+        ".atoms-rail-controls",
+        2
+      ],
+      [
+        "comp-navigazione-pager",
+        "comp-standard-button",
+        10
+      ],
+      [
+        "comp-navigazione-pager",
+        "008b-navigate-before-m",
+        1
+      ],
+      [
+        "comp-navigazione-pager",
+        "008a-navigate-next-m",
+        1
+      ],
+      [
+        "comp-navigazione-rail",
+        "comp-pill-button",
+        16
+      ],
+      [
+        "comp-navigazione-rail",
+        "dettaglio/option",
+        2
+      ],
+      [
+        "comp-navigazione-rail",
+        ".atoms-rail-controls",
+        2
+      ],
+      [
+        "comp-navigazione-rail",
+        "comp-standard-button",
+        2
+      ],
+      [
+        "comp-navigazione-rail",
+        "008b-navigate-before-m",
+        1
+      ],
+      [
+        "comp-navigazione-rail",
+        "008a-navigate-next-m",
+        1
+      ],
+      [
+        ".atom-table-heading",
+        "comp-intestazione-fascia",
+        1
+      ],
+      [
+        ".atom-PST-card",
+        ".atom-PST-graph",
+        2
+      ],
+      [
+        ".atom-PST-card",
+        ".atom-stock-pill",
+        2
+      ],
+      [
+        ".atom-PST-card",
+        "comp-standard-button",
+        14
+      ],
+      [
+        ".atom-visual-accent-element",
+        "comp-standard-button",
+        2
+      ],
+      [
+        ".atom-visual-accent-element",
+        "base/001b-arrow-forward-m",
+        2
+      ],
+      [
+        ".atom-visual-accent-element",
+        ".atom-badge",
+        2
+      ],
+      [
+        ".atom-visual-accent-element",
+        ".atom-1_1ico-placeholder",
+        2
+      ],
+      [
+        ".atom-visual-accent-element",
+        "pilastri/998-green",
+        2
+      ],
+      [
+        ".atom-badge",
+        ".atom-1_1ico-placeholder",
+        1
+      ],
+      [
+        ".atom-badge",
+        "pilastri/998-green",
+        1
+      ],
+      [
+        ".atom-visual-multiple-element",
+        "comp-standard-button",
+        1
+      ],
+      [
+        ".atom-intro-boxed-element",
+        ".atom-breadcrumbs",
+        9
+      ],
+      [
+        ".atom-intro-boxed-element",
+        ".atom-pill",
+        21
+      ],
+      [
+        ".atom-intro-boxed-element",
+        ".atom-main-headings",
+        9
+      ],
+      [
+        ".atom-intro-boxed-element",
+        "comp-standard-button",
+        21
+      ],
+      [
+        ".atom-intro-boxed-element",
+        "base/001b-arrow-forward-m",
+        17
+      ],
+      [
+        ".atom-intro-boxed-element",
+        ".atom-dots",
+        6
+      ],
+      [
+        ".atom-intro-boxed-element",
+        ".atom-intro-abstract",
+        9
+      ],
+      [
+        ".atom-intro-boxed-element",
+        "atom-text-block-element",
+        4
+      ],
+      [
+        ".atom-intro-photo-element",
+        ".atom-breadcrumbs",
+        2
+      ],
+      [
+        ".atom-intro-photo-element",
+        ".atom-main-headings",
+        3
+      ],
+      [
+        ".atom-intro-photo-element",
+        "comp-standard-button",
+        10
+      ],
+      [
+        ".atom-intro-photo-element",
+        "base/001b-arrow-forward-m",
+        7
+      ],
+      [
+        ".atom-intro-photo-element",
+        ".atom-autoplay-control",
+        3
+      ],
+      [
+        ".atom-intro-photo-element",
+        "dettaglio/057a-pause-m",
+        3
+      ],
+      [
+        ".atom-intro-photo-element",
+        ".atom-dots",
+        3
+      ],
+      [
+        ".atom-intro-photo-element",
+        ".atom-dot",
+        15
+      ],
+      [
+        ".atom-intro-photo-element",
+        ".atom-card-overlay",
+        3
+      ],
+      [
+        ".atom-breadcrumbs",
+        ".atom-pill",
+        3
+      ],
+      [
+        ".atom-main-headings",
+        "comp-standard-button",
+        2
+      ],
+      [
+        ".atom-main-headings",
+        "base/001b-arrow-forward-m",
+        2
+      ],
+      [
+        ".atom-card-overlay",
+        "comp-standard-button",
+        1
+      ],
+      [
+        ".atom-card-overlay",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        ".atom-intro-abstract",
+        "atom-text-block-element",
+        1
+      ],
+      [
+        ".atom-intro-abstract",
+        "comp-standard-button",
+        1
+      ],
+      [
+        ".atom-intro-abstract",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        ".atom-intestazione-tab-item",
+        "base/007a-expand-more-m",
+        3
+      ],
+      [
+        ".atom-nav-v-element",
+        ".atom-nav-v-heading",
+        3
+      ],
+      [
+        ".atom-nav-v-element",
+        "base/007b-expand-less-m",
+        1
+      ],
+      [
+        ".atom-nav-v-element",
+        ".atom-nav-v-li",
+        22
+      ],
+      [
+        ".atom-nav-v-element",
+        "base/008b-navigate-next-m",
+        22
+      ],
+      [
+        ".atom-nav-v-element",
+        ".atom-widget-allegati",
+        2
+      ],
+      [
+        ".atom-nav-v-element",
+        "comp-standard-button",
+        4
+      ],
+      [
+        ".atom-nav-v-element",
+        "base/017a-file-download-m",
+        4
+      ],
+      [
+        ".atom-nav-menu-heading",
+        "base/001b-arrow-forward-m",
+        3
+      ],
+      [
+        ".atom-nav-v-heading",
+        "base/007b-expand-less-m",
+        1
+      ],
+      [
+        ".atom-nav-v-li",
+        "base/008b-navigate-next-m",
+        11
+      ],
+      [
+        ".atom-nav-v-li",
+        "base/008b-navigate-before-m",
+        2
+      ],
+      [
+        ".atom-widget-allegati",
+        "comp-standard-button",
+        2
+      ],
+      [
+        ".atom-widget-allegati",
+        "base/017a-file-download-m",
+        2
+      ],
+      [
+        ".atom-card-carousel-controls",
+        "comp-standard-button",
+        16
+      ],
+      [
+        ".atom-card-carousel-controls",
+        "base/001b-arrow-forward-m",
+        5
+      ],
+      [
+        ".atom-card-carousel-controls",
+        ".atom-dots",
+        4
+      ],
+      [
+        ".atom-card-carousel-controls",
+        ".atom-dot",
+        20
+      ],
+      [
+        ".atom-card-carousel-controls",
+        ".atoms-rail-controls",
+        4
+      ],
+      [
+        ".atom-card-carousel-controls",
+        ".atom-autoplay-control",
+        3
+      ],
+      [
+        ".atom-card-carousel-controls",
+        "dettaglio/057a-pause-m",
+        3
+      ],
+      [
+        ".atom-card-carousel-controls",
+        "008b-navigate-before-m",
+        4
+      ],
+      [
+        ".atom-card-carousel-controls",
+        "008a-navigate-next-m",
+        4
+      ],
+      [
+        ".atom-card-carousel-controls",
+        ".atom-thumbnail",
+        18
+      ],
+      [
+        ".atom-card-carousel-controls",
+        ".atom-16_9img-placeholder",
+        18
+      ],
+      [
+        ".atom-thumbnail",
+        ".atom-16_9img-placeholder",
+        3
+      ],
+      [
+        ".atom-dots",
+        ".atom-dot",
+        100
+      ],
+      [
+        ".atoms-rail-controls",
+        "comp-standard-button",
+        15
+      ],
+      [
+        ".atoms-rail-controls",
+        "008a-navigate-next-m",
+        6
+      ],
+      [
+        ".atoms-rail-controls",
+        "008b-navigate-before-m",
+        6
+      ],
+      [
+        ".atoms-rail-controls",
+        ".atom-autoplay-control",
+        3
+      ],
+      [
+        ".atoms-rail-controls",
+        "dettaglio/057a-pause-m",
+        3
+      ],
+      [
+        ".atom-autoplay-control",
+        "comp-standard-button",
+        2
+      ],
+      [
+        ".atom-autoplay-control",
+        "dettaglio/057a-pause-m",
+        1
+      ],
+      [
+        ".atom-autoplay-control",
+        "dettaglio/056a-play-arrow-m",
+        1
+      ],
+      [
+        ".atom-accordion-element",
+        "comp-standard-button",
+        3
+      ],
+      [
+        ".atom-accordion-element",
+        "dettaglio/019a-plus-m",
+        1
+      ],
+      [
+        ".atom-accordion-element",
+        "dettaglio/020a-minus-m",
+        1
+      ],
+      [
+        ".atom-accordion-element",
+        "base/001b-arrow-forward-m",
+        1
+      ],
+      [
+        ".atom-2_3img-placeholder",
+        "comp-standard-button",
+        1
+      ],
+      [
+        ".atom-1_1ico-placeholder",
+        "dettaglio/042a-panorama-m",
+        7
+      ],
+      [
+        ".atom-v-steps",
+        ".atom-16_9img-placeholder",
+        10
+      ],
+      [
+        ".atom-v-steps",
+        "comp-standard-button",
+        12
+      ],
+      [
+        ".atom-v-steps",
+        ".atom-v-steps-indicator",
+        6
+      ],
+      [
+        ".atom-v-steps",
+        "base/001b-arrow-forward-m",
+        6
+      ],
+      [
+        ".atom-v-steps",
+        ".atom-1_1img-placeholder",
+        2
+      ],
+      [
+        ".atom-top-menu-item",
+        "base/007a-expand-more-m",
+        3
+      ],
+      [
+        ".atom-main-menu-item",
+        "base/034a-menu-m",
+        2
+      ],
+      [
+        ".atom-top-menu-action",
+        "dettaglio/000a-placeholder-c",
+        2
+      ],
+      [
+        ".atom-radio-item",
+        ".atom-selection-element",
+        10
+      ],
+      [
+        ".atom-checkbox-item",
+        ".atom-selection-element",
+        10
+      ],
+      [
+        ".atom-input-feedback-icon",
+        "dettaglio/009a-close-m",
+        1
+      ],
+      [
+        ".atom-input-feedback-icon",
+        "dettaglio/010a-check-m",
+        1
+      ],
+      [
+        ".atom-input-feedback-icon",
+        "dettaglio/004b-warning-2-m",
+        1
+      ],
+      [
+        ".atom-pill",
+        "ico-price-sensitive",
+        1
+      ],
+      [
+        "comp-input-field",
+        "dettaglio/000a-placeholder-c",
+        22
+      ],
+      [
+        "comp-input-field",
+        "base/007a-expand-more-m",
+        21
+      ],
+      [
+        "comp-input-field",
+        ".atom-input-feedback-icon",
+        18
+      ],
+      [
+        "comp-input-field",
+        "dettaglio/009a-close-m",
+        6
+      ],
+      [
+        "comp-input-field",
+        "dettaglio/010a-check-m",
+        6
+      ],
+      [
+        "comp-input-field",
+        "dettaglio/004b-warning-2-m",
+        6
+      ],
+      [
+        "comp-input-field",
+        "base/002a-edit-m",
+        3
+      ],
+      [
+        "comp-input-search",
+        "comp-standard-button",
+        4
+      ],
+      [
+        "comp-input-search",
+        "base/025a-search-m",
+        4
+      ],
+      [
+        "comp-input-search",
+        "base/009a-close-small",
+        2
+      ],
+      [
+        "comp-select",
+        "base/007a-expand-more-m",
+        10
+      ],
+      [
+        "comp-select",
+        ".atom-input-feedback-icon",
+        6
+      ],
+      [
+        "comp-select",
+        "dettaglio/009a-close-m",
+        2
+      ],
+      [
+        "comp-select",
+        "dettaglio/010a-check-m",
+        2
+      ],
+      [
+        "comp-select",
+        "dettaglio/004b-warning-2-m",
+        2
+      ],
+      [
+        "comp-select",
+        "base/002a-edit-m",
+        4
+      ],
+      [
+        "comp-selection",
+        ".atom-radio-item",
+        12
+      ],
+      [
+        "comp-selection",
+        ".atom-selection-element",
+        25
+      ],
+      [
+        "comp-selection",
+        ".atom-checkbox-item",
+        13
+      ],
+      [
+        "comp-text-area",
+        ".atom-input-feedback-icon",
+        6
+      ],
+      [
+        "comp-text-area",
+        "dettaglio/009a-close-m",
+        2
+      ],
+      [
+        "comp-text-area",
+        "dettaglio/010a-check-m",
+        2
+      ],
+      [
+        "comp-text-area",
+        "dettaglio/004b-warning-2-m",
+        2
+      ],
+      [
+        "comp-text-area",
+        "base/002a-edit-m",
+        2
+      ],
+      [
+        "comp-pill-button",
+        "base/001b-arrow-forward-m",
+        42
+      ],
+      [
+        "comp-standard-button",
+        "base/001b-arrow-forward-m",
+        72
+      ],
+      [
+        "comp-intestazione-fascia",
+        "tgposte",
+        4
+      ],
+      [
+        "comp-intestazione-fascia",
+        ".atom-intestazione-tab-item",
+        4
+      ],
+      [
+        "comp-intestazione-fascia",
+        "base/007a-expand-more-m",
+        1
+      ]
+    ],
+    "pageUses": {
+      "base/001b-arrow-forward-m": 1,
+      "base/018a-file-upload-m": 1,
+      "base/017a-file-download-m": 1,
+      "dettaglio/076a-description-m": 1,
+      "dettaglio/056a-play-arrow-m": 1,
+      "base/077a-share-m": 1,
+      "base/002a-edit-m": 1,
+      "base/007b-expand-less-m": 1,
+      "base/007a-expand-more-m": 1,
+      "dettaglio/083a-mail-m": 1,
+      "dettaglio/083a-read-mail-m": 1,
+      "dettaglio/014a-edit-calendar-m": 1,
+      "dettaglio/012a-calendar-month-m": 1,
+      "dettaglio/013a-today-m": 1,
+      "dettaglio/022a-folder-open-m": 1,
+      "dettaglio/043a-video-library-m": 1,
+      "dettaglio/042a-panorama-m": 1,
+      "dettaglio/073a-photo-camera-m": 1,
+      "base/028a-help-m": 1,
+      "base/036a-delete-m": 1,
+      "base/025a-search-m": 1
+    }
+  },
+  {
+    "census": "graph",
+    "page": "---",
+    "pageId": "3189:28032",
+    "declared": [],
+    "instances": 0,
+    "noMain": 0,
+    "remoteTargets": [],
+    "edges": [],
+    "pageUses": {}
+  },
+  {
+    "census": "graph",
+    "page": "RFA 2025",
+    "pageId": "15415:41779",
+    "declared": [],
+    "instances": 90,
+    "noMain": 0,
+    "remoteTargets": [
+      "base/007a-expand-more-m",
+      "tgposte",
+      "base/083-language",
+      "base/034a-menu-m",
+      "Poste Italiane",
+      "base/077a-share-m",
+      "base/008b-navigate-next-m",
+      "base/001b-arrow-forward-m"
+    ],
+    "edges": [],
+    "pageUses": {
+      "comp-header-barra-federata": 3,
+      ".atom-top-menu-item": 3,
+      "base/007a-expand-more-m": 3,
+      "tgposte": 3,
+      ".atom-top-menu-action": 3,
+      "base/083-language": 6,
+      ".atom-main-menu-item": 7,
+      "base/034a-menu-m": 3,
+      "Poste Italiane": 7,
+      "base/077a-share-m": 3,
+      "mod-intro-boxed": 3,
+      "comp-intestazione-fascia": 1,
+      "comp-standard-button": 6,
+      ".atom-ul": 1,
+      "mod-cardset-carousel": 3,
+      "mod-footer": 2,
+      "comp-footer-bottom": 2,
+      "mod-intro-background": 1,
+      ".atom-intro-photo-element": 1,
+      "mod-cardset-rows": 3,
+      "mod-visual-accent": 1,
+      "mod-cardset-columns": 1,
+      "mod-visual-minimal": 1,
+      "utility-safari-navigation-bar-iphone": 1,
+      ".atom-pill": 3,
+      ".atom-nav-menu-heading": 2,
+      ".main-menu-items": 2,
+      ".atom-nav-v-li": 11,
+      "base/008b-navigate-next-m": 2,
+      "base/001b-arrow-forward-m": 1,
+      "mod-header": 1
+    }
+  },
+  {
+    "census": "graph",
+    "page": "---",
+    "pageId": "16251:122261",
+    "declared": [],
+    "instances": 0,
+    "noMain": 0,
+    "remoteTargets": [],
+    "edges": [],
+    "pageUses": {}
+  },
+  {
+    "census": "graph",
+    "page": "WIP 🚧",
+    "pageId": "6271:86401",
+    "declared": [
+      "mod-intro-background"
+    ],
+    "instances": 8116,
+    "noMain": 0,
+    "remoteTargets": [
+      "base/007a-expand-more-m",
+      "tgposte",
+      "base/083-language",
+      "base/034a-menu-m",
+      "Poste Italiane",
+      "base/025a-search-m",
+      "pilastri/996-experience",
+      "base/017a-file-download-m",
+      "base/085-copy",
+      "dettaglio/019a-plus-m",
+      "base/001b-arrow-forward-m",
+      "dettaglio/energy_program",
+      "dettaglio/042a-panorama-m",
+      "dettaglio/083a-mail-m",
+      "008b-navigate-before-m",
+      "008a-navigate-next-m",
+      "dettaglio/013a-today-m",
+      "dettaglio/081a-group-m",
+      "dettaglio/501a-puntoposte-c",
+      "dettaglio/029a-local-postal-office-m",
+      "dettaglio/015a-account-balance-wallet-m",
+      "dettaglio/069a-euro-symbol-m",
+      "dettaglio/086-lista-movimenti",
+      "dettaglio/056a-play-arrow-m",
+      "dettaglio/012a-calendar-month-m",
+      "base/002a-edit-m",
+      "myposte/505a-investimenti",
+      "myposte/508a-risparmio",
+      "dettaglio/009a-close-m",
+      "base/008b-navigate-next-m",
+      "base/077a-share-m",
+      "dettaglio/076a-description-m",
+      "dettaglio/076a-description-m-primary33",
+      "dettaglio/057a-pause-m",
+      "dettaglio/014a-edit-calendar-m",
+      "dettaglio/020a-minus-m",
+      "atom-nav-v-li",
+      "pilastri/997-innovazione",
+      "base/001a-arrow-back-m",
+      "dettaglio/073a-photo-camera-m",
+      "dettaglio/043a-video-library-m",
+      "007a-expand-more-m",
+      "dettaglio/022a-folder-open-m"
+    ],
+    "edges": [
+      [
+        "mod-intro-background",
+        ".atom-intro-photo-element",
+        2
+      ],
+      [
+        "mod-intro-background",
+        ".atom-main-headings",
+        2
+      ],
+      [
+        "mod-intro-background",
+        "comp-standard-button",
+        1
+      ],
+      [
+        "mod-intro-background",
+        "base/001b-arrow-forward-m",
+        1
+      ]
+    ],
+    "pageUses": {
+      "comp-pill-button": 100,
+      "mod-header": 101,
+      "comp-header-barra-federata": 106,
+      ".atom-top-menu-item": 147,
+      "base/007a-expand-more-m": 151,
+      "tgposte": 143,
+      ".atom-stock-pill": 96,
+      ".atom-top-menu-action": 105,
+      "base/083-language": 118,
+      "comp-header-main": 109,
+      ".atom-main-menu-item": 228,
+      "base/034a-menu-m": 108,
+      "Poste Italiane": 232,
+      "base/025a-search-m": 106,
+      "mod-intro-boxed": 73,
+      "mod-widget-foto": 9,
+      "mod-widget-utility": 9,
+      ".atom-widget-allegati": 10,
+      "mod-visual-minimal": 91,
+      "mod-footer": 102,
+      "comp-footer-main": 76,
+      "comp-footer-bottom": 104,
+      ".atom-intro-boxed-element": 57,
+      ".atom-breadcrumbs": 73,
+      ".atom-pill": 203,
+      ".atom-main-headings": 90,
+      ".atom-intro-abstract": 10,
+      "atom-text-block-element": 21,
+      "pilastri/996-experience": 8,
+      "comp-intestazione-fascia": 372,
+      "mod-lancio": 44,
+      "base/017a-file-download-m": 22,
+      "mod-cardset-carousel": 79,
+      ".atom-cardset-bg": 115,
+      "comp-card-portrait": 160,
+      "comp-standard-button": 1304,
+      "base/085-copy": 80,
+      "mod-cardset-rows": 79,
+      ".atom-accordion-element": 25,
+      "dettaglio/019a-plus-m": 19,
+      "base/001b-arrow-forward-m": 616,
+      "comp-card-simple-text": 422,
+      ".atom-card-carousel-controls": 106,
+      "comp-card-icon/large/64": 23,
+      "dettaglio/energy_program": 21,
+      "dettaglio/042a-panorama-m": 1,
+      "mod-cardset-columns": 56,
+      "dettaglio/083a-mail-m": 2,
+      "comp-card-simple-reactive": 211,
+      "mod-intro-background": 38,
+      ".atom-intestazione-tab-item": 52,
+      ".atom-badge": 5,
+      ".atom-dots": 53,
+      ".atom-dot": 326,
+      ".atoms-rail-controls": 29,
+      "008b-navigate-before-m": 25,
+      "008a-navigate-next-m": 25,
+      "mod-infografica": 20,
+      ".atom-visual-multiple-element": 59,
+      "mod-visual-accent": 25,
+      "mod-v-steps": 6,
+      ".atom-v-steps": 19,
+      ".atom-v-steps-indicator": 19,
+      "dettaglio/013a-today-m": 22,
+      ".atom-autoplay-control": 27,
+      ".atom-card-overlay": 19,
+      "dettaglio/081a-group-m": 36,
+      "dettaglio/501a-puntoposte-c": 32,
+      "dettaglio/029a-local-postal-office-m": 23,
+      "dettaglio/015a-account-balance-wallet-m": 19,
+      "dettaglio/069a-euro-symbol-m": 5,
+      "dettaglio/086-lista-movimenti": 11,
+      ".atom-visual-accent-element": 6,
+      "dettaglio/056a-play-arrow-m": 66,
+      "comp-card-icon": 28,
+      ".atom-1_1ico-placeholder": 13,
+      ".atom-PST-card": 2,
+      ".atom-PST-graph": 8,
+      "mod-tabella": 15,
+      "comp-input-field": 16,
+      "comp-select": 8,
+      "dettaglio/012a-calendar-month-m": 5,
+      "comp-selection": 4,
+      ".atom-checkbox-item": 19,
+      ".atom-selection-element": 19,
+      "comp-navigazione-pager": 4,
+      ".atom-table-heading": 3,
+      ".atom-table-row": 16,
+      ".atom-intro-photo-element": 22,
+      "atom-card-carousel-controls/false/true/xs/false": 1,
+      "base/002a-edit-m": 5,
+      ".atom-ul": 18,
+      "myposte/505a-investimenti": 1,
+      "myposte/508a-risparmio": 1,
+      ".atom-video-placeholder": 3,
+      "dettaglio/009a-close-m": 13,
+      ".atom-nav-menu-heading": 14,
+      ".main-menu-items": 9,
+      ".atom-nav-v-li": 126,
+      "base/008b-navigate-next-m": 30,
+      "base/077a-share-m": 9,
+      "utility-safari-navigation-bar-iphone": 2,
+      "Polis": 1,
+      "comp-input-search": 4,
+      "comp-navigazione-rail": 4,
+      "dettaglio/076a-description-m": 2,
+      "dettaglio/076a-description-m-primary33": 8,
+      "dettaglio/057a-pause-m": 14,
+      "dettaglio/014a-edit-calendar-m": 4,
+      "mod-nav-v": 5,
+      ".atom-nav-v-element": 5,
+      ".atom-nav-v-heading": 5,
+      ".atom-16_9img-placeholder": 48,
+      "mod-accordion": 3,
+      "dettaglio/020a-minus-m": 3,
+      "atom-nav-v-li": 2,
+      "comp-card-mini": 1,
+      "pilastri/997-innovazione": 1,
+      "base/001a-arrow-back-m": 4,
+      ".atom-thumbnail": 24,
+      "atom-navigazione-rail": 1,
+      "comp-navigazione-rail/Default": 2,
+      "dettaglio/073a-photo-camera-m": 2,
+      "mod-masonry-gallery": 2,
+      "dettaglio/043a-video-library-m": 11,
+      "mod-gallery": 2,
+      "x/atom-more": 1,
+      "007a-expand-more-m": 1,
+      "dettaglio/022a-folder-open-m": 26
+    }
+  },
+  {
+    "census": "graph",
+    "page": "WIP - Showcase",
+    "pageId": "16272:4213",
+    "declared": [
+      "doc/section-heading",
+      "doc/text-block",
+      "doc/example-plate",
+      "doc/do-card",
+      "doc/dont-card",
+      "doc/callout"
+    ],
+    "instances": 435,
+    "noMain": 0,
+    "remoteTargets": [
+      "base/001b-arrow-forward-m",
+      "base/083-language",
+      "base/085-copy",
+      "dettaglio/042a-panorama-m",
+      "base/007a-expand-more-m",
+      "dettaglio/000a-placeholder-c",
+      "dettaglio/009a-close-m",
+      "base/025a-search-m",
+      "base/009a-close-small"
+    ],
+    "edges": [],
+    "pageUses": {
+      "comp-card-simple-text": 3,
+      ".atom-pill": 3,
+      "comp-standard-button": 87,
+      "base/001b-arrow-forward-m": 97,
+      "comp-card-icon": 4,
+      ".atom-1_1ico-placeholder": 3,
+      "base/083-language": 2,
+      "comp-card-simple-reactive": 6,
+      ".atom-9_10img-placeholder": 1,
+      "comp-card-portrait": 7,
+      "base/085-copy": 6,
+      "comp-card-mini": 3,
+      "dettaglio/042a-panorama-m": 1,
+      ".atom-2_3img-placeholder": 2,
+      "comp-card-logo": 1,
+      "comp-card-link": 1,
+      "comp-pill-button": 24,
+      "comp-input-field": 16,
+      "base/007a-expand-more-m": 12,
+      "dettaglio/000a-placeholder-c": 12,
+      ".atom-input-feedback-icon": 5,
+      "dettaglio/009a-close-m": 5,
+      "comp-input-search": 6,
+      "base/025a-search-m": 6,
+      "base/009a-close-small": 2,
+      "comp-select": 4,
+      "comp-text-area": 8,
+      "comp-selection": 8,
+      ".atom-radio-item": 24,
+      ".atom-selection-element": 50,
+      ".atom-checkbox-item": 26
+    }
+  }
+]

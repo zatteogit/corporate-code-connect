@@ -38,3 +38,10 @@ node_modules/
 .env
 .env.*
 *.key
+
+# Materiale di lavoro grezzo (documenti di progetto, mail, export): resta in locale
+knowledge/raw_data/**
+!knowledge/raw_data/**/
+!knowledge/raw_data/**/.gitkeep
+tmp/
+work/

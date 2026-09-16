@@ -1,11 +1,12 @@
 {
   "schema_version": "1.0",
   "project": "posteitaliane-corporate-ds",
-  "last_run": "2026-04-03T17:26:00Z",
+  "last_run": "2026-04-09T08:28:00Z",
   "active_workflow": null,
-  "last_completed_step": "workflow-5-status — source-comparison + struttura-kit + batch3-4 kit-docs",
+  "last_completed_step": "workflow-5-status-reporting — gap-analysis",
   "chapters": {
     "00-overview/project-overview.md": "complete",
+    "00-overview/gap-analysis.md": "complete",
     "00-overview/live-site-audit.md": "complete",
     "00-overview/asis-audit.md": "complete",
     "00-overview/struttura-kit.md": "complete",
@@ -57,7 +58,13 @@
     "20260121 - Corporate - redesign - stato di avanzamento.pptx",
     "20260128 - Corporate - redesign - stato di avanzamento.pptx",
     "SAL_Restyling_Corporate_2025-2026.pptx",
-    "mail/*.eml (338 file — estrazione completa gen-apr 2026)"
+    "mail/*.eml (338 file — estrazione completa gen-apr 2026)",
+    "mail/*.eml (29 file nuovi — collaudo e SAL apr 2026)",
+    "other/135479 Open Points SAL Corporate.xlsx (estrazione completata su csv)",
+    "other/20260311_Segnalazioni_grafiche_Corporate.xlsx (estrazione completata su csv)",
+    "other/CTA nei moduli Hugo.xlsx (estrazione completata su csv)",
+    "other/Mapping progettuale.xlsx (estrazione completata su csv)",
+    "other/Slide DAL Restyling Corporate 2024-2025 v4.1.pptx"
   ],
   "merged_to_knowledge": [
     { "source": "RU-lug25-processed.md", "merged": "2026-04-03", "targets": ["00-overview/project-overview.md"] },
@@ -66,7 +73,10 @@
     { "source": "ppt-executive-mar25-processed.md", "merged": "2026-04-03", "targets": ["00-overview/project-overview.md"] },
     { "source": "sal-ppt-oct25-jan26-processed.md", "merged": "2026-04-03", "targets": ["00-overview/project-overview.md", "05-assets/javascript.md", "04-pages/page-types.md"] },
     { "source": "mail-operativi-completo-processed.md", "merged": "2026-04-03", "targets": ["00-overview/project-overview.md", "05-assets/javascript.md", "03-components/content-modules.md", "03-components/cards.md", "03-components/tables.md", "04-pages/page-types.md", "02-layout/footer.md", "02-layout/navigation.md"] },
-    { "source": "segnalazioni-nov25-processed.md", "merged": "2026-04-03", "targets": ["00-overview/project-overview.md", "03-components/cards.md", "03-components/tables.md", "02-layout/navigation.md"] }
+    { "source": "segnalazioni-nov25-processed.md", "merged": "2026-04-03", "targets": ["00-overview/project-overview.md", "03-components/cards.md", "03-components/tables.md", "02-layout/navigation.md"] },
+    { "source": "collaudo-sal-apr26-raw-extracted.md", "merged": "2026-04-09", "targets": ["00-overview/project-overview.md", "03-components/tables.md", "03-components/modale.md", "04-pages/page-types.md"] },
+    { "source": "135479 Open Points SAL Corporate-extracted.csv", "merged": "2026-04-09", "targets": ["02-layout/navigation.md", "04-pages/page-types.md", "05-assets/javascript.md"] },
+    { "source": "other/*.xlsx (Segnalazioni e CTA)", "merged": "2026-04-09", "targets": ["03-components/tables.md", "03-components/buttons.md", "03-components/content-modules.md"] }
   ],
   "pending_user_data": []
 }

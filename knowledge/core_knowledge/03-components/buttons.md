@@ -28,6 +28,7 @@ Il DS Corporate estende Bootstrap 5 con un set custom di varianti button. I bott
 - [Modificatori strutturali](#modificatori-strutturali)
 - [Contenitore](#contenitore)
 - [Stato disabled](#stato-disabled)
+- [Matrice di Integrazione CTA (Marzo 2026)](#matrice-di-integrazione-cta-marzo-2026)
 - [Figma — varianti e node IDs](#figma--varianti-e-node-ids)
 - [Delta Kit ↔ Figma](#delta-kit--figma)
 
@@ -244,6 +245,32 @@ Ha effetto `.ripple` con `border-color: $color_primary_50`.
 Icona disabled: `fill: $color_neutral_80`.
 
 **Pagination:** i button disabilitati nella paginazione hanno `border-color: $color_neutral_80` (override specifico).
+
+---
+
+## Matrice di Integrazione CTA (Marzo 2026)
+
+*Fonte: matrice funzionale `CTA nei moduli Hugo.xlsx` (Marzo 2026).*
+
+In fase di authoring sul CMS (Hugo), la piattaforma supporta la libera configurazione delle CTA per quasi tutti i moduli editoriali, potendo sceglierne sia il **Tipo** (Variante CSS) che l'**Icona**.
+
+**Tipologie di pulsante consentite in configurazione:**
+- `primary` (.btn-primary)
+- `primary-accent` (.btn-primary-accent)
+- `primary-basic` (.btn-primary-basic)
+- `secondary` (.btn-secondary)
+- `tertiary` (.btn-tertiary)
+- `link` (.btn-link)
+
+**Icone integrabili (a destra o sinistra della label):**
+- Nessuna icona
+- Allegato
+- Calendario
+- Download
+- Freccia destra
+- Play
+
+Tutti i moduli base (Accordion, Banner, Timeline, Evento, ecc.) permettono la selezione di ognuno di questi parametri, garantendo flessibilità ai redattori (spesso il default iniziale proposto è *primary*).
 
 ---
 

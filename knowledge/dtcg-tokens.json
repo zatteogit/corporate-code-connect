@@ -1,0 +1,446 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "Generated from html kit/dist/assets/core/scss/dls/_variables.scss. Do not edit by hand.",
+  "primitive": {
+    "color": {
+      "base": {
+        "default": {
+          "$type": "color",
+          "$value": "#fdfdfd",
+          "$description": "Generated from $color_base in _variables.scss."
+        }
+      },
+      "overlay-light": {
+        "80": {
+          "$type": "color",
+          "$value": "#ffffffcc",
+          "$description": "Generated from $color_overlay_light_80 in _variables.scss."
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#ffffffe6",
+          "$description": "Generated from $color_overlay_light_90 in _variables.scss."
+        }
+      },
+      "neutral": {
+        "0": {
+          "$type": "color",
+          "$value": "#000000",
+          "$description": "Generated from $color_neutral_0 in _variables.scss."
+        },
+        "10": {
+          "$type": "color",
+          "$value": "#1a1c1e",
+          "$description": "Generated from $color_neutral_10 in _variables.scss."
+        },
+        "20": {
+          "$type": "color",
+          "$value": "#2f3337",
+          "$description": "Generated from $color_neutral_20 in _variables.scss."
+        },
+        "30": {
+          "$type": "color",
+          "$value": "#46474a",
+          "$description": "Generated from $color_neutral_30 in _variables.scss."
+        },
+        "40": {
+          "$type": "color",
+          "$value": "#5d5e61",
+          "$description": "Generated from $color_neutral_40 in _variables.scss."
+        },
+        "60": {
+          "$type": "color",
+          "$value": "#909194",
+          "$description": "Generated from $color_neutral_60 in _variables.scss."
+        },
+        "80": {
+          "$type": "color",
+          "$value": "#c6c6c9",
+          "$description": "Generated from $color_neutral_80 in _variables.scss."
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#e2e2e6",
+          "$description": "Generated from $color_neutral_90 in _variables.scss."
+        },
+        "95": {
+          "$type": "color",
+          "$value": "#f3f3f3",
+          "$description": "Generated from $color_neutral_95 in _variables.scss."
+        },
+        "97": {
+          "$type": "color",
+          "$value": "#f5f5f7",
+          "$description": "Generated from $color_neutral_97 in _variables.scss."
+        },
+        "98": {
+          "$type": "color",
+          "$value": "#fafafa",
+          "$description": "Generated from $color_neutral_98 in _variables.scss."
+        },
+        "99": {
+          "$type": "color",
+          "$value": "#fdfdfd",
+          "$description": "Generated from $color_neutral_99 in _variables.scss."
+        },
+        "100": {
+          "$type": "color",
+          "$value": "#ffffff",
+          "$description": "Generated from $color_neutral_100 in _variables.scss."
+        }
+      },
+      "primary": {
+        "20": {
+          "$type": "color",
+          "$value": "#00297a",
+          "$description": "Generated from $color_primary_20 in _variables.scss."
+        },
+        "25": {
+          "$type": "color",
+          "$value": "#03338f",
+          "$description": "Generated from $color_primary_25 in _variables.scss."
+        },
+        "33": {
+          "$type": "color",
+          "$value": "#0047bb",
+          "$description": "Generated from $color_primary_33 in _variables.scss."
+        },
+        "50": {
+          "$type": "color",
+          "$value": "#4270e4",
+          "$description": "Generated from $color_primary_50 in _variables.scss."
+        },
+        "60": {
+          "$type": "color",
+          "$value": "#c5cee1",
+          "$description": "Generated from $color_primary_60 in _variables.scss."
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#dae2ff",
+          "$description": "Generated from $color_primary_90 in _variables.scss."
+        },
+        "95": {
+          "$type": "color",
+          "$value": "#eef0ff",
+          "$description": "Generated from $color_primary_95 in _variables.scss."
+        },
+        "97": {
+          "$type": "color",
+          "$value": "#f2f8ff",
+          "$description": "Generated from $color_primary_97 in _variables.scss."
+        }
+      },
+      "secondary": {
+        "87": {
+          "$type": "color",
+          "$value": "#eedc00",
+          "$description": "Generated from $color_secondary_87 in _variables.scss."
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#f2e865",
+          "$description": "Generated from $color_secondary_90 in _variables.scss."
+        },
+        "95": {
+          "$type": "color",
+          "$value": "#fff47e",
+          "$description": "Generated from $color_secondary_95 in _variables.scss."
+        }
+      },
+      "green": {
+        "40": {
+          "$type": "color",
+          "$value": "#006d36",
+          "$description": "Generated from $color_green_40 in _variables.scss."
+        },
+        "60": {
+          "$type": "color",
+          "$value": "#00a751",
+          "$description": "Generated from $color_green_60 in _variables.scss."
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#ccebc3",
+          "$description": "Generated from $color_green_90 in _variables.scss."
+        },
+        "95": {
+          "$type": "color",
+          "$value": "#eff9ec",
+          "$description": "Generated from $color_green_95 in _variables.scss."
+        }
+      },
+      "orange": {
+        "20": {
+          "$type": "color",
+          "$value": "#703a00",
+          "$description": "Generated from $color_orange_20 in _variables.scss."
+        },
+        "40": {
+          "$type": "color",
+          "$value": "#df7400",
+          "$description": "Generated from $color_orange_40 in _variables.scss."
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#ffdcc3",
+          "$description": "Generated from $color_orange_90 in _variables.scss."
+        },
+        "95": {
+          "$type": "color",
+          "$value": "#fff0e5",
+          "$description": "Generated from $color_orange_95 in _variables.scss."
+        }
+      },
+      "red": {
+        "40": {
+          "$type": "color",
+          "$value": "#ba1b1b",
+          "$description": "Generated from $color_red_40 in _variables.scss."
+        },
+        "90": {
+          "$type": "color",
+          "$value": "#ffdad4",
+          "$description": "Generated from $color_red_90 in _variables.scss."
+        },
+        "95": {
+          "$type": "color",
+          "$value": "#ffe9e5",
+          "$description": "Generated from $color_red_95 in _variables.scss."
+        }
+      },
+      "outline": {
+        "onlight": {
+          "$type": "color",
+          "$value": "#e47701",
+          "$description": "Generated from $color_outline_onlight in _variables.scss."
+        }
+      }
+    },
+    "dimension": {
+      "space": {
+        "0": {
+          "$type": "dimension",
+          "$value": "0px",
+          "$description": "Bootstrap spacer 0, generated from $spacers."
+        },
+        "1": {
+          "$type": "dimension",
+          "$value": "4px",
+          "$description": "Bootstrap spacer 1, generated from $spacers."
+        },
+        "2": {
+          "$type": "dimension",
+          "$value": "8px",
+          "$description": "Bootstrap spacer 2, generated from $spacers."
+        },
+        "3": {
+          "$type": "dimension",
+          "$value": "16px",
+          "$description": "Bootstrap spacer 3, generated from $spacers."
+        },
+        "4": {
+          "$type": "dimension",
+          "$value": "24px",
+          "$description": "Bootstrap spacer 4, generated from $spacers."
+        },
+        "5": {
+          "$type": "dimension",
+          "$value": "32px",
+          "$description": "Bootstrap spacer 5, generated from $spacers."
+        },
+        "6": {
+          "$type": "dimension",
+          "$value": "48px",
+          "$description": "Bootstrap spacer 6, generated from $spacers."
+        },
+        "7": {
+          "$type": "dimension",
+          "$value": "64px",
+          "$description": "Bootstrap spacer 7, generated from $spacers."
+        },
+        "8": {
+          "$type": "dimension",
+          "$value": "80px",
+          "$description": "Bootstrap spacer 8, generated from $spacers."
+        },
+        "9": {
+          "$type": "dimension",
+          "$value": "96px",
+          "$description": "Bootstrap spacer 9, generated from $spacers."
+        },
+        "10": {
+          "$type": "dimension",
+          "$value": "112px",
+          "$description": "Bootstrap spacer 10, generated from $spacers."
+        }
+      },
+      "radius": {
+        "default": {
+          "$type": "dimension",
+          "$value": "4px",
+          "$description": "Generated from $border-radius."
+        },
+        "sm": {
+          "$type": "dimension",
+          "$value": "8px",
+          "$description": "Generated from $border-radius-sm."
+        },
+        "lg": {
+          "$type": "dimension",
+          "$value": "16px",
+          "$description": "Generated from $border-radius-lg."
+        },
+        "xl": {
+          "$type": "dimension",
+          "$value": "24px",
+          "$description": "Generated from $border-radius-xl."
+        },
+        "xxl": {
+          "$type": "dimension",
+          "$value": "32px",
+          "$description": "Generated from $border-radius-xxl."
+        },
+        "pill": {
+          "$type": "dimension",
+          "$value": "800px",
+          "$description": "Generated from $border-radius-pill."
+        }
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "background": {
+        "default": {
+          "$value": "{primitive.color.neutral.100}",
+          "$description": "Default light body and component surface."
+        },
+        "subtle": {
+          "$value": "{primitive.color.neutral.98}",
+          "$description": "Subtle light surface used by navigation rows and cards."
+        },
+        "brand": {
+          "$value": "{primitive.color.primary.25}",
+          "$description": "Dark brand surface."
+        }
+      },
+      "text": {
+        "default": {
+          "$value": "{primitive.color.neutral.10}",
+          "$description": "Default body text on light surfaces."
+        },
+        "secondary": {
+          "$value": "{primitive.color.neutral.40}",
+          "$description": "Secondary text and captions."
+        },
+        "link": {
+          "$value": "{primitive.color.primary.33}",
+          "$description": "Default interactive text."
+        },
+        "inverted": {
+          "$value": "{primitive.color.neutral.100}",
+          "$description": "Text on dark brand surfaces."
+        }
+      },
+      "border": {
+        "default": {
+          "$value": "{primitive.color.neutral.90}",
+          "$description": "Default divider and component border."
+        }
+      },
+      "accent": {
+        "default": {
+          "$value": "{primitive.color.secondary.87}",
+          "$description": "Default yellow accent surface."
+        },
+        "hover": {
+          "$value": "{primitive.color.secondary.95}",
+          "$description": "Hover yellow accent surface."
+        },
+        "active": {
+          "$value": "{primitive.color.secondary.90}",
+          "$description": "Active yellow accent surface."
+        }
+      }
+    },
+    "space": {
+      "cardPadding": {
+        "$value": "{primitive.dimension.space.3}",
+        "$description": "Default 16px card padding."
+      },
+      "stackGap": {
+        "$value": "{primitive.dimension.space.3}",
+        "$description": "Default 16px vertical content rhythm."
+      },
+      "inlineGap": {
+        "$value": "{primitive.dimension.space.2}",
+        "$description": "Default 8px inline gap."
+      }
+    },
+    "radius": {
+      "card": {
+        "$value": "{primitive.dimension.radius.lg}",
+        "$description": "Default 16px card radius."
+      },
+      "control": {
+        "$value": "{primitive.dimension.radius.sm}",
+        "$description": "Default 8px control radius."
+      },
+      "button": {
+        "$value": "{primitive.dimension.radius.xxl}",
+        "$description": "Default 32px pill-button radius."
+      }
+    }
+  },
+  "component": {
+    "button": {
+      "primary": {
+        "background": {
+          "$value": "{primitive.color.primary.25}",
+          "$description": "Primary button surface."
+        },
+        "text": {
+          "$value": "{primitive.color.neutral.100}",
+          "$description": "Primary button label."
+        }
+      },
+      "accent": {
+        "background": {
+          "$value": "{semantic.color.accent.default}",
+          "$description": "Accent button surface."
+        },
+        "text": {
+          "$value": "{primitive.color.primary.25}",
+          "$description": "Accent button label."
+        },
+        "hoverBackground": {
+          "$value": "{semantic.color.accent.hover}",
+          "$description": "Accent button hover surface."
+        },
+        "hoverText": {
+          "$value": "{primitive.color.primary.50}",
+          "$description": "Mirrors the frozen SCSS hover label/icon; tracked as an explicit AA exception."
+        },
+        "activeBackground": {
+          "$value": "{semantic.color.accent.active}",
+          "$description": "Accent button active surface."
+        },
+        "activeText": {
+          "$value": "{primitive.color.primary.25}",
+          "$description": "Accent button active label and icon."
+        }
+      }
+    },
+    "card": {
+      "paddingInline": {
+        "$value": "{semantic.space.cardPadding}",
+        "$description": "Horizontal card content padding."
+      },
+      "border": {
+        "$value": "{primitive.color.neutral.97}",
+        "$description": "Subtle card boundary."
+      }
+    }
+  }
+}

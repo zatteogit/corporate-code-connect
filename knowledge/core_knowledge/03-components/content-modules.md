@@ -116,7 +116,7 @@ Il doppio wrapper `.module-wrap > .module` è il pattern per l'intestazione di s
 
 - **Titolo**: elemento heading HTML (h1, h2) con classi `heading` + classe di dimensione tipografica (`h2`, `h3`...). L'elemento HTML e la classe dimensione possono differire — ad esempio `<h1 class="heading h2">` usa h1 nel DOM ma dimensione visiva h2.
 - **Contenuto**: `<div class="content mt-3">` con `<span class="fs-9 fw-medium">` per il sottotitolo. `fs-9` è la scala tipografica del DS.
-- **CTA**: `.btn-container` fuori da `.module-heading`, come fratello diretto dentro `.col-12`.
+- **CTA**: `.btn-container` fuori da `.module-heading`, come fratello diretto dentro `.col-12`. *Le CTA sono completamente configurabili lato CMS nella tipologia (.btn-primary, secondary, link, ecc.) e nell'icona (freccia, download, calendario, ecc.).* (Vedi `buttons.md`).
 
 ### Variante minimal (module-intro-boxed-minimal-01)
 

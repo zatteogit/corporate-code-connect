@@ -59,6 +59,8 @@ La struttura è composta da tre blocchi distinti nell'ordine:
 2. Il wrapper responsive `.table-wrap.table-responsive` con l'elemento `<table>` al suo interno
 3. Un div `text-center border-top border-2` che ospita il pulsante di espansione
 
+> **Regola d'oro (aggiornamento 08/04/2026):** A prescindere dal contesto, tutte le tabelle (anche quelle generate nativamente dall'editor CMS in collaudo) **devono sempre essere racchiuse nell'elemento `div` con classi `.table-wrap.table-responsive`**. Questo avviene in automatico via CMS, come confermato dal team di sviluppo. Se è necessaria una descrizione avanzata, bisogna affiancare al table wrapper il tag `<figure>` (vedi sezione [Figure Table](#figure-table-integrazione-figcaption)).
+
 ```html
 <div class="content-heading separator">
     <span class="caption">Posteitaliane per il Paese</span>
@@ -114,7 +116,8 @@ La didascalia della tabella usa l'attributo nativo HTML con classe Bootstrap:
 <caption class="caption-top">Anagrafica clienti</caption>
 ```
 
-`caption-top` è una classe Bootstrap che posiziona la caption sopra la tabella (comportamento di default del DS). Gli stili SCSS sovrascrivono la caption Bootstrap:
+`caption-top` è una classe Bootstrap nativa che posiziona la caption sopra la tabella. 
+> **Nota QA (Segnalazioni Grafiche 03/2026):** Per le tabelle destinate a mostrare il titolo superiormente (quasi tutte quelle previste as-is), è diventato **obbligatorio** inserire sempre e deliberatamente la classe `.caption-top` nell'HTML per prevenire comportamenti anomali su design system ibridi.
 
 ```scss
 & caption,

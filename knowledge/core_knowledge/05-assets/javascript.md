@@ -670,4 +670,4 @@ window.parent.postMessage({ height: document.body.scrollHeight }, '*');
 - Emettere sia su `load` sia su `resize` per aggiornare l'altezza quando il contenuto cambia
 - `'*'` come `targetOrigin` è accettabile in questo contesto (stesso dominio Poste); valutare restrizione a `https://www.posteitaliane.it` per sicurezza
 
-⚠️ **Open point critico (al 02/04/2026):** il problema di scrolling su questi iframe deve essere risolto **prima del lancio** dell'area Education.
+✅ **Collaudo completato:** Al 25/03/2026, lo sviluppo del ricalcolo automatico dell'altezza (`iframe con calcolo automatico height`) è stato confermato Completato, superando il blocco critico richiesto per il collaudo della sezione Education.

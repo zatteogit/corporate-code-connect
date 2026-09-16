@@ -52,7 +52,7 @@ Questo documento definisce le **5 sorgenti canoniche** del progetto, le coordina
 | **File ID** | `QWgXy1MfSjIrA8SHMT6Snk` |
 | **Nome file** | `UI-Library---Corporate` |
 | **URL diretto** | `https://www.figma.com/file/QWgXy1MfSjIrA8SHMT6Snk/` |
-| **Token API** | `***FIGMA-TOKEN-RIMOSSO***` |
+| **Token API** | `<FIGMA_TOKEN da variabile d'ambiente, mai in chiaro>` |
 | **Pagine rilevanti** | `Componenti ⚙️`, `Moduli 📐`, `WIP 🚧`, `Colori & Tipografia` |
 | **API base** | `https://api.figma.com/v1/files/{file_id}` |
 
@@ -60,11 +60,11 @@ Questo documento definisce le **5 sorgenti canoniche** del progetto, le coordina
 
 ```bash
 # Lista pagine del file
-curl -H "X-Figma-Token: ***FIGMA-TOKEN-RIMOSSO***" \
+curl -H "X-Figma-Token: <FIGMA_TOKEN da variabile d'ambiente, mai in chiaro>" \
   "https://api.figma.com/v1/files/QWgXy1MfSjIrA8SHMT6Snk?depth=1"
 
 # Nodo specifico (sostituire NODE_ID)
-curl -H "X-Figma-Token: ***FIGMA-TOKEN-RIMOSSO***" \
+curl -H "X-Figma-Token: <FIGMA_TOKEN da variabile d'ambiente, mai in chiaro>" \
   "https://api.figma.com/v1/files/QWgXy1MfSjIrA8SHMT6Snk/nodes?ids=NODE_ID"
 ```
 
@@ -252,7 +252,7 @@ Per confrontare un componente tra tutte le sorgenti:
 
 ```bash
 # Cerca per nome nel file Figma
-curl -H "X-Figma-Token: ***FIGMA-TOKEN-RIMOSSO***" \
+curl -H "X-Figma-Token: <FIGMA_TOKEN da variabile d'ambiente, mai in chiaro>" \
   "https://api.figma.com/v1/files/QWgXy1MfSjIrA8SHMT6Snk?depth=3" \
   | grep -i "NOME_COMPONENTE"
 ```
