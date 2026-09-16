@@ -1,0 +1,58 @@
+# Memoria operativa — UI Library Corporate ⇄ kit
+
+Progetto: allineare la library Figma **UI Library - Corporate** al kit HTML Corporate
+(`html kit/`, **v1.2.2 del 27/04/2026**), con lo stesso metodo usato per Poste.it
+(`/Users/matteo/dev/posteit`: il suo `CLAUDE.md` è l'archivio delle lezioni, da leggere
+quando una trappola sembra nuova).
+
+- **File Figma**: main `QWgXy1MfSjIrA8SHMT6Snk`; **si lavora sul branch «1709»**
+  `O5pxcEoEBZW5F8VgBo6LiT` (altre persone lavorano sul main). Branch brevi, aggiornati
+  spesso dal main; pubblicazione solo dal main e solo per decisione umana.
+- **Skill**: `.claude/skills/figma-code-sync/` (caricarla sempre, più `figma-use` prima di
+  ogni `use_figma`).
+- **Token Figma**: mai su file tracciato. Si passa in ambiente (`FIGMA_TOKEN`) alla
+  singola chiamata; un `.env` locale è già escluso dal `.gitignore`.
+- **Diario del lavoro**: `HANDOFF.md`. Difetti del kit da segnalare: `SEGNALAZIONI-KIT.md`.
+
+## Regole non negoziabili (ereditate da Poste.it)
+
+- **Il criterio è la fedeltà di resa al kit.** Tolleranza sulle conversioni rem→px, ma un
+  residuo si chiude quando è *nominato*, non quando è piccolo.
+- **Bidirezionale**: ciò che è nel kit e non in Figma si crea; ciò che è in Figma e non nel
+  kit si elimina — dopo la regola dell'ancora (CSS, markup, JS, stati dinamici, commenti HTML).
+- **Il kit è in sola lettura.** Non si modifica HTML/CSS/SCSS; le correzioni lato codice si
+  scrivono in `SEGNALAZIONI-KIT.md`.
+- **Icone e illustrazioni solo dalla library esterna**, come istanze remote.
+- **Auto-layout finché è possibile**; ogni scrittura che cambia una dimensione chiede di
+  ricontrollare l'ordine della tavola.
+- **Verità = DOM renderizzato**, non la lettura del CSS. Due passaggi (misura → scrittura),
+  verifica in una chiamata separata, stato di partenza stampato prima di scrivere.
+- **Ri-censire una voce prima di eseguirla**; un censimento che accusa mezza popolazione
+  descrive il proprio predicato.
+- **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
+
+## Fatti misurati (non ri-derivare)
+
+- **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
+  La collection Figma **`Layout`** ha i sei modi `xs sm md lg xl xxl` (118 variabili).
+- **Larghezze dei frame di pagina in Figma** (e quindi delle misure del kit):
+  **360 · 414** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1368** (xl) · **1728** (xxl).
+  Alcuni frame xs includono `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
+- **Il kit usa SSI con condizionali** (`#if expr='v("x") = "y"'`, `#set`, `#echo`): il
+  renderer è `tools/ssi_inline.mjs`, che si rifiuta su direttive non supportate.
+- **Caroselli Swiper** (non slick): la sonda li ferma sulla slide 0 e lo verifica.
+- **Pagine del kit**: 10 in `dist/pages/` (`scratchpad/pagine.tsv`) + 17 vetrine
+  `docs/ui-*.shtml`.
+- **Le «Pagine di esempio» Figma NON sono repliche del kit**: sono mockup editoriali del
+  sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
+  Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non
+  misura la fedeltà (v. `HANDOFF.md`, 17/09).
+
+## Strumenti
+
+| comando | cosa fa |
+|---|---|
+| `node tools/ssi_inline.mjs /dist/pages/x.shtml __x.html` | risolve gli SSI (scrive dentro `html kit/`, file `__*` ignorati) |
+| `node tools/gate/scatta_pagine.mjs [--pagine=] [--larghezze=] [--rifai] [--solo-misure]` | scatti a scala 1 + `scratchpad/ciclo-schermate/kit-altezze.tsv` |
+| `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
+| `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |

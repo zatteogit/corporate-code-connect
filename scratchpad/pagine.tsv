@@ -1,0 +1,10 @@
+index	/dist/pages/index.shtml
+menu	/dist/pages/menu.shtml
+footer	/dist/pages/footer.shtml
+comunicati	/dist/pages/comunicati.shtml
+sub-investitori	/dist/pages/sub-investitori.shtml
+sub-sostenibilita	/dist/pages/sub-sostenibilita.shtml
+foglia-comunicati	/dist/pages/foglia-comunicati.shtml
+foglia-customerexp	/dist/pages/foglia-customerexp.shtml
+foglia-educazione-finanziaria	/dist/pages/foglia-educazione-finanziaria.shtml
+foglia-manager	/dist/pages/foglia-manager.shtml

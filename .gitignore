@@ -45,3 +45,8 @@ knowledge/raw_data/**
 !knowledge/raw_data/**/.gitkeep
 tmp/
 work/
+
+# Scatti del kit e render Figma: si rigenerano, restano i rapporti
+scratchpad/kit-render/
+scratchpad/figma-render/
+html kit/__*.html

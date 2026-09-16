@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "dependencies": {
+    "@figma/code-connect": "^1.4.9"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.62.1"
+  }
+}
