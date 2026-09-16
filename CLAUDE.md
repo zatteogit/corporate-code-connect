@@ -48,6 +48,12 @@ quando una trappola sembra nuova).
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non
   misura la fedeltà (v. `HANDOFF.md`, 17/09).
 
+## Ordine del lavoro (decisione dell'utente, 17/09)
+
+**Prima i componenti, poi le pagine**: fondamenta → famiglie contro le vetrine
+`docs/ui-*.shtml` → una page nuova con le 10 pagine del kit ricomposte da istanze. I mockup
+editoriali di «Pagine di esempio» restano come sono.
+
 ## Strumenti
 
 | comando | cosa fa |

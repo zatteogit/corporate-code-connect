@@ -44,3 +44,13 @@ diversi** (Figma ha «Piano Industriale», investitori, carriere, comunicati rea
 contenuti segnaposto e altre sezioni). Le pagine Figma sono mockup editoriali, e alcune non
 hanno nessun corrispettivo nel kit. Il metodo di Poste.it (frame di pagina = replica del kit,
 confronto al pixel) **non si applica così com'è**: serve una decisione su cosa confrontare.
+
+### Decisione (utente, 17/09): prima i componenti, poi le pagine
+
+1. **Fondamenta**: token del kit (`dist/assets/core/scss`, `core.css`) contro le 5
+   collection locali; griglia e container contro `Layout` (xs…xxl).
+2. **Famiglie**: ogni set contro le 17 vetrine `docs/ui-*.shtml`, misurate dal DOM alle
+   sette larghezze (la sonda va estesa alle vetrine).
+3. **Pagine**: una page Figma nuova con le 10 pagine del kit ricomposte da istanze, alle
+   sette larghezze, come cancello finale al pixel.
+4. I mockup editoriali di «Pagine di esempio» **non si toccano**: non sono misura di fedeltà.
