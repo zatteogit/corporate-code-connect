@@ -2,8 +2,8 @@
 
 Progetto: allineare la library Figma **UI Library - Corporate** al kit HTML Corporate
 (`html kit/`, **v1.2.2 del 27/04/2026**), con lo stesso metodo usato per Poste.it
-(`/Users/matteo/dev/posteit`: il suo `CLAUDE.md` è l'archivio delle lezioni, da leggere
-quando una trappola sembra nuova).
+(repo GitHub privato `zatteogit/posteit-code-connect`, in locale `/Users/matteo/dev/posteit`:
+il suo `CLAUDE.md` è l'archivio delle lezioni, da leggere quando una trappola sembra nuova).
 
 - **File Figma**: main `QWgXy1MfSjIrA8SHMT6Snk`; **si lavora sul branch «1709»**
   `O5pxcEoEBZW5F8VgBo6LiT` (altre persone lavorano sul main). Branch brevi, aggiornati
@@ -13,6 +13,21 @@ quando una trappola sembra nuova).
 - **Token Figma**: mai su file tracciato. Si passa in ambiente (`FIGMA_TOKEN`) alla
   singola chiamata; un `.env` locale è già escluso dal `.gitignore`.
 - **Diario del lavoro**: `HANDOFF.md`. Difetti del kit da segnalare: `SEGNALAZIONI-KIT.md`.
+
+## Avvio in una sessione nuova (anche cloud)
+
+```bash
+npm install                                  # playwright-core, @figma/code-connect
+npx playwright install chromium              # se tools/gate/chromium.mjs non trova il browser
+node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida della catena
+```
+
+- `FIGMA_TOKEN` va impostato come **segreto dell'ambiente**, mai scritto nel repo.
+- Per scrivere su Figma serve il connettore Figma (MCP) autenticato; la REST col token basta
+  per leggere (file, nodi, variabili, immagini, commenti).
+- Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
+  scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
+- Prossimo passo: `HANDOFF.md`, «Decisione (utente, 17/09)», punto 1 — fondamenta.
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
