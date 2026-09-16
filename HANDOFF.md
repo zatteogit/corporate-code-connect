@@ -45,6 +45,56 @@ contenuti segnaposto e altre sezioni). Le pagine Figma sono mockup editoriali, e
 hanno nessun corrispettivo nel kit. Il metodo di Poste.it (frame di pagina = replica del kit,
 confronto al pixel) **non si applica così com'è**: serve una decisione su cosa confrontare.
 
+## 17/09 — fondamenta, primo giro (sessione cloud)
+
+Eseguito il punto 1 della decisione qui sotto: **token del kit contro le 5 collection
+locali**, più griglia e container contro `Layout`. Rapporto completo in
+[`scratchpad/fondamenta/rapporto.md`](scratchpad/fondamenta/rapporto.md), tabella dei
+colori in `scratchpad/fondamenta/colori-join.tsv`.
+
+Strumenti nuovi (ripetibili in cloud, senza connettore): `tools/figma/variabili.mjs`
+legge le variabili locali dalla REST e le riscrive in TSV + DTCG;
+`tools/figma/join_colori.py` fa il join **per valore** con la palette del kit e applica
+la regola dell'ancora (cerca ogni valore solo-Figma in tutto il kit, vendor compreso).
+
+Numeri di partenza, da non ri-derivare: **415 variabili locali** (Primitive 114 ·
+Semantic 47 · Theme 131 · Layout 118 · Data 5), **53 stili di testo** sul branch (34
+pubblici + 19 `.utility/.doc/*` interni), 1 stile effetto, 1 fill, 2 griglie (6 colonne,
+gutter 24, offset 12 e 0). Le due sponde condividono **zero nomi**: il join utile è
+quello per valore.
+
+Che cosa è risultato allineato: 36 dei 39 colori della palette; i container Bootstrap
+(540·720·960·1140·1320), margine 12 e gutter 24; le soglie sm…xxl; la scala dei corpi
+di testo (60…12) e i pesi; `elevation/2` = `$box-shadow` del kit; il letter-spacing
+(px nel kit, % in Figma: stesso numero); `stroke/4` = il bordo 3px di
+`.stretched-link:hover`.
+
+Che cosa no, in ordine di peso:
+
+1. **`headings/font-size/heading-2` sale a 32 da md**, ma nel kit i 32px valgono solo
+   `.module-intro .module-heading h2`: in Figma ogni h2 cresce.
+2. **Manca il pill**: `.rounded-pill` (800px) è in 18 file del kit, `Semantic/corner/full`
+   vale 32px.
+3. **`comp-card` cambia ombra a xs** (`elevation/1`): il kit ha una sola ombra, senza
+   media query.
+4. **`BS/grid/column-count` = 6 a xs/sm** contro le 12 colonne di Bootstrap, che la
+   documentazione del kit dichiara esplicitamente.
+5. **`BS/breakpoint/width` a xs = 360**: è la tela, non la soglia (che è 0).
+6. **`BS/col*` a xs** portano i numeri di sm meno 1 su un container che lì è fluido.
+7. `$color_overlay_light_80` non esiste in Figma; `white/100-alpha-90` è 0.900 contro
+   lo 0.901961 del kit; `#f5f5f7` è in Figma due volte; 13 colori solo-Figma senza
+   ancora; 5 token di `Theme` con colore letterale; due `Semantic/colors/neutral/97|98`
+   omonime, una delle quali aliasa un id che il file non contiene.
+
+**Niente è stato scritto su Figma**: tutte le voci qui sopra sono misure, e le
+eliminazioni aspettano il censimento dei riferimenti (alias + stili + nodi), che va
+fatto con una passata `use_figma` per pagina.
+
+Aperto per l'utente: i punti 1–6 sono decisioni, non esecuzioni meccaniche (vedi il
+rapporto). Sul tema chiaro/scuro: il kit **ce l'ha** (39 regole `[data-bs-theme=dark]`,
+usato in 4 pagine e 5 vetrine), quindi la collection `Theme` ha un'ancora vera; il
+confronto light/dark non è stato fatto.
+
 ### Decisione (utente, 17/09): prima i componenti, poi le pagine
 
 1. **Fondamenta**: token del kit (`dist/assets/core/scss`, `core.css`) contro le 5

@@ -4,7 +4,7 @@
 ._*
 .Spotlight-V100
 .Trashes
-Icon
+Icon
 ehthumbs.db
 Thumbs.db
 
@@ -49,4 +49,6 @@ work/
 # Scatti del kit e render Figma: si rigenerano, restano i rapporti
 scratchpad/kit-render/
 scratchpad/figma-render/
+# Dump grezzo della REST (256 kB, si rigenera con tools/figma/variabili.mjs)
+scratchpad/figma/variabili-locali.json
 html kit/__*.html

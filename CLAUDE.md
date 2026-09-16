@@ -58,6 +58,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Caroselli Swiper** (non slick): la sonda li ferma sulla slide 0 e lo verifica.
 - **Pagine del kit**: 10 in `dist/pages/` (`scratchpad/pagine.tsv`) + 17 vetrine
   `docs/ui-*.shtml`.
+- **Variabili locali del branch**: 415 (Primitive 114 · Semantic 47 · Theme 131 ·
+  Layout 118 · Data 5) + 53 stili di testo (34 pubblici, 19 `.utility/.doc/*`),
+  1 effetto, 1 fill, 2 griglie. Kit e Figma **non condividono un solo nome di token**:
+  ogni confronto è per valore (v. `scratchpad/fondamenta/rapporto.md`).
+- **Il kit ha il tema scuro**: 39 regole `[data-bs-theme=dark]` in `core.css`, usate in
+  4 pagine e 5 vetrine. La collection `Theme` (light/dark) ha quindi un'ancora.
 - **Le «Pagine di esempio» Figma NON sono repliche del kit**: sono mockup editoriali del
   sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non
@@ -74,6 +80,8 @@ editoriali di «Pagine di esempio» restano come sono.
 | comando | cosa fa |
 |---|---|
 | `node tools/ssi_inline.mjs /dist/pages/x.shtml __x.html` | risolve gli SSI (scrive dentro `html kit/`, file `__*` ignorati) |
+| `FIGMA_TOKEN=… node tools/figma/variabili.mjs [--modo=dark] [--rileggi]` | variabili locali dalla REST → `scratchpad/figma/variabili-locali.tsv` + `.dtcg.json` (un modo per esecuzione) |
+| `python3 tools/figma/join_colori.py` | join per valore palette kit ⇄ colori Figma, con regola dell'ancora → `scratchpad/fondamenta/colori-join.tsv` |
 | `node tools/gate/scatta_pagine.mjs [--pagine=] [--larghezze=] [--rifai] [--solo-misure]` | scatti a scala 1 + `scratchpad/ciclo-schermate/kit-altezze.tsv` |
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |

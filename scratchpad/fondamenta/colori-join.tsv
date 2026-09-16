@@ -1,0 +1,60 @@
+stato	valore	kit (_variables.scss)	Figma (collection/nome)	ancore nel kit
+solo Figma	#0000000d		Primitive/colors/black/0-alpha-5	
+solo Figma	#00000014		Primitive/shadow/color/1	
+solo Figma, ancorato nel kit	#0000001f		Primitive/shadow/color/2	html kit/dist/assets/core/css/core.css, html kit/dist/assets/core/css/core.min.css, html kit/dist/assets/core/scss/dls/_variables.scss, html kit/docs/assets/core/css/core-docs.css, html kit/docs/assets/core/css/core-docs.min.css
+solo Figma, ancorato nel kit	#000000cc		Primitive/colors/black/0-alpha-80	html kit/dist/assets/vendor/bootstrap/css/bootstrap.rtl.min.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap.rtl.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap.min.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap.css, html kit/dist/assets/core/css/core.css, html kit/dist/assets/core/css/core.min.css, html kit/docs/assets/core/css/core-docs.css, html kit/docs/assets/core/css/core-docs.min.css
+coppia	#000000ff	$color_neutral_0	Primitive/colors/black/0	
+coppia	#00297aff	$color_primary_20	Primitive/colors/ultramarine-blue/25	
+solo Figma	#002e5dff		Primitive/colors/midnight-blue/18	
+coppia	#0047bbff	$color_primary_33	Primitive/colors/ultramarine-blue/33	
+coppia	#006d36ff	$color_green_40	Primitive/colors/forest-green/40	
+coppia	#00a751ff	$color_green_60	Primitive/colors/forest-green/60	
+solo Figma	#03338f33		Theme/atom-button/surface/transparent	
+coppia	#03338fff	$color_primary_25	Primitive/colors/ultramarine-blue/30	
+solo Figma	#036335ff		Primitive/colors/vivid-green/20	
+coppia	#1a1c1eff	$color_neutral_10	Primitive/colors/greyscale/10	
+coppia	#2f3337ff	$color_neutral_20	Primitive/colors/greyscale/20	
+solo Figma	#414244ff		Primitive/colors/cool-gray/28	
+coppia	#4270e4ff	$color_primary_50	Primitive/colors/ultramarine-blue/50	
+coppia	#46474aff	$color_neutral_30	Primitive/colors/greyscale/30	
+coppia	#5d5e61ff	$color_neutral_40	Primitive/colors/greyscale/40	
+coppia	#703a00ff	$color_orange_20	Primitive/colors/orange/20	
+solo Figma	#898b8eff		Primitive/colors/cool-gray/58	
+coppia	#909194ff	$color_neutral_60	Primitive/colors/greyscale/60	
+solo Figma	#9200dcff		Primitive/colors/purple/30	
+solo Figma	#aaabaeff		Primitive/colors/greyscale/70	
+solo Figma	#acd6bbff		Primitive/colors/vivid-green/80	
+coppia	#ba1b1bff	$color_red_40	Primitive/colors/red/40	
+coppia	#c5cee1ff	$color_primary_60	Primitive/colors/ultramarine-blue/60	
+coppia	#c6c6c9ff	$color_neutral_80	Primitive/colors/greyscale/80	
+coppia	#ccebc3ff	$color_green_90	Primitive/colors/vivid-green/90	
+solo Figma	#d48fffff		Primitive/colors/purple/70	
+coppia	#dae2ffff	$color_primary_90	Primitive/colors/ultramarine-blue/90	
+coppia	#df7400ff	$color_orange_40	Primitive/colors/orange/50	
+coppia	#e2e2e6ff	$color_neutral_90	Primitive/colors/greyscale/90	
+coppia	#e47701ff	$color_outline_onlight	Primitive/colors/orange/outline-onlight	
+solo Figma	#e86464ff		Primitive/colors/red/60	
+solo Figma	#ecf2f9ff		Primitive/colors/powder-blue/95	
+coppia	#eedc00ff	$color_secondary_87	Primitive/colors/luminous-yellow/87	
+coppia	#eef0ffff	$color_primary_95	Primitive/colors/ultramarine-blue/95	
+coppia	#eff9ecff	$color_green_95	Primitive/colors/forest-green/95	
+coppia	#f2e865ff	$color_secondary_90	Primitive/colors/luminous-yellow/90	
+coppia	#f2f8ffff	$color_primary_97	Primitive/colors/ice-blue/97	
+solo Figma	#f3bd43ff		Primitive/colors/orange/80	
+coppia	#f3f3f3ff	$color_neutral_95	Primitive/colors/greyscale/95	
+coppia	#f5f5f7ff	$color_neutral_97	Primitive/colors/greyscale/97, Primitive/colors/cool-gray/95	
+coppia	#fafafaff	$color_neutral_98	Primitive/colors/greyscale/98	
+solo Figma	#fafcfee0		Theme/comp-card/surface/background-transparent, Theme/comp-intro/headings-col/surface	
+coppia	#fdfdfdff	$color_base, $color_neutral_99	Primitive/colors/greyscale/99	
+solo Figma	#ff897aff		Primitive/colors/red/70	
+coppia	#ffdad4ff	$color_red_90	Primitive/colors/red/90	
+coppia	#ffdcc3ff	$color_orange_90	Primitive/colors/orange/90	
+coppia	#ffe9e5ff	$color_red_95	Primitive/colors/red/95	
+coppia	#fff0e5ff	$color_orange_95	Primitive/colors/orange/95	
+coppia	#fff47eff	$color_secondary_95	Primitive/colors/luminous-yellow/95	
+solo Figma, ancorato nel kit	#ffffff00		Theme/body/background/default-transparent, Primitive/colors/white/100-alpha-0	html kit/dist/assets/vendor/bootstrap/css/bootstrap-utilities.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap-reboot.rtl.min.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap-utilities.rtl.min.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap.rtl.min.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap.rtl.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap-reboot.min.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap-utilities.rtl.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap-reboot.rtl.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap.min.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap-reboot.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap.css, html kit/dist/assets/vendor/bootstrap/css/bootstrap-utilities.min.css, html kit/dist/assets/core/css/core.css, html kit/dist/assets/core/css/core.min.css, html kit/docs/assets/core/css/core-docs.css, html kit/docs/assets/core/css/core-docs.min.css
+solo Figma	#ffffff33		Theme/comp-card/surface/hover	
+solo kit	#ffffffcc	$color_overlay_light_80		
+solo Figma	#ffffffe5		Primitive/colors/white/100-alpha-90	
+solo kit	#ffffffe6	$color_overlay_light_90		
+coppia	#ffffffff	$color_neutral_100	Primitive/colors/white/100	

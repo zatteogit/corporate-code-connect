@@ -10,3 +10,30 @@ Kit v1.2.2 (27/04/2026). Ogni voce: che cosa, dove, come si è misurato.
 `footer-section-extra-slim` e `footer-section-info`). Il file esisteva nella copia
 precedente del kit. Rilevato da `tools/ssi_inline.mjs` il 17/09: la pagina rende senza
 quel blocco di footer.
+
+## 2. Colori letterali dove la variabile esiste già
+
+Nelle scss del DLS (`dist/assets/core/scss/dls/`) restano 18 colori scritti a mano:
+`#fff` 10 volte, `#03338f` 6 volte, `#0047bb` e `#000` una volta — cioè
+`$color_neutral_100`, `$color_primary_25`, `$color_primary_33`, `$color_neutral_0`.
+Stessa cosa sui raggi: `border-radius: 8px` (3×), `140px`, `50%`
+e `.25rem`/`1rem` scritti a mano dove esistono `$border-radius-*`.
+
+Non cambia la resa, ma ogni letterale è un punto in cui un cambio di token non arriva,
+e in Figma si presenta come un valore senza variabile. Rilevato il 17/09 con un
+inventario dei letterali su `_base-element.scss`, `_typography.scss`, `_utilities.scss`.
+
+## 3. `$border-radius-sm` è più grande di `$border-radius`
+
+`_variables.scss:42-47`: `$border-radius: .25rem` e `$border-radius-sm: .5rem`. Il
+gradino «sm» è il doppio del gradino base, al contrario di quanto dicono il nome e la
+convenzione Bootstrap. Chi legge `rounded-sm` si aspetta l'angolo più piccolo e ottiene
+il più grande. Segnalato perché la scala va poi nominata anche in Figma: o si documenta
+l'eccezione, o si rinumerano i gradini.
+
+## 4. Le classi `.display-*` non sono usate da nessuna pagina del kit
+
+`.display-4`, `.display-5` (con l'override di interlinea a 1.25) e `.display-6` sono
+definite, ma non compaiono in nessuna delle 10 pagine di `dist/pages/` né nelle 17
+vetrine `docs/ui-*.shtml` (verificato il 17/09). O sono previste per l'uso editoriale —
+e allora manca un esempio nelle vetrine — oppure sono residui.
