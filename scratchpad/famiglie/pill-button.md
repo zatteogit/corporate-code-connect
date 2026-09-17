@@ -75,6 +75,22 @@ sizing** (va rimesso l'HUG dopo) e **rigenera gli id dei nodi annidati**, quindi
 riferimento preso prima dello swap è valido dopo; e la taglia va impostata
 esplicitamente, perché il default del bottone standard è `default` (h 46), non `sm`.
 
+## Eseguito (decisione dell'utente: ritira e fai lo swap)
+
+| Passo | Esito |
+|---|---|
+| swap delle 16 istanze nel rail | tutte su `comp-standard-button`, `size=sm`, `state=default`. Tipi: `secondary` → `secondary`; **`secondary-lighter` → `secondary`**, perché nel kit non esiste (11 chip su 16) |
+| altezza | ⚠ la verifica le ha trovate a **40**, non 38: avevo messo `HUG`, e il contenuto del bottone piccolo chiede 40. **Il kit dichiara `height: 2.375rem` su `.btn.btn-sm`** (`_base-element.scss:1470`), cioè comprime di 2px quello che il suo stesso box chiederebbe. Rimesse a **38 fisse**: è un'altezza dichiarata, non derivata |
+| il rail | `overflow=false` passa da 96 a **102** di altezza, `overflow=true` resta 110: le chip sono 6px più alte, ed è giusto così |
+| il set | rinominato **`.comp-pill-button`**: il punto iniziale lo tiene fuori dalla libreria pubblicata, ed è la forma reversibile del ritiro. La descrizione dice perché, e che lo sostituisce `comp-standard-button` a `size=sm` |
+| Code Connect | cancellato `code-connect/comp-pill-button.figma.ts` (generava `btn btn-primary rounded-pill px-4`, che nel kit non esiste); riscritto `comp-navigazione-rail.figma.ts`, che generava `nav-rail`, `btn-outline-secondary` e `me-2` — tre classi inesistenti — e importava da un pacchetto `corporate-ui` che non c'è |
+
+**Cosa resta**, e perché non l'ho fatto:
+
+1. **La cancellazione vera del set va fatta dall'interfaccia.** `remove()` via API non cancella un COMPONENT: lo stacca, e resta risolvibile per id con `parent: null` (misurato su Poste.it). Con zero istanze vive è inerte, ma il file non si pulisce da solo.
+2. **Le 19 istanze sulla tavola «WIP - Showcase»** (in «Componenti base» e «Tipi / Varianti») documentano il componente che si ritira. Quella page **non era nella lista della pulizia** che mi hai dato, quindi non l'ho toccata: la sua documentazione del pill button è però da adesso obsoleta — tienila, rifalla o togli la page, è una tua chiamata.
+3. Il fantasma `atom-navigazione-rail` con 9 istanze si lascia morire: non si riesuma un ghost per lavorarci.
+
 ## Correzione a una voce delle fondamenta
 
 Il rilievo R1 diceva che `.rounded-pill` è «in 18 file del kit». **Era gonfiato**:
