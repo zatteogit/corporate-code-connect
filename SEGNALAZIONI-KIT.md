@@ -224,3 +224,51 @@ kit — è un'informazione che cambia la priorità di lavorazione, e vale la pen
 «off» è una scelta o una dimenticanza.
 
 Rilevato il 17/09 ricensendo i pesi delle famiglie.
+
+
+---
+
+## 15. Il CSS della gallery dichiara uno sfondo che non si vede
+
+`dist/assets/vendor/swiper/css/swiper-corporate.css:64`
+
+```css
+.swiper-media-gallery .swiper-preview .swiper-slide .ratio { background-color: #f3f3f3 }
+```
+
+Ma il `.ratio` della gallery porta anche `bg-neutral`, che sul DOM rende **#f5f5f7**:
+la regola non ha effetto. Le due tinte sono vicine ma diverse, e non si capisce quale
+sia quella voluta. Va tenuta una delle due.
+
+Rilevato il 17/09 misurando `foglia-educazione-finanziaria`.
+
+---
+
+## 16. `.timeline`: il primo blocco sborda 28px sopra il suo contenitore
+
+`core.css:17999` — `.timeline .tl-element .card .card-body { margin-top: -1.75rem }`
+
+Il margine negativo allinea il pallino alla data, ma si applica **anche alla prima
+riga**: a 360 il `.card-body` della prima card sta a `y = timeline.y − 28`, cioè fuori
+dalla scatola, e con `mt-3` (16) sopra sborda di 12px su ciò che precede (nel caso di
+`sub-investitori`, il `.content-heading`). Anche il primo pallino resta metà fuori dalla
+traccia, che parte dal bordo superiore dell'albero.
+
+Non è una rottura visiva, ma è una sovrapposizione non dichiarata: basterebbe un
+`padding-top: 1.75rem` su `.timeline` (o il margine negativo escluso dalla prima riga).
+
+Rilevato il 17/09 misurando `sub-investitori` alle quattro larghezze.
+
+---
+
+## 17. `.nav-tabs`: il `gap` cambia a lg, la dimensione del testo a md
+
+`core.css:18011` (`gap: 3rem`), `18854` (`@media md { font-size: 1.75rem }`),
+`18913` (`@media lg { gap: 3.75rem }`).
+
+I due salti sono su breakpoint diversi, quindi fra 768 e 991 la barra ha il testo
+grande (28/42) e il gap piccolo (48). Può essere voluto, ma è l'unico caso del kit in
+cui due proprietà della stessa barra cambiano a soglie diverse: vale la pena
+confermarlo.
+
+Rilevato il 17/09 misurando `uitabs0001` a 360, 768, 1024 e 1728.

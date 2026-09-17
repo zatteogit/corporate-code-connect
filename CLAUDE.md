@@ -95,6 +95,39 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   instances`): per arrivare a una nested la si espone **sul componente che la contiene**,
   non dall'istanza in cui la si vede. E dopo aver corretto un atomo l'istanza può restare
   indietro per un override vecchio: `resetOverrides()`, poi si rimettono le proprietà.
+- **Figma non può far sbordare il contenuto sopra il bordo di un auto-layout.**
+  `paddingTop` negativo è rifiutato (`Number must be greater than or equal to 0`) e
+  l'`itemSpacing` negativo viene **troncato alla dimensione del figlio adiacente più
+  piccolo**: `0.01 + 204` con gap `-28` resta 228, mentre `100 + 100` con gap `-28` dà
+  172. Dove il kit alza un blocco con un margine negativo (`.card-body { margin-top:
+  -1.75rem }` della timeline) la geometria interna si riproduce spostando **tutto
+  insieme**, e resta da nominare solo dove cade il bordo della scatola.
+- **`clone()` perde i `componentPropertyReferences`.** Clonare il sottoalbero di una
+  variante nelle sorelle dello stesso set porta la forma ma non i legami: le booleane e
+  i testi vanno riattaccati a mano, e finché non lo sono la variante non risponde alle
+  proprietà. Si verifica leggendo `componentPropertyReferences` sui figli, non provando
+  `setProperties` su un'istanza.
+- **Appuntare il modo di `Layout` su una variante lo appunta anche su ogni sua
+  istanza**, e allora una proprietà di variante legata a una variabile STRING di
+  `Layout` **non segue più il frame**: si risolve sempre sul modo appuntato. Misurato il
+  17/09 su `.atom-v-steps`, che a xs restava `md`. Si appunta il modo **solo** se la
+  variante consuma davvero token responsive; altrimenti si lascia libero e si
+  `clearExplicitVariableModeForCollection` sulle istanze già create (e `resetOverrides()`
+  lo rimette: va rifatto dopo).
+- **Cambiare variante tramite variabile azzera gli altri override dell'istanza.**
+  `has-image`/`has-p` messi a `false` sull'istanza tornavano `true` appena la variabile
+  la portava su un'altra variante. La composizione del kit va messa nei **default del
+  componente** (`editComponentProperty`), non negli override.
+- **Una proprietà di variante legata a una variabile si passa come alias**:
+  `setProperties({ breakpoint: { type: 'VARIABLE_ALIAS', id } })`. La stringa nuda dà
+  `Expected .breakpoint to be one of…`.
+- **Gli scostamenti di `STRETCH` Figma li tiene in proporzione, non in assoluto**: una
+  traccia posta a `y=28` con altezza `H-4` su H=487.34 rende 173.625 invece di 174 a
+  H=178. È rumore, ma non sparisce riscrivendolo.
+- **Uno script `use_figma` che solleva un errore si annulla tutto.** Verificato il 17/09:
+  dopo un errore a metà ciclo, `itemSpacing` e le rimozioni già eseguite erano tornate
+  come prima. Lo stato si rilegge comunque prima di riscrivere, ma non si ricostruisce
+  «la parte che era passata».
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -133,6 +166,25 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   ogni confronto è per valore (v. `scratchpad/fondamenta/rapporto.md`).
 - **Il kit ha il tema scuro**: 39 regole `[data-bs-theme=dark]` in `core.css`, usate in
   4 pagine e 5 vetrine. La collection `Theme` (light/dark) ha quindi un'ancora.
+- **Il CSS di caroselli e gallery non è in `core.css`**: `grep swiper-media-gallery
+  core.css` non trova niente, perché le regole stanno in
+  `dist/assets/vendor/swiper/css/swiper-corporate.css`. E lì il valore dichiarato non è
+  quello che si vede: la regola mette `#f3f3f3` sullo sfondo del `.ratio` della gallery,
+  ma sul DOM è **#f5f5f7**, perché `bg-neutral` vince.
+- **La cella di tabella è padding + interlinea + UN bordo**: 12 + 27 + 12 + 1 = **52**,
+  e la tabella è alta `1 + n×52`. Il bordo è uno perché `border-collapse: collapse` lo
+  fa condividere fra celle adiacenti — vale su entrambi gli assi (la larghezza è
+  `contenuto + 24 + 1`). In Figma si riproduce affiancando celle da 53 con
+  `itemSpacing: -1`.
+- **Il pallino della timeline è 12×12, non 13**: `border: 6.5px` su `content: " "` che
+  collassa a 0, con `box-sizing: border-box` globale. Lo dice solo il DOM: la sonda
+  `misura_elementi.mjs` legge gli pseudo-elementi scrivendo il selettore come
+  `.sel::before` (ricompone la scatola dal calcolato, perché uno pseudo non ha riquadro).
+- **La barra della tab attiva non aggiunge altezza**: il `::after` è
+  `position: absolute; bottom: 0` **dentro** il link, quindi copre i suoi ultimi 3px.
+  La `.nav-tabs` è alta etichetta + 16 (52 a xs, 58 da md) e il suo
+  `padding: .188rem` con `margin: -.188rem` si annullano: sono lo spazio dell'anello
+  di focus, non layout.
 - **Le «Pagine di esempio» Figma NON sono repliche del kit**: sono mockup editoriali del
   sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non
@@ -204,6 +256,6 @@ editoriali di «Pagine di esempio» restano come sono.
 | `FIGMA_TOKEN=… node tools/figma/variabili.mjs [--modo=dark] [--rileggi]` | variabili locali dalla REST → `scratchpad/figma/variabili-locali.tsv` + `.dtcg.json` (un modo per esecuzione) |
 | `python3 tools/figma/join_colori.py` | join per valore palette kit ⇄ colori Figma, con regola dell'ancora → `scratchpad/fondamenta/colori-join.tsv` |
 | `node tools/gate/scatta_pagine.mjs [--pagine=] [--larghezze=] [--rifai] [--solo-misure]` | scatti a scala 1 + `scratchpad/ciclo-schermate/kit-altezze.tsv` |
-| `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine= --selettori= [--stili=] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti) |
+| `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine= --selettori= [--stili=] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti). Un selettore che finisce in `::before`/`::after` misura lo pseudo-elemento |
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |

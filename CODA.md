@@ -84,6 +84,16 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.22 | **`comp-text-area` non ha un figlio `label`** allo stesso livello degli altri: la riga dell'etichetta è rimasta a 24 | famiglia form, quando servirà |
 | 4.20 | La booleana che inserisce la condivisione dentro `.atom-nav-v-element` si chiama ancora `has-attachments` (spenta, ma il nome mente), e `.atom-contextual-share` sta nel frame `nav` invece che con gli atomi della sua famiglia | pulizia |
 | 4.19 | **`atom-nav-v-li` senza il punto**: 39 istanze accanto alle 785 di `.atom-nav-v-li`. Doppione di nome | pulizia |
+| 4.23 | **`.atom-v-steps-indicator`: `v-position` (top/mid/last) e `status` (default/active) non hanno àncora.** Nel kit la traccia è continua (background di `.timeline`, `2px 100%`) e il pallino ha un colore solo: nessuna delle cinque àncore (CSS, markup, JS, stati dinamici, commenti) le regge, e la descrizione del componente non le documenta. Toglierle vuol dire ripuntare 13 istanze con `swapComponent` e cancellare il set | da decidere |
+| 4.24 | **La timeline in Figma è alta 4px in più e il contenuto sta 28px più in basso rispetto alla scatola.** Figma non può far sbordare il contenuto sopra il bordo di un auto-layout (v. `CLAUDE.md`): la geometria interna è esatta, cambia dove cade il bordo. Da recuperare con un offset sul frame di pagina in fase 3 | scarto nominato |
+| 4.25 | **Le colonne di `mod-tabella` sono uguali, quelle del kit no**: il kit usa `table-layout: auto` (375.41 / 161.45 / 165.36 a 1024) e le utility `w-25`. In Figma sono `FILL` a 312. Non riproducibile con l'auto-layout: si fissa a mano quando si compone | scarto nominato |
+| 4.26 | **Righe alternate della tabella (`table-striped-even`)**: una booleana non può cambiare il fill delle celle, servirebbe raddoppiare le varianti di `.atom-table-row` (8 → 16). Lo sfondo è già pronto (`Theme/atom-table/surface/striped`) | da decidere |
+| 4.27 | **Indicatore di scorrimento della tabella**: `.table-wrap.table-overflow-end` prende `border-right: 2px #E47701` a 360, dove la tabella è più larga del contenitore (445.19 in 336). Non modellato; la primitiva `colors/orange/outline-onlight` esiste già | serve quando si compone una pagina a 360 |
+| 4.28 | **Tema scuro delle tabelle senza àncora**: 0 regole `[data-bs-theme=dark]` per le tabelle su 39. Il modo `dark` delle nuove `Theme/atom-table/*` è una scelta di libreria, dichiarata nella descrizione delle variabili | da portare al team |
+| 4.29 | **La barra a pillole `list-toggle`** (`uitabs0002` e 1 blocco in `index`): stessa `.nav-tabs` con `gap-2 p-1 pb-3`, gap 8 e padding 4/4/16/4, ma le voci sono pillole alte 38.45/42.36, non link con la barra sotto. Non modellata: l'atomo pillola è di un'altra famiglia | da fare con i bottoni/pillole |
+| 4.30 | **Ritmo verticale della gallery**: 32 in Figma (gap del `col`), 24+24+24 nel kit. Le miniature in fila stanno in `.atom-card-carousel-controls`, già chiuso sui numeri del carosello: allinearlo alla gallery tocca un atomo condiviso | da decidere |
+| 4.31 | **Bottone sovrapposto alla slide della gallery** (`comp-standard-button` con `video-library`, 56×46, assoluto): l'include del kit ha solo `.ratio`, immagine e didascalia. Plausibile per gli elementi video («foto o video» nella descrizione), ma il kit non lo mostra. Come `state=hover` della miniatura, dove il kit cambia solo il cursore | da decidere |
+| 4.32 | **Stili di testo nuovi da approvare**: `asset-specific/table/{heading,row-header,cell,figcaption}` e `asset-specific/tabs/label-{xs,md}`. Nessuno stile esistente copriva 18/150% ai tre pesi della tabella né 24-28/150% peso 500 delle tab; la libreria usa già `asset-specific/*` per i casi di questo tipo | da portare al team |
 | 4.16 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
 
 ---
@@ -92,5 +102,5 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 
 Fondamenta · pulizia del file · bottoni · pill-button · rail · card (due passate) · tema
 scuro (modello) · header e footer · **intro** (boxed, fotografica, moduli, forma piana) ·
-briciole · titoli · **caroselli** (assi `slides` e `pi-position`) · **visual** · **contextual** · **form**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
-sulle immagini a 0×0, e l'appuntamento del modo `Layout` sulle varianti di breakpoint.
+briciole · titoli · **caroselli** (assi `slides` e `pi-position`) · **visual** · **contextual** · **form** · **timeline** · **tabelle** · **tabs** · **gallery**. Più quattro correzioni di strumento: i segnaposto per `picsum`, il rifiuto
+sulle immagini a 0×0, l'appuntamento del modo `Layout` sulle varianti di breakpoint, e la lettura degli pseudo-elementi nella sonda (`.sel::before`).

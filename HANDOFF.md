@@ -887,3 +887,104 @@ altezze coincidono, il centro dell'icona sta 4 più dentro nel kit.
 **Una regola ammorbidita.** Avevo scritto che un `lineHeight` su un TEXT con stile non
 attacca. Qui, con lo stile addosso, ha attaccato. Non è una legge: la mossa sicura resta
 cambiare lo stile, e rileggere in una chiamata separata.
+
+---
+
+## 17/09 — timeline: quattro famiglie in fila, cominciando da quella che non stava in un auto-layout
+
+**Sonda, prima di tutto.** Il pallino della timeline è un `::before`, e uno pseudo-elemento
+non ha un riquadro da chiedere al DOM. Ho aggiunto alla sonda la lettura degli pseudo
+(`--selettori='.tl-element::before'`): interroga l'host, ricompone la scatola dal calcolato
+e riporta `left`/`top`. Serviva qui e servirà ancora — nel kit pallini, tracce e separatori
+sono quasi tutti `::before`/`::after`. Primo risultato: il pallino è **12×12**, non 13
+(`border: 6.5px` su `content: " "` che collassa a 0, con `box-sizing: border-box`).
+
+**Due colori sbagliati e una colonna di troppo.** La traccia di Figma era
+`atom-icon/active` = **#4270e4**; quella del kit è **#03338f**. E l'indicatore stava **in
+flusso**, larga 28 con un gap di 16 per lato: la card veniva `(riga − 60)/2` invece di
+`riga/2 − 14`. Rifatto: traccia assoluta da 2px, pallino a `(-5, -6)` che le sta addosso,
+colonne a metà riga esatta. Verificato ai sei modi: **334@2** a xs, **334@362** a md,
+**454@482** a lg, con traccia e pallino dove li mette il kit.
+
+**La data non c'era, e il titolo era una caption.** Figma aveva un solo testo, «Titolo», a
+`label/caption` (16/125% = 20). Il kit ha una **data** a 16 e un **titolo** a 20/26 Medium,
+cioè `heading/heading-4` esatto. E la data non è alta 22.4 come dichiara `.card-date`
+(`line-height: 1.4`): il `div` che la porta ha lo strut della card (150% = 24) e **vince**.
+Si modella il valore usato — 24 — e si scrive perché.
+
+**Il muro.** Il kit alza il contenuto di 28 (`.card-body { margin-top: -1.75rem }`), e
+**Figma non può farlo**: `paddingTop` negativo è rifiutato, e l'`itemSpacing` negativo
+viene troncato alla dimensione del figlio adiacente più piccolo (provato: `0.01 + 204` con
+gap `-28` resta 228; `100 + 100` con `-28` dà 172). Il gap `-4` sulla pila invece passa, ed
+è il passo del kit: blocco 204, passo **200**. Restano due scarti nominati — l'albero è 4px
+più alto e il contenuto sta 28 più in basso rispetto alla scatola — con la geometria interna
+esatta.
+
+**Due trappole nuove, pagate a caro prezzo.** `clone()` **perde i
+`componentPropertyReferences`**: le cinque varianti clonate non rispondevano più a
+`has-image`/`has-p`, e sembravano rotte. E **appuntare il modo di `Layout` su una variante
+lo appunta su ogni sua istanza**, quindi la proprietà `breakpoint` legata a una variabile
+STRING di `Layout` non seguiva più il frame: a xs restava `md`. Il modo si appunta **solo**
+se la variante consuma davvero token responsive. Terza, minore: cambiare variante tramite
+variabile azzera gli altri override, quindi la composizione del kit va nei **default del
+componente**, non negli override.
+
+## 17/09 — tabelle: il conto della cella torna solo contando un bordo
+
+Figma aveva una lista senza bordi: celle senza padding, distanziate da un `gap: 24`, testo a
+14 e 16. Il kit ha una griglia: padding **12**, bordo **1px #c6c6c9**, sfondo **#f3f3f3**
+sulle intestazioni, testo **18/150%** a tre pesi diversi (700 nel `thead`, 500 sul `th` di
+riga, 400 nelle celle).
+
+**Il conto.** 12 + 27 + 12 + 1 = **52**, e la tabella è alta `1 + n×52`. Il bordo è **uno**
+perché `border-collapse: collapse` lo fa condividere fra celle adiacenti, e vale su
+entrambi gli assi: la larghezza è `contenuto + 24 + 1`. In Figma si riproduce affiancando
+celle da **53** con `itemSpacing: -1`. La griglia di `mod-tabella` a 936 fa **313**, come la
+tabella di `foglia-comunicati` a 1024.
+
+Nessuno stile di testo copriva 18/150%, quindi quattro nuovi `asset-specific/table/*` (la
+libreria usa già `asset-specific` per i casi così) e cinque variabili
+`Theme/atom-table/*`. Il modo `dark` non ha àncora — **zero** regole
+`[data-bs-theme=dark]` per le tabelle su 39 — e lo dice la descrizione delle variabili.
+
+Restano due scarti veri: le colonne del kit sono dimensionate dal contenuto
+(`table-layout: auto`), in Figma sono uguali; e le righe alternate non si fanno con una
+booleana.
+
+## 17/09 — tabs: la barra attiva non aggiunge altezza, e la barra non c'era
+
+In Figma esisteva solo `.atom-intestazione-tab-item`, con 4 istanze tutte sulla page
+Componenti: **nessun modulo lo usava**. La `.nav-tabs` — 2 blocchi in `index` e 2 provini —
+non c'era affatto. Creata: gap **48** fino a md e **60** da lg, padding inferiore 16,
+altezza **52** a xs e **58** da md, gli stessi numeri che il kit rende su
+`.scroll-content-x`.
+
+Il dettaglio che non si legge dal CSS: il `::after` della tab attiva è
+`position: absolute; bottom: 0` **dentro** il link, quindi copre i suoi ultimi 3px invece di
+sommarsi. Figma lo aveva in flusso con un gap 4 e l'elemento veniva 38 invece di 36. E il
+`padding: .188rem` con `margin: -.188rem` della barra **si annullano**: sono lo spazio
+dell'anello di focus, non layout.
+
+Aggiunto lo stato **disabled** (#909194), che il kit ha e la vetrina mostra, e portata
+l'etichetta da `heading/heading-3` (24/130%) ai valori veri: 24/150% sotto md, 28/150% da
+md, peso 500.
+
+## 17/09 — gallery: il CSS non era dove lo cercavo
+
+`grep swiper-media-gallery core.css` → **zero**. Le regole della gallery stanno in
+`dist/assets/vendor/swiper/css/swiper-corporate.css`, che non avevo mai aperto. Vale per
+tutta la famiglia caroselli: se una regola non si trova in `core.css`, il foglio di Swiper
+è il secondo posto dove guardare.
+
+E lì il valore dichiarato non è quello che si vede: la regola mette `#f3f3f3` sullo sfondo
+del `.ratio`, ma sul DOM è **#f5f5f7**, perché `bg-neutral` vince. Segnalato.
+
+**La miniatura.** Il riquadro esterno è **immagine + 8 in tutti gli stati**: inattiva
+`padding: 4px`, attiva `padding: 2px` con `border: 2px #0047bb` e raggio 20. È il modo del
+kit per non far saltare la fila quando cambia la selezione. Figma aveva raggio 8 dentro e
+fuori, padding 2 anche da inattiva, e il bordo **fuori** dal layout: riquadro = immagine + 4.
+Corretto; i tre stati ora fanno 195.5 × 113.47 con l'immagine 187.5 × 105.47.
+
+La didascalia della slide era un `atom-text-block-element` alto **17** con padding 32 ai
+lati; il kit ha uno `span` 16/150% centrato, alto **24**. Sostituita: la slide torna alla
+formula del kit, `ratio + 24 + 24`.
