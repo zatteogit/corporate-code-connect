@@ -13,7 +13,8 @@ Il peso delle famiglie non è un'opinione: è il numero di occorrenze della clas
 | # | Cosa | Perché ora | Taglia |
 |---|---|---|---|
 | 0.1 | **Migrazione `Theme`** — 62 variabili identiche fuori, 70 dentro (`PROPOSTA-TEMA.md`, quattro passi) | ogni misura di colore e la tendina dei modi dipendono da qui; più si aspetta, più binding ci sono da spostare | **grande** (4 passi, più sessioni) |
-| 0.2 | **Rigenerare `scratchpad/ciclo-schermate/kit-altezze.tsv`** con la rotta dei segnaposto attiva | le altezze di pagina lì dentro sono state misurate con le foto a 0×0: sono il metro della fase 3 | piccola (una esecuzione) |
+| 0.2 | ~~Rigenerare `kit-altezze.tsv`~~ | **fatto il 17/09: 70 misure, zero differenze.** Il file era già giusto e i segnaposto impaginano come le foto vere | — |
+| 0.3 | **Footer alla larghezza di pagina** | il pilota della fase 3 lo misura **+192.70 a 1024** (643.50 contro 450.80): sta nella pila di tutte e dieci le pagine | media |
 
 ## P1 — Famiglie, in ordine di peso nel kit
 
@@ -59,6 +60,7 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.7 | `.comp-pill-button` ritirato col punto davanti: cancellare o tenere | da decidere |
 | 4.8 | Evolutive (`EVOLUTIVE.md`): l'abstract dell'intro | da portare al team |
 | 4.9 | `SEGNALAZIONI-KIT.md`: otto voci da mandare al team HTML | da mandare |
+| 4.10 | **I moduli non portano il breakpoint, lo portano gli atomi**: asse `breakpoint` sui moduli, o pagine composte dagli atomi? | **aperta dal pilota della fase 3** |
 
 ---
 

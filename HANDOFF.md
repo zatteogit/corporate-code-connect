@@ -463,3 +463,28 @@ tipo con quello per comportamento. Niente è ancora migrato: la Plugin API non s
 una variabile fra collection, quindi è ricrea → ribinda → cancella, a consumatori zero.
 
 **`CODA.md`**: la coda prioritizzata, con le famiglie pesate sugli usi reali nel kit.
+
+### Fase 3 aperta, e il pilota trova subito due cose (17/09)
+
+**`kit-altezze.tsv` rigenerato**: 70 misure, **zero differenze** dal file del 16/09. Quelle
+altezze erano già giuste — in quella sessione la rete c'era e le foto caricavano — e i PNG
+grigi che la sonda serve oggi impaginano **esattamente** come le foto vere. Il metro è valido
+e ora è riproducibile anche senza rete.
+
+Aperta la page **«Pagine del kit»** col pilota `foglia-manager`, a 1024 e a 360, composto da
+istanze (`mod-header` + `mod-intro-boxed` + un segnaposto giallo per il contenuto in linea +
+`mod-footer`). Metodo e numeri in `PIANO-FASE-3.md`.
+
+Header e intro cadono sul kit: **108 contro 108** e **204 contro 203.78** a 1024. Ma:
+
+1. **Il footer non regge la larghezza di pagina**: a 1024 è **643.50** dove il kit dà
+   **450.80** — +192.70. Era stato allineato alla propria larghezza (1199) e a 1024 non si
+   ricompone; nel frame si vede che la fascia gialla non arriva ai bordi. Entra in coda come
+   P0.3, perché sta nella pila di tutte e dieci le pagine.
+2. **I moduli non portano il breakpoint, lo portano gli atomi**: per comporre a 360 bisogna
+   scendere dentro l'istanza e scegliere la variante dell'atomo — e per il `minimal` anche
+   `has-img`, perché sotto lg il kit mostra l'immagine. Decisione 4.10 in coda.
+
+Dall'inventario degli include: **due pagine su dieci si compongono oggi** (foglia-manager e
+comunicati), una è quasi pronta (menu, manca il drilldown) e le altre sette aspettano la
+famiglia **swiper** — che è già P1.1 per peso, quindi l'ordine della coda regge.
