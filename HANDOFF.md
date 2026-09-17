@@ -382,3 +382,27 @@ seconda volta che **leggere la descrizione prima di accusare** cambia la conclus
 Resta un solo residuo, e non è dell'intro: il blocco di testo è alto 176 a ogni breakpoint
 dove il kit va da 110 a 167. È `.atom-main-headings`, cioè la famiglia **titoli** — il
 prossimo passo naturale.
+
+### Titoli: il blocco torna alle misure del kit, e tre breakpoint su quattro cadono al pixel (17/09)
+
+`.module-heading` nel kit è il titolo dei moduli di testa (sei include, tutti intro e
+display): titolo 28/36.4 Bold blu (32 da md, **solo dentro `.module-intro`**), stacco **16**
+al sottotitolo — che è il `margin-bottom: 8` del titolo **collassato** col `mt-3` del
+`.content` —, sottotitolo **20/26 peso 500**, stacco **24** al CTA, nessun padding.
+
+In Figma `.atom-main-headings` aveva padding 24/24, stacchi 48 e 8, e il sottotitolo a 24.
+Ora: padding 0, stacchi 24 e 16, sottotitolo su `heading/heading-4` (20/130% = 26, i numeri
+esatti del kit). Il blocco passa da 209 a 140 di altezza.
+
+Due scoperte che valgono oltre questa famiglia:
+
+1. **Le varianti di breakpoint non risolvevano i token responsive**: la variante `xs` rendeva
+   il titolo a 32 perché un token legato a `Layout` si risolve sul **modo della tavola**, non
+   sulla larghezza del frame. Appuntato il modo su tutte e 20 le varianti dell'intro.
+2. **Una booleana di istanza a `false` toglie il nodo dal sottoalbero**: sembra assente, non
+   nascosto. Il sottotitolo risultava «assente» a xs/sm/md ed era solo spento — nel kit c'è a
+   ogni larghezza, quindi riacceso ovunque.
+
+Risultato, intro boxed contro il kit (Figma ha la briciola, le pagine no): **sm 550 contro
+550.8 · md 575 contro 574.8 · lg 510 contro 510**. A xs restano 27 px di differenza, tutta
+di contenuto: a 360 il `.content` del kit va su due righe.

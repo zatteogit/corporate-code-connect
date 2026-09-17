@@ -49,6 +49,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   soglia xs come «design floor»). Un rilievo resta un rilievo, ma cambia di tono.
 - **Il modo predefinito di `Layout` è `xs`**: cambiare un valore a xs si propaga a ogni
   istanza non appuntata a un altro modo. Prima di scrivere, seguire gli alias entranti.
+- **Una variante di breakpoint deve appuntare il modo di `Layout`**
+  (`setExplicitVariableModeForCollection`): senza, i token responsive si risolvono sul modo
+  della tavola e non sulla larghezza della variante — misurato il 17/09, la variante `xs`
+  dell'intro rendeva il titolo a 32 invece di 28. Vale per ogni set con `breakpoint`.
+- **Una booleana di istanza a `false` toglie il nodo dal sottoalbero**: `findAll` non lo
+  trova e sembra *assente*, non nascosto. Per sapere se c'è, si guardano le
+  `componentProperties` dell'istanza, non i figli.
 - **Ridurre la tela di una variante non riduce le colonne**: un `minWidth` su una colonna
   la tiene larga e spinge il contenuto fuori dal frame, *mentre l'altezza torna giusta*
   (misurato il 17/09 sull'intro a xs: colonna `minWidth: 960` su tela 360). Quando si
