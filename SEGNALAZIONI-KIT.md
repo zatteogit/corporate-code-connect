@@ -37,3 +37,30 @@ l'eccezione, o si rinumerano i gradini.
 definite, ma non compaiono in nessuna delle 10 pagine di `dist/pages/` né nelle 17
 vetrine `docs/ui-*.shtml` (verificato il 17/09). O sono previste per l'uso editoriale —
 e allora manca un esempio nelle vetrine — oppure sono residui.
+
+## 5. In tema scuro il DLS non ridefinisce il colore dei link
+
+Le regole `[data-bs-theme=dark]` del DLS ribaltano titoli, `.content`, briciole, caption,
+bottoni e bullet dei caroselli, ma **non `a`**. Dentro una fascia scura un link resta
+quindi `$color_primary_33` = `#0047bb` — blu su blu, perché la fascia è
+`.bg-primary` = `#03338f`.
+
+Misurato il 17/09 su `dist/pages/index.shtml` a 1368: `a.stretched-link` dentro la
+section `bg-primary data-bs-theme="dark"` rende `rgb(0, 71, 187)`. In quel punto il link
+è invisibile per costruzione (uno `stretched-link` copre il blocco e non mostra testo),
+quindi il difetto non si vede nel kit — ma si vedrà al primo link di testo dentro una
+fascia scura.
+
+La library Figma prevede già il giallo `#eedc00` per questo caso
+(`Theme/base-text/link` in dark): è un'intenzione di disegno che il codice non ha.
+
+## 6. Card bianca con titolo bianco dentro una fascia scura
+
+`[data-bs-theme=dark] .card` impone `--bs-card-bg: #fff`, e
+`[data-bs-theme=dark] h1…h6` impone `color: #fff`. Il titolo di una card è un `h4`:
+dentro una fascia scura la card resta bianca **e** il suo titolo diventa bianco.
+
+Misurato il 17/09 sul provino `uicard0001` con l'attributo attivo: `.card` rende
+`#ffffff` e `.card-title` rende `#ffffff`; `.card-text`, che non è un heading, resta
+`#46474a`. Nelle dieci pagine del kit non ci sono card dentro fasce scure, quindi il
+difetto è latente — ma la regola della card in dark esiste proprio per quel caso.
