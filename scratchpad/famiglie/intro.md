@@ -182,3 +182,60 @@ rifiuta** se resta un'immagine a 0×0, salvo `--consenti-immagini-vuote`.
 
 Da rifare con la rotta attiva: `scratchpad/ciclo-schermate/kit-altezze.tsv` (le altezze di
 pagina misurate prima di oggi) e ogni misura sotto lg presa dalle sonde finora.
+
+
+## 8. Le tele del kit su tutta la famiglia (17/09, dopo la decisione)
+
+Decisione dell'utente: **ogni variante di breakpoint va sulla tela vera del kit**. Fatto
+sull'atomo boxed, che ora ha 13 varianti tutte su una tela dichiarata:
+
+| variante | tela | container | wrap | briciola | immagine | altezza |
+|---|---|---|---|---|---|---|
+| xs, img | **360** | fluido | 32/0 | **nascosta** (`d-none`) | 360×193.45 | 433.5 |
+| sm, img | **744** | 540 | 32/0 | visibile | 540×290.19 | 586.2 |
+| md, img | **834** | 720 | 32/0 | visibile | 720×309 | 605 |
+| lg, img (default e alt) | **1024** | 960 | 32/32 | visibile | 640×390 | **510 = kit** |
+| xs/sm/md/lg, senza img (default e alt) | 360 · 744 · 834 · 1024 | — | 32/32 | nascosta a xs | — | 240 · 296 · 296 · 296 |
+
+Numeri presi dal DOM (`scratchpad/famiglie/intro-kit-boxed.tsv`):
+
+- lo stacco fra testo e immagine è **32** (il `margin-top: 2rem` di `.img-module`), non i
+  64 disegnati;
+- sotto lg il `.section-wrap` ha padding **32 sopra e 0 sotto** (l'immagine arriva al bordo);
+  nella forma piana e da lg in su è 32/32;
+- l'altezza dell'immagine è quella della **sorgente** del `<picture>`: `575×309` fino a
+  767 (quindi larghezza × 0.5374) e `720×309` da 768;
+- l'immagine è larga come la **scatola della colonna** (i margini negativi di `.img-module`
+  annullano il padding del `col`): 360 · 540 · 720 · 640;
+- a xs la briciola non c'è: `d-none d-sm-block`, misurato `display: none` a 360 su due
+  pagine. In Figma la variante xs con immagine la mostrava: nascosta.
+
+⚠ **Trappola nuova, e il motivo per cui lo scatto serve**: la colonna del testo aveva
+`minWidth: 960`. Portata la tela a 360, la colonna è rimasta larga 960 e il contenuto è
+finito **fuori dal frame** — mentre l'altezza tornava giusta al pixel. I numeri dicevano
+che andava bene, lo scatto ha mostrato una variante vuota con un'immagine. Da qui in
+avanti: quando si riduce una tela, si azzerano `minWidth`/`maxWidth` delle colonne e si
+guarda lo scatto, non solo l'altezza.
+
+### `mode-minimal` non è «senza immagine» sotto lg
+
+Rimisurato `foglia-manager` coi segnaposto: `mode-minimal` mostra l'immagine a 360
+(360×193.45), a 744 (540×290.19) e a 834 (720×309), e la nasconde **solo da lg**
+(`display: none`, altezza 203.78). Quindi sotto lg minimal e boxed sono la stessa cosa, e
+le varianti `has-img=false` a xs/sm/md non rappresentano il minimal: rappresentano la
+**forma piana** (`.module-intro` senza concept), che nel kit misura 108.4 · 164.4 · 169.6 ·
+169.6 e ha la fascia #f5f5f7 a ogni larghezza. Per questo sono state create le tre varianti
+`has-img=false, bg-color=alt` a xs/sm/md, legate a `body/background/neutral`: con quelle la
+forma piana si può comporre a ogni breakpoint.
+
+Resta orfana la coppia `has-img=false, bg-color=default` a xs/sm/md (testo solo, fondo
+bianco): nel kit non esiste — la piana ha sempre la fascia. Da decidere se si cancellano o
+si tengono come «blocco di testo su pagina bianca» per altri usi.
+
+### Residuo nominato, e a chi appartiene
+
+Il blocco di testo in Figma è alto **176 a ogni breakpoint**; nel kit varia col ritorno a
+capo: 166.8 (xs) · 140.6 (sm) · 145.8 (md) · 110.0 (lg). È `.atom-main-headings` con il suo
+testo segnaposto, non l'intro: si chiude nella famiglia dei titoli. Le altezze dell'intro
+in Figma sono quindi giuste nella **struttura** (padding, stacchi, immagine, container) e
+lunghe di quel tanto nel **contenuto**.

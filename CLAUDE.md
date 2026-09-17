@@ -49,6 +49,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   soglia xs come «design floor»). Un rilievo resta un rilievo, ma cambia di tono.
 - **Il modo predefinito di `Layout` è `xs`**: cambiare un valore a xs si propaga a ogni
   istanza non appuntata a un altro modo. Prima di scrivere, seguire gli alias entranti.
+- **Ridurre la tela di una variante non riduce le colonne**: un `minWidth` su una colonna
+  la tiene larga e spinge il contenuto fuori dal frame, *mentre l'altezza torna giusta*
+  (misurato il 17/09 sull'intro a xs: colonna `minWidth: 960` su tela 360). Quando si
+  cambia una tela si azzerano `minWidth`/`maxWidth` delle colonne e **si guarda lo
+  scatto**: l'altezza da sola non lo rivela.
+- **Le varianti di un COMPONENT_SET in auto-layout orizzontale a larghezza fissa si
+  schiacciano** quando se ne aggiunge una, se i figli sono `FILL` (1325 → 663, il 17/09).
+  Set a HUG e varianti `FIXED`, poi si rilegge la larghezza di ognuna.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
