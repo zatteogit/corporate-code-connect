@@ -189,3 +189,38 @@ allineano da sole perché hanno lo stesso contenuto, ma con contenuti diversi no
 allineerebbero.
 
 Rilevato il 17/09 chiudendo la famiglia caroselli.
+
+## 13. `.visual.mode-multi` non ha CSS
+
+Il provino `uivisual0002` della vetrina (`docs/includes/code/code-html-ui-visual-object-multi.html`)
+apre con:
+
+```html
+<div class="visual mode-multi">
+```
+
+ma `mode-multi` **non esiste in nessun foglio di stile**: cercata in `core.css`,
+`core.min.css` e in tutto `dist/assets/core/scss/`, non compare mai. Il blocco rende
+esattamente come `.visual` nudo, che è infatti quello che usa `index` per la stessa cosa —
+due `col-md-6`.
+
+È la terza classe inerte trovata nel pacchetto, dopo `.swiper-wrap-controls` (§10) e
+`.equalize-group` del carosello 00 (§12). Da chiarire se `mode-multi` è un residuo o se
+manca la regola.
+
+Rilevato il 17/09 lavorando la famiglia visual.
+
+## 14. `masonry_resources` è spento in tutte e dieci le pagine
+
+Ognuna delle dieci pagine di `dist/pages/` apre con:
+
+```html
+<!--#set var="masonry_resources" value="off" -->
+```
+
+Quindi il modulo masonry non è mai attivo nelle pagine di esempio, e le sue risorse non
+vengono caricate. In Figma esiste `mod-masonry-gallery`, costruito. Non è un difetto del
+kit — è un'informazione che cambia la priorità di lavorazione, e vale la pena sapere se
+«off» è una scelta o una dimenticanza.
+
+Rilevato il 17/09 ricensendo i pesi delle famiglie.

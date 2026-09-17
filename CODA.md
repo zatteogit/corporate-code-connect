@@ -18,16 +18,28 @@ Il peso delle famiglie non è un'opinione: è il numero di occorrenze della clas
 
 ## P1 — Famiglie, in ordine di peso nel kit
 
-| # | Famiglia | Usi nel kit | Sponda nel kit | Note |
-|---|---|---|---|---|
-| 1.1 | **caroselli / swiper** | **233** | `ui-carousel`, `carousel-swiper-00.html` | ✅ **chiusa il 17/09.** Due assi del kit (`slides=1·2·3·4` × `pi-position=track|track-over|default`, 10 varianti), `.atom-swiper-slide-grid` per l'unico contenuto non-card, stato bloccato dei controlli, controlli esposti. L'equalizzazione del `00` **non esiste**: la classe c'è, il comportamento no (SEGNALAZIONI §12) |
-| 1.2 | **visual** | **72** | `ui-visual` | `mod-visual-accent`, `mod-visual-minimal` (3 varianti, l'unica famiglia con un asse `type` già sensato) |
-| 1.3 | **box** | 14 | `ui-box` (`box-rack`) | è anche la striscia di loghi del `rack-module` che manca nell'intro fotografica |
-| 1.4 | **contextual** | 10 | `ui-contextual` | |
-| 1.5 | **tabelle** | 8 | `ui-tabelle` | `.atom-table-heading` ha già sei varianti di intestazione |
-| 1.6 | **form** | 7 | `ui-form` | la famiglia più grande per numero di token (`comp-input/*`: 20 variabili in `Theme`) |
-| 1.7 | **tag** | 3 | — | `.atom-pill` `type=tag|badge|default`, lasciate indietro dalla passata briciole |
-| 1.8 | **timeline · tabs · accordion · modal · gallery · masonry · nav-v** | 0–2 | le rispettive `ui-*` | vivono nelle vetrine, non nelle dieci pagine: fedeltà utile ma non sul percorso della fase 3 |
+⚠ **La tabella precedente era sbagliata, e il metro con lei.** Contava le occorrenze della
+*parola* nella classe: per `visual` il 65% erano `visually-hidden`, e il resto erano le
+parti interne dello stesso blocco. Per `masonry` erano dieci righe `<!--#set
+var="masonry_resources" value="off" -->`, cioè la famiglia **spenta** in tutte e dieci le
+pagine. E `tabs` non era nemmeno in elenco.
+
+Il metro nuovo: **quanti blocchi veri ci sono nelle dieci pagine**, contati sulla classe
+radice della famiglia, e in quante pagine compaiono.
+
+| # | Famiglia | Blocchi | Pagine | Radice contata | Stato |
+|---|---|---|---|---|---|
+| 1.1 | **caroselli / swiper** | **14** | **6** | `swiper-container` | ✅ chiusa il 17/09 |
+| 1.2 | **contextual** | **6** | 3 | `contextual-object` | da fare |
+| 1.3 | **form** | 5 | 1 | `form-control` · `form-select` · `form-check` | da fare |
+| 1.4 | **timeline** | 3 | 1 | `timeline` | da fare |
+| 1.5 | **tabelle** | 2 | 2 | `<table` | da fare |
+| 1.6 | **tabs** | 2 | 1 | `nav-tabs` | **non era in coda**: è l'involucro del carosello 00 |
+| 1.7 | **visual** | 2 | 2 | `section-visual` | ✅ chiusa il 17/09 |
+| 1.8 | **gallery** | 1 | 1 | `swiper-media-gallery` | è uno Swiper con miniature |
+| 1.9 | **box / rack** | 2 | — | `box-wrap` · `box-rack` | vivono **dentro** l'intro, già passata |
+| 1.10 | **masonry** | **0** | 0 | `masonry_resources=off` in tutte e dieci | nessuna àncora nelle pagine |
+| 1.11 | accordion · modal · nav-v · tag | **0** | 0 | — | solo vetrine |
 
 **Dentro ogni famiglia**, e non come passata separata:
 - portare le varianti sulle **tele del kit** e appuntare il modo di `Layout`;
@@ -64,7 +76,9 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.11 | **Forma solo-icona del bottone** (`btn-cta`: quadrato 46 / 38): `comp-standard-button` non ce l'ha, oggi si aggira con un `FIXED 38` sulle istanze | famiglia bottoni, da fare prima di P3 |
 | 4.12 | **`comp-card-simple-text`**: riga data alta 34 dove il kit ne ha 22.4, e distacco dal titolo 8 dove il kit ha 16 (`mb-3`). Netto +2 per card | famiglia card, misurato il 17/09 |
 | 4.13 | **`justify-content-xxl-center` del carosello 00**: unica occorrenza del kit, centra la CTA da 1400. Booleano sull'atomo o scarto nominato? | da decidere quando si compone `index` |
-| 4.14 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
+| 4.14 | **`mod-visual-accent` non ha àncora nel kit** (nessun badge su un visual esiste in `dist/` né in `docs/`), ma ha 5 istanze vive: 1 su «RFA 2025», 4 su «Backup» | da decidere: è roba di progetto, non del kit |
+| 4.15 | **`overlay = light`** (bianco 60%) esiste nel kit, usato una volta in vetrina: farne un asse o no | famiglia visual |
+| 4.16 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
 
 ---
 
@@ -72,5 +86,5 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 
 Fondamenta · pulizia del file · bottoni · pill-button · rail · card (due passate) · tema
 scuro (modello) · header e footer · **intro** (boxed, fotografica, moduli, forma piana) ·
-briciole · titoli · **caroselli (assi `slides` e `pi-position`)**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
+briciole · titoli · **caroselli** (assi `slides` e `pi-position`) · **visual**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
 sulle immagini a 0×0, e l'appuntamento del modo `Layout` sulle varianti di breakpoint.

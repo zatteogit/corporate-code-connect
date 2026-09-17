@@ -728,3 +728,42 @@ da 1400 centra la CTA. L'atomo segue gli altri quattro; il caso resta da decider
 **La famiglia caroselli è chiusa.** Quello che resta appartiene ad altre famiglie: il +2 per
 card di `comp-card-simple-text`, i 4–5 di `comp-intestazione-fascia`, la forma solo-icona del
 bottone. Prossima: **visual** (72 usi).
+
+## 17/09 — visual: il peso era sbagliato di dieci volte, e i nomi sono invertiti
+
+**Il censimento prima del lavoro.** `CODA.md` dava alla famiglia visual «72 usi», seconda
+solo ai caroselli. Ma 47 di quelle 72 occorrenze sono `visually-hidden`, un'utility di
+accessibilità; delle 25 rimaste, quasi tutte sono le parti interne dello stesso blocco.
+I blocchi veri nelle dieci pagine sono **due**. Vale la regola che sta in `CLAUDE.md`: un
+censimento che accusa mezza popolazione descrive il proprio predicato.
+
+Ho quindi **rifatto il metro per tutta la P1**, contando i blocchi veri sulla classe radice:
+caroselli 14 in 6 pagine · contextual 6 in 3 · form 5 · timeline 3 · tabelle 2 · **tabs 2**
+(non era nemmeno in coda) · visual 2 · gallery 1 · box/rack 2 (dentro l'intro, già fatta) ·
+**masonry 0** — le dieci pagine aprono tutte con `masonry_resources=off`.
+
+**I nomi in Figma sono invertiti.** `mod-visual-minimal type=single` è il `.visual.mode-minimal`
+del kit; `double` e `triple` sono il `.visual` nudo. Il set si chiama «minimal» ma due
+varianti su tre non lo sono. E `mod-visual-accent` **non corrisponde a niente nel kit**:
+nessun badge sopra un visual esiste in `dist/` né in `docs/`.
+
+**Cosa era sbagliato**: overlay a 0.8 (il kit lo vuole nero al **40%**), `.visual-body` con
+padding 16/64 e 64/12 dove il kit ha **24/48**, gap titolo→CTA 32 invece di **16**, niente
+`mb-3` sotto la CTA, `minWidth 360` sulle colonne dove `col-md-6` impila a **768** (cioè
+384), nel `single` mancavano sia il livello `.visual-body` sia la colonna
+`col-md-9 col-lg-7 col-xl-6`, e — la più grossa — **`type=triple` era FIXED a 400 e il terzo
+pannello sbordava fuori dal frame**.
+
+**Dopo**, contro il kit a 1024: `single` 272 contro 272, corpo 190 contro 190.81; `double`
+pannelli 512×400 contro 512×400; `triple` 800 con 2+1, come il kit. **Zero.**
+
+Creata `mod-visual/minimal/text-width`, che alias-a `BS/col-inner/12·12·9·7·6·6` — le
+variabili Bootstrap di colonna che la libreria aveva già e che nessuno stava usando qui.
+
+**Residui nominati**: `mod-visual-accent` senza àncora ma con 5 istanze vive (RFA 2025 e
+Backup) — decisione da prendere, non da eseguire; `.visual.mode-multi` della vetrina **non
+ha CSS** (terza classe inerte dopo `.swiper-wrap-controls` e `.equalize-group`); la colonna
+di testo a lg misura 536 contro 517.33, perché a 1024 il padding del body stringe il
+container a 928 e Figma non ha percentuali.
+
+**Prossima**: contextual (6 blocchi in 3 pagine).
