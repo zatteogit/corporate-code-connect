@@ -38,6 +38,11 @@ const OUT = arg('out', '')
 // documento, e misura lo stesso provino nel tema scuro. Serve per confrontare i due
 // temi elemento per elemento invece di leggere le regole CSS.
 const TEMI = arg('temi', arg('tema', 'light')).split(',').map(t => t.trim()).filter(Boolean)
+// `--scorri=N` scorre di N pixel PRIMA di misurare. Va usato SOLO per gli stati che
+// esistono unicamente dopo uno scorrimento — l'header sticky, i suoi cloni — perché
+// scorrere muove anche i caroselli e le animazioni al viewport: ogni altra misura si
+// fa a pagina fermja. La colonna `scroll` del TSV dice a che offset è stata presa.
+const SCORRI = Number(arg('scorri', 0))
 if (!SELETTORI.length) { console.error('serve --selettori=".card,.container"'); process.exit(2) }
 let errori = 0
 const artefattiWrap = []
@@ -123,6 +128,10 @@ try {
         })
         await pg.addStyleTag({ content: '*,*::before,*::after{animation:none!important;transition:none!important}' })
         if (TEMA !== 'light') await pg.evaluate(t => document.documentElement.setAttribute('data-bs-theme', t), TEMA)
+        if (SCORRI > 0) {
+          await pg.evaluate(y => window.scrollTo(0, y), SCORRI)
+          await pg.waitForTimeout(600)   // lo sticky del kit reagisce su scroll, non subito
+        }
         await pg.waitForTimeout(400)
 
         const misure = await pg.evaluate(({ SELETTORI, STILI, MAX }) => {
@@ -148,7 +157,7 @@ try {
           return fuori
         }, { SELETTORI, STILI, MAX })
 
-        for (const m of misure) righe.push({ pagina: nome, larghezza: L, tema: TEMA, ...m })
+        for (const m of misure) righe.push({ pagina: nome, larghezza: L, tema: TEMA, scroll: SCORRI, ...m })
       } catch (e) {
         righe.push({ pagina: nome, larghezza: L, tema: TEMA, errore: e.message })
         errori++
@@ -161,7 +170,7 @@ try {
   for (const f of artefatti) if (existsSync(f)) unlinkSync(f)
 }
 
-const colonne = ['pagina', 'larghezza', 'tema', 'sel', 'i', 'cls', 'w', 'h', 'x', 'y', ...STILI, 'errore']
+const colonne = ['pagina', 'larghezza', 'tema', 'scroll', 'sel', 'i', 'cls', 'w', 'h', 'x', 'y', ...STILI, 'errore']
 const tsv = [colonne.join('\t'), ...righe.map(r => colonne.map(c => (r[c] ?? '')).join('\t'))].join('\n') + '\n'
 process.stdout.write(tsv)
 if (OUT) { mkdirSync(join(ROOT, OUT, '..'), { recursive: true }); writeFileSync(join(ROOT, OUT), tsv) }

@@ -70,6 +70,8 @@ correzione del blu.
    `#0d1d3d` all'88% in dark — il secondo è uno dei blu inventati, e va rifatto) e
    `comp-intro/headings-col/surface` (`#fafcfe` all'88% nei due modi). `#fafcfe` non è
    nella palette del kit: va trovata l'ancora o dichiarato che è un'invenzione.
-3. **`body/background/alt` in light** è `#f3f3f3` (greyscale/95) dove `.bg-neutral` del
-   kit è `#f5f5f7` (greyscale/97): residuo da chiudere dopo aver verificato che
-   `alt` modelli davvero `.bg-neutral`.
+3. ~~**`body/background/alt` in light** è `#f3f3f3` dove `.bg-neutral` è `#f5f5f7`:
+   residuo da chiudere.~~ **Chiuso il 17/09 misurando il footer**: `#f3f3f3` è la fascia
+   bassa del footer (`.section-footer-extra`), e `alt` la modella correttamente.
+   `#f5f5f7` è `.bg-neutral`, una **seconda** tinta di fascia — quella, invece, non ha
+   ancora un token (v. `header-footer.md`).
