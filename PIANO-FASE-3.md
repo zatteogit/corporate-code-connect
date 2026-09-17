@@ -215,3 +215,56 @@ quella fascia da 773.31 chiude **due pagine su dieci**.
 - `footer.shtml`: **835.61** (la vetrina, con tutto acceso)
 
 `mod-footer` ha già `variant=default|mini` (451 / 197.5): il caso «solo extra» a 158 non c'è.
+
+## La prima fascia di carosello vera: 418 contro 422.41 (17/09)
+
+Composta `#swiper003` di `sub-investitori` a 1024 — `carousel-swiper-03a`, che ricorre anche
+in `index` — con due soli pezzi: `mod-cardset-carousel` (pi-position=track, slides=3) e le
+sei card nello slot. Il modulo **porta già la sua `comp-intestazione-fascia`**: la prima
+versione ne aveva una in più, ed era un doppione.
+
+| pezzo | Figma | kit |
+|---|---|---|
+| intestazione di fascia | 80 | **84.41** |
+| card | **296×224** | **296×224** ✓ |
+| controlli | **38** | **38** ✓ |
+| **fascia** | **418** | **422.41** |
+
+Lo scarto è **−4.41**, ed è tutto `comp-intestazione-fascia`: un rilievo già in coda
+(famiglia titoli). L'anatomia della fascia — padding 24 sopra, gap 24 fra titolo e card,
+gap 28 fra card e controlli, padding 0 sotto — cade al centesimo.
+
+### Cosa è servito per portare la card da 186 a 224
+
+Quattro difetti di `comp-card-simple-text`, misurati uno per uno (era la voce 4.12, che
+diceva «netto +2 per card»: il conto vero è **−38**, e le cause sono quattro):
+
+| | Figma prima | kit | |
+|---|---|---|---|
+| riga della data | **34** | **24** | il frame `date` aveva padding 4/4 e un `text-wrap` con altri 2/2; e il testo era `label/label-small` (semibold) dove `.card-date` è **16/150% peso 400** |
+| stacco data → titolo e titolo → bottoni | 8 | **16** | `mb-3` sopra, 8 di `.card-body` + 8 di `.card-footer` sotto |
+| paragrafo | acceso | **commentato nell'include** | `has-abstract=false` |
+| blocco dei link | una **riga** da 46 | una **colonna** da 84 | `.d-flex.flex-column.gap-2`: due link, 38 + 8 + 38 |
+
+E un pezzo che mancava: il **secondo link** era un nodo nascosto nel componente, e un nodo
+nascosto **non è esposto sull'istanza** — `cta-wrap.children` ne mostrava uno solo. Aggiunta
+la booleana `has-2nd-CTA`, il kit torna: 16 + 24 + 16 + 52 + 16 + 84 + 16 = **224**.
+
+Quinto, di rimbalzo: il tag nello slot era `.atom-pill type=tag`, alto **34** per un padding
+4/4 che il kit non ha — `.tag.tag-dot` è alto **24**, raggio 4, e in verticale non ha padding
+(solo 14 a sinistra, per il pallino). Corretto sull'atomo.
+
+### Quanto costa una fascia, e in che ordine conviene farle
+
+Una fascia di carosello sono **due istanze e una scelta di card**. Il costo vero non è la
+composizione: è che ogni card del kit scopre i difetti del suo componente Figma, e quelli si
+chiudono una volta per tutte le fasce che la usano. `card-simple-comunicato-01` serve a
+`03a` e `03b`, cioè a tre fasce su tre pagine.
+
+Ordine consigliato, per numero di fasce sbloccate da una card sola:
+1. `card-icon-01` (caroselli **00** e **05a**) → `index`, `sub-investitori`, `foglia-customerexp`
+2. `card-simple-comunicato-01` ✔ **fatta** (03a · 03b) → `sub-investitori`, `index`, `foglia-comunicati`
+3. `card-simple-reactive-01/02` (01 · 05c) → `index`, `foglia-educazione-finanziaria`, `foglia-customerexp`
+4. `card-portrait-01` (02) → `index`
+5. `card-icon-02/03` (05b · 06) → `sub-sostenibilita`
+6. la slide-griglia del **04** (tre `card-simple-evento-01`) → `index`, `sub-investitori`

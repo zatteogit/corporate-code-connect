@@ -74,7 +74,7 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.9 | `SEGNALAZIONI-KIT.md`: otto voci da mandare al team HTML | da mandare |
 | 4.10 | **I moduli non portano il breakpoint, lo portano gli atomi** | **decisa il 17/09**: `slides` sui caroselli, `breakpoint` altrove. Resta il prezzo, nominato: un asse solo non distingue lg da xl (ritmo 28 contro 48) né xs da sm |
 | 4.11 | **Forma solo-icona del bottone** (`btn-cta`: quadrato 46 / 38): `comp-standard-button` non ce l'ha, oggi si aggira con un `FIXED 38` sulle istanze | famiglia bottoni, da fare prima di P3 |
-| 4.12 | **`comp-card-simple-text`**: riga data alta 34 dove il kit ne ha 22.4, e distacco dal titolo 8 dove il kit ha 16 (`mb-3`). Netto +2 per card | famiglia card, misurato il 17/09 |
+| 4.12 | ~~**`comp-card-simple-text`**~~ | **fatta il 17/09**: il conto vero era **−38 per card**, non +2, e le cause erano quattro — riga data 34 contro 24 (padding 4/4 più un `text-wrap` da 2/2, e stile semibold dove il kit è peso 400), stacchi 8 contro 16, paragrafo acceso dove l'include del kit lo ha commentato, e i link in riga dove il kit li mette in colonna (38 + 8 + 38). Più la booleana `has-2nd-CTA`, che mancava: un nodo nascosto nel componente non è esposto sull'istanza. Card **296×224 = il kit** |
 | 4.13 | **`justify-content-xxl-center` del carosello 00**: unica occorrenza del kit, centra la CTA da 1400. Booleano sull'atomo o scarto nominato? | da decidere quando si compone `index` |
 | 4.14 | **`mod-visual-accent` non ha àncora nel kit** (nessun badge su un visual esiste in `dist/` né in `docs/`), ma ha 5 istanze vive: 1 su «RFA 2025», 4 su «Backup» | da decidere: è roba di progetto, non del kit |
 | 4.15 | **`overlay = light`** (bianco 60%) esiste nel kit, usato una volta in vetrina: farne un asse o no | famiglia visual |
@@ -94,7 +94,12 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.30 | **Ritmo verticale della gallery**: 32 in Figma (gap del `col`), 24+24+24 nel kit. Le miniature in fila stanno in `.atom-card-carousel-controls`, già chiuso sui numeri del carosello: allinearlo alla gallery tocca un atomo condiviso | da decidere |
 | 4.31 | **Bottone sovrapposto alla slide della gallery** (`comp-standard-button` con `video-library`, 56×46, assoluto): l'include del kit ha solo `.ratio`, immagine e didascalia. Plausibile per gli elementi video («foto o video» nella descrizione), ma il kit non lo mostra. Come `state=hover` della miniatura, dove il kit cambia solo il cursore | da decidere |
 | 4.32 | **Stili di testo nuovi da approvare**: `asset-specific/table/{heading,row-header,cell,figcaption}` e `asset-specific/tabs/label-{xs,md}`. Nessuno stile esistente copriva 18/150% ai tre pesi della tabella né 24-28/150% peso 500 delle tab; la libreria usa già `asset-specific/*` per i casi di questo tipo | da portare al team |
-| 4.16 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
+| 4.33 | ~~**Padding verticale dei moduli**~~ (era 4.16) | **risolta da una misura il 17/09**: `main .section` del kit non ha padding, e il 48 delle fasce con fondo è di `.section-bg`. I moduli-fascia sono andati a 0 (24 sopra per i caroselli, che è il gutter della `.row.g-4`) |
+| 4.34 | **`.atom-pill type=tag` era alto 34** per un padding 4/4 che il kit non ha: `.tag.tag-dot` è 24, raggio 4, senza padding verticale. Corretto. Resta da vedere se `type=badge` (34) e `type=default` (32) hanno un'ancora | fatto in parte |
+| 4.35 | **Lo slot `tag` di `comp-card-simple-text` resta a 33 nelle varianti `elevation=none`**: il contenuto è alto 24 ma lo slot non scende. Le fasce del kit usano `elevation=default`, quindi non blocca | pulizia |
+| 4.36 | **`comp-intestazione-fascia` è alta 80 dove il kit ne rende 84.41**: il testo del titolo è giusto (36 contro 36.41), lo scarto sta nei gap interni di `.content-heading.separator`. È l'ultimo residuo della prima fascia di carosello composta | famiglia titoli |
+| 4.37 | **Il footer «solo extra» a 158** non esiste: `mod-footer` ha `default` (451) e `mini` (197.5), ma `foglia-educazione-finanziaria` ha la fascia info alta zero | serve per quella pagina |
+| 4.16 | ~~**Padding verticale dei moduli**~~ | vedi 4.33 |
 
 ---
 
