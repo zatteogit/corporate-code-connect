@@ -49,6 +49,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   soglia xs come «design floor»). Un rilievo resta un rilievo, ma cambia di tono.
 - **Il modo predefinito di `Layout` è `xs`**: cambiare un valore a xs si propaga a ogni
   istanza non appuntata a un altro modo. Prima di scrivere, seguire gli alias entranti.
+- **Anche un frame di pagina che compone istanze responsive deve appuntare il modo di
+  `Layout`**: senza, tutto dentro si risolve al modo predefinito. Misurato il 17/09 sul
+  pilota della fase 3: il footer a 1024 dava **643.50** invece di 378.50, perché le sue
+  fasce prendevano il `maxWidth` di xs (575) e i container quello fluido (9999).
 - **Una variante di breakpoint deve appuntare il modo di `Layout`**
   (`setExplicitVariableModeForCollection`): senza, i token responsive si risolvono sul modo
   della tavola e non sulla larghezza della variante — misurato il 17/09, la variante `xs`

@@ -488,3 +488,32 @@ Header e intro cadono sul kit: **108 contro 108** e **204 contro 203.78** a 1024
 Dall'inventario degli include: **due pagine su dieci si compongono oggi** (foglia-manager e
 comunicati), una è quasi pronta (menu, manca il drilldown) e le altre sette aspettano la
 famiglia **swiper** — che è già P1.1 per peso, quindi l'ordine della coda regge.
+
+### Il footer alla larghezza di pagina — e il modo che mancava al frame (17/09)
+
+Il footer del pilota **non era rotto**: il frame «foglia-manager @1024» non aveva il modo di
+`Layout` appuntato, quindi tutto dentro si risolveva a **xs** — le fasce prendevano il
+`maxWidth` di xs (575), i container quello fluido (9999). Appuntato `lg`, il footer è passato
+da **643.50 a 378.50** senza toccare un nodo. È la regola delle varianti, che vale anche per
+i frame di pagina: scritta in `CLAUDE.md`.
+
+Poi le misure vere, dal DOM: la fascia info del kit è `.row.my-4.my-md-3.py-md-4` — 16 di
+margine più 24 di padding, **40 per lato** — e la fascia bassa è `.row.my-4`, **24 per lato**;
+in Figma erano 64 e 16. Il kit ha **due badge partner affiancati** a ogni larghezza (220×110 e
+150×70, che a 360 si dividono la riga in proporzione): in Figma ce n'era uno, in uno slot
+verticale. Slot orizzontale, secondo badge come segnaposto, e la fascia bassa cade **al
+pixel**: 158.00 contro 158.
+
+Trovato anche un capo di riga che costava 56: nella fascia bassa `left` (650) e `logos` (386)
+non stavano nei 960 del container, che ha `WRAP`. Nel kit sono due `col-lg-6` da 480: messi a
+`FILL`, il capo sparisce.
+
+Resta **−63.80** sulla fascia info, e ha un nome: il testo legale nel kit è una **lista di
+quattro voci** (una va a capo e ne vale 48) preceduta da un `h6`, 204.80 in colonna; in Figma
+è un solo blocco di testo da 120.
+
+Stato del pilota: header **108/108**, intro **204/203.78** a 1024 e **335.45/336.05** a 360.
+Le due fasce già fatte cadono entro mezzo pixel.
+
+⚠ `targetAspectRatio` è sola lettura su un RECTANGLE: i badge non tengono il rapporto da
+soli, quindi a xs sono fissati ai valori resi dal kit.

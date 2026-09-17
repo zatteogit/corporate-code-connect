@@ -14,7 +14,7 @@ Il peso delle famiglie non è un'opinione: è il numero di occorrenze della clas
 |---|---|---|---|
 | 0.1 | **Migrazione `Theme`** — 62 variabili identiche fuori, 70 dentro (`PROPOSTA-TEMA.md`, quattro passi) | ogni misura di colore e la tendina dei modi dipendono da qui; più si aspetta, più binding ci sono da spostare | **grande** (4 passi, più sessioni) |
 | 0.2 | ~~Rigenerare `kit-altezze.tsv`~~ | **fatto il 17/09: 70 misure, zero differenze.** Il file era già giusto e i segnaposto impaginano come le foto vere | — |
-| 0.3 | **Footer alla larghezza di pagina** | il pilota della fase 3 lo misura **+192.70 a 1024** (643.50 contro 450.80): sta nella pila di tutte e dieci le pagine | media |
+| 0.3 | ~~Footer alla larghezza di pagina~~ | **quasi chiuso il 17/09** (`scratchpad/famiglie/footer-pagina.md`): la fascia bassa cade al pixel a 1024, resta **−63.80** sulla fascia info — il testo legale è una lista di quattro voci nel kit e un blocco unico in Figma | piccola |
 
 ## P1 — Famiglie, in ordine di peso nel kit
 
