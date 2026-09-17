@@ -1126,3 +1126,82 @@ ha, perché `has-img=false` esiste solo con `bg-color=alt`.
 Prossimo passo: comporre le fasce centrali **per famiglia**, non per pagina — i caroselli
 sono 14 fasce su nove pagine, `section-context` e `section-visual` tornano in tre pagine
 ciascuna.
+
+## 17/09 — i caroselli per famiglia: il modello ha tre assi, non due
+
+Composte le fasce di carosello **per famiglia** invece che per pagina, e la prima cosa fatta
+è stata smettere di chiamare «asse `slides`» tre cose diverse:
+
+1. **`slidesPerView`** — quante slide si vedono. Tre profili, coi breakpoint Swiper
+   **768 · 992 · 1400**: `1·2·3·4` (00 · 02 · 03), `1·2·3·3` (01 · 05 · 06), `1·2·2·2` (04).
+   A sm se ne vede **una**, non due. E il breakpoint alto è 1400, quindi a xl si è ancora al
+   valore di lg.
+2. **La geometria della traccia** — `full` (375 · 564 · 744 · 984 · 1164 · 1344) e `inset`
+   (uguale fino a lg, poi 974 e 1124, perché da xl la `.swiper` rientra di 71 e 86 per
+   lasciare fuori le frecce).
+3. **`data-pi-position`** — `default` (niente margine negativo in cima, 24 sotto), `track`
+   (−24 in cima, 4 sotto, e da xl come `default`), `track-over` (0 in cima, 4 sotto). Nel kit
+   solo **03b** è `default`.
+
+La slide **si ricava**: `(traccia − 48 − 24·(n−1)) / n`, col padding della `.swiper` a 12
+invece di 24 a xs. Cinque combinazioni in uso, cinque token.
+
+**L'errore che mi ha insegnato di più in tutta la fase 3**: `gap-heading` valeva 48 da xl (il
+kit ha 24) e `gap-controls` 48 (il kit ha 72). La **somma** tornava, quindi ogni fascia di
+carosello misurava giusta e passava il collaudo. Si è visto solo componendo la fascia 2 di
+`index`, dove l'intestazione sta **fuori** dal modulo e l'errore non si annulla più. Quando
+una fascia torna, verificare gli **addendi**, non il totale.
+
+## 17/09 — la famiglia card: quasi tutto era già lì
+
+Le dieci fasce di carosello che restavano erano bloccate dalle **card**, non dai caroselli.
+Mappato ogni include del kit sul suo componente Figma, e il bilancio è stato quasi tutto in
+verifica invece che in costruzione:
+
+- `card-icon-02` mancava davvero: aggiunto come `size=small` (icona 24, titolo 24, corpo
+  `.card-text`), 145,64 a 216 di larghezza.
+- `card-simple-reactive-01/02` **non serviva costruirlo**: `comp-card-simple-reactive`
+  combaciava già col kit al pixel. Mancava una booleana (`has-abstract`) e c'era un pavimento
+  di `minWidth` di troppo.
+- `card-portrait-01` era una variabile: `max-width: 22.25rem` = **356 costante**, rapporto
+  2:3, quindi `min(slide, 356)` in larghezza e × 1,5 in altezza. Più `lockAspectRatio()` sulle
+  undici varianti, perché sono disegnate su 360.
+- `card-simple-evento-01` era quattro booleane su `comp-card-simple-text`, e
+  `.atom-swiper-slide-grid` era **già esatta** (456×582 a xs, 636×406 a xxl).
+
+**Tre `max-width` sbagliati** venivano dalla stessa abitudine: legare la larghezza di una card
+al token responsive della slide. Ma la resa è il **minimo** fra la slide e la `max-width`
+dichiarata, e per `card-icon` (378) e `card-portrait` (356) quella è costante. Legata a
+`comp-card/default/card-max-width`, che a xxl vale 306, la card-icon restava 306 invece di
+342,66 e il corpo andava a tre righe: +24 sulla fascia.
+
+Composte così sette fasce nuove: 01 (index 3, fef 4), 05b (sub-sostenibilita 2), 06
+(sub-sostenibilita 4), 05c (customerexp 10), 02 (index 5), 04b (sub-investitori 4), 04a
+(index 8) — quest'ultima a **zero esatto** su tutte e sei le tele.
+
+## 17/09 — l'ordine delle fasce di `index`, rotto e riparato
+
+Inserendo il carosello 02 ho scritto `m.children[5]` con la sola guardia «il nome comincia per
+DA COMPORRE». Il figlio 5 **era** un segnaposto, ma quello della fascia **4**
+(`section-bg.section-spit.bg-primary`): la fascia 4 è finita cancellata e la 5 duplicata.
+`index` è andata fuori di +165,92 / +161,27 / −29,47 / +170,17 / +365,94 / +276,13 — e il
+collaudo l'ha visto **solo sul totale**, alla fine del giro.
+
+Riparata rimettendo il segnaposto della fascia 4 al suo posto (692,84 / 665,75 / 765,16 /
+469,94 / 408,34 / 423,13) e scambiando i figli. Nel farlo è venuta fuori un'altra cosa:
+**l'indice di `insertChild(i, nodo)` si riferisce alla lista prima della rimozione**, quindi
+spostare un nodo di una posizione in avanti è un non-fare. Per mettere un nodo dopo il
+fratello che lo segue si sposta **il fratello indietro**: quella mossa dà lo stesso risultato
+con entrambi i modelli di indice.
+
+Dopo la riparazione `index` chiude a −4,95 / −3,80 / −3,12 / −2,29 / −2,13 / −2,16, che è il
+residuo sub-pixel delle sei fasce composte sommato per pagina.
+
+**Le 60 tele, adesso**: otto pagine su dieci entro ±5 a ogni tela. I tre scarti che restano
+sono nominati — `+24,22` su `sub-sostenibilita` a xxl (metrica del font, CODA 4.75),
+`−36,37`/`−35,70` su `foglia-customerexp` a sm/md (foto del boxed-02, 4.57, più il −4,1
+costante del 05c, 4.74), `−6,03` su `sub-investitori` da xl (timeline, 4.24).
+
+Prossimo passo: le fasce che restano a segnaposto sono i corpi di pagina (`section` semplici),
+le `section-visual` / `section-context` / `section-spit`, la modalità griglia del carosello 06
+da lg (4.64) e la barra a pillole (4.29/4.63).

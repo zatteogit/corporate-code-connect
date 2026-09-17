@@ -1,0 +1,19 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	body > main > *	0	visually-hidden	1	1	-1	95	
+index	375	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	375	461	0	96	
+index	375	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	375	544.0625	0	557	
+index	375	light	0	body > main > *	3	section swiper-container position-relative	375	713.1563	0	1109.0625	
+index	375	light	0	body > main > *	4	section section-bg section-spit bg-primary	375	692.8438	0	1854.2188	
+index	375	light	0	body > main > *	5	section swiper-container position-relative	375	863.7188	0	2555.0625	
+index	375	light	0	body > main > *	6	section section-visual	375	800	0	3450.7813	
+index	375	light	0	body > main > *	7	section swiper-container position-relative	375	524.8125	0	4258.7813	
+index	375	light	0	body > main > *	8	section	375	868	0	4847.5938	
+index	834	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+index	834	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	834	470	0	108	
+index	834	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	834	513.9688	0	578	
+index	834	light	0	body > main > *	3	section swiper-container position-relative	834	653.5	0	1115.9688	
+index	834	light	0	body > main > *	4	section section-bg section-spit bg-primary	834	765.1563	0	1817.4688	
+index	834	light	0	body > main > *	5	section swiper-container position-relative	834	738.8125	0	2606.625	
+index	834	light	0	body > main > *	6	section section-visual	834	400	0	3393.4375	
+index	834	light	0	body > main > *	7	section swiper-container position-relative	834	422.4063	0	3817.4375	
+index	834	light	0	body > main > *	8	section	834	808	0	4335.8438	

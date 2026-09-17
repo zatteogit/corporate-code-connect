@@ -951,3 +951,68 @@ mancavano e servono a ogni carosello senza bottone.
 - **Un override di `textCase` o `lineHeight` sopravvive al cambio di stile** e vince in
   silenzio. E il valore riletto subito dopo la scrittura è spesso ancora quello vecchio: la
   card del 06 sembrava sbagliata per due giri, e in realtà era già giusta.
+
+## Le ultime due card, e tre fasce nuove (17/09)
+
+### `card-portrait-01` → `comp-card-portrait`
+
+Il kit dichiara `.card.card-portrait { max-width: 22.25rem }`, cioè **356 a ogni tela**, e un
+rapporto **2:3**. Quindi la larghezza resa è `min(slide, 356)` e l'altezza è larghezza × 1,5:
+
+| tela | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| slide (traccia piena, 1·2·3·4) | 351 | 516 | 336 | 296 | 356 | 306 |
+| card = `min(slide, 356)` | 351 | **356** | 336 | 296 | 356 | 306 |
+| altezza = card × 1,5 | 526,5 | 534 | 504 | 444 | 534 | 459 |
+
+Due scritture: `comp-card-portrait/max-width` = 356 costante, e `lockAspectRatio()` sulle
+undici varianti — sono disegnate su 360, quindi senza il blocco a 375 restavano alte come a
+360.
+
+**Fascia 5 di `index` (carosello 02)**: composta alle sei tele, slide esatte al pixel
+(scarto 0 su tutte e sei), fascia a −1,22 / −0,81 / −0,81 / −0,41 / −0,41 / −0,41.
+
+### `card-simple-evento-01` → `comp-card-simple-text`
+
+Non c'era niente da costruire. È `comp-card-simple-text` con `has-abstract=false`,
+`has-CTAs=true`, `has-2nd-CTA=false`, `has-details=false` e lo slot `tag` vuoto. E
+**`.atom-swiper-slide-grid` era già esatta**: 456×582 a xs (tre card impilate, gap 24) e
+636×406 a xxl (una `row` di due card da 306 più una da 636).
+
+Serviva un token solo: `mod-cardset/carousel/track-over/padding-top` = 48·48·48·48·24·24,
+il `padding-top` della section esterna che avvolge 04a e 04b — reso 28 a xs/sm e 34 da md,
+perché il margine negativo della `.swiper` se ne mangia una parte.
+
+**Fascia 4 di `sub-investitori` (04b)**: −0,41 alle sei tele.
+**Fascia 8 di `index` (04a)**: **0 esatto** alle sei tele.
+
+### La riparazione dell'ordine delle fasce di `index`
+
+Inserendo il carosello 02 ho scritto `m.children[5]` con la sola guardia «il nome comincia
+per DA COMPORRE». Il figlio 5 **era** un segnaposto, ma della fascia **4**
+(`section-bg.section-spit.bg-primary`): la fascia 4 è finita cancellata e la 5 duplicata.
+Sei tele fuori di +165,92 / +161,27 / −29,47 / +170,17 / +365,94 / +276,13, e il collaudo
+l'ha visto solo sul totale.
+
+Riparata scambiando i figli 5 e 7 e rimettendo il margine in mezzo. Da qui in poi la guardia
+legge **il numero di fascia**, non la famiglia.
+
+### Censimento dopo la famiglia card
+
+| pagina | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| index | −4,95 | −3,80 | −3,12 | −2,29 | −2,13 | −2,16 |
+| sub-investitori | +0,16 | +1,18 | +2,19 | +1,97 | −6,03 | −6,03 |
+| sub-sostenibilita | −2,18 | −1,99 | −1,56 | −0,96 | −0,97 | **+24,22** |
+| foglia-educazione-finanziaria | −2,31 | −1,57 | −1,10 | −1,08 | −0,91 | −0,94 |
+| foglia-comunicati | −0,81 | −0,81 | +0,20 | +0,21 | +0,21 | +0,20 |
+| foglia-customerexp | −4,51 | **−36,37** | **−35,70** | −3,91 | −3,89 | −3,93 |
+| footer | −0,41 | −0,41 | −0,61 | −0,61 | −0,61 | −0,61 |
+| foglia-manager | −0,19 | −0,18 | +0,42 | +0,42 | +0,42 | +0,42 |
+| comunicati | −0,59 | −0,18 | +0,21 | +0,20 | +0,20 | +0,21 |
+| menu | −0,19 | −0,18 | +0,42 | +0,42 | +0,42 | +0,42 |
+
+I tre scarti in grassetto sono nominati: `+24,22` è la 4.75 (metrica del font sul corpo della
+card 05b a xxl), `−36,37`/`−35,70` sono la 4.57 (foto del boxed-02, −32) più la 4.74 (05c,
+−4,1 costante). Il `−6,03` di `sub-investitori` da xl è la timeline (4.24). Tutto il resto è
+il residuo sub-pixel delle fasce composte, che si somma per pagina.

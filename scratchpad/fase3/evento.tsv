@@ -1,0 +1,145 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	padding-top	padding-bottom	errore
+sub-investitori	375	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	660	12	1540.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	351	660	387	1540.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .swiper-slide > *	0	row g-4	375	684	0	1516.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .swiper-slide > *	1	row g-4	375	684	375	1516.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card	0	card h-100	351	204	12	1540.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card	1	card h-100	351	204	12	1768.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card	2	card h-100	351	204	12	1996.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card	3	card h-100	351	204	387	1540.875	16px	24px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-body	0	card-body	351	142	12	1540.875	16px	24px	16px	8px	
+sub-investitori	375	light	0	#swiper004 .card-body	1	card-body	351	142	12	1768.875	16px	24px	16px	8px	
+sub-investitori	375	light	0	#swiper004 .card-body	2	card-body	351	142	12	1996.875	16px	24px	16px	8px	
+sub-investitori	375	light	0	#swiper004 .card-body	3	card-body	351	142	387	1540.875	16px	24px	16px	8px	
+sub-investitori	375	light	0	#swiper004 .card-date	0	card-date	89	20	28	1558.875	16px	22.4px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-date	1	card-date	89	20	28	1786.875	16px	22.4px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-date	2	card-date	89	20	28	2014.875	16px	22.4px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-date	3	card-date	89	20	403	1558.875	16px	22.4px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-title	0	card-title h4 fw-medium	319	78	28	1596.875	20px	26px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-title	1	card-title h4 fw-medium	319	78	28	1824.875	20px	26px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-title	2	card-title h4 fw-medium	319	78	28	2052.875	20px	26px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-title	3	card-title h4 fw-medium	319	78	403	1596.875	20px	26px	0px	0px	
+sub-investitori	375	light	0	#swiper004 .card-footer	0	card-footer	351	62	12	1682.875	16px	24px	8px	16px	
+sub-investitori	375	light	0	#swiper004 .card-footer	1	card-footer	351	62	12	1910.875	16px	24px	8px	16px	
+sub-investitori	375	light	0	#swiper004 .card-footer	2	card-footer	351	62	12	2138.875	16px	24px	8px	16px	
+sub-investitori	375	light	0	#swiper004 .card-footer	3	card-footer	351	62	387	1682.875	16px	24px	8px	16px	
+sub-investitori	744	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	582	114	1666.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	516	582	654	1666.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .swiper-slide > *	0	row g-4	540	606	102	1642.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .swiper-slide > *	1	row g-4	540	606	642	1642.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card	0	card h-100	516	178	114	1666.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card	1	card h-100	516	178	114	1868.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card	2	card h-100	516	178	114	2070.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card	3	card h-100	516	178	654	1666.0781	16px	24px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-body	0	card-body	516	116	114	1666.0781	16px	24px	16px	8px	
+sub-investitori	744	light	0	#swiper004 .card-body	1	card-body	516	116	114	1868.0781	16px	24px	16px	8px	
+sub-investitori	744	light	0	#swiper004 .card-body	2	card-body	516	116	114	2070.0781	16px	24px	16px	8px	
+sub-investitori	744	light	0	#swiper004 .card-body	3	card-body	516	116	654	1666.0781	16px	24px	16px	8px	
+sub-investitori	744	light	0	#swiper004 .card-date	0	card-date	89	20	130	1684.0781	16px	22.4px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-date	1	card-date	89	20	130	1886.0781	16px	22.4px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-date	2	card-date	89	20	130	2088.0781	16px	22.4px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-date	3	card-date	89	20	670	1684.0781	16px	22.4px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-title	0	card-title h4 fw-medium	484	52	130	1722.0781	20px	26px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-title	1	card-title h4 fw-medium	484	52	130	1924.0781	20px	26px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-title	2	card-title h4 fw-medium	484	52	130	2126.0781	20px	26px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-title	3	card-title h4 fw-medium	484	52	670	1722.0781	20px	26px	0px	0px	
+sub-investitori	744	light	0	#swiper004 .card-footer	0	card-footer	516	62	114	1782.0781	16px	24px	8px	16px	
+sub-investitori	744	light	0	#swiper004 .card-footer	1	card-footer	516	62	114	1984.0781	16px	24px	8px	16px	
+sub-investitori	744	light	0	#swiper004 .card-footer	2	card-footer	516	62	114	2186.0781	16px	24px	8px	16px	
+sub-investitori	744	light	0	#swiper004 .card-footer	3	card-footer	516	62	654	1782.0781	16px	24px	8px	16px	
+sub-investitori	834	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	660	69	1832.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	660	429	1832.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .swiper-slide > *	0	row g-4	360	684	57	1808.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .swiper-slide > *	1	row g-4	360	684	417	1808.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card	0	card h-100	336	204	69	1832.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card	1	card h-100	336	204	69	2060.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card	2	card h-100	336	204	69	2288.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card	3	card h-100	336	204	429	1832.5781	16px	24px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-body	0	card-body	336	142	69	1832.5781	16px	24px	16px	8px	
+sub-investitori	834	light	0	#swiper004 .card-body	1	card-body	336	142	69	2060.5781	16px	24px	16px	8px	
+sub-investitori	834	light	0	#swiper004 .card-body	2	card-body	336	142	69	2288.5781	16px	24px	16px	8px	
+sub-investitori	834	light	0	#swiper004 .card-body	3	card-body	336	142	429	1832.5781	16px	24px	16px	8px	
+sub-investitori	834	light	0	#swiper004 .card-date	0	card-date	89	20	85	1850.5781	16px	22.4px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-date	1	card-date	89	20	85	2078.5781	16px	22.4px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-date	2	card-date	89	20	85	2306.5781	16px	22.4px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-date	3	card-date	89	20	445	1850.5781	16px	22.4px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-title	0	card-title h4 fw-medium	304	78	85	1888.5781	20px	26px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-title	1	card-title h4 fw-medium	304	78	85	2116.5781	20px	26px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-title	2	card-title h4 fw-medium	304	78	85	2344.5781	20px	26px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-title	3	card-title h4 fw-medium	304	78	445	1888.5781	20px	26px	0px	0px	
+sub-investitori	834	light	0	#swiper004 .card-footer	0	card-footer	336	62	69	1974.5781	16px	24px	8px	16px	
+sub-investitori	834	light	0	#swiper004 .card-footer	1	card-footer	336	62	69	2202.5781	16px	24px	8px	16px	
+sub-investitori	834	light	0	#swiper004 .card-footer	2	card-footer	336	62	69	2430.5781	16px	24px	8px	16px	
+sub-investitori	834	light	0	#swiper004 .card-footer	3	card-footer	336	62	429	1974.5781	16px	24px	8px	16px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	456	582	44	1862.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	456	582	524	1862.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide > *	0	row g-4	480	606	32	1838.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide > *	1	row g-4	480	606	512	1838.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card	0	card h-100	456	178	44	1862.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card	1	card h-100	456	178	44	2064.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card	2	card h-100	456	178	44	2266.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card	3	card h-100	456	178	524	1862.7969	16px	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-body	0	card-body	456	116	44	1862.7969	16px	24px	16px	8px	
+sub-investitori	1024	light	0	#swiper004 .card-body	1	card-body	456	116	44	2064.7969	16px	24px	16px	8px	
+sub-investitori	1024	light	0	#swiper004 .card-body	2	card-body	456	116	44	2266.7969	16px	24px	16px	8px	
+sub-investitori	1024	light	0	#swiper004 .card-body	3	card-body	456	116	524	1862.7969	16px	24px	16px	8px	
+sub-investitori	1024	light	0	#swiper004 .card-date	0	card-date	89	20	60	1880.7969	16px	22.4px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-date	1	card-date	89	20	60	2082.7969	16px	22.4px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-date	2	card-date	89	20	60	2284.7969	16px	22.4px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-date	3	card-date	89	20	540	1880.7969	16px	22.4px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-title	0	card-title h4 fw-medium	424	52	60	1918.7969	20px	26px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-title	1	card-title h4 fw-medium	424	52	60	2120.7969	20px	26px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-title	2	card-title h4 fw-medium	424	52	60	2322.7969	20px	26px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-title	3	card-title h4 fw-medium	424	52	540	1918.7969	20px	26px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card-footer	0	card-footer	456	62	44	1978.7969	16px	24px	8px	16px	
+sub-investitori	1024	light	0	#swiper004 .card-footer	1	card-footer	456	62	44	2180.7969	16px	24px	8px	16px	
+sub-investitori	1024	light	0	#swiper004 .card-footer	2	card-footer	456	62	44	2382.7969	16px	24px	8px	16px	
+sub-investitori	1024	light	0	#swiper004 .card-footer	3	card-footer	456	62	524	1978.7969	16px	24px	8px	16px	
+sub-investitori	1280	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	546	582	82	1930.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	546	582	652	1930.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .swiper-slide > *	0	row g-4	570	606	70	1906.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .swiper-slide > *	1	row g-4	570	606	640	1906.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card	0	card h-100	546	178	82	1930.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card	1	card h-100	546	178	82	2132.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card	2	card h-100	546	178	82	2334.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card	3	card h-100	546	178	652	1930.7969	16px	24px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-body	0	card-body	546	116	82	1930.7969	16px	24px	16px	8px	
+sub-investitori	1280	light	0	#swiper004 .card-body	1	card-body	546	116	82	2132.7969	16px	24px	16px	8px	
+sub-investitori	1280	light	0	#swiper004 .card-body	2	card-body	546	116	82	2334.7969	16px	24px	16px	8px	
+sub-investitori	1280	light	0	#swiper004 .card-body	3	card-body	546	116	652	1930.7969	16px	24px	16px	8px	
+sub-investitori	1280	light	0	#swiper004 .card-date	0	card-date	89	20	98	1948.7969	16px	22.4px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-date	1	card-date	89	20	98	2150.7969	16px	22.4px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-date	2	card-date	89	20	98	2352.7969	16px	22.4px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-date	3	card-date	89	20	668	1948.7969	16px	22.4px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-title	0	card-title h4 fw-medium	514	52	98	1986.7969	20px	26px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-title	1	card-title h4 fw-medium	514	52	98	2188.7969	20px	26px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-title	2	card-title h4 fw-medium	514	52	98	2390.7969	20px	26px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-title	3	card-title h4 fw-medium	514	52	668	1986.7969	20px	26px	0px	0px	
+sub-investitori	1280	light	0	#swiper004 .card-footer	0	card-footer	546	62	82	2046.7969	16px	24px	8px	16px	
+sub-investitori	1280	light	0	#swiper004 .card-footer	1	card-footer	546	62	82	2248.7969	16px	24px	8px	16px	
+sub-investitori	1280	light	0	#swiper004 .card-footer	2	card-footer	546	62	82	2450.7969	16px	24px	8px	16px	
+sub-investitori	1280	light	0	#swiper004 .card-footer	3	card-footer	546	62	652	2046.7969	16px	24px	8px	16px	
+sub-investitori	1920	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	636	406	312	1906.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	636	406	972	1906.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .swiper-slide > *	0	row g-4	660	430	300	1882.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .swiper-slide > *	1	row g-4	660	430	960	1882.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card	0	card h-100	306	204	312	1906.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card	1	card h-100	306	204	642	1906.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card	2	card h-100	636	178	312	2134.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card	3	card h-100	306	204	972	1906.7969	16px	24px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-body	0	card-body	306	142	312	1906.7969	16px	24px	16px	8px	
+sub-investitori	1920	light	0	#swiper004 .card-body	1	card-body	306	142	642	1906.7969	16px	24px	16px	8px	
+sub-investitori	1920	light	0	#swiper004 .card-body	2	card-body	636	116	312	2134.7969	16px	24px	16px	8px	
+sub-investitori	1920	light	0	#swiper004 .card-body	3	card-body	306	142	972	1906.7969	16px	24px	16px	8px	
+sub-investitori	1920	light	0	#swiper004 .card-date	0	card-date	89	20	328	1924.7969	16px	22.4px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-date	1	card-date	89	20	658	1924.7969	16px	22.4px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-date	2	card-date	89	20	328	2152.7969	16px	22.4px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-date	3	card-date	89	20	988	1924.7969	16px	22.4px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-title	0	card-title h4 fw-medium	274	78	328	1962.7969	20px	26px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-title	1	card-title h4 fw-medium	274	78	658	1962.7969	20px	26px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-title	2	card-title h4 fw-medium	604	52	328	2190.7969	20px	26px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-title	3	card-title h4 fw-medium	274	78	988	1962.7969	20px	26px	0px	0px	
+sub-investitori	1920	light	0	#swiper004 .card-footer	0	card-footer	306	62	312	2048.7969	16px	24px	8px	16px	
+sub-investitori	1920	light	0	#swiper004 .card-footer	1	card-footer	306	62	642	2048.7969	16px	24px	8px	16px	
+sub-investitori	1920	light	0	#swiper004 .card-footer	2	card-footer	636	62	312	2250.7969	16px	24px	8px	16px	
+sub-investitori	1920	light	0	#swiper004 .card-footer	3	card-footer	306	62	972	2048.7969	16px	24px	8px	16px	

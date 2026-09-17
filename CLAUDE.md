@@ -272,6 +272,25 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   antenato nello stesso script**: la mutazione rigenera il sottoalbero e la chiamata cade con
   un errore generico («An unexpected error occurred»), annullando tutto. Intestazione in una
   chiamata, testi delle card in un'altra.
+- **Un segnaposto non è l'identità di una fascia.** Ho messo il carosello 02 al figlio 5 di
+  `index` con la sola guardia «il nome comincia per DA COMPORRE»: era il segnaposto della
+  fascia **4**, non della 5. La fascia 4 è finita cancellata, la 5 duplicata, e le sei tele
+  fuori di +166 … +366 — e il collaudo l'ha visto solo *dopo*, sul totale. La guardia deve
+  leggere **il numero di fascia** che c'è nel nome, non la famiglia.
+- **L'indice di `insertChild(i, nodo)` si riferisce alla lista *prima* della rimozione**:
+  spostare un nodo di **una** posizione in avanti è un non-fare (`insertChild(7, x)` con `x`
+  al 6 lo lascia al 6). Per mettere `x` dopo il fratello che lo segue, si sposta **il
+  fratello indietro** — quella mossa dà lo stesso risultato con entrambi i modelli di
+  indice, quindi non richiede di indovinare quale sia.
+- **Scrivere un testo cercando i TEXT per nome sborda dal bersaglio**: mettere la copia della
+  card evento per nome di nodo ha riscritto anche il titolo dell'intestazione di fascia e
+  l'etichetta del CTA del carosello, perché i nomi si ripetono. Si filtra sul nome di un
+  **antenato** (`comp-card-simple-text`, `comp-intestazione-fascia`, `.atom-card-carousel-controls`).
+- **Una `max-width` di card può essere costante mentre la slide non lo è**:
+  `.card.card-portrait` ha `max-width: 22.25rem` (**356** a ogni tela) e rapporto **2:3**,
+  quindi la larghezza resa è `min(slide, 356)` e l'altezza è larghezza × 1,5. Vale anche per
+  `.card.card-icon` (378). Prima di legare una larghezza di card al token della slide, si
+  legge la `max-width` dichiarata: la resa è il **minimo** delle due.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
