@@ -798,3 +798,33 @@ dall'altra parte è una decisione, non un'esecuzione. Le tre strade stanno in
 ha àncora nel kit — cercati `allegat`, `download`, `attach` in tutto `dist/`, zero — ed è
 acceso di default; e c'è un `atom-nav-v-li` **senza il punto davanti** con 39 istanze,
 doppione di nome accanto alle 785 del `.atom-nav-v-li`.
+
+## 17/09 — contextual: la condivisione era lì, con un altro nome
+
+Eseguito quello che la descrizione del componente suggeriva: `.atom-widget-allegati` è
+diventato **`.atom-contextual-share`**, ripopolato sui numeri del kit invece che parcheggiato
+in Backup.
+
+Misura a 1024 su una colonna da 280: **127 contro 127**. Il conto: blocco caption 40 (`py-2`
+= 8 + una riga da 24 + 8) + 24 (`my-4`) + riga dei bottoni 39 (38 + 1 di bordo sotto,
+border-box) + 24 (`my-4`).
+
+Tre cose imparate per strada:
+
+- la caption **va in maiuscolo**: il kit ha `text-transform: uppercase` su `.caption`, con
+  peso 600 e `letter-spacing: 0.16px`. Lo stile `label/caption` della libreria lo fa già —
+  quando l'ho visto renderizzato in maiuscolo stavo per «correggerlo»;
+- il testo della caption occupa una riga da **24** e non da 20, perché 24 è il `line-height`
+  del `div` che lo contiene. È il valore reso, ed è quello che si modella;
+- la riga dei bottoni è 39 e non 38 perché il bordo sotto è nel border-box: in Figma serve
+  `strokesIncludedInLayout: true`, la ricetta ereditata da Poste.it.
+
+I bottoni erano già `type=link, size=sm` in libreria: sono bastate le etichette (Condividi,
+Leggi), le icone `077a-share-m` e `056a-play-arrow-m` — entrambe già nel file — e
+l'allineamento a sinistra.
+
+Residuo nominato: nel kit i due bottoni distano **20.5**, in Figma 16. I 4.5 di differenza
+sono lo spazio bianco fra due `inline-block` nel markup, non una scelta di disegno.
+
+Della famiglia restano il blocco di testo e la colonna `.contextual-wrap` (gap 8/24, ordine
+invertito da lg).

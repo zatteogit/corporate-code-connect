@@ -30,7 +30,7 @@ radice della famiglia, e in quante pagine compaiono.
 | # | Famiglia | Blocchi | Pagine | Radice contata | Stato |
 |---|---|---|---|---|---|
 | 1.1 | **caroselli / swiper** | **14** | **6** | `swiper-container` | ✅ chiusa il 17/09 |
-| 1.2 | **contextual** | **6** | 3 | `contextual-object` | **in corso.** Menu chiuso: `mod-nav-v` misura **578 contro 578** a 1024, con `.atom-contextual-menu-item` nuovo. Restano il blocco di testo, la condivisione (v. 4.18) e la colonna `.contextual-wrap` |
+| 1.2 | **contextual** | **6** | 3 | `contextual-object` | **in corso.** Menu chiuso: `mod-nav-v` misura **578 contro 578** a 1024, con `.atom-contextual-menu-item` nuovo. Chiusi anche `.atom-contextual-share` (**127 contro 127**). Restano il blocco di testo e la colonna `.contextual-wrap` |
 | 1.3 | **form** | 5 | 1 | `form-control` · `form-select` · `form-check` | da fare |
 | 1.4 | **timeline** | 3 | 1 | `timeline` | da fare |
 | 1.5 | **tabelle** | 2 | 2 | `<table` | da fare |
@@ -79,7 +79,8 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.14 | **`mod-visual-accent` non ha àncora nel kit** (nessun badge su un visual esiste in `dist/` né in `docs/`), ma ha 5 istanze vive: 1 su «RFA 2025», 4 su «Backup» | da decidere: è roba di progetto, non del kit |
 | 4.15 | **`overlay = light`** (bianco 60%) esiste nel kit, usato una volta in vetrina: farne un asse o no | famiglia visual |
 | 4.17 | ~~`.atom-nav-v-li` conteso~~ | **deciso il 17/09**: atomo nuovo `.atom-contextual-menu-item` a 24 per il contestuale, `.atom-nav-v-li` a 32 per il drilldown. Fatto |
-| 4.18 | **`.atom-widget-allegati` è in realtà `.contextual-share`**: la sua descrizione dice «Link condivisione-download (§4.5.7.3)». Il mio rilievo «senza àncora» era sbagliato. Va **rinominato e ripopolato** sui numeri del kit, non messo in backup | ripreso, serve conferma |
+| 4.18 | ~~`.atom-widget-allegati`~~ | **fatto il 17/09**: rinominato `.atom-contextual-share` e ripopolato. 127 contro 127 |
+| 4.20 | La booleana che inserisce la condivisione dentro `.atom-nav-v-element` si chiama ancora `has-attachments` (spenta, ma il nome mente), e `.atom-contextual-share` sta nel frame `nav` invece che con gli atomi della sua famiglia | pulizia |
 | 4.19 | **`atom-nav-v-li` senza il punto**: 39 istanze accanto alle 785 di `.atom-nav-v-li`. Doppione di nome | pulizia |
 | 4.16 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
 

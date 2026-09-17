@@ -128,11 +128,41 @@ Tre strade, in ordine di costo:
 Risultato a 1024, menu con 11 voci: **578 contro 578**.
 26 (intestazione) + 24 (`.mb-4`) + 528 (11×24 + 10×24 + 24 dell'ultimo margine).
 
-## 9. Da costruire per chiudere la famiglia
+## 9. `.atom-contextual-share`: rinominato e ripopolato
 
-- **`.atom-contextual-share`** — non da zero: è `.atom-widget-allegati` da rinominare e
-  ripopolare (v. §7.1). Misure del kit a 1024: oggetto **127** = caption in un blocco da 40
-  (padding 8/8 su una riga di 24) + 24 + riga dei due bottoni 39 (38 + 1 di bordo sotto)
-  + 24. Caption 16/20 `#5d5e61`, bottoni `btn-sm btn-link` 38 a `#03338f`, distanza 16.
+`.atom-widget-allegati` **è diventato** `.atom-contextual-share` — non un componente nuovo,
+lo stesso con il nome e il contenuto giusti (v. §7.1).
+
+Struttura, e da dove viene ogni numero:
+
+| pezzo | Figma | kit |
+|---|---|---|
+| blocco caption | 40 | `.py-2`: 8 + riga da **24** + 8 |
+| caption → riga | 24 | `my-4` del `p` |
+| riga dei bottoni | 39 | 38 del bottone + **1 di bordo sotto**, border-box |
+| sotto la riga | 24 | `my-4` del `p` |
+| **totale** | **127** | **127** |
+
+Dettagli:
+- la caption usa lo stile **`label/caption`** (16, maiuscolo): il kit mette
+  `text-transform: uppercase`, `font-weight: 600` e `letter-spacing: 0.16px`, quindi il
+  maiuscolo **è giusto**, non un refuso della libreria;
+- il testo sta in una riga da **24** e non da 20 perché 24 è il `line-height` del `div` che
+  lo contiene, non quello della caption. È il valore *reso*, che è il criterio;
+- la riga ha `strokesIncludedInLayout: true` — la ricetta del border-box: 38 + 1 = 39;
+- bottoni `btn btn-icon btn-sm btn-link`, già `type=link, size=sm` nella libreria;
+  etichette **Condividi** e **Leggi**, icone `077a-share-m` e `056a-play-arrow-m`,
+  allineati a **sinistra**, distanti **16** (`me-3`).
+
+Residui: i bottoni misurano 102 e 71 contro 101.28 e 70.73 (arrotondamento del testo), e
+distano 16 contro i **20.5** del kit — quei 4.5 sono lo spazio bianco fra due `inline-block`
+nel markup, non una scelta di disegno.
+
+## 10. Da costruire per chiudere la famiglia
+
 - `.atom-contextual-object` (testo: caption + paragrafi)
 - `mod-contextual` — la colonna `.contextual-wrap`: gap 8/24 e **ordine invertito da lg**
+
+E due pulizie: la booleana che inserisce la condivisione dentro `.atom-nav-v-element` si
+chiama ancora `has-attachments` (è spenta, ma il nome mente), e `.atom-contextual-share` sta
+nel frame `nav` della page Componenti invece che con gli altri atomi della sua famiglia.
