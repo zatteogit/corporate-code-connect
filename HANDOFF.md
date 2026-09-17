@@ -657,3 +657,44 @@ le section.
 
 **Prossimo passo.** Il contenuto di slide diverso dalla card (righe a due colonne del `04`,
 gallerie del `05`), l'equalizzazione JS del carosello `00`, e poi la famiglia `visual`.
+
+## 17/09 — caroselli: la slide che non è una card
+
+Censito il contenuto di ogni `.swiper-slide` di tutti e quattordici i caroselli del kit, e
+il risultato ridimensiona la voce in coda: **il contenuto non-card è uno solo**, la griglia
+del `04`. Dodici caroselli su quattordici mettono una card per slide (quale card è contenuto
+dello slot, non una variante del modulo), e il quattordicesimo è `swiper-gallery-01`, che
+appartiene a `mod-gallery`.
+
+**La griglia.** `.swiper-slide > .row.g-4` con tre card evento: `col-12` fino a xl,
+`col-xxl-6 · col-xxl-6 · col-12` da 1400. Gutter 24 in tutte e due le direzioni. Cambia una
+volta sola, ed è l'unico `col-xxl-*` della famiglia.
+
+**Costruito** `.atom-swiper-slide-grid`, due varianti:
+
+| `breakpoint` | tela | misura | kit | Δ |
+|---|---|---|---|---|
+| `xs` | 456 | 588 | 582 | +6 |
+| `xxl` | 636 | 410 | 406 | +4 |
+
+Legato alla variabile `Layout` `atom-swiper-slide-grid/breakpoint` — stesso meccanismo di
+`.atom-card-carousel-controls`, quindi l'istanza segue il modo appuntato sulla tavola che la
+contiene. Le card sono `comp-card-simple-text` con `has-abstract=false` e lo slot `tag`
+svuotato: è esattamente la `card-simple-evento-01` del kit.
+
+Messo nelle due varianti `track-over`, il modulo **è** il carosello `04`: track 666 contro i
+660 del kit, a 360 e a 834.
+
+**Tutto lo scarto è +2 per card, e l'ho misurato voce per voce**: nella card del kit la riga
+della data è alta 22.4 (il `line-height` del `.card-date`) e il distacco dal titolo è 16
+(`mb-3`); in `comp-card-simple-text` la riga data è 34 (frame con padding 4/4 su una riga da
+26) e il distacco 8. Netto +3.6, che il margine residuo dell'`h3` riporta a +2. È un rilievo
+della **famiglia card**, non di questa: qui è stato solo misurato e nominato.
+
+**Ordine della tavola.** Il nuovo atomo sta in `.atoms` a [3510,1800], sotto il gruppo
+`carousel`, senza sovrapposizioni. Il set del modulo è cresciuto a 8034 e `sez-principale`
+è passata a 9846.5 × 8234. Controllate le sovrapposizioni dentro la section e fra le
+section: zero.
+
+**Della famiglia resta** l'equalizzazione JS del carosello `00` — unico posto del kit che la
+usa, e a xs è spenta.

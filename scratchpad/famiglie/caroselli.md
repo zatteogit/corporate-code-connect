@@ -282,3 +282,102 @@ Il set è passato da 861 a **7440** di altezza e a 1808 di larghezza, e nella co
 stava sbordava su `mod-lancio`, `mod-accordion` e `mod-cardset-columns`. Spostato in una
 colonna sua a destra di tutto (gutter 157, come gli altri), `sez-principale` allargata a
 9846.5 × 7640. Zero sovrapposizioni, né dentro la section né fra le section della page.
+
+---
+
+# Parte IV — il contenuto di slide non-card
+
+## 19. Il censimento dice che ce n'è uno solo
+
+Estratto il contenuto di ogni `.swiper-slide` di tutti e quattordici i caroselli:
+
+| carosello | dentro la slide |
+|---|---|
+| 00 · 05a | `card-icon-01` |
+| 01 | `card-simple-reactive-01` |
+| 02 | `card-portrait-01` |
+| 03a · 03b | `card-simple-comunicato-01` |
+| **04a · 04b** | **`.row.g-4` con tre `card-simple-evento-01`** |
+| 05b | `card-icon-02` |
+| 05c | `card-simple-reactive-02` |
+| 06 | `card-icon-03` |
+| `swiper-gallery-01` | `.ratio.ratio-16x9` — ma è `mod-gallery`, altra famiglia |
+
+Quindi «contenuto non-card» non è una categoria: è **una cosa sola**, la slide-griglia del
+`04`. Tutto il resto è una card per slide, e quale card è una scelta di contenuto dello
+slot, non una variante del modulo.
+
+## 20. La griglia, misurata
+
+```html
+<div class="swiper-slide">
+  <div class="row g-4">
+    <div class="col-12 col-xxl-6">…</div>
+    <div class="col-12 col-xxl-6">…</div>
+    <div class="col-12">…</div>
+  </div>
+</div>
+```
+
+Sul DOM (`carosello-004.tsv`), con `slidesPerView: 1/2/2/2`:
+
+| larghezza | slide | dentro |
+|---|---|---|
+| 360 | 336 × 660 | tre card 336 × 204, gutter 24 |
+| 834 | 336 × 660 | idem (due slide affiancate) |
+| 1024 | 456 × 582 | tre card 456 × 178, gutter 24 |
+| 1728 | 636 × 406 | **due card 306 × 204 affiancate** + una 636 × 178 sotto |
+
+La griglia cambia **una volta sola**, a 1400: è l'unico `col-xxl-*` in gioco. E il gutter è
+24 in tutte e due le direzioni (`g-4`), come nel resto del kit.
+
+## 21. `.atom-swiper-slide-grid`
+
+Nuovo componente in `.atoms`, due varianti:
+
+| `breakpoint` | tela | struttura | misura | kit | Δ |
+|---|---|---|---|---|---|
+| `xs` | 456 | tre card impilate, gap 24 | 456 × **588** | 582 | +6 |
+| `xxl` | 636 | riga di due (gap 24) + una sotto | 636 × **410** | 406 | +4 |
+
+Legato alla variabile `Layout` **`atom-swiper-slide-grid/breakpoint`** (xs su cinque modi,
+`xxl` solo su xxl), con lo stesso meccanismo di `.atom-card-carousel-controls`: l'istanza
+segue il modo appuntato sulla tavola che la contiene, senza che nessuno debba ricordarselo.
+
+Le card sono `comp-card-simple-text` con `has-abstract=false` e lo slot `tag` svuotato —
+che è esattamente la `card-simple-evento-01` del kit: data, titolo, un link.
+
+Messo nello slot delle due varianti `track-over`, il risultato è il carosello `04`:
+
+| variante | track Figma | track kit | Δ |
+|---|---|---|---|
+| `track-over, slides=1` @360 | 336 × **666** | 336 × 660 | +6 |
+| `track-over, slides=2` @834 | 696 × **666** | 696 × 660 | +6 |
+
+**Tutto lo scarto è +2 per card, e non viene da qui.**
+
+## 22. Il +2 per card, nominato
+
+Confrontate le due scatole a 456 con lo stesso testo:
+
+| | kit | Figma |
+|---|---|---|
+| padding card | 16 / 8 + 8 / 16 | 16 / 16 |
+| riga data | 22.4 (`line-height` del `.card-date`) | **34** (frame `date` con padding 4/4 su una riga da 26) |
+| data → titolo | 16 (`mb-3`) | **8** (gap dell'auto-layout) |
+| titolo → bottone | 16 | 16 ✓ |
+| bottone | 38 | 38 ✓ |
+| **totale** | **178** | **180** |
+
+Il conto netto è +3.6 sulla testata, che il margine residuo dell'`h3` riporta a +2. È un
+rilievo di `comp-card-simple-text`, cioè della famiglia card, e ci va in coda lì: qui è
+stato solo misurato.
+
+## 23. Cosa resta davvero, in questa famiglia
+
+1. **L'equalizzazione JS del carosello `00`** (`equalize-group-1…4`), unico posto del kit
+   che la usa, spenta a xs.
+2. Il contenuto di slot delle varianti `default`: oggi è `comp-card-portrait`, mentre il
+   `03b` del kit usa `card-simple-comunicato-01`. È contenuto, non geometria.
+3. `mod-gallery` è uno Swiper ma è un'altra famiglia: ha le miniature, e per quelle esistono
+   già le varianti `has-thumbs` dei controlli.
