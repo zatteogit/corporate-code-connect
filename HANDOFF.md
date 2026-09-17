@@ -858,3 +858,32 @@ vale **solo sulle istanze primarie**, quindi una nested si espone sul componente
 contiene, non da dove la si vede.
 
 **Prossima famiglia**: form (5 blocchi in 1 pagina).
+
+## 17/09 — form: l'altezza dei campi è scritta, non calcolata
+
+La famiglia compare in **una sola** delle dieci pagine (`comunicati`), con due blocchi: il
+campo di ricerca e la riga di tre filtri.
+
+**In Figma era già la famiglia meglio costruita** di quelle viste: nove componenti, 113
+varianti, assi seri (`status` con sette valori, `content`, `prefix/suffix`) e tutte le
+proprietà di testo. Non mancava niente: erano sbagliate tre misure.
+
+**La scoperta.** Il conto dal padding non tornava mai — 6 + 24 + 6 + 1 fa 37, il kit rende 40
+— perché l'altezza è **dichiarata**: `.form-control:not(textarea) { height: 2.5rem }`, e per
+la ricerca `min-height: calc(1.5em + 1rem + border*2 + .125rem)` = 50 a font 20. Finita in
+`CLAUDE.md` fra i fatti misurati, così non la si ri-deriva.
+
+**Corretto**: il campo del `comp-select` da 36 a **40**; la riga dell'etichetta da 24 a **21**
+(il kit è 14 × 1.5, Figma aveva un `lineHeight` in pixel); il testo della ricerca da 16 a
+**20** (`form-control-lg`); il bottone della ricerca da 56 a **46 quadrato** (`.btn-cta`).
+
+Verificato in chiamata separata: etichetta **21 contro 21**, gap **4 contro 4**, campi **40
+contro 40**, blocco etichetta + campo **65 contro 65**, ricerca **50 con testo 20**.
+
+**Residuo di codifica**: il campo data. Il kit mette l'icona in un `.input-group-addon`
+**fuori** dall'input (289 + 48 in un gruppo da 336), Figma la mette **dentro** il campo. Le
+altezze coincidono, il centro dell'icona sta 4 più dentro nel kit.
+
+**Una regola ammorbidita.** Avevo scritto che un `lineHeight` su un TEXT con stile non
+attacca. Qui, con lo stile addosso, ha attaccato. Non è una legge: la mossa sicura resta
+cambiare lo stile, e rileggere in una chiamata separata.

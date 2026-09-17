@@ -86,10 +86,11 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   uno pseudo-elemento posizionato sulla `.swiper` (`top: 2.5rem; height: calc(100% - 5rem)`),
   quindi *più corta* delle card, non più alta. Si modella con un frame assoluto a `(-24,-24)`
   grande `contenuto + 48` e padding `40/0/40/0`, con `constraints` `STRETCH/STRETCH`.
-- **Un `lineHeight` scritto su un TEXT che ha uno stile non attacca**: lo stile vince, in
-  silenzio, e la rilettura sull'atomo può ingannare perché lì il valore sembra preso.
-  Si cambia lo stile (o si sgancia), non il valore. Misurato il 17/09 sul toggle del menu
-  contestuale: restava 26 invece di 30.
+- **Un `lineHeight` scritto su un TEXT che ha uno stile a volte non attacca**: sul toggle del
+  menu contestuale lo stile ha vinto in silenzio (restava 26 invece di 30) e si è risolto solo
+  cambiando lo stile; sulle etichette del form, con lo stile addosso, ha attaccato (24 → 21).
+  Non è una legge: la mossa sicura è cambiare lo stile, e **rileggere in una chiamata
+  separata** invece di fidarsi del valore appena scritto.
 - **`isExposedInstance` vale solo sulle istanze primarie** (`Can only expose primary
   instances`): per arrivare a una nested la si espone **sul componente che la contiene**,
   non dall'istanza in cui la si vede. E dopo aver corretto un atomo l'istanza può restare
@@ -103,6 +104,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Larghezze dei frame di pagina in Figma** (e quindi delle misure del kit):
   **360 · 414** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1368** (xl) · **1728** (xxl).
   Alcuni frame xs includono `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
+- **Le altezze dei campi del form non vengono dal padding: sono dichiarate.**
+  `.form-control:not(textarea) { height: 2.5rem }` → **40**, e
+  `.form-control-lg.input-search { min-height: calc(1.5em + 1rem + …) }` → **50** a fs 20.
+  Il conto dal padding (6 + 24 + 6 + 1 = 37) non torna mai: non cercarlo.
 - **Il kit usa SSI con condizionali** (`#if expr='v("x") = "y"'`, `#set`, `#echo`): il
   renderer è `tools/ssi_inline.mjs`, che si rifiuta su direttive non supportate.
 - **Caroselli Swiper** (non slick): la sonda li ferma sulla slide 0 e lo verifica.

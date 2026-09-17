@@ -31,7 +31,7 @@ radice della famiglia, e in quante pagine compaiono.
 |---|---|---|---|---|---|
 | 1.1 | **caroselli / swiper** | **14** | **6** | `swiper-container` | ✅ chiusa il 17/09 |
 | 1.2 | **contextual** | **6** | 3 | `contextual-object` | ✅ **chiusa il 17/09.** Colonna a 360 **206 contro 206**, a 1024 **633 contro 633**. `mod-contextual` (due varianti legate a `mod-contextual/breakpoint`, tre booleane), `.atom-contextual-menu-item`, `.atom-contextual-share`, `.atom-contextual-object` |
-| 1.3 | **form** | 5 | 1 | `form-control` · `form-select` · `form-check` | da fare |
+| 1.3 | **form** | 5 | 1 | `form-control` · `form-select` · `form-check` | ✅ **chiusa il 17/09** per quello che le dieci pagine usano: etichetta 21, campi 40, ricerca 50/20, blocco **65 contro 65**. Restano checkbox/radio/textarea, che nessuna pagina usa |
 | 1.4 | **timeline** | 3 | 1 | `timeline` | da fare |
 | 1.5 | **tabelle** | 2 | 2 | `<table` | da fare |
 | 1.6 | **tabs** | 2 | 1 | `nav-tabs` | **non era in coda**: è l'involucro del carosello 00 |
@@ -80,6 +80,8 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.15 | **`overlay = light`** (bianco 60%) esiste nel kit, usato una volta in vetrina: farne un asse o no | famiglia visual |
 | 4.17 | ~~`.atom-nav-v-li` conteso~~ | **deciso il 17/09**: atomo nuovo `.atom-contextual-menu-item` a 24 per il contestuale, `.atom-nav-v-li` a 32 per il drilldown. Fatto |
 | 4.18 | ~~`.atom-widget-allegati`~~ | **fatto il 17/09**: rinominato `.atom-contextual-share` e ripopolato. 127 contro 127 |
+| 4.21 | **Campo data codificato in due modi**: il kit ha l'icona in un `.input-group-addon` fuori dall'input, Figma dentro il campo. Altezze identiche, centro dell'icona 4 più dentro nel kit | da decidere |
+| 4.22 | **`comp-text-area` non ha un figlio `label`** allo stesso livello degli altri: la riga dell'etichetta è rimasta a 24 | famiglia form, quando servirà |
 | 4.20 | La booleana che inserisce la condivisione dentro `.atom-nav-v-element` si chiama ancora `has-attachments` (spenta, ma il nome mente), e `.atom-contextual-share` sta nel frame `nav` invece che con gli atomi della sua famiglia | pulizia |
 | 4.19 | **`atom-nav-v-li` senza il punto**: 39 istanze accanto alle 785 di `.atom-nav-v-li`. Doppione di nome | pulizia |
 | 4.16 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
@@ -90,5 +92,5 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 
 Fondamenta · pulizia del file · bottoni · pill-button · rail · card (due passate) · tema
 scuro (modello) · header e footer · **intro** (boxed, fotografica, moduli, forma piana) ·
-briciole · titoli · **caroselli** (assi `slides` e `pi-position`) · **visual** · **contextual**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
+briciole · titoli · **caroselli** (assi `slides` e `pi-position`) · **visual** · **contextual** · **form**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
 sulle immagini a 0×0, e l'appuntamento del modo `Layout` sulle varianti di breakpoint.
