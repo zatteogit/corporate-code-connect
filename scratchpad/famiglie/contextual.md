@@ -100,16 +100,39 @@ Tre strade, in ordine di costo:
 
 ## 7. Altri rilievi
 
-1. **`.atom-widget-allegati`** (il blocco «Allegati / Scarica in PDF» dentro `mod-nav-v`)
-   **non ha àncora nel kit**: cercati `allegat`, `download`, `attach` in tutto `dist/`,
-   zero occorrenze. È dietro la booleana `has-attachments`, ma è accesa di default.
+1. **`.atom-widget-allegati` — mi ero sbagliato, e la sua descrizione me l'ha detto.**
+   Avevo scritto che non ha àncora nel kit, perché cercando `allegat`, `download` e
+   `attach` in `dist/` non trovo niente. Ma la descrizione del componente dice:
+   «Widget allegati / **Link condivisione-download (§4.5.7.3)**. Mostra il link di
+   condivisione della pagina (share intent o menu social…)».
+   Cioè **è il `.contextual-share` del kit**, con il nome e il contenuto sbagliati:
+   in Figma ha un'intestazione «Allegati» e due bottoni di download, nel kit ha una
+   caption («Tempo di lettura: 2'») e due `btn btn-icon btn-sm btn-link`, Condividi e Leggi.
+   Vale la regola: leggere la descrizione prima di chiamare indocumentato qualcosa.
 2. **`atom-nav-v-li` senza il punto davanti**: 39 istanze sulla page «Menu», accanto alle
    785 di `.atom-nav-v-li`. Doppione di nome, come fu per `.comp-pill-button`.
 3. Il bordo sinistro del kit è **2px** malgrado la classe sia `border-3`: il kit
    ridefinisce `--bs-border-width`. In Figma è già 2 ✓.
 
-## 8. Da costruire per chiudere la famiglia
+## 8. Fatto, dopo le decisioni dell'utente
 
+- **`.atom-nav-v-li` a 32**: è la misura del drilldown del kit (link con padding 4/4 su una
+  riga di 24). 18 varianti, 785 istanze che si accorciano di 2 verso il valore giusto.
+- **Creato `.atom-contextual-menu-item`**: alto **24**, `padding-left 16`, bordo sinistro 2,
+  stati `default` (bordo bianco, testo `base-text/default`) e `active` (bordo
+  `comp-nav-v/active-indicator`, testo `base-text/link`). Sono i numeri del kit.
+- **`mod-nav-v` ricomposto** con la voce nuova, una attiva come nel kit, e `has-attachments`
+  spento — nel kit il blocco di condivisione è un **fratello** del menu dentro la colonna,
+  non un figlio del menu.
+
+Risultato a 1024, menu con 11 voci: **578 contro 578**.
+26 (intestazione) + 24 (`.mb-4`) + 528 (11×24 + 10×24 + 24 dell'ultimo margine).
+
+## 9. Da costruire per chiudere la famiglia
+
+- **`.atom-contextual-share`** — non da zero: è `.atom-widget-allegati` da rinominare e
+  ripopolare (v. §7.1). Misure del kit a 1024: oggetto **127** = caption in un blocco da 40
+  (padding 8/8 su una riga di 24) + 24 + riga dei due bottoni 39 (38 + 1 di bordo sotto)
+  + 24. Caption 16/20 `#5d5e61`, bottoni `btn-sm btn-link` 38 a `#03338f`, distanza 16.
 - `.atom-contextual-object` (testo: caption + paragrafi)
-- `.atom-contextual-share` (due bottoni link, bordo sotto)
 - `mod-contextual` — la colonna `.contextual-wrap`: gap 8/24 e **ordine invertito da lg**
