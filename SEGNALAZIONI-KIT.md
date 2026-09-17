@@ -286,3 +286,16 @@ correttamente «Comunicati stampa».
 
 Non cambia la geometria (la caption è alta 20 in tutti i casi), ma è testo visibile in due
 delle dieci pagine di esempio. In Figma ho modellato la forma corretta.
+
+## 19 — «Agomenti correlati»: errore di battitura nel carosello 05c
+
+In `dist/pages/foglia-customerexp.shtml`, sezione `#swiper005`, la caption e il titolo
+nascosto dicono **«Agomenti correlati»** invece di «Argomenti correlati»:
+
+```html
+<span class="caption" aria-hidden="true">Agomenti correlati</span>
+<h2 class="heading fw-medium visually-hidden">Agomenti correlati</h2>
+```
+
+Il titolo è `visually-hidden` ma resta il testo accessibile letto dagli screen reader, e la
+caption è visibile. In Figma ho modellato la forma corretta.

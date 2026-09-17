@@ -255,6 +255,23 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   dichiara `line-height: 1.25` (20), ma dentro un `.card-wrap` la riga resa è **24**, perché
   la line-box la detta il blocco che la contiene. Fuori dalla card sono 20 davvero. Due
   stili, non uno: `label/caption` e `asset-specific/card/caption`.
+- **Una booleana di visibilità puntata sul TEXT invece che sul frame che lo avvolge non
+  spegne niente**: il frame resta e tiene l'ultima altezza avuta (v. la colonna senza figli).
+  `has-title` di `comp-intestazione-fascia` era sul TEXT: a `false` l'intestazione restava
+  156 invece di 44. Si sposta il `visible` sul **frame**, lasciando `characters` sul TEXT.
+- **Un `minWidth` legato a una variabile è un pavimento che vince sulla larghezza legata.**
+  `comp-card-simple-reactive` aveva `minWidth` su `BS/container/min-content-width`, che a xl
+  vale 356: la card restava 356 invece di 292,66 benché la larghezza fosse legata al token
+  giusto. Il kit non ha min-width sulla `.card`: pavimento rimosso.
+- **Un `max-width` di card può essere costante anche se la slide non lo è.**
+  `.card.card-icon { max-width: 23.625rem }` → **378 a ogni larghezza**. Legarla al token
+  generico per modo (`comp-card/default/card-max-width`, 306 a xxl) tagliava la card a 306
+  invece di 342,66 e il corpo andava a tre righe: **+24 sulla fascia**. La larghezza resa è
+  `min(slide, 378)`.
+- **Non chiamare `setProperties` su un'istanza e poi iterare `findAllWithCriteria` sul suo
+  antenato nello stesso script**: la mutazione rigenera il sottoalbero e la chiamata cade con
+  un errore generico («An unexpected error occurred»), annullando tutto. Intestazione in una
+  chiamata, testi delle card in un'altra.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
