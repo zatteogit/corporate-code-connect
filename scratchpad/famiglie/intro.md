@@ -146,17 +146,10 @@ rifilata: `sez-intro` a 2272, `sez-extra` a x=3764, zero sovrapposizioni.
    **Nota**: 12 delle 19 famiglie portano ancora il nome di proprietà automatico
    («Property 1»). Si ripuliscono famiglia per famiglia, quando si sa quale asse del kit
    rappresentano — un rinomino in blocco metterebbe solo un nome diverso sul vuoto.
-2. **La forma piana non esiste in Figma**: `.module-intro` senza concept (1 pagina su 10
-   + provino `uimoduleintro0006`) non ha né modulo né atomo. Non coincide col boxed
-   minimal: altezza 170 contro 204, e la fascia c'è a ogni larghezza, non solo da lg.
-3. **L'asse della fotografica è `data-pi-overlay`, non il tema**: il kit ha cinque casi —
-   `""`/`gradient` (gradiente `linear-gradient(270deg, transparent 0%, rgba(0,0,0,.75) 70%)`
-   sul `.section-wrap`), `light` (#fff 70%), `dark` (#000 70%), `primary-accent`
-   (#eedc00 100%); gli ultimi tre sono un `::before` con `top:-2rem; left:-1.5rem;
-   width:calc(100% + 3rem); height:calc(100% + 4rem); min-height:25rem`. Il tema
-   (`data-bs-theme`) **segue** l'overlay. In Figma `mod-intro-background` ha la sola
-   `overlay=light` e l'atomo ha `theme=light|dark`: mancano tre varianti e la relazione
-   fra overlay e tema.
+2. ~~**La forma piana non esiste in Figma**~~ — **chiuso** (§8): componibile con
+   `has-img=false, bg-color=alt`, create le varianti a xs/sm/md.
+3. ~~**L'asse della fotografica è `data-pi-overlay`**~~ — **chiuso** (§9): proprietà
+   `overlay` coi cinque casi, pannello `bg` guidato dal valore, tema che segue l'overlay.
 4. **`.atom-intro-boxed-element` ha larghezze incoerenti nello stesso breakpoint**:
    1325 con immagine, 1045 senza. Nessuna delle due è una tela del kit.
 5. `.atom-intro-photo-element` ha solo `breakpoint=xs|lg` (l'altro atomo ne ha quattro):
