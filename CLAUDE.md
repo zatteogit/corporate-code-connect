@@ -140,6 +140,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   restava sulla geometria di lg. Slegate, col rientro orizzontale legato a una variabile per
   modo: **una variante serve tutte le larghezze**. Vale anche per i **frame di fascia**
   dentro un frame di pagina: se appuntano, non seguono la pagina.
+- **Mutare un'istanza rigenera il suo sottoalbero.** Iterare una lista di istanze annidate
+  (`findAllWithCriteria`) e modificarle **dentro** il ciclo fa cadere lo script con
+  `The node with id … does not exist`: gli id dei figli cambiano. Si cerca un nodo per volta
+  (`findOne`), si modifica, si rilegge.
+- **La ricetta per legare un asse di variante alla larghezza**: una variabile **STRING** nella
+  collection `Layout`, con **il nome della variante** come valore per ogni modo, legata alla
+  proprietà di variante con `setProperties({ asse: { type: 'VARIABLE_ALIAS', id } })`. Due
+  condizioni: la variante deve **esistere** per ogni valore (se no ricade in silenzio sul
+  default) e il componente **non deve appuntare** il modo `Layout`, altrimenti la variabile
+  non segue il frame.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

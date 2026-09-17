@@ -490,3 +490,56 @@ suo contenuto, e nessuna delle due è ancora stata misurata sotto lg. Più il fo
 Prossimo passo, nell'ordine: misurare l'anatomia delle due fasce di carosello alle sette tele
 (intestazione, card, controlli), come è stato fatto a 1024; poi le stesse per il `04b`,
 quando sarà deciso il 4.40.
+
+## La ricetta applicata a tutti gli assi di larghezza (17/09)
+
+Censiti tutti gli assi di variante che dipendono dalla larghezza. **Sette erano già legati**
+a una variabile `Layout`, **cinque erano a mano**:
+
+| componente | dentro | stato prima | ora |
+|---|---|---|---|
+| `comp-footer-main` | `mod-footer` (2 varianti) | a mano | legato a `comp-footer/breakpoint` |
+| `.atom-card-carousel-controls` | `mod-cardset-rows` | a mano | legato a `atom-carousel-bar/breakpoint` |
+| `.atom-card-carousel-controls` | `mod-gallery` | a mano (`xs` fisso) | legato |
+| `.atom-intestazione-tab-item` | `mod-cardset-columns` | a mano (`xs` fisso) | legato alla variabile **nuova** `atom-intestazione-tab-item/breakpoint` |
+| `.atom-intro-photo-element` | `mod-intro-background` | a mano | **non legato**: manca la combinazione (v. sotto) |
+
+Variabili nuove: `atom-intestazione-tab-item/breakpoint` = xs·xs·md·md·md·md (l'etichetta
+passa da 24 a 28 a md) e `atom-nav-tabs/breakpoint` = xs·xs·md·lg·lg·lg (l'etichetta cresce
+a md, il gap passa da 48 a 60 a lg: **tre** stati).
+
+E una variabile corretta su misura: **`mod-intro/background/breakpoint`** diceva `xs` fino a
+md. L'intro fotografica del kit (`comunicati`) è **424.59 sotto md** (immagine impilata,
+alta 220) e **470 da md**, costante fino a 1728: lo scatto è a **md**, non a lg.
+
+⚠ Mutare un'istanza **rigenera il suo sottoalbero**: iterare una lista di istanze annidate
+e modificarle dentro il ciclo fa cadere lo script con `The node with id … does not exist`.
+Si cerca **un nodo per volta**, si modifica, e si rilegge.
+
+### Il footer: il kit ha cinque altezze, l'atomo ne ha due
+
+Legato `comp-footer-main`, il footer adesso si ricompone per larghezza — e si vede il
+problema vero:
+
+| tela | kit | Figma | scarto |
+|---|---|---|---|
+| 360 | 744.72 | 771.50 | +26.78 |
+| 744 | 695.59 | 707.50 | +11.91 |
+| 834 | **658.80** | 707.50 | **+48.70** |
+| 1024 | 450.80 | 451.00 | +0.20 |
+| 1368 | **426.80** | 451.00 | **+24.20** |
+| 1728 | 426.80 | 427.00 | +0.20 |
+
+Il kit ha **cinque valori distinti** (744.72 · 695.59 · 658.80 · 450.80 · 426.80) e
+`comp-footer-main` ha **due** varianti (`xs` e `md`), con la variabile che scatta a lg.
+Servono almeno due stati in più: uno per **md** e uno per **xl**. È la voce «footer a xs»
+della coda, che ora ha numeri a tutte le larghezze.
+
+### `.atom-intro-photo-element`: la matrice non copre le tele strette
+
+Le varianti sono `xs|sm|md|lg` × `overlay=none|light|dark|primary-accent|gradient`, ma
+esistono solo **7 combinazioni su 20**: `xs`/`sm` hanno soltanto `overlay=none`, `md`
+soltanto `dark`. Le tre pagine che usano l'intro fotografica (`comunicati`, `index`,
+`foglia-educazione-finanziaria`) la vogliono con `overlay=dark`, quindi **legare il
+breakpoint a una variabile la farebbe ricadere in silenzio sul default** — la trappola già
+scritta in `CLAUDE.md`. Prima vanno create `xs, overlay=dark` e `sm, overlay=dark`.

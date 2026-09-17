@@ -102,6 +102,9 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.38 | ~~**`comp-card-icon`: didascalia a `label/caption` (20) col fill `default`**~~ | **fatta il 17/09**: il kit la rende 16/150% corsiva (24) e #5d5e61. Nuovo stile `asset-specific/card/italic-caption`, fill `comp-card/text/lighter`. Card 183 contro 183.20 |
 | 4.39 | ~~**`.atom-intro-boxed-element` senza `has-breadcrumbs`**~~ | **fatta il 17/09**: due include del kit su cinque hanno la briciola, tre no. Aggiunta; e nelle varianti `xs` la riga resta spenta e non la segue, perché nel kit è `d-none d-sm-block` |
 | 4.40 | **L'asse `slides` di `mod-cardset-carousel` confonde «quante se ne vedono» con «a che larghezza»**: la fascia 4 di `sub-investitori` a 1024 mostra **due** slide (la slide-griglia del 04 con tre card), e servirebbe la geometria di `slides=2` sulla tela di 1024. Unica fascia di carosello ancora a segnaposto | riapre la 4.10 |
+| 4.41 | **Il footer ha cinque altezze e due varianti**: il kit rende 744.72 · 695.59 · **658.80** · 450.80 · **426.80** · 426.80 alle sei tele, `comp-footer-main` ha `xs` e `md`. Servono uno stato per **md** e uno per **xl**. (Assorbe la vecchia voce «footer a xs».) | famiglia footer, misurato |
+| 4.42 | **`.atom-intro-photo-element`: 7 combinazioni su 20.** `xs` e `sm` hanno solo `overlay=none`, `md` solo `dark`. Le tre pagine col fotografico vogliono `dark` a ogni larghezza: finché mancano `xs, dark` e `sm, dark`, legare il breakpoint a una variabile fa ricadere in silenzio sul default | serve per comunicati, index, foglia-educazione-finanziaria |
+| 4.43 | **`BS/container/min-content-width` a sm vale 246**, cioè due slide in 516, mentre il kit a sm ne mostra **una** (516). È lo stesso errore corretto su `show-2nd-col`, ma è un token `BS/*` con consumatori sconosciuti: non toccato | da decidere |
 | 4.16 | ~~**Padding verticale dei moduli**~~ | vedi 4.33 |
 
 ---
