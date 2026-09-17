@@ -894,3 +894,60 @@ Comporre le fasce centrali, una famiglia per volta anziché una pagina per volta
 sono 14 fasce su nove pagine, le `section-context` e `section-visual` tornano in tre pagine
 ciascuna. Il censimento di quale profilo di carosello (traccia piena o rientro delle frecce)
 usa ogni fascia è la prima cosa da fare — v. CODA 4.51.
+
+---
+
+## Caroselli: quattro fasce vere, e la scoperta che le altre non dipendono dal carosello
+
+Dopo il censimento e la ristrutturazione dei token, ho composto:
+
+| fascia | pagina | scarto alle sei tele |
+|---|---|---|
+| **03a** | index (fascia 7) | −0,81 · −0,81 · −0,41 · −0,41 · −0,41 · −0,41 |
+| **03b** | foglia-comunicati (fascia 3) | −0,81 · −0,81 · −0,41 · −0,41 · −0,41 · −0,41 |
+| **00** | index (fascia 2) | −0,61 a tutte e sei |
+| **06** | sub-sostenibilita (fascia 4) | −0,81 · −0,81 · −0,81 · *griglia* · *griglia* · *griglia* |
+
+Il 06 da lg non è più un carosello: la `.swiper` diventa una **griglia 3×3** alta 829,22
+(tre righe di 244,41 con 48 di gap). Lì la fascia resta a segnaposto, alta quanto il kit
+(CODA 4.64).
+
+### Le fasce che restano sono bloccate dalle card
+
+Questa è la cosa utile da sapere per il prossimo giro. La geometria del carosello è chiusa:
+traccia (`full`/`inset`), profilo di `slidesPerView`, `pi-position`, i due gap e i controlli.
+Le dieci fasce che mancano aspettano **componenti card**, che sono un'altra famiglia:
+
+| card del kit | fasce | stato in Figma |
+|---|---|---|
+| `card-icon-01` | 00 · 05a | `comp-card-icon size=medium` ✔ |
+| `card-icon-03` | 06 | `comp-card-icon size=large` ✔ (corretto in questo giro) |
+| `card-icon-02` | 05b | **manca**: icona 24, titolo 24, corpo `.card-text` su più righe |
+| `card-simple-comunicato-01` | 03a · 03b | ✔ |
+| `card-simple-reactive-01` | 01 (×2 pagine) | da mappare: immagine + titolo + testo + footer |
+| `card-simple-reactive-02` | 05c | da mappare: come sopra senza il testo |
+| `card-portrait-01` | 02 | da mappare |
+| `card-simple-evento-01` | 04a · 04b | da mappare, tre per slide-griglia (CODA 4.40) |
+
+### Due correzioni di componente
+
+**`comp-card-icon size=large`** aveva lo stacco titolo → corpo a 8 dove il kit ha 16, e il
+corpo su `label/caption` senza maiuscolo. Il corpo di `card-icon-03` è una `.caption` del kit:
+16 / 600 / **maiuscolo** / letter-spacing 0,16. E qui è emersa una cosa che vale in generale:
+**la stessa classe `.caption` rende 20 fuori dalla card e 24 dentro un `.card-wrap`**, perché
+la line-box la detta il contenitore. Nuovo stile `asset-specific/card/caption`; `label/caption`
+resta per il caso fuori.
+
+**Due varianti nuove nei controlli** (dal giro precedente): «frecce senza CTA» a xs e md, che
+mancavano e servono a ogni carosello senza bottone.
+
+### Tre trappole nuove, misurate
+
+- **Su un clone appena fatto `findAll` non entra nelle istanze annidate.** Con la guardia
+  `if (x)` l'errore passa in silenzio: sul 03b il CTA non si era spento e non l'avevo visto.
+  Si clona in una chiamata e si mutano i figli nella successiva.
+- **`resetOverrides()` toglie anche i binding di variabile.** Dopo un reset: variante →
+  binding → testo, ognuno verificato a parte.
+- **Un override di `textCase` o `lineHeight` sopravvive al cambio di stile** e vince in
+  silenzio. E il valore riletto subito dopo la scrittura è spesso ancora quello vecchio: la
+  card del 06 sembrava sbagliata per due giri, e in realtà era già giusta.

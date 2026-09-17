@@ -127,6 +127,10 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.63 | **La barra a pillole `.list-toggle` sta dentro la fascia 2 di `index`** (56,45 a xs/sm, 60,36 da md), fra l'intestazione e il carosello. È la 4.29: l'atomo pillola è di un'altra famiglia. Lasciata a segnaposto dentro la fascia | vedi 4.29 |
 | 4.64 | **Il carosello 06 di `sub-sostenibilita` da lg non scorre: diventa una griglia** — la `.swiper` è alta 829,22, cioè tre righe di 244,41 con 48 di gap. Non è un `slidesPerView`, è un'altra modalità | da modellare |
 | 4.65 | **Errore di battitura nel kit**: «Comumnicati stampa» nella caption del carosello 03a di `index` e 03b di `foglia-comunicati`; in `sub-investitori` è scritto giusto. In Figma ho usato la forma corretta | segnalato |
+| 4.66 | **`comp-card-icon`: `size=medium` è `card-icon-01`, `size=large` è `card-icon-03`.** Verificato sui numeri: medium ha icona 64, titolo 24 e corpo corsivo; large icona 96, titolo 28 semibold e corpo `.caption` maiuscolo. Manca il terzo, **`card-icon-02`**: icona **24**, titolo 24, corpo `.card-text` non corsivo su più righe. Serve a 05b | da aggiungere |
+| 4.67 | **Nuovo stile `asset-specific/card/caption`** (16 / Semi Bold / 150% / maiuscolo / ls 0,16): la stessa classe `.caption` del kit rende 20 fuori dalla card e **24** dentro un `.card-wrap`, perché la line-box la detta il contenitore. `label/caption` resta per il caso fuori | da portare al team |
+| 4.68 | **`size=large` aveva due errori**: lo stacco titolo → corpo era 8 dove il kit ha 16, e il corpo era `label/caption` senza maiuscolo. Corretti: il carosello 06 chiude a −0,81 | fatta il 17/09 |
+| 4.69 | **Le dieci fasce di carosello che restano sono bloccate dalle card, non dal carosello**: 01 e 05c vogliono `card-simple-reactive-01/02` (con immagine e footer), 02 `card-portrait-01`, 04a e 04b `card-simple-evento-01` (tre per slide-griglia), 05b il `card-icon` piccolo. La geometria della traccia, i profili e `pi-position` sono chiusi | da fare per famiglia di card |
 | 4.16 | ~~**Padding verticale dei moduli**~~ | vedi 4.33 |
 
 ---

@@ -238,6 +238,23 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   carosello ne rende 8 e 24 in cima**, perché il margine negativo della `.swiper` se ne mangia
   24 e Figma non può far sbordare sopra il bordo. Il token sopra si scrive **ridotto**
   (`section-bg/padding-top-with-track`), quello sotto pieno (`section-bg/padding-y`).
+- **Su un clone appena fatto `findAll` non entra nelle istanze annidate.** Clonare una fascia
+  e cercarci dentro `comp-intestazione-fascia` nello **stesso** script dà `undefined`, e con
+  la guardia `if (x)` l'errore passa in silenzio (mi è costato un giro sul 03b, dove il CTA
+  non si era spento e non l'avevo visto). Si clona in una chiamata e si mutano i figli nella
+  **successiva**.
+- **`resetOverrides()` toglie anche i binding di variabile**: le card tornano alla larghezza
+  del componente (216). Dopo un reset vanno rimessi, nell'ordine: variante → binding →
+  testo, ognuno verificato a parte.
+- **Un override di `lineHeight` o di `textCase` sopravvive al cambio di stile di testo** e
+  vince in silenzio: dopo aver puntato la card a `asset-specific/card/caption` il corpo
+  restava a una riga perché l'istanza portava ancora `textCase` originale. Si scrivono
+  `textCase` e `lineHeight` **anche sul nodo**, e si rilegge in una chiamata separata: il
+  valore letto subito dopo la scrittura è spesso ancora quello vecchio.
+- **La `.caption` del kit rende due altezze diverse a seconda di dove sta**: la classe
+  dichiara `line-height: 1.25` (20), ma dentro un `.card-wrap` la riga resa è **24**, perché
+  la line-box la detta il blocco che la contiene. Fuori dalla card sono 20 davvero. Due
+  stili, non uno: `label/caption` e `asset-specific/card/caption`.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

@@ -1,0 +1,59 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	.card-icon	0	card card-icon m-auto w-100	351	183.2031	12	753.8594	
+index	375	light	0	.card-icon	1	card card-icon m-auto w-100	351	183.2031	387	753.8594	
+index	375	light	0	.card-icon .card-body	0	card-body text-center	351	183.2031	12	753.8594	
+index	375	light	0	.card-icon .card-body	1	card-body text-center	351	183.2031	387	753.8594	
+index	375	light	0	.card-icon .picture-wrap	0	picture-wrap mb-3	319	64	28	769.8594	
+index	375	light	0	.card-icon .picture-wrap	1	picture-wrap mb-3	319	64	403	769.8594	
+index	375	light	0	.card-icon .icon	0	icon icon-blue icon-l	64	64	155.5	769.8594	
+index	375	light	0	.card-icon .icon	1	icon icon-blue icon-l	64	64	530.5	769.8594	
+index	375	light	0	.card-icon .card-title	0	h3 card-title fw-semibold	75.9531	29	149.5156	850.8594	
+index	375	light	0	.card-icon .card-title	1	h3 card-title fw-semibold	75.9531	29	524.5156	850.8594	
+index	375	light	0	.card-icon .card-text							nessun elemento
+index	375	light	0	.card-icon .fst-italic	0	fst-italic d-block	319	24	28	897.0625	
+index	375	light	0	.card-icon .fst-italic	1	fst-italic d-block	319	24	403	897.0625	
+index	375	light	0	.card-icon .caption							nessun elemento
+index	1024	light	0	.card-icon	0	card card-icon m-auto w-100	296	183.2031	44	794.7656	
+index	1024	light	0	.card-icon	1	card card-icon m-auto w-100	296	183.2031	364	794.7656	
+index	1024	light	0	.card-icon .card-body	0	card-body text-center	296	183.2031	44	794.7656	
+index	1024	light	0	.card-icon .card-body	1	card-body text-center	296	183.2031	364	794.7656	
+index	1024	light	0	.card-icon .picture-wrap	0	picture-wrap mb-3	264	64	60	810.7656	
+index	1024	light	0	.card-icon .picture-wrap	1	picture-wrap mb-3	264	64	380	810.7656	
+index	1024	light	0	.card-icon .icon	0	icon icon-blue icon-l	64	64	160	810.7656	
+index	1024	light	0	.card-icon .icon	1	icon icon-blue icon-l	64	64	480	810.7656	
+index	1024	light	0	.card-icon .card-title	0	h3 card-title fw-semibold	75.9531	29	154.0156	891.7656	
+index	1024	light	0	.card-icon .card-title	1	h3 card-title fw-semibold	75.9531	29	474.0156	891.7656	
+index	1024	light	0	.card-icon .card-text							nessun elemento
+index	1024	light	0	.card-icon .fst-italic	0	fst-italic d-block	264	24	60	937.9688	
+index	1024	light	0	.card-icon .fst-italic	1	fst-italic d-block	264	24	380	937.9688	
+index	1024	light	0	.card-icon .caption							nessun elemento
+sub-sostenibilita	375	light	0	.card-icon	0	card card-icon m-auto w-100	351	171.2188	12	668.7031	
+sub-sostenibilita	375	light	0	.card-icon	1	card card-icon m-auto w-100	351	171.2188	387	668.7031	
+sub-sostenibilita	375	light	0	.card-icon .card-body	0	card-body text-center	351	171.2188	12	668.7031	
+sub-sostenibilita	375	light	0	.card-icon .card-body	1	card-body text-center	351	171.2188	387	668.7031	
+sub-sostenibilita	375	light	0	.card-icon .picture-wrap	0	picture-wrap mb-3	319	25.6406	28	684.7031	
+sub-sostenibilita	375	light	0	.card-icon .picture-wrap	1	picture-wrap mb-3	319	25.6406	403	684.7031	
+sub-sostenibilita	375	light	0	.card-icon .icon	0	icon icon-blue	24	24	175.5	686.3438	
+sub-sostenibilita	375	light	0	.card-icon .icon	1	icon icon-blue	24	24	550.5	686.3438	
+sub-sostenibilita	375	light	0	.card-icon .card-title	0	h3 card-title fw-semibold	104.375	29	135.3125	727.3438	
+sub-sostenibilita	375	light	0	.card-icon .card-title	1	h3 card-title fw-semibold	104.375	29	510.3125	727.3438	
+sub-sostenibilita	375	light	0	.card-icon .card-text	0	card-text	304.9531	46.1875	35.0156	775.5469	
+sub-sostenibilita	375	light	0	.card-icon .card-text	1	card-text	304.9531	46.1875	410.0156	775.5469	
+sub-sostenibilita	375	light	0	.card-icon .fst-italic							nessun elemento
+sub-sostenibilita	375	light	0	.card-icon .caption	0	caption	225.9688	44	74.5156	2027.7969	
+sub-sostenibilita	375	light	0	.card-icon .caption	1	caption	225.9688	44	449.5156	2027.7969	
+sub-sostenibilita	1024	light	0	.card-icon	0	card card-icon m-auto w-100	296	196.4063	44	718.4063	
+sub-sostenibilita	1024	light	0	.card-icon	1	card card-icon m-auto w-100	296	196.4063	364	718.4063	
+sub-sostenibilita	1024	light	0	.card-icon .card-body	0	card-body text-center	296	196.4063	44	718.4063	
+sub-sostenibilita	1024	light	0	.card-icon .card-body	1	card-body text-center	296	196.4063	364	718.4063	
+sub-sostenibilita	1024	light	0	.card-icon .picture-wrap	0	picture-wrap mb-3	264	25.6406	60	734.4063	
+sub-sostenibilita	1024	light	0	.card-icon .picture-wrap	1	picture-wrap mb-3	264	25.6406	380	734.4063	
+sub-sostenibilita	1024	light	0	.card-icon .icon	0	icon icon-blue	24	24	180	736.0469	
+sub-sostenibilita	1024	light	0	.card-icon .icon	1	icon icon-blue	24	24	500	736.0469	
+sub-sostenibilita	1024	light	0	.card-icon .card-title	0	h3 card-title fw-semibold	104.375	29	139.8125	777.0469	
+sub-sostenibilita	1024	light	0	.card-icon .card-title	1	h3 card-title fw-semibold	104.375	29	459.8125	777.0469	
+sub-sostenibilita	1024	light	0	.card-icon .card-text	0	card-text	263.0469	71.375	60.4688	825.25	
+sub-sostenibilita	1024	light	0	.card-icon .card-text	1	card-text	263.0469	71.375	380.4688	825.25	
+sub-sostenibilita	1024	light	0	.card-icon .fst-italic							nessun elemento
+sub-sostenibilita	1024	light	0	.card-icon .caption	0	caption	225.9688	44	79.0156	1888.2813	
+sub-sostenibilita	1024	light	0	.card-icon .caption	1	caption	225.9688	44	399.0156	1888.2813	
