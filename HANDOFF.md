@@ -614,3 +614,46 @@ prezzo della decisione presa: sta scritto, non nascosto.
 **Prossimo passo.** Le tracce che mancano (`bg-track-over`, `swiper-cover01`), i contenuti
 di slide diversi dalla card, e l'equalizzazione JS del carosello `00`. Poi la famiglia
 `visual` (72 usi).
+
+## 17/09 — caroselli: il secondo asse, `pi-position`
+
+`mod-cardset-carousel` ha adesso **dieci varianti** su due assi. Il secondo non l'ho
+inventato: il kit lo scrive, in un attributo con tre soli valori — `data-pi-position`.
+
+Censito su tutto `dist/`: `track` 11 volte, `track-over` 2, `default` 1 (più 2 nella
+gallery, che è un'altra famiglia). E servono tutti e tre, perché tutti e tre stanno nelle
+dieci pagine: `default` è quello di comunicati, `track-over` quello di index,
+`swiper-cover01` quello di investitori.
+
+**L'attributo non decide solo la pittura, decide il ritmo.** `track` ha
+`margin-top: -1.5rem` fino a 1199 e se lo mangia il gutter della riga; `track-over` non ce
+l'ha mai; `default` non ha nemmeno il margine basso ridotto. Da cui:
+
+| `pi-position` | intestazione → card | card → controlli |
+|---|---|---|
+| `track` | 24 · 24 · 48 | 32 · 28 · 48 |
+| `track-over` | 48 · 48 · 48 | 32 · 28 · 48 |
+| `default` | 48 · 48 · 48 | 48 · 48 · 48 |
+
+Per questo il tipo di traccia **non poteva essere un booleano**: un booleano non muove i gap.
+
+**La banda cambia solo in verticale.** `bg-track-over` sovrascrive `top` e `height` dello
+`::after` e basta: con `track` la banda comincia 16 *sotto* il bordo alto delle card, con
+`track-over` 24 *sopra*. In Figma è lo stesso `bg-wrap`, cambia il padding — `40/0/40/0`
+contro `0/0/40/0`.
+
+**`swiper-cover01` non è diventato una variante.** È il riempimento della banda, e
+`.atom-cardset-bg` aveva già `color = grey | white | photo`: la banda è ora una nested
+instance **esposta**, quindi `photo` si sceglie dal pannello del modulo. Dieci varianti
+invece di dodici.
+
+Un fatto che esce dal conto: **da xl in su `track` e `default` hanno lo stesso ritmo**
+(48/48), e differiscono solo per la banda.
+
+**Ordine della tavola.** Il set è passato da 861 a 7440 di altezza e sbordava su tre moduli
+vicini: spostato in una colonna sua a destra di tutto, con lo stesso gutter 157 degli altri,
+e `sez-principale` allargata a 9846.5 × 7640. Zero sovrapposizioni, dentro la section e fra
+le section.
+
+**Prossimo passo.** Il contenuto di slide diverso dalla card (righe a due colonne del `04`,
+gallerie del `05`), l'equalizzazione JS del carosello `00`, e poi la famiglia `visual`.

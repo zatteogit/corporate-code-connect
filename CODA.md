@@ -20,7 +20,7 @@ Il peso delle famiglie non è un'opinione: è il numero di occorrenze della clas
 
 | # | Famiglia | Usi nel kit | Sponda nel kit | Note |
 |---|---|---|---|---|
-| 1.1 | **caroselli / swiper** | **233** | `ui-carousel`, `carousel-swiper-00.html` | **in corso.** Asse `slides=1·2·3·4` su `mod-cardset-carousel` **chiuso** il 17/09 (ritmo, `bg-track`, controlli: kit al pixel). Restano le altre tracce (`bg-track-over`, `swiper-cover01`), il contenuto di slide non-card, e l'equalizzazione JS del carosello `00` |
+| 1.1 | **caroselli / swiper** | **233** | `ui-carousel`, `carousel-swiper-00.html` | **in corso.** `mod-cardset-carousel` ha i due assi del kit — `slides=1·2·3·4` e `pi-position=track|track-over|default` — per **10 varianti**, con ritmo, banda e controlli al pixel. Restano il contenuto di slide non-card (righe a due colonne del `04`, gallerie del `05`) e l'equalizzazione JS del carosello `00` |
 | 1.2 | **visual** | **72** | `ui-visual` | `mod-visual-accent`, `mod-visual-minimal` (3 varianti, l'unica famiglia con un asse `type` già sensato) |
 | 1.3 | **box** | 14 | `ui-box` (`box-rack`) | è anche la striscia di loghi del `rack-module` che manca nell'intro fotografica |
 | 1.4 | **contextual** | 10 | `ui-contextual` | |
@@ -70,5 +70,5 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 
 Fondamenta · pulizia del file · bottoni · pill-button · rail · card (due passate) · tema
 scuro (modello) · header e footer · **intro** (boxed, fotografica, moduli, forma piana) ·
-briciole · titoli · **caroselli (asse `slides`)**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
+briciole · titoli · **caroselli (assi `slides` e `pi-position`)**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
 sulle immagini a 0×0, e l'appuntamento del modo `Layout` sulle varianti di breakpoint.

@@ -203,3 +203,82 @@ HUG l'altezza precipita a 1. `comp-card-portrait` è fatta così (immagine come 
 frame, testo e bottone assoluti). Quindi, in una fila di slide, **una card tiene l'altezza
 in `FIXED` e le altre la seguono in `FILL`** — è l'unico modo per avere insieme lo stretch
 dello Swiper e un'altezza determinata.
+
+---
+
+# Parte III — l'asse `pi-position`: la traccia, e il ritmo che la segue
+
+## 13. Il kit ha già il nome giusto
+
+Il tipo di traccia non è una categoria da inventare: sta scritto nel markup, in un attributo
+che ha esattamente tre valori. Censimento su tutto `dist/`:
+
+| `data-pi-position` | classi | quante | dove |
+|---|---|---|---|
+| `track` | `swiper bg-track card-set` | **11** | 00 · 01 · 02 · 03a · 05a · 05b · 05c · 06 |
+| `track-over` | `swiper bg-track bg-track-over card-set` | 1 | 04a |
+| `track-over` | `+ swiper-cover01` | 1 | 04b |
+| `default` | `swiper card-set` | 1 | 03b |
+| `default` | `swiper swiper-preview` e `swiper-thumbs` | 2 | `swiper-gallery-01` (altra famiglia) |
+
+E servono **tutti e tre** per la fase 3, perché tutti e tre compaiono nelle dieci pagine:
+`track` in index, educazione-finanziaria, investitori, sostenibilità, customerexp;
+`default` in comunicati; `track-over` in index; `swiper-cover01` in investitori.
+
+## 14. L'attributo decide due cose insieme
+
+Non è solo pittura: `data-pi-position` cambia i margini della `.swiper`, e quindi il ritmo.
+
+| `pi-position` | intestazione → card | card → controlli |
+|---|---|---|
+| `track` | 24 · 24 · **48** (xs · 576-1199 · ≥1200) | 32 · 28 · 48 |
+| `track-over` | **48 · 48 · 48** | 32 · 28 · 48 |
+| `default` | **48 · 48 · 48** | **48 · 48 · 48** |
+
+Il perché è tutto nei margini: `track` ha `margin-top: -1.5rem` fino a 1199 e se lo mangia
+il gutter della riga; `track-over` non ce l'ha mai; `default` non ha nemmeno il margine
+basso ridotto (resta `1.5rem` a ogni larghezza). Ecco perché il ritmo **non si può legare a
+un booleano**: deve essere un asse.
+
+## 15. E la banda cambia solo in verticale
+
+`.bg-track.bg-track-over.swiper::after` sovrascrive `top` e `height`, niente altro — la
+larghezza, il raggio e lo sbordamento restano quelli di `bg-track`. Tradotto sulle card:
+
+| | inizio banda | fine banda |
+|---|---|---|
+| `track` | 16 **sotto** il bordo alto | 16 **sopra** il bordo basso |
+| `track-over` | 24 **sopra** il bordo alto | 16 **sopra** il bordo basso |
+
+In Figma è lo stesso `bg-wrap` a `(-24, -24)` grande `track+48 × card+48`: cambia solo il
+padding, `40/0/40/0` per `track` e `0/0/40/0` per `track-over`. Il `default` non ha banda:
+il `bg-wrap` è tolto, non nascosto.
+
+## 16. `swiper-cover01` non è una variante del modulo
+
+È solo il riempimento della banda: `.bg-track.swiper.swiper-cover01::after` sostituisce il
+`background-color` con un `background-image`. E `.atom-cardset-bg` ha già l'asse giusto —
+`color = grey | white | photo`. Quindi la banda è stata messa a **nested instance esposta**:
+il pannello del modulo mostra il suo `color`, e `photo` è `swiper-cover01`. Nessuna variante
+in più.
+
+## 17. Il set, dieci varianti
+
+| `pi-position` | `slides` | tela | modo | banda |
+|---|---|---|---|---|
+| `track` | 1 · 2 · 3 · 4 | 360 · 834 · 1024 · 1728 | xs · md · lg · xxl | 337 alta, a +16 dalle card |
+| `default` | 1 · 2 · 3 · 4 | idem | idem | — |
+| `track-over` | 1 · 2 | 360 · 834 | xs · md | 377 alta, a −24 dalle card |
+
+`track-over` si ferma a 2 perché il suo unico carosello nel kit è il `04`, che dichiara
+`1/2/2/2`: da md in su non sale mai a 3.
+
+Un fatto che esce dal conto e vale la pena dire: **da xl in su `track` e `default` hanno lo
+stesso ritmo** (48/48). A quelle larghezze le due varianti differiscono *solo* per la banda.
+
+## 18. Ordine della tavola
+
+Il set è passato da 861 a **7440** di altezza e a 1808 di larghezza, e nella colonna dove
+stava sbordava su `mod-lancio`, `mod-accordion` e `mod-cardset-columns`. Spostato in una
+colonna sua a destra di tutto (gutter 157, come gli altri), `sez-principale` allargata a
+9846.5 × 7640. Zero sovrapposizioni, né dentro la section né fra le section della page.
