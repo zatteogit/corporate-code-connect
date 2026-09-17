@@ -26,8 +26,19 @@ giusta (nessun letterale da segnalare):
   (`.concept-boxed.mode-minimal .img-module { display: none }`, stessa media query) e
   toglie il `min-height` al `.section-wrap`.
 
-Altezze misurate (px): piana 108 (xs) → 164 (sm) → 170 (md…xxl); boxed 256 → 230 → 235 →
-**454** (da lg); boxed minimal 168 → 224 → 229 → **204** (da lg); fotografica 470 (lg…xxl).
+Altezze misurate (px) — **rifatte il 17/09 con i segnaposto attivi** (v. §7):
+
+| forma | 360 | 414 | 744 | 834 | 1024 | 1368 |
+|---|---|---|---|---|---|---|
+| boxed | 424.2 | 453.3 | 494.8 | 518.8 | **454** | 454 |
+
+Sotto lg il boxed è **più alto** che a lg, perché l'immagine si impila sotto il testo e la
+sua altezza è quella della foto (larghezza × 309/575 fino a 767, × 309/720 da 768). Da lg
+in su vale la regola `height: 390px` e la scatola non dipende più dalla foto.
+
+⚠ Le altezze pubblicate qui il mattino del 17/09 (256 · 230 · 235) erano **sbagliate**:
+misurate con le foto non caricate, dove l'`img` collassa alla riga di alt. Vale per ogni
+misura sotto lg presa prima della rotta dei segnaposto.
 
 ## 2. Il titolo: 28 fino a sm, 32 da md
 
@@ -154,3 +165,20 @@ rifilata: `sez-intro` a 2272, `sez-extra` a x=3764, zero sovrapposizioni.
    (`.atom-intro-boxed-element`, `.atom-intro-photo-element`, `.atom-intro-abstract`),
    cioè non sono pubblicati; i moduli `mod-*` e i componenti `comp-*` sì. È la
    convenzione del file — l'atomo è materiale interno, si consuma dentro il modulo.
+
+
+## 7. La sonda non misurava le foto (17/09, correzione di strumento)
+
+Tutte le foto editoriali del kit arrivano da `picsum.photos`. `misura_elementi.mjs`
+chiamava `attendiImmagini()` e **buttava via il valore di ritorno**: le immagini restavano
+a 0×0, l'`img` collassava alla riga di alt e la sonda restituiva comunque numeri dal DOM.
+Da lg in su non si vedeva (la scatola è dichiarata: `height: 390px`); sotto lg l'altezza
+dell'immagine *è* l'altezza del blocco, quindi ogni misura xs/sm/md era falsa.
+
+Risolto in `tools/gate/eager.mjs`: la rotta dei segnaposto ora copre anche
+`picsum.photos`, che dichiara la misura nell'URL (`/id/<id>/<w>/<h>[.webp]`), e serve un
+PNG grigio di quelle dimensioni — come già faceva per `fakeimg.pl`. E la sonda **si
+rifiuta** se resta un'immagine a 0×0, salvo `--consenti-immagini-vuote`.
+
+Da rifare con la rotta attiva: `scratchpad/ciclo-schermate/kit-altezze.tsv` (le altezze di
+pagina misurate prima di oggi) e ogni misura sotto lg presa dalle sonde finora.

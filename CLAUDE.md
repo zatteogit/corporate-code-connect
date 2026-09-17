@@ -61,6 +61,11 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il kit usa SSI con condizionali** (`#if expr='v("x") = "y"'`, `#set`, `#echo`): il
   renderer è `tools/ssi_inline.mjs`, che si rifiuta su direttive non supportate.
 - **Caroselli Swiper** (non slick): la sonda li ferma sulla slide 0 e lo verifica.
+- **Le foto del kit arrivano tutte da `picsum.photos`** (118 riferimenti in 37 file,
+  nessuna foto nel pacchetto). `tools/gate/eager.mjs` le sostituisce con PNG grigi della
+  misura dichiarata nell'URL. Senza quella rotta **ogni misura sotto lg è falsa**: l'`img`
+  collassa alla riga di alt e l'intro boxed a 744 dava 230 invece di **494.8**. La sonda
+  ora si rifiuta se resta un'immagine a 0×0 (`--consenti-immagini-vuote` per accettarlo).
 - **Pagine del kit**: 10 in `dist/pages/` (`scratchpad/pagine.tsv`) + 17 vetrine
   `docs/ui-*.shtml`. Le dieci da ricostruire sono quelle che la vetrina stessa elenca in
   `docs/esempi/index.shtml`: informative · applicative · strutturali.

@@ -48,6 +48,10 @@ const SCORRI = Number(arg('scorri', 0))
 const RISALI = Number(arg('risali', 0))
 if (!SELETTORI.length) { console.error('serve --selettori=".card,.container"'); process.exit(2) }
 let errori = 0
+let immaginiVuote = 0
+// Un'immagine che resta a 0x0 falsa le misure di impaginazione: la sonda si
+// rifiuta, e questo interruttore serve solo a dire «lo so» per iscritto.
+const CONSENTI_VUOTE = process.argv.includes('--consenti-immagini-vuote')
 const artefattiWrap = []
 
 const daTsv = readFileSync(join(ROOT, 'scratchpad', 'pagine.tsv'), 'utf8').trim().split('\n').map(r => r.split('\t'))
@@ -117,7 +121,16 @@ try {
       try {
         await preparaPagina(pg)
         await pg.goto(`http://localhost:${PORTA}/${file}`, { waitUntil: 'networkidle', timeout: 45000 })
-        await attendiImmagini(pg)
+        // LE IMMAGINI A 0x0 NON SI IGNORANO. Qui il valore di ritorno veniva
+        // buttato: una pagina con le foto mancanti restituiva comunque numeri dal
+        // DOM, e sotto lg l'altezza dell'immagine E' l'altezza del blocco (misurato
+        // il 17/09 sull'intro boxed: `.img-module` 25.64 invece della foto). Ora
+        // si conta e si rifiuta, salvo `--consenti-immagini-vuote`.
+        const vuote = await attendiImmagini(pg)
+        if (vuote.length) {
+          immaginiVuote += vuote.length
+          process.stderr.write(`  ⚠ ${nome}@${L}/${TEMA}: ${vuote.length} immagini a 0x0: ${vuote.slice(0, 3).join(', ')}\n`)
+        }
         await pg.evaluate(() => document.fonts && document.fonts.ready)
         // i caroselli vanno fermati PRIMA di spegnere le transizioni, se no restano a metà corsa
         await pg.evaluate(async () => {
@@ -181,5 +194,9 @@ const colonne = ['pagina', 'larghezza', 'tema', 'scroll', 'sel', 'i', 'cls', 'w'
 const tsv = [colonne.join('\t'), ...righe.map(r => colonne.map(c => (r[c] ?? '')).join('\t'))].join('\n') + '\n'
 process.stdout.write(tsv)
 if (OUT) { mkdirSync(join(ROOT, OUT, '..'), { recursive: true }); writeFileSync(join(ROOT, OUT), tsv) }
-console.error(`\n${righe.length} righe, ${errori} errori`)
+console.error(`\n${righe.length} righe, ${errori} errori, ${immaginiVuote} immagini a 0x0`)
+if (immaginiVuote && !CONSENTI_VUOTE) {
+  console.error('immagini a 0x0: le misure di impaginazione non valgono. Ripetere con le rotte dei segnaposto attive, o --consenti-immagini-vuote per accettarle.')
+  process.exit(1)
+}
 if (errori) process.exit(1)

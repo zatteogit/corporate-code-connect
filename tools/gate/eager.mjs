@@ -93,6 +93,31 @@ export async function serviSegnaposto(bersaglio) {
     serviti.push(`${w}x${h}`);
     route.fulfill({ status: 200, contentType: 'image/png', body: pngGrigio(w, h) });
   });
+  // IL KIT CORPORATE (17/09). Qui il segnaposto esterno non e' un caso isolato:
+  // **tutte** le foto editoriali del kit Corporate arrivano da `picsum.photos`
+  // — 118 riferimenti in 37 file, nessuna foto nel pacchetto
+  // (`SEGNALAZIONI-KIT.md` §7). Fuori dal container la rete c'e' e le foto
+  // caricano; dentro, e comunque a ogni riesecuzione, la misura dipenderebbe da
+  // un servizio di terzi e da quale foto restituisce.
+  //
+  // COSTO MISURATO prima di scrivere questa rotta: l'intro boxed misurata con le
+  // foto mancanti dava `.img-module` alto **25.64** a 414 invece dell'altezza
+  // dell'immagine, perche' l'`img` collassa alla riga di alt. Da lg in su il
+  // danno non si vede — la regola `.concept-boxed .img-module { height: 390px }`
+  // tiene la scatola — ma sotto lg l'altezza dell'immagine E' l'altezza del
+  // blocco, quindi tutte le misure xs/sm/md dell'intro erano da rifare.
+  //
+  // L'URL dichiara la misura: `picsum.photos/id/<id>/<w>/<h>[.webp]`. Si serve
+  // un PNG grigio di quelle dimensioni. ⚠ Il tipo dichiarato dal `<source>` e'
+  // `image/webp` e noi rispondiamo `image/png`: Chromium decodifica dai byte,
+  // non dall'estensione, quindi l'immagine rende — ma `attendiImmagini()` resta
+  // il controllo che lo dimostra a ogni giro.
+  await bersaglio.route(/picsum\.photos/, async (route) => {
+    const m = /\/(\d+)\/(\d+)(?:\.\w+)?(?:\?|$)/.exec(route.request().url());
+    const [w, h] = m ? [Number(m[1]), Number(m[2])] : [1, 1];
+    serviti.push(`${w}x${h}`);
+    route.fulfill({ status: 200, contentType: 'image/png', body: pngGrigio(w, h) });
+  });
   return serviti;
 }
 
