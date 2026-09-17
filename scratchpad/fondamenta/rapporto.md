@@ -67,7 +67,7 @@ con i pesi giusti: bold, bold, medium, medium, semibold), `display-5` (52, inter
 
 | # | Rilievo | Dove si è visto | Proposta |
 |---|---|---|---|
-| R1 | **Manca il pill.** `.rounded-pill` (`50rem` = 800px) compare in **18 file** del kit; in Figma `Semantic/corner/full` risolve `radius/5` = **32px**, cioè `$border-radius-xxl`. Il nome promette il pill e consegna l'xxl | `core.css:142`, `9769`; TSV Semantic | creare `radius/pill` (800) + `corner/pill`, e rinominare `corner/full` → `corner/xxl` |
+| R1 | **Manca il pill.** ⚠ *Corretto il 17/09: non «18 file» ma **un solo uso** in `dist/` — gli altri stanno in `docs/`, che usa la pelle del sito di documentazione. V. `scratchpad/famiglie/pill-button.md`.* `.rounded-pill` (`50rem` = 800px); in Figma `Semantic/corner/full` risolve `radius/5` = **32px**, cioè `$border-radius-xxl`. Il nome promette il pill e consegna l'xxl | `core.css:142`, `9769`; TSV Semantic | creare `radius/pill` (800) + `corner/pill`, e rinominare `corner/full` → `corner/xxl` |
 | R2 | `corner/streight` | TSV Semantic | refuso: `corner/straight` |
 | R3 | `stroke/4` (3px) **ha ancora**: `.stretched-link:hover::after { border: 3px solid #4270e4 }` | `core.css:15750` | niente da fare — la voce sarebbe finita per sbaglio nella lista delle eliminazioni |
 | R4 | `elevation/2` (x0 y3 blur24 spread0, nero 12%) è **esattamente** `$box-shadow`/`$card-box-shadow` | `_variables.scss:127,133` | ✅ |

@@ -29,6 +29,12 @@ DTCG_FIGMA = REPO / "scratchpad/figma/variabili.dtcg.json"
 # Estensioni in cui cercare l'ancora di un colore.
 ANCORE = ["*.css", "*.scss", "*.html", "*.shtml", "*.js", "*.svg"]
 
+# DOVE cercarla. `docs/assets/core/` è la pelle del **sito di documentazione**
+# (`core-docs.css`, le classi `main-pills*`), non il design system: un colore che sta
+# solo lì non è ancorato nel kit. Il kit è `dist/`; della vetrina conta solo il markup
+# dei provini, che è markup del kit mostrato dalla vetrina.
+RAMI = ["dist", "docs/includes/code"]
+
 
 def norm(hex_str: str) -> str:
     """#RGB / #RRGGBB / #RRGGBBAA -> #rrggbbaa, alfa esplicita."""
@@ -97,6 +103,8 @@ def colori_figma() -> tuple[dict[str, list[str]], list[str]]:
 def cerca_ancora(valore: str) -> list[str]:
     """File del kit che contengono il colore, in una qualsiasi delle sue forme.
 
+    Si cerca in `dist/` e nei provini della vetrina, non in `docs/assets/`.
+
     Un colore con alfa NON si cerca nella forma a sei cifre: `#000000` sta in
     ogni foglio di stile del mondo e farebbe risultare ancorato qualunque nero
     trasparente. Con alfa si cercano solo la forma a otto cifre e `rgba()`.
@@ -119,7 +127,7 @@ def cerca_ancora(valore: str) -> list[str]:
         cmd.append("--include=" + est)
     for f in sorted(forme):
         cmd += ["-e", f]
-    cmd.append(str(KIT))
+    cmd += [str(KIT / r) for r in RAMI]
     res = subprocess.run(cmd, capture_output=True, text=True)
     # splitlines, non split: «html kit» contiene uno spazio.
     return [str(pathlib.Path(p).relative_to(REPO)) for p in res.stdout.splitlines() if p.strip()]
