@@ -1,0 +1,8 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	margin-top	margin-bottom	font-size	line-height	font-weight	content	width	background-color	errore
+sub-investitori	1024	light	0	#swiper003 .content-heading	0	content-heading separator text-center	936	84.4063	44	3871.2031	24px	0px	0px	0px	16px	24px	400	normal	936px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	#swiper003 .content-heading::before	0																pseudo assente
+sub-investitori	1024	light	0	#swiper003 .content-heading .caption	0	caption	936	20	44	3895.2031	0px	0px	0px	4px	16px	20px	600	normal	936px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	#swiper003 .content-heading .heading	0	heading fw-medium	936	36.4063	44	3919.2031	0px	0px	0px	0px	28px	36.4px	500	normal	936px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	#swiper005 .content-heading	0	content-heading separator text-center	936	96.8125	44	610	24px	0px	0px	0px	16px	24px	400	normal	936px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	#swiper005 .content-heading::before	0																pseudo assente
+sub-investitori	1024	light	0	#swiper005 .content-heading .heading	0	heading fw-medium	936	72.8125	44	634	0px	0px	0px	0px	28px	36.4px	500	normal	936px	rgba(0, 0, 0, 0)	

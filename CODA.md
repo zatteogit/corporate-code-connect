@@ -97,8 +97,9 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.33 | ~~**Padding verticale dei moduli**~~ (era 4.16) | **risolta da una misura il 17/09**: `main .section` del kit non ha padding, e il 48 delle fasce con fondo è di `.section-bg`. I moduli-fascia sono andati a 0 (24 sopra per i caroselli, che è il gutter della `.row.g-4`) |
 | 4.34 | **`.atom-pill type=tag` era alto 34** per un padding 4/4 che il kit non ha: `.tag.tag-dot` è 24, raggio 4, senza padding verticale. Corretto. Resta da vedere se `type=badge` (34) e `type=default` (32) hanno un'ancora | fatto in parte |
 | 4.35 | **Lo slot `tag` di `comp-card-simple-text` resta a 33 nelle varianti `elevation=none`**: il contenuto è alto 24 ma lo slot non scende. Le fasce del kit usano `elevation=default`, quindi non blocca | pulizia |
-| 4.36 | **`comp-intestazione-fascia` è alta 80 dove il kit ne rende 84.41**: il testo del titolo è giusto (36 contro 36.41), lo scarto sta nei gap interni di `.content-heading.separator`. È l'ultimo residuo della prima fascia di carosello composta | famiglia titoli |
+| 4.36 | ~~**`comp-intestazione-fascia` alta 80 contro 84.41**~~ | **fatta il 17/09**: la `.separator` del kit è un `::after` assoluto 48×8 in cima a 24 di padding, non un blocco in flusso da 8 con 8 di gap; e la caption ha 4 di stacco, non 8 di padding sul titolo. Ora 84 con caption e 96 senza (kit 84.41 / 96.81). Vale per 124 istanze |
 | 4.37 | **Il footer «solo extra» a 158** non esiste: `mod-footer` ha `default` (451) e `mini` (197.5), ma `foglia-educazione-finanziaria` ha la fascia info alta zero | serve per quella pagina |
+| 4.38 | ~~**`comp-card-icon`: didascalia a `label/caption` (20) col fill `default`**~~ | **fatta il 17/09**: il kit la rende 16/150% corsiva (24) e #5d5e61. Nuovo stile `asset-specific/card/italic-caption`, fill `comp-card/text/lighter`. Card 183 contro 183.20 |
 | 4.16 | ~~**Padding verticale dei moduli**~~ | vedi 4.33 |
 
 ---

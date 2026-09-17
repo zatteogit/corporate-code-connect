@@ -1,0 +1,28 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	margin-bottom	font-size	line-height	border-radius	box-shadow	text-align	errore
+sub-investitori	1024	light	0	#swiper005	0	section swiper-container position-relative	1024	394.0156	0	586	0px	0px	0px	96px	16px	24px	0px	none	start	
+sub-investitori	1024	light	0	#swiper005 .content-heading	0	content-heading separator text-center	936	96.8125	44	610	24px	0px	0px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	231.2031	20	706.8125	24px	24px	24px	4px	16px	24px	0px	none	start	
+sub-investitori	1024	light	0	#swiper005 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	183.2031	44	730.8125	0px	0px	0px	0px	16px	24px	0px	none	start	
+sub-investitori	1024	light	0	#swiper005 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	183.2031	364	730.8125	0px	0px	0px	0px	16px	24px	0px	none	start	
+sub-investitori	1024	light	0	#swiper005 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	183.2031	684	730.8125	0px	0px	0px	0px	16px	24px	0px	none	start	
+sub-investitori	1024	light	0	#swiper005 .card	0	card card-icon m-auto w-100	296	183.2031	44	730.8125	0px	0px	0px	0px	16px	24px	16px	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	start	
+sub-investitori	1024	light	0	#swiper005 .card	1	card card-icon m-auto w-100	296	183.2031	364	730.8125	0px	0px	0px	0px	16px	24px	16px	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	start	
+sub-investitori	1024	light	0	#swiper005 .card	2	card card-icon m-auto w-100	296	183.2031	684	730.8125	0px	0px	0px	0px	16px	24px	16px	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	start	
+sub-investitori	1024	light	0	#swiper005 .card-body	0	card-body text-center	296	183.2031	44	730.8125	16px	16px	16px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-body	1	card-body text-center	296	183.2031	364	730.8125	16px	16px	16px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-body	2	card-body text-center	296	183.2031	684	730.8125	16px	16px	16px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .picture-wrap	0	picture-wrap mb-3	264	64	60	746.8125	0px	0px	0px	16px	16px	24px	16px 16px 0px 0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .picture-wrap	1	picture-wrap mb-3	264	64	380	746.8125	0px	0px	0px	16px	16px	24px	16px 16px 0px 0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .picture-wrap	2	picture-wrap mb-3	264	64	700	746.8125	0px	0px	0px	16px	16px	24px	16px 16px 0px 0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card .icon	0	icon icon-blue icon-l	64	64	160	746.8125	0px	0px	0px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card .icon	1	icon icon-blue icon-l	64	64	480	746.8125	0px	0px	0px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card .icon	2	icon icon-blue icon-l	64	64	800	746.8125	0px	0px	0px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-title	0	h3 card-title fw-semibold	75.9531	29	154.0156	827.8125	0px	0px	0px	16px	24px	31.2px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-title	1	h3 card-title fw-semibold	75.9531	29	474.0156	827.8125	0px	0px	0px	16px	24px	31.2px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-title	2	h3 card-title fw-semibold	75.9531	29	794.0156	827.8125	0px	0px	0px	16px	24px	31.2px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-wrap	0	card-wrap mb-3	264	31.2031	60	826.8125	0px	0px	0px	16px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-wrap	1	card-wrap	264	24	60	874.0156	0px	0px	0px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .card-wrap	2	card-wrap mb-3	264	31.2031	380	826.8125	0px	0px	0px	16px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .fst-italic	0	fst-italic d-block	264	24	60	874.0156	0px	0px	0px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .fst-italic	1	fst-italic d-block	264	24	380	874.0156	0px	0px	0px	0px	16px	24px	0px	none	center	
+sub-investitori	1024	light	0	#swiper005 .fst-italic	2	fst-italic d-block	264	24	700	874.0156	0px	0px	0px	0px	16px	24px	0px	none	center	

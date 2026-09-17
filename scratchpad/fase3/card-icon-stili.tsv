@@ -1,0 +1,5 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-weight	font-style	font-family	box-shadow	color	fill	errore
+sub-investitori	1024	light	0	#swiper005 .card	0	card card-icon m-auto w-100	296	183.2031	44	730.8125	400	normal	Inter, sans-serif	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	rgb(93, 94, 97)	rgb(0, 0, 0)	
+sub-investitori	1024	light	0	#swiper005 .fst-italic	0	fst-italic d-block	264	24	60	874.0156	400	italic	Inter, sans-serif	none	rgb(93, 94, 97)	rgb(0, 0, 0)	
+sub-investitori	1024	light	0	#swiper005 .card-title	0	h3 card-title fw-semibold	75.9531	29	154.0156	827.8125	600	normal	Inter, sans-serif	none	rgb(3, 51, 143)	rgb(0, 0, 0)	
+sub-investitori	1024	light	0	#swiper005 .card .icon svg	0	[object SVGAnimatedString]	64	64	160	746.8125	400	normal	Inter, sans-serif	none	rgb(93, 94, 97)	rgb(3, 51, 143)	

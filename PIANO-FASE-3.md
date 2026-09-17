@@ -268,3 +268,51 @@ Ordine consigliato, per numero di fasce sbloccate da una card sola:
 4. `card-portrait-01` (02) → `index`
 5. `card-icon-02/03` (05b · 06) → `sub-sostenibilita`
 6. la slide-griglia del **04** (tre `card-simple-evento-01`) → `index`, `sub-investitori`
+
+## Seconda fascia, e l'intestazione che pesava su tutte (17/09)
+
+Composta anche `#swiper005` di `sub-investitori` (`carousel-swiper-05a`, card statistica
+`card-icon-01`). Due correzioni sulla card e una sull'intestazione, e le due fasce chiudono:
+
+| fascia | Figma | kit | scarto |
+|---|---|---|---|
+| carosello **03a** (card comunicato) | **422** | 422.41 | **−0.41** |
+| carosello **05a** (card statistica) | **393** | 394.02 | **−1.02** |
+
+Entrambi gli scarti sono conversione rem→px: il titolo dell'intestazione rende 36 dove il
+kit ha 36.41 (28 × 1.3), e la card statistica 183 dove il kit ha 183.20.
+
+### `comp-card-icon`: la didascalia prendeva l'interlinea sbagliata
+
+A 296 il kit rende **183.20**: padding 16, icona **64**, 16, titolo 24/130% semibold **blu**
+(#03338f), 16, didascalia **16/150% corsiva** grigia, 16. In Figma il titolo era già esatto
+(`heading/heading-3-strong` + `comp-card/text/primary`) e l'ombra pure, ma la didascalia era
+`label/caption` (16/125% = **20**) col fill `comp-card/text/default` (#46474a): il kit la
+rende **24** e **#5d5e61**. Nuovo stile `asset-specific/card/italic-caption` (16/150%
+corsivo) e fill `comp-card/text/lighter`. Card **183**.
+
+### `comp-intestazione-fascia`: la barretta non è un blocco
+
+```css
+.separator { position: relative; padding-top: 1.5rem }              /* 24 */
+.separator:after { position: absolute; top: 0; height: .5rem; width: 3rem;
+                   background-color: #eedc00 }                       /* 48 × 8 */
+.content-heading .caption { display: block; margin-bottom: .25rem }  /* 4 */
+```
+
+La barretta gialla è un `::after` **assoluto in cima a 24 di padding**: non spinge giù il
+contenuto. In Figma era un blocco in flusso da 8 con un gap di 8 (**16** invece di 24), e il
+titolo aveva 8 di padding-top dove il kit dà **4** alla caption. Netto: **−4 con la caption,
+0 senza** — che è esattamente perché la prima fascia sbagliava di 4.41 e la seconda di 0.81.
+
+Rifatta: il frame `separator` è alto **24** con la barretta in cima (la visibilità resta
+legata a `has-separator`), gap **0**, la `row` ha **4** di stacco e il titolo nessun padding.
+L'intestazione `type=full` passa da 80 a **84** (kit 84.41), e senza caption a **96**
+(kit 96.81). Vale per **124 istanze**.
+
+### Una trappola nuova: `<br />` non è `\n`
+
+Il titolo del `05a` va a capo con un `<br />`. Scritto in Figma come `\n` diventa un
+**capoverso**, e `paragraphSpacing` (24 su questo stile) si aggiunge: il titolo veniva **96**
+invece di 72. Si usa **` `** (line separator), che è un capo di riga dentro lo stesso
+capoverso.
