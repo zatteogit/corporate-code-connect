@@ -109,10 +109,27 @@ partenza stampato prima, riletto in una chiamata separata dopo):
 Dopo queste quattro **la palette del kit è coperta al 100%**: nel join non resta una
 sola riga «solo kit».
 
-Aperto per l'utente: i punti 1–6 sono decisioni, non esecuzioni meccaniche (vedi il
-rapporto). Sul tema chiaro/scuro: il kit **ce l'ha** (39 regole `[data-bs-theme=dark]`,
-usato in 4 pagine e 5 vetrine), quindi la collection `Theme` ha un'ancora vera; il
-confronto light/dark non è stato fatto.
+### Il blu dell'interfaccia (la voce più pesante)
+
+**Figma sbaglia gradino su tutta la famiglia «primary».** Il kit usa `#03338f`
+(`$color_primary_25`) per bottoni, etichette, icone, bordi e testi primari — 63 usi; in
+`Theme` sono **22 token in light** a valere `#00297a` (`ultramarine-blue/25`), cioè
+`$color_primary_20`, che nel kit compare in **due sole righe**, per `.tag-dot`. L'unica
+coppia che regge è `atom-dot/*`. Non è una palette diversa: `base-text/link` è `#0047bb`
+come nel kit. Sono 21 alias da riportare a `ultramarine-blue/30` — oppure, se il blu
+più scuro è una scelta più recente del kit, è il kit a dover cambiare. **Serve una
+decisione: non ho toccato niente.**
+
+### Tema chiaro/scuro: i due «scuri» non sono la stessa cosa
+
+Su 131 variabili di `Theme`, 71 cambiano fra light e dark. Ma nel kit il blocco grande
+`[data-bs-theme=dark]` è **il tema scuro di serie di Bootstrap**, non toccato dal DLS: le
+regole scritte dal DLS usano solo `#fff`, `#03338f`, `#4270e4`, `#e2e2e6` e servono a
+ribaltare i contenuti su una fascia già scura — tanto che la card in dark resta
+**bianca**. In Figma invece `body/background/default` in dark è `#001133` (e `alt`
+`#142850`): due blu che non stanno in `Primitive`, arrivano da una library remota e nel
+kit non compaiono mai. Prima di confrontare i 71 valori va deciso che cosa rappresenta
+il modo `dark` in Figma: fascia invertita o tema di pagina.
 
 ### Decisione (utente, 17/09): prima i componenti, poi le pagine
 

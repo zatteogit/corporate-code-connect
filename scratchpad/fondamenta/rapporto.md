@@ -88,15 +88,65 @@ Il container è Bootstrap non modificato: **540 · 720 · 960 · 1140 · 1320**,
 | L3 | **`BS/col/*` e `BS/col-inner/*` a xs portano i numeri di sm meno 1** (`col/12` = 539 contro 540; `col/6` = 269 contro 270). A xs il container è fluido — lo dice il modello stesso, `BS/container/max-width` = 9999 — quindi un numero per-modo lì è sbagliato per costruzione | TSV Layout | o `FILL`, o valori calcolati su una tela dichiarata (360 → 336 di contenuto; 414 → 390) con la scelta scritta nella descrizione |
 | L4 | `BS/container/min-content-width` a xs = 336 = 360 − 2×12 ✓, ma a sm = 246 e a md = 336: la serie non è monotona (246 < 336 < 296 < 356 < 306) | TSV Layout | da leggere insieme a L2/L3: probabilmente è la larghezza di una colonna, non del container |
 
+## Il blu dell'interfaccia — la divergenza più pesante
+
+Il primitivo è innocente: **l'alias sceglie il gradino sbagliato**, e lo sceglie 21
+volte.
+
+| | kit | Figma |
+|---|---|---|
+| blu dell'interfaccia | `$color_primary_25` = **`#03338f`**, 63 usi | `ultramarine-blue/25` = **`#00297a`**, 22 token di `Theme` in light |
+| `#00297a` nel kit | `$color_primary_20`, **2 righe in tutto**: `.tag-dot` (colore e pallino) | — |
+
+I 22 token di `Theme` che in light valgono `#00297a` sono `atom-button/surface|border|icon/primary`,
+`atom-label/primary`, `atom-label/accent`, `atom-icon/default`, `atom-dot/default|active`,
+`atom-tab/active-indicator`, `atom-accordion/element-bottom-border/active`,
+`atom-selection-element/default`, `atom-textblock-element/border/evidence`,
+`base-text/primary`, `comp-card/icon|surface|text/primary`, `comp-input/field-border/active`,
+`comp-intestazione/primary`, `comp-intro/text/primary`. Nel kit **tutti** questi elementi
+sono `#03338f`: il bottone primario è `--bs-btn-bg: #03338f`, il secondario ha testo e
+bordo `#03338f`, il terziario testo `#03338f`, e `#4270e4` (`primary_50`) è lo stato
+hover — che in Figma è corretto.
+
+L'unica coppia che regge è `atom-dot/*`: `.tag-dot` nel kit è davvero `#00297a`.
+
+Controprova che non si tratta di una palette nuova: `base-text/link` in light è
+`#0047bb` = `$color_primary_33`, esattamente il colore che il kit dà ad `a`. La
+collection sbaglia gradino sulla famiglia «primary», non sul blu in generale.
+
+> **Decisione, non esecuzione.** Sono 21 token e si vedono su ogni bottone della
+> library. Se il `#00297a` è una scelta di disegno più recente del kit, allora va
+> segnalata al team HTML e vince Figma; se è un errore di gradino, si riportano i 21
+> alias a `ultramarine-blue/30`. Non tocco niente finché non lo decidi.
+
 ## Tema chiaro/scuro
 
 `dtcg-verify` dichiara «nessun meccanismo di tema» sulla sponda codice, ma **lo dice
-solo perché `_variables.scss` non emette custom properties**: il kit il tema scuro ce
-l'ha, con 39 regole `[data-bs-theme=dark]` in `core.css` (due `@include color-mode(dark)`
-nelle scss) e lo usa in 4 delle 10 pagine e in 5 vetrine. La collection `Theme`
-(131 variabili × light/dark) ha quindi un'ancora vera. **Il confronto light/dark
-non è stato fatto** — è il primo pezzo del prossimo giro, e va fatto sul DOM
-renderizzato con l'attributo attivo, non leggendo il CSS.
+solo perché `_variables.scss` non emette custom properties**. Il tema scuro c'è:
+33 blocchi `[data-bs-theme=dark]` in `core.css`, usati in 4 delle 10 pagine e in 5
+vetrine. Su 131 variabili di `Theme`, **71 cambiano fra light e dark e 60 restano
+identiche**.
+
+Ma i due «scuri» non sono la stessa cosa, ed è il rilievo che conta:
+
+- **Nel kit il buio non è del tema, è dello sfondo.** Il blocco grande
+  `[data-bs-theme=dark]` è il tema scuro **di serie di Bootstrap**, non toccato dal DLS
+  (`--bs-body-bg: #212529`, testo `#dee2e6`, tutti i `rgb(…)` con i decimali sono le
+  costanti di Bootstrap). Le uniche regole scritte dal DLS portano solo quattro colori —
+  `#fff`, `#03338f`, `#4270e4`, `#e2e2e6` — e servono a ribaltare testi, icone e bottoni
+  su una fascia già scura. La prova: `[data-bs-theme=dark] .card { --bs-card-bg: #fff }`,
+  cioè **la card in dark resta bianca**.
+- **In Figma il buio è un tema vero**: `body/background/default` in dark vale `#001133`
+  e `body/background/alt` `#142850` — due blu che **non stanno nella collection
+  `Primitive`** (arrivano per alias da una library remota), e che nel kit non compaiono
+  in nessuna regola.
+- `base-text/link` in dark è **giallo** (`#eedc00`); il kit in dark non ridefinisce il
+  colore dei link, che quindi resta l'azzurro di serie di Bootstrap.
+
+Quindi: la collection `Theme` ha un'ancora (il kit il dark ce l'ha), ma il **modello**
+è diverso — fascia invertita contro tema di pagina. Prima di confrontare i 71 valori
+uno per uno va deciso che cosa rappresenta il modo `dark` in Figma; e la misura va
+fatta sul DOM renderizzato con l'attributo attivo, non leggendo il CSS.
 
 ---
 
