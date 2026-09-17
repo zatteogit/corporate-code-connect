@@ -543,3 +543,86 @@ soltanto `dark`. Le tre pagine che usano l'intro fotografica (`comunicati`, `ind
 `foglia-educazione-finanziaria`) la vogliono con `overlay=dark`, quindi **legare il
 breakpoint a una variabile la farebbe ricadere in silenzio sul default** — la trappola già
 scritta in `CLAUDE.md`. Prima vanno create `xs, overlay=dark` e `sm, overlay=dark`.
+
+## Le due fasce di carosello alle sei tele, e cinque difetti sotto (17/09)
+
+Misurata l'anatomia delle due fasce a tutte e sette le tele. La formula di 1024 —
+`24 + intestazione + swiper + 4 + controlli` — **non regge alle altre larghezze**, e i tre
+scarti (66 a xs/414, 62 a sm, 44 a xl/xxl) hanno tre cause diverse, tutte nel kit.
+
+### 1. I controlli sono due righe sotto md
+
+Il blocco dopo la `.swiper` ha **tre** figli: la `.swiper-pagination` (**assoluta**, 80×16,
+fuori flusso) e **due** `.swiper-action` da 38 — la CTA centrata e le frecce con l'autoplay.
+È `flex-column-reverse` sotto md e `flex-md-row` da md, con `row-gap: 24`:
+
+- sotto md → 38 + 24 + 38 = **100**
+- da md → **38**
+
+### 2. Da xl la `.swiper` cambia margini
+
+`swiper-corporate.css`, `@media (min-width: 1200px)`: per `track` e `track-over` il margine
+passa da `-1.5rem … 0.25rem` a `0 … 1.5rem`. Cioè il `margin-top` negativo che annullava il
+padding **sparisce** e il `margin-bottom` passa da 4 a 24: **+24 sopra, +20 sotto = +44**,
+esattamente lo scarto misurato a xl e xxl.
+
+Legati a variabili: `mod-cardset/carousel/track/gap-heading` = 24·24·24·24·**48**·**48** e
+`…/gap-controls` = 28·28·28·28·**48**·**48**.
+
+### 3. La larghezza della slide è una funzione della larghezza
+
+Avevo fissato le card a **296**, il valore di lg. Nuova variabile
+`mod-cardset/carousel/slide-width` = **336 · 516 · 336 · 296 · 356 · 306** (misurata:
+`(contenuto riga − 24·(n−1)) / n`), legata alla larghezza delle card nello slot. Nel kit le
+slide stanno in fila e **sbordano**, non si dividono la traccia: per questo la larghezza è
+fissa e non `FILL`.
+
+### 4. Nove varianti su dieci non implementavano lo slot dichiarato
+
+`mod-cardset-carousel` dichiara la proprietà `cards#15808:9` di tipo **SLOT**, ma **solo**
+`pi-position=track, slides=3` aveva un nodo SLOT: nelle altre nove `cards` era un frame
+qualunque, e componendo quelle varianti le proprie card non si potevano mettere —
+`remove()` rispondeva `Removing this node is not allowed`.
+
+`figma.createSlot` non esiste nella Plugin API. Ma **puntare il riferimento basta**:
+`frame.componentPropertyReferences = { slotContentId: 'cards#15808:9' }` e sull'istanza quel
+nodo diventa di tipo `SLOT`, con `remove()` e `appendChild()` funzionanti. Verificato prima
+di applicarlo, poi applicato a tutte e nove.
+
+⚠ E il contenuto dello slot **non sopravvive al cambio di variante**: cambiando `slides` via
+variabile lo slot torna al contenuto d'esempio del componente. Va riempito **per frame**,
+dopo che il modo è deciso.
+
+### 5. La timeline del kit è `col-xl-10`
+
+Da xl la colonna della timeline è 10 su 12 (`col-12 col-xl-10 offset-xl-1`), quindi l'albero
+è **più stretto** e più alto: 926 a 1368 e 1076 a 1728, contro i 936 di lg. In Figma il
+modulo era `FILL` e a 1728 prendeva 1296: la fascia veniva **1040 contro 1200.41**. Dati i
+valori misurati a `mod-v-steps/max-width` (336 · 516 · 696 · 936 · **926** · **1076**) e
+legato il `maxWidth`, la fascia torna a −4.41 a xl e xxl.
+
+E il rientro: `mod-cardset/carousel/padding-x` è stato **rinominato `BS/container/inset-x`**,
+perché non è del carosello — è di ogni fascia — e ora lo usa anche la timeline.
+
+### Stato: `sub-investitori` alle sei tele
+
+| tela | pagina | intro | car 05a | car 03a | timeline | footer |
+|---|---|---|---|---|---|---|
+| 360 | **+28.96** | −26.78 | −5.42 | +31.19 | +3.19 | +26.78 |
+| 744 | **+49.09** | −0.59 | −1.02 | **−0.81** | +39.59 | +11.91 |
+| 834 | **+51.10** | **+0.22** | −1.02 | **−0.41** | +3.59 | +48.70 |
+| **1024** | **+2.38** | **0** | −1.02 | **−0.41** | +3.59 | **+0.20** |
+| 1368 | **−5.62** | **0** | −25.02 | **−0.41** | −4.41 | +24.20 |
+| 1728 | **−5.62** | **0** | −1.02 | **−0.41** | −4.41 | **+0.20** |
+
+Era +419.96 · +326.09 · +342.10 · +2.38 · −93.62 · −60.62. Quello che resta ha un nome:
+
+1. **il footer** (+26.78 · +11.91 · **+48.70** · +0.20 · +24.20 · +0.20) — cinque altezze,
+   due varianti: voce 4.41;
+2. **l'intro a xs** (−26.78) — famiglia intro;
+3. **l'intestazione del 03a a xs** (+31.19): il titolo va a tre righe in Figma e a due nel
+   kit a 336 di larghezza;
+4. **la card statistica a xl** (−25.02): nel kit la didascalia va a capo a 356, in Figma no —
+   è il testo d'esempio, non la geometria;
+5. **la timeline a sm** (+39.59) a 516 di larghezza;
+6. il ±1 / ±4.41 di conversione rem→px, costante a ogni tela.

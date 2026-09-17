@@ -150,6 +150,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   condizioni: la variante deve **esistere** per ogni valore (se no ricade in silenzio sul
   default) e il componente **non deve appuntare** il modo `Layout`, altrimenti la variabile
   non segue il frame.
+- **Un frame diventa uno SLOT puntando il riferimento**: `figma.createSlot` non esiste, ma
+  `frame.componentPropertyReferences = { slotContentId: '<prop>#<id>' }` fa sì che
+  sull'istanza quel nodo sia di tipo `SLOT`, con `remove()` e `appendChild()` funzionanti.
+  Serve quando una proprietà SLOT è dichiarata sul set ma qualche variante non la implementa:
+  lì `remove()` risponde `Removing this node is not allowed`.
+- **Il contenuto di uno slot non sopravvive al cambio di variante**: cambiando l'asse via
+  variabile lo slot torna al contenuto d'esempio del componente. In fase 3 si riempie **per
+  frame**, dopo che il modo è deciso.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -222,6 +230,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il `slidesPerView` del kit ha tre profili**, coi breakpoint Swiper **768 · 992 · 1400**:
   **1·2·3·4** (caroselli 00 · 02 · 03), **1·2·3·3** (01 · 05 · 06), **1·2·2·2** (04). A sm si
   vede **una** slide sola, non due.
+- **I controlli del carosello sono due righe sotto md**: il blocco dopo la `.swiper` ha la
+  `.swiper-pagination` (**assoluta**, fuori flusso) e **due** `.swiper-action` da 38 — la CTA
+  e le frecce con l'autoplay. `flex-column-reverse` con `row-gap: 24` sotto md → **100**;
+  `flex-md-row` da md → **38**.
+- **Da xl la `.swiper` cambia margini**: per `track` e `track-over` si passa da
+  `-1.5rem … 0.25rem` a `0 … 1.5rem`, quindi il margine negativo che annullava il padding
+  sparisce e quello inferiore passa da 4 a 24: **+44** sulla fascia a xl e xxl.
+- **La timeline è `col-12 col-xl-10 offset-xl-1`**: da xl l'albero è 10 colonne su 12, quindi
+  **più stretto** (926 a 1368, 1076 a 1728, contro 936 a lg) e più alto.
 - **Le «Pagine di esempio» Figma NON sono repliche del kit**: sono mockup editoriali del
   sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non

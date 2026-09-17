@@ -1,0 +1,37 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	display	flex-direction	row-gap	height	padding-top	errore
+sub-investitori	360	light	0	#swiper003 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	336	100	12	4205.0625	flex	column-reverse	24px	100px	0px	
+sub-investitori	360	light	0	#swiper003 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	140	4221.0625	block	row	normal	16px	0px	
+sub-investitori	360	light	0	#swiper003 .swiper-autoplay-controls												nessun elemento
+sub-investitori	360	light	0	#swiper003 .swiper-btn-autoplay												nessun elemento
+sub-investitori	360	light	0	#swiper005 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	336	100	12	924.6563	flex	column-reverse	24px	100px	0px	
+sub-investitori	360	light	0	#swiper005 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	140	940.6563	block	row	normal	16px	0px	
+sub-investitori	744	light	0	#swiper003 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	516	100	114	4043.2969	flex	column-reverse	24px	100px	0px	
+sub-investitori	744	light	0	#swiper003 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	332	4059.2969	block	row	normal	16px	0px	
+sub-investitori	744	light	0	#swiper003 .swiper-autoplay-controls												nessun elemento
+sub-investitori	744	light	0	#swiper003 .swiper-btn-autoplay												nessun elemento
+sub-investitori	744	light	0	#swiper005 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	516	100	114	954.7969	flex	column-reverse	24px	100px	0px	
+sub-investitori	744	light	0	#swiper005 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	332	970.7969	block	row	normal	16px	0px	
+sub-investitori	834	light	0	#swiper003 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	696	38	69	4435.3906	flex	row	24px	38px	0px	
+sub-investitori	834	light	0	#swiper003 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	377	4451.3906	block	row	normal	16px	0px	
+sub-investitori	834	light	0	#swiper003 .swiper-autoplay-controls												nessun elemento
+sub-investitori	834	light	0	#swiper003 .swiper-btn-autoplay												nessun elemento
+sub-investitori	834	light	0	#swiper005 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	696	38	69	1006.7969	flex	row	24px	38px	0px	
+sub-investitori	834	light	0	#swiper005 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	377	1022.7969	block	row	normal	16px	0px	
+sub-investitori	1024	light	0	#swiper003 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	936	38	44	4231.6094	flex	row	24px	38px	0px	
+sub-investitori	1024	light	0	#swiper003 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	472	4247.6094	block	row	normal	16px	0px	
+sub-investitori	1024	light	0	#swiper003 .swiper-autoplay-controls												nessun elemento
+sub-investitori	1024	light	0	#swiper003 .swiper-btn-autoplay												nessun elemento
+sub-investitori	1024	light	0	#swiper005 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	936	38	44	942.0156	flex	row	24px	38px	0px	
+sub-investitori	1024	light	0	#swiper005 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	0	0	0	0	none	row	normal	16px	0px	
+sub-investitori	1368	light	0	#swiper003 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	1116	38	126	4371.6094	flex	row	24px	38px	0px	
+sub-investitori	1368	light	0	#swiper003 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	644	4387.6094	block	row	normal	16px	0px	
+sub-investitori	1368	light	0	#swiper003 .swiper-autoplay-controls												nessun elemento
+sub-investitori	1368	light	0	#swiper003 .swiper-btn-autoplay												nessun elemento
+sub-investitori	1368	light	0	#swiper005 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	926	38	221	1010.0156	flex	row	24px	38px	0px	
+sub-investitori	1368	light	0	#swiper005 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	0	0	0	0	none	row	normal	16px	0px	
+sub-investitori	1728	light	0	#swiper003 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	1296	38	216	4171.6094	flex	row	24px	38px	0px	
+sub-investitori	1728	light	0	#swiper003 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	824	4187.6094	block	row	normal	16px	0px	
+sub-investitori	1728	light	0	#swiper003 .swiper-autoplay-controls												nessun elemento
+sub-investitori	1728	light	0	#swiper003 .swiper-btn-autoplay												nessun elemento
+sub-investitori	1728	light	0	#swiper005 .swiper + div	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	1076	38	326	986.0156	flex	row	24px	38px	0px	
+sub-investitori	1728	light	0	#swiper005 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	0	0	0	0	none	row	normal	16px	0px	

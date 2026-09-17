@@ -1,0 +1,11 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	margin-top	row-gap	errore
+sub-investitori	1024	light	0	#swiper003 .section-wrap	0	section-wrap	1024	422.4063	0	3847.2031	0px	0px	0px	normal	
+sub-investitori	1024	light	0	#swiper003 .container	0	container	960	422.4063	32	3847.2031	0px	0px	0px	normal	
+sub-investitori	1024	light	0	#swiper003 .row	0	row g-4	960	422.4063	32	3847.2031	0px	0px	-24px	normal	
+sub-investitori	1024	light	0	#swiper003 .row > *	0	col-12	960	84.4063	32	3871.2031	0px	0px	24px	normal	
+sub-investitori	1024	light	0	#swiper003 .row > *	1	col-12	960	290	32	3979.6094	0px	0px	24px	normal	
+sub-investitori	1368	light	0	#swiper003 .section-wrap	0	section-wrap	1368	466.4063	0	3943.2031	0px	0px	0px	normal	
+sub-investitori	1368	light	0	#swiper003 .container	0	container	1140	466.4063	114	3943.2031	0px	0px	0px	normal	
+sub-investitori	1368	light	0	#swiper003 .row	0	row g-4	1140	466.4063	114	3943.2031	0px	0px	-24px	normal	
+sub-investitori	1368	light	0	#swiper003 .row > *	0	col-12	1140	84.4063	114	3967.2031	0px	0px	24px	normal	
+sub-investitori	1368	light	0	#swiper003 .row > *	1	col-12	1140	334	114	4075.6094	0px	0px	24px	normal	
