@@ -62,7 +62,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   renderer è `tools/ssi_inline.mjs`, che si rifiuta su direttive non supportate.
 - **Caroselli Swiper** (non slick): la sonda li ferma sulla slide 0 e lo verifica.
 - **Pagine del kit**: 10 in `dist/pages/` (`scratchpad/pagine.tsv`) + 17 vetrine
-  `docs/ui-*.shtml`.
+  `docs/ui-*.shtml`. Le dieci da ricostruire sono quelle che la vetrina stessa elenca in
+  `docs/esempi/index.shtml`: informative · applicative · strutturali.
+- **Provini della vetrina**: 47, catalogati in `scratchpad/vetrine.tsv` (include-id →
+  frammento in `docs/includes/code/`). Il viewer del kit li sceglie con un condizionale
+  sulla QUERY_STRING che `ssi_inline.mjs` non valuta: la sonda ricostruisce l'involucro
+  da sé (`misura_elementi.mjs --provini=`).
+- **Page del branch dopo la pulizia del 17/09**: Cover · Moduli · Template (vuota) ·
+  Menu · Componenti ⚙️ · RFA 2025 · WIP - Showcase · Backup. «Pagine di esempio» e
+  «WIP 🚧» sono state rimosse (inventario in
+  `scratchpad/figma/inventario-pagine-rimosse.md`).
 - **Variabili locali del branch**: 415 (Primitive 114 · Semantic 47 · Theme 131 ·
   Layout 118 · Data 5) + 53 stili di testo (34 pubblici, 19 `.utility/.doc/*`),
   1 effetto, 1 fill, 2 griglie. Kit e Figma **non condividono un solo nome di token**:
@@ -73,6 +82,53 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non
   misura la fedeltà (v. `HANDOFF.md`, 17/09).
+
+
+## Ereditato da Poste.it, già verificato sul Corporate (17/09)
+
+Il repo delle lezioni è `zatteogit/posteit-code-connect` (qui clonato in
+`/home/user/posteit-code-connect`): il suo `CLAUDE.md` è l'archivio. Queste voci sono
+state **ri-misurate su questo kit**, non copiate.
+
+- **La conversione rem→px perde in tre punti distinti**: l'autore arrotonda il rem
+  (`0.063rem` sta per 1px), il browser aggancia il valore usato alla griglia di 1/64 px,
+  Figma tiene i FLOAT in float32 e arrotonda a intero la scatola di un TEXT. Dove il rem
+  è la codifica lossy di un'intenzione in pixel si modella il **valore usato**; dove è
+  intenzionale si converte e basta. Un residuo si chiude quando è **nominato**.
+- **La ricetta della superficie (il `border-box`)**: bordo `strokeAlign: INSIDE` +
+  `strokesIncludedInLayout: true`, con il padding uguale al padding CSS. ⚠ Il Corporate
+  oggi codifica la **stessa geometria** in un altro modo — padding = padding CSS + bordo,
+  con gli stroke **esclusi** dal layout — ed è corretto: `comp-standard-button` ha
+  padding 16 dove il kit ha 14+2. Le due codifiche sono equivalenti al pixel; portare il
+  Corporate sulla ricetta significa cambiare **insieme** padding e flag, mai uno solo
+  (provato e sbagliato il 17/09: solo il flag allarga di 4px).
+- **L'equalizzazione delle altezze è JavaScript e a xs è spenta** (`utilita.js:329`
+  `doEqualize`: scrive `min-height`, e a xs lo rimette ad `auto` se non c'è
+  `.equalize-forced` o un antenato `.content-overflow`). Nel Corporate il meccanismo è
+  usato **in un solo file**: `dist/includes/object/carousel-swiper-00.html`, coi gruppi
+  `equalize-group-1…4`. In Figma si riproduce con `layoutSizingVertical: 'FILL'` **sui
+  figli** — e non a xs.
+- **Responsive su griglia Bootstrap**: `FILL` in larghezza e `HUG` in altezza come
+  default; il limite lo dà il **container**, non l'elemento; colonne pari → l'auto-layout
+  fa da sé; quando non sono pari si usa `minWidth`/`maxWidth`, e il `minWidth` impila
+  **solo** se il contenitore ha `layoutWrap: 'WRAP'`. Impilare cambiando `layoutMode` a
+  `VERTICAL` è un trucco per banda: stessa geometria, comportamento sbagliato.
+- **`remove()` su un COMPONENT non cancella: lo stacca** (`removed: false`,
+  `parent: null`). Una pulizia via script si verifica sui **figli della page**, non
+  rileggendo l'id. E i ghost non si riesumano: o si ricostruisce, o si ripuntano le
+  istanze e lo si lascia morire.
+- **Ordine della tavola prima di chiudere un giro**, a due livelli (dentro la section e
+  sulla page): page da `(0,0)`, sezioni in fila a `y=0` col gutter dichiarato dal file,
+  zero materiale sciolto al primo livello, zero sovrapposizioni, margine interno
+  uniforme sui quattro lati — e un margine **negativo** è uno sbordamento, non un
+  margine. Normalizzare prima, rifilare la fila dopo.
+- **Asset che la library esterna non ha**: si usa un'**equivalente**, ridimensionata
+  alla scatola del kit, col nome del nodo nella forma
+  `<asset del kit> → <variante di library> (equivalente di libreria)`, e la segnalazione
+  resta aperta. Un'equivalente rende la pagina leggibile, non colma il buco.
+- **Il conteggio dei figli di una page su cui non si è ancora passati non è
+  attendibile** (misurato qui il 17/09: la stessa page dice 61 prima di
+  `setCurrentPageAsync` e 77 dopo). Vale per ogni censimento per pagina.
 
 ## Ordine del lavoro (decisione dell'utente, 17/09)
 
