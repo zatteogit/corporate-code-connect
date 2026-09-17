@@ -74,6 +74,29 @@ formalità dopo la scrittura, è il momento in cui si scopre che la premessa era
 sbagliata.** Qui la premessa era «Figma non dichiara il box-sizing»; la misura ha detto
 che lo dichiarava già, in un altro modo.
 
+## Eseguito dopo le decisioni dell'utente (17/09)
+
+| Decisione | Scrittura | Verifica |
+|---|---|---|
+| I nomi seguono il kit | `type` → `primary · primary-accent · primary-basic · secondary · tertiary · link`; `size` → `default · sm`. Rinomina in **due passate con nomi temporanei**: le due mappe non sono iniettive (`tertiary`→`link` mentre `tertiary-ghost`→`tertiary`), e in un passaggio solo due varianti avrebbero portato lo stesso nome | i sei tipi e le due taglie leggono come i selettori del kit |
+| `primary-basic` vale come il kit | **non** ho cambiato `atom-button/surface/transparent`: il censimento dice che quel token ha **due mestieri** — 14 istanze di bottone **sopra le foto** (nelle card portrait, mini e in un placeholder) con opacità 0,6, e i 3 main del tipo «basic» con 0,2. Ho creato `atom-button/surface/basic` → `Semantic/colors/primary/60`, uguale in light e dark come nel kit, e ci ho legato le due varianti `primary-basic` a opacità 1 | `#c5cee1` in entrambi i modi; le 14 istanze sopra le foto non sono state toccate |
+| Etichette: prima il censimento | `label/label-large` lo indossano **185 nodi** fra Componenti e Moduli (e 573 nel Backup), di cui **17 bottoni**: cambiare lo stile condiviso avrebbe spostato 168 nodi che non c'entrano. Creati quindi quattro stili nuovi — `label/button-default`, `-default-hover`, `label/button-sm`, `-sm-hover` — Inter Semi Bold 20/16, interlinea 150%, **letter-spacing 0**, sottolineati solo gli hover | tutte e 36 le varianti: Semi Bold, 20 o 16, `ls=0`, `lh=150%`; sottolineate **solo** `link/hover` nelle due taglie. Scatole 177×46 e 149×38 (121/145 per `link`, che nel kit ha padding orizzontale 0) |
+| Code Connect | riscritto `code-connect/comp-standard-button.figma.ts` (prima `atom-button.figma.ts`): generava `btn-tertiary-ghost`, `btn-primary-transparent` e `btn-lg`, tre classi che **nel kit non esistono**. Ora `type` dà la classe `btn-*`, `size` dà `btn-sm` (il default non ha classe), `has-*-icon` dà `btn-icon`, `disabled` dà l'attributo | `figma connect parse` legge 54 documenti senza errori; le property citate esistono tutte nel set |
+
+### Due cose trovate misurando, che valgono oltre i bottoni
+
+1. **Il letter-spacing `0,5%` degli stili `label/*` non ha ancora nel kit.** Misurato:
+   bottoni `normal`, briciole `normal`, menu contestuale `normal`, titolo card `normal`,
+   tabella `0,14px` (≈0,78% su 18px), `.caption` `0,16px` (=1% su 16px, e Figma lo
+   modella giusto). Lo 0,5% non è nessuno di questi.
+2. **Il titolo della card indossa `label/label-large` (interlinea 150%) ma nel kit è un
+   `h4`**: 20px, Medium, interlinea **130%** (26px su 20). Sono 16 titoli su
+   `comp-card-portrait`, 12 su `comp-card-link`, più altri. Lo stile giusto esiste già —
+   `heading/heading-4` — ed è Medium 20/130%.
+
+Sono due voci della **famiglia tipografica**, non dei bottoni: vanno sanate lì, con lo
+stesso metodo (censimento dei portatori prima di toccare uno stile condiviso).
+
 ## Ancora da guardare, su questa famiglia
 
 - `btn-cta` (46×46, sola icona): in Figma dovrebbe essere `show-label=false`. Da
