@@ -11,6 +11,8 @@
 //   node tools/gate/misura_elementi.mjs --pagine=index --larghezze=360,414 \
 //        --selettori='.card,.container' --stili=box-shadow,font-size
 //   node tools/gate/misura_elementi.mjs --vetrine=ui-cards --selettori='.card'
+//   node tools/gate/misura_elementi.mjs --provini=uibutton0001 --selettori='.btn' \
+//        --stili=--bs-btn-bg,--bs-btn-color,--bs-btn-border-color
 //
 // Le vetrine (`docs/ui-*.shtml`) si passano con --vetrine; le pagine con --pagine
 // (nomi di scratchpad/pagine.tsv). L'uscita è un TSV su stdout e, con --out, anche
@@ -31,23 +33,63 @@ const STILI = arg('stili', '').split(',').map(s => s.trim()).filter(Boolean)
 const MAX = Number(arg('max', 6))          // quanti elementi per selettore
 const OUT = arg('out', '')
 if (!SELETTORI.length) { console.error('serve --selettori=".card,.container"'); process.exit(2) }
+let errori = 0
+const artefattiWrap = []
 
 const daTsv = readFileSync(join(ROOT, 'scratchpad', 'pagine.tsv'), 'utf8').trim().split('\n').map(r => r.split('\t'))
 const chiestePagine = arg('pagine', '') ? arg('pagine', '').split(',') : []
 const chiesteVetrine = arg('vetrine', '') ? arg('vetrine', '').split(',') : []
+const chiestiProvini = arg('provini', '') ? arg('provini', '').split(',') : []
+
+// I PROVINI della vetrina non sono pagine: sono frammenti in /docs/includes/code/,
+// che il kit mostra dentro un iframe (docs/viewer/iframe-viewer.shtml). Quel viewer
+// li sceglie con un condizionale sulla QUERY_STRING, che il nostro renderer SSI non
+// valuta; qui si costruisce la stessa pagina senza quel condizionale — stesse
+// risorse, stesso contenitore — e la si rende con lo stesso ssi_inline.
+const catalogo = existsSync(join(ROOT, 'scratchpad', 'vetrine.tsv'))
+  ? readFileSync(join(ROOT, 'scratchpad', 'vetrine.tsv'), 'utf8').trim().split('\n').slice(1).map(r => r.split('\t'))
+  : []
+const involucro = (incs) => `<!DOCTYPE html>
+<html lang="it">
+<head>
+<!--#set var="core_resources" value="on" -->
+<!--#set var="swiper_resources" value="on" -->
+<!--#set var="masonry_resources" value="on" -->
+<!--#include virtual="/dist/includes/utilities/head-tag.shtml" -->
+<title>provino</title>
+</head>
+<body>
+<main><div class="p-3 p-md-4"><div class="container">
+${incs.map(i => `<!--#include virtual="${i}" -->`).join('\n')}
+</div></div></main>
+<!--#include virtual="/dist/includes/utilities/footer-tag.shtml" -->
+</body>
+</html>
+`
+const bersagliProvini = []
+for (const p of chiestiProvini) {
+  // si accetta sia l'include-id (uibutton0001) sia il nome del file del frammento
+  const righe = catalogo.filter(r => r[1] === p || r[2].endsWith(`/${p}.html`) || r[2].endsWith(`/${p}`))
+  if (!righe.length) { console.error(`provino sconosciuto: ${p} (cerca in scratchpad/vetrine.tsv)`); errori++; continue }
+  const wrap = `__wrap_${p.replace(/[^a-z0-9]/gi, '_')}.shtml`
+  writeFileSync(join(KIT, wrap), involucro(righe.map(r => r[2])))
+  artefattiWrap.push(join(KIT, wrap))
+  bersagliProvini.push([p, `/${wrap}`])
+}
+
 const bersagli = [
   ...daTsv.filter(([n]) => chiestePagine.includes(n)),
   ...chiesteVetrine.map(v => [v, `/docs/${v.replace(/\.shtml$/, '')}.shtml`]),
+  ...bersagliProvini,
 ]
-if (!bersagli.length) { console.error('serve --pagine=… oppure --vetrine=…'); process.exit(2) }
+if (!bersagli.length) { console.error('serve --pagine=… , --vetrine=… oppure --provini=…'); process.exit(2) }
 
 const { chromium } = await import('playwright-core')
 const srv = spawn('python3', ['-m', 'http.server', String(PORTA)], { cwd: KIT, stdio: 'ignore' })
 await new Promise(r => setTimeout(r, 800))
 const b = await chromium.launch({ executablePath: trovaChromium() })
 const righe = []
-const artefatti = []
-let errori = 0
+const artefatti = [...artefattiWrap]
 
 try {
   for (const [nome, path] of bersagli) {

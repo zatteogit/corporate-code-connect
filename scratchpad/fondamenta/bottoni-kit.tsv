@@ -1,0 +1,81 @@
+pagina	larghezza	sel	i	cls	w	h	x	--bs-btn-bg	--bs-btn-color	--bs-btn-border-color	--bs-btn-hover-bg	--bs-btn-hover-color	--bs-btn-disabled-bg	--bs-btn-disabled-color	border-radius	padding	font-size	font-weight	errore
+uibutton0001	360	.btn	0	btn btn-primary	176.0625	46	28	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	6px 14px	20px	600	
+uibutton0001	360	.btn	1	btn btn-primary-accent	247.2656	46	28	#eedc00	#03338f	#eedc00	#fff47e	#4270e4			32px	6px 14px	20px	600	
+uibutton0001	360	.btn	2	btn btn-primary-basic	232.8594	46	28	#c5cee1	#03338f	#c5cee1	#fff	#4270e4			32px	6px 14px	20px	600	
+uibutton0001	360	.btn	3	btn btn-secondary	203.8125	46	28	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	6px 14px	20px	600	
+uibutton0001	360	.btn	4	btn btn-tertiary	173.1406	46	28	transparent	#03338f	transparent	transparent	#4270e4			32px	6px 14px	20px	600	
+uibutton0001	360	.btn	5	btn btn-link	103.1875	46	209.1406	transparent	#03338f	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	20px	600	
+uibutton0001	360	.btn	6	btn btn-primary	176.0625	46	28	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0001	360	.btn	7	btn btn-primary-accent	247.2656	46	28	#eedc00	#03338f	#eedc00	#fff47e	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0001	1368	.btn	0	btn btn-primary	176.0625	46	126	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	6px 14px	20px	600	
+uibutton0001	1368	.btn	1	btn btn-primary-accent	247.2656	46	310.0625	#eedc00	#03338f	#eedc00	#fff47e	#4270e4			32px	6px 14px	20px	600	
+uibutton0001	1368	.btn	2	btn btn-primary-basic	232.8594	46	565.3281	#c5cee1	#03338f	#c5cee1	#fff	#4270e4			32px	6px 14px	20px	600	
+uibutton0001	1368	.btn	3	btn btn-secondary	203.8125	46	806.1875	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	6px 14px	20px	600	
+uibutton0001	1368	.btn	4	btn btn-tertiary	173.1406	46	1018	transparent	#03338f	transparent	transparent	#4270e4			32px	6px 14px	20px	600	
+uibutton0001	1368	.btn	5	btn btn-link	103.1875	46	126	transparent	#03338f	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	20px	600	
+uibutton0001	1368	.btn	6	btn btn-primary	176.0625	46	126	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0001	1368	.btn	7	btn btn-primary-accent	247.2656	46	310.0625	#eedc00	#03338f	#eedc00	#fff47e	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0002	360	.btn	0	btn btn-cta btn-primary	46	46	28	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	0px	20px	600	
+uibutton0002	360	.btn	1	btn btn-cta btn-primary-accent	46	46	82	#eedc00	#03338f	#eedc00	#fff47e	#4270e4			32px	0px	20px	600	
+uibutton0002	360	.btn	2	btn btn-cta btn-primary-basic	46	46	136	#c5cee1	#03338f	#c5cee1	#fff	#4270e4			32px	0px	20px	600	
+uibutton0002	360	.btn	3	btn btn-cta btn-secondary	46	46	190	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	0px	20px	600	
+uibutton0002	360	.btn	4	btn btn-cta btn-tertiary	46	46	244	transparent	#03338f	transparent	transparent	#4270e4			32px	0px	20px	600	
+uibutton0002	360	.btn	5	btn btn-cta btn-primary	46	46	28	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	0px	20px	600	
+uibutton0002	360	.btn	6	btn btn-cta btn-primary-accent	46	46	82	#eedc00	#03338f	#eedc00	#fff47e	#c6c6c9	transparent	#c6c6c9	32px	0px	20px	600	
+uibutton0002	360	.btn	7	btn btn-cta btn-primary-basic	46	46	136	#c5cee1	#03338f	#c5cee1	#fff	#c6c6c9	transparent	#c6c6c9	32px	0px	20px	600	
+uibutton0002	1368	.btn	0	btn btn-cta btn-primary	46	46	126	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	0px	20px	600	
+uibutton0002	1368	.btn	1	btn btn-cta btn-primary-accent	46	46	180	#eedc00	#03338f	#eedc00	#fff47e	#4270e4			32px	0px	20px	600	
+uibutton0002	1368	.btn	2	btn btn-cta btn-primary-basic	46	46	234	#c5cee1	#03338f	#c5cee1	#fff	#4270e4			32px	0px	20px	600	
+uibutton0002	1368	.btn	3	btn btn-cta btn-secondary	46	46	288	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	0px	20px	600	
+uibutton0002	1368	.btn	4	btn btn-cta btn-tertiary	46	46	342	transparent	#03338f	transparent	transparent	#4270e4			32px	0px	20px	600	
+uibutton0002	1368	.btn	5	btn btn-cta btn-primary	46	46	126	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	0px	20px	600	
+uibutton0002	1368	.btn	6	btn btn-cta btn-primary-accent	46	46	180	#eedc00	#03338f	#eedc00	#fff47e	#c6c6c9	transparent	#c6c6c9	32px	0px	20px	600	
+uibutton0002	1368	.btn	7	btn btn-cta btn-primary-basic	46	46	234	#c5cee1	#03338f	#c5cee1	#fff	#c6c6c9	transparent	#c6c6c9	32px	0px	20px	600	
+uibutton0003	360	.btn	0	btn btn-sm btn-primary	143.25	38	28	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	6px 12px	16px	600	
+uibutton0003	360	.btn	1	btn btn-sm btn-secondary	165.4531	38	28	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	6px 12px	16px	600	
+uibutton0003	360	.btn	2	btn btn-sm btn-tertiary	140.9219	38	28	transparent	#03338f	transparent	transparent	#4270e4			32px	6px 12px	16px	600	
+uibutton0003	360	.btn	3	btn btn-sm btn-link	82.5469	38	176.9219	transparent	#03338f	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	16px	600	
+uibutton0003	360	.btn	4	btn btn-sm btn-primary	143.25	38	28	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 12px	16px	600	
+uibutton0003	360	.btn	5	btn btn-sm btn-secondary	165.4531	38	28	transparent	#03338f	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 12px	16px	600	
+uibutton0003	360	.btn	6	btn btn-sm btn-tertiary	140.9219	38	28	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 12px	16px	600	
+uibutton0003	360	.btn	7	btn btn-sm btn-link	82.5469	38	176.9219	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 0px	16px	600	
+uibutton0003	1368	.btn	0	btn btn-sm btn-primary	143.25	38	126	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	6px 12px	16px	600	
+uibutton0003	1368	.btn	1	btn btn-sm btn-secondary	165.4531	38	277.25	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	6px 12px	16px	600	
+uibutton0003	1368	.btn	2	btn btn-sm btn-tertiary	140.9219	38	450.7031	transparent	#03338f	transparent	transparent	#4270e4			32px	6px 12px	16px	600	
+uibutton0003	1368	.btn	3	btn btn-sm btn-link	82.5469	38	599.625	transparent	#03338f	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	16px	600	
+uibutton0003	1368	.btn	4	btn btn-sm btn-primary	143.25	38	126	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 12px	16px	600	
+uibutton0003	1368	.btn	5	btn btn-sm btn-secondary	165.4531	38	277.25	transparent	#03338f	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 12px	16px	600	
+uibutton0003	1368	.btn	6	btn btn-sm btn-tertiary	140.9219	38	450.7031	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 12px	16px	600	
+uibutton0003	1368	.btn	7	btn btn-sm btn-link	82.5469	38	599.625	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 0px	16px	600	
+uibutton0004	360	.btn	0	btn btn-icon btn-primary	204.0625	46	28	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	6px 14px	20px	600	
+uibutton0004	360	.btn	1	btn btn-icon btn-secondary	231.8125	46	28	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	6px 14px	20px	600	
+uibutton0004	360	.btn	2	btn btn-icon btn-tertiary	201.1406	46	28	transparent	#03338f	transparent	transparent	#4270e4			32px	6px 14px	20px	600	
+uibutton0004	360	.btn	3	btn btn-icon btn-link	131.1875	46	28	transparent	#03338f	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	20px	600	
+uibutton0004	360	.btn	4	btn btn-icon btn-primary	204.0625	46	28	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0004	360	.btn	5	btn btn-icon btn-secondary	231.8125	46	28	transparent	#03338f	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0004	360	.btn	6	btn btn-icon btn-tertiary	201.1406	46	28	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0004	360	.btn	7	btn btn-icon btn-link	131.1875	46	28	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 0px	20px	600	
+uibutton0004	1368	.btn	0	btn btn-icon btn-primary	204.0625	46	126	#03338f	#fff	#03338f	#4270e4	#fff	#0d6efd	#fff	32px	6px 14px	20px	600	
+uibutton0004	1368	.btn	1	btn btn-icon btn-secondary	231.8125	46	338.0625	transparent	#03338f	#03338f	#4270e4	#fff	#6c757d	#fff	32px	6px 14px	20px	600	
+uibutton0004	1368	.btn	2	btn btn-icon btn-tertiary	201.1406	46	577.875	transparent	#03338f	transparent	transparent	#4270e4			32px	6px 14px	20px	600	
+uibutton0004	1368	.btn	3	btn btn-icon btn-link	131.1875	46	787.0156	transparent	#03338f	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	20px	600	
+uibutton0004	1368	.btn	4	btn btn-icon btn-primary	204.0625	46	126	#03338f	#fff	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0004	1368	.btn	5	btn btn-icon btn-secondary	231.8125	46	338.0625	transparent	#03338f	#03338f	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0004	1368	.btn	6	btn btn-icon btn-tertiary	201.1406	46	577.875	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0004	1368	.btn	7	btn btn-icon btn-link	131.1875	46	787.0156	transparent	#03338f	transparent	transparent	#c6c6c9	transparent	#c6c6c9	32px	6px 0px	20px	600	
+uibutton0005	360	.btn	0	btn btn-primary	176.0625	46	28	#fff	#03338f	#fff	#4270e4	#fff	#0d6efd	#fff	32px	6px 14px	20px	600	
+uibutton0005	360	.btn	1	btn btn-primary-accent	247.2656	46	28	#eedc00	#03338f	#eedc00	#fff47e	#4270e4			32px	6px 14px	20px	600	
+uibutton0005	360	.btn	2	btn btn-primary-basic	232.8594	46	28	#c5cee1	#03338f	#c5cee1	#fff	#4270e4			32px	6px 14px	20px	600	
+uibutton0005	360	.btn	3	btn btn-secondary	203.8125	46	28	transparent	#fff	#fff	#4270e4	#fff	#6c757d	#fff	32px	6px 14px	20px	600	
+uibutton0005	360	.btn	4	btn btn-tertiary	173.1406	46	28	transparent	#fff	transparent	transparent	#4270e4			32px	6px 14px	20px	600	
+uibutton0005	360	.btn	5	btn btn-link	103.1875	46	209.1406	transparent	#fff	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	20px	600	
+uibutton0005	360	.btn	6	btn btn-primary	176.0625	46	28	#fff	#03338f	#fff	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0005	360	.btn	7	btn btn-primary-accent	247.2656	46	28	#eedc00	#03338f	#eedc00	#fff47e	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0005	1368	.btn	0	btn btn-primary	176.0625	46	126	#fff	#03338f	#fff	#4270e4	#fff	#0d6efd	#fff	32px	6px 14px	20px	600	
+uibutton0005	1368	.btn	1	btn btn-primary-accent	247.2656	46	310.0625	#eedc00	#03338f	#eedc00	#fff47e	#4270e4			32px	6px 14px	20px	600	
+uibutton0005	1368	.btn	2	btn btn-primary-basic	232.8594	46	565.3281	#c5cee1	#03338f	#c5cee1	#fff	#4270e4			32px	6px 14px	20px	600	
+uibutton0005	1368	.btn	3	btn btn-secondary	203.8125	46	806.1875	transparent	#fff	#fff	#4270e4	#fff	#6c757d	#fff	32px	6px 14px	20px	600	
+uibutton0005	1368	.btn	4	btn btn-tertiary	173.1406	46	1018	transparent	#fff	transparent	transparent	#4270e4			32px	6px 14px	20px	600	
+uibutton0005	1368	.btn	5	btn btn-link	103.1875	46	126	transparent	#fff	transparent	transparent	#4270e4		#6c757d	32px	6px 0px	20px	600	
+uibutton0005	1368	.btn	6	btn btn-primary	176.0625	46	126	#fff	#03338f	#fff	#4270e4	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	
+uibutton0005	1368	.btn	7	btn btn-primary-accent	247.2656	46	310.0625	#eedc00	#03338f	#eedc00	#fff47e	#c6c6c9	transparent	#c6c6c9	32px	6px 14px	20px	600	

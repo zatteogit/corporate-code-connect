@@ -45,6 +45,45 @@ contenuti segnaposto e altre sezioni). Le pagine Figma sono mockup editoriali, e
 hanno nessun corrispettivo nel kit. Il metodo di Poste.it (frame di pagina = replica del kit,
 confronto al pixel) **non si applica così com'è**: serve una decisione su cosa confrontare.
 
+## 17/09 — pulizia del file e prima famiglia
+
+**Tolte dal branch**, su decisione dell'utente: le page **«Pagine di esempio»** e
+**«WIP 🚧»**, e il contenuto di **«Template»**. Inventario di ciò che c'era in
+`scratchpad/figma/inventario-pagine-rimosse.md`; il contenuto resta nella cronologia
+delle versioni del branch, e sul main arriva solo se il branch viene fuso.
+
+Verificato **prima** di rimuovere, perché è la trappola che conta: «Pagine di esempio»
+non aveva nessun main, «Template» nemmeno, «WIP» ne aveva due (`mod-intro-background`)
+con zero istanze in tutto il file. Nessuna istanza è diventata fantasma.
+
+⚠ **Il conteggio dei figli di una page su cui non si è ancora passati non è
+attendibile**: le pagine si caricano su richiesta. La stessa page ha detto 61 figli
+prima di `setCurrentPageAsync` e 77 dopo. Vale per ogni censimento per pagina.
+
+**Catalogo dei provini della vetrina**: `scratchpad/vetrine.tsv` — 47 provini, 52 righe
+(provino × file), citati da 16 delle 17 vetrine (`ui-icons` non ne ha). Uno,
+`uiscrollablebutton0001`, sta nel viewer e non lo cita nessuno. La sonda
+`misura_elementi.mjs` ora li rende da sola (`--provini=`), ricostruendo l'involucro che
+il viewer del kit fa con un condizionale sulla QUERY_STRING.
+
+Le dieci pagine da ricostruire sono quelle che la vetrina stessa elenca
+(`docs/esempi/index.shtml`): informative (index, sub-investitori, sub-sostenibilita,
+foglia-customerexp, foglia-manager, foglia-educazione-finanziaria), applicative
+(comunicati, foglia-comunicati), strutturali (menu, footer).
+
+**Prima famiglia misurata: i bottoni** → `scratchpad/famiglie/bottoni.md`. In breve:
+nessun tipo manca su nessuna delle due sponde, ma **due nomi sono scambiati**
+(Figma `tertiary` è `.btn-link`, `tertiary-ghost` è `.btn-tertiary` — provato da
+padding e sottolineatura) e **un valore è diverso** (`primary-transparent` è il blu al
+20%, il kit ha `#c5cee1` pieno). Corretti: l'etichetta della taglia piccola (18 → 16px
+come il kit) e l'unica variante che legava un primitivo. Da decidere: peso e
+letter-spacing dell'etichetta grande (stanno dentro uno stile condiviso), il valore di
+`primary-transparent`, e i nomi.
+
+Una correzione l'ho sbagliata e la verifica l'ha presa: `strokesIncludedInLayout` a
+`true` allargava di 4px le varianti col bordo, perché lo stroke `INSIDE` escluso dal
+layout **era già** il `border-box` del kit. Rimessa a `false`.
+
 ## 17/09 — fondamenta, primo giro (sessione cloud)
 
 Eseguito il punto 1 della decisione qui sotto: **token del kit contro le 5 collection
