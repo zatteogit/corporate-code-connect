@@ -158,6 +158,36 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il contenuto di uno slot non sopravvive al cambio di variante**: cambiando l'asse via
   variabile lo slot torna al contenuto d'esempio del componente. In fase 3 si riempie **per
   frame**, dopo che il modo è deciso.
+- **Un frame di pagina con il testo segnaposto del componente non misura niente.**
+  L'intro di `sub-investitori` dava 405,51 contro 432,30 perché il sottotitolo era ancora
+  «Altro eventuale titolo»: corto, non andava a capo. Stessa cosa sulle card del 05a
+  («Lorem ipsum dolor» contro «Unità di corrispondenza recapitate»): a xl la card restava
+  183 invece di 207,20. **Prima di misurare una fascia si porta dentro il testo del kit**,
+  perché sotto lg quasi ogni altezza è una funzione di quante righe fa una frase.
+- **Due caroselli sulla stessa pagina non hanno la stessa larghezza di slide.** Il `.swiper`
+  di 03a esce di 12 (xs) o 24 (da sm) oltre il box di contenuto; quello di 05a **rientra** di
+  71 (xl) e 86 (xxl) per lasciare fuori le frecce, e a xxl mostra 3 slide invece di 4. Una
+  sola variabile di larghezza per tutti i caroselli è un errore: servono due profili
+  (`mod-cardset/carousel/slide-width` e `…/slide-width-outer-nav`).
+- **Un `maxWidth` sulla card vince sulla larghezza di slide**: dopo il binding la card a xxl
+  restava 306 perché `comp-card/default/card-max-width` la tagliava. La larghezza resa è
+  `min(slide-width, card-max-width)`: si leggono entrambe prima di dire che il binding non
+  ha attaccato.
+- **Il contenuto di uno slot non segue il componente**: le due badge del footer c'erano nei
+  frame lg/xl/xxl e non in quelli xs/sm/md, perché lo slot è sovrascritto per istanza. Un
+  difetto di contenuto di slot si chiude **su ogni istanza**, non sul componente.
+- **Impilare in una `WRAP` si governa col `minWidth`, non con la variante.** Le due colonne
+  del footer avevano `minWidth: 960`: impilavano sempre. Portandole a **336** (il box di
+  contenuto di `col-md-6` a 834) impilano sotto md e vanno a fianco a md — cioè il
+  comportamento del kit, con una variante sola invece di due.
+- **Un padding o un gap che cambia a un breakpoint è una variabile, non una variante.**
+  Il footer informativo passa da 24 a 40 di padding verticale e da 24 a 40 di stacco fra le
+  righe esattamente a md: due variabili di `Layout` hanno chiuso md e xl senza aggiungere
+  varianti (`comp-footer-main/block-padding-y`, `…/rows-gap`, `…/brand-gap`).
+- **Colonne Bootstrap non pari non si fanno con `FILL`.** Il footer è 4/4/4 a lg e 3/5/4 da
+  xl: `FILL` dà tre parti uguali a ogni larghezza. Si fissano (`FIXED`) e si lega la
+  larghezza a una variabile per modo — è come la library già modella i container. Il prezzo
+  è che fra due tele canoniche il componente non interpola: va nominato.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -165,14 +195,31 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
   La collection Figma **`Layout`** ha i sei modi `xs sm md lg xl xxl` (118 variabili).
 - **Le tele di pagina sono sei, una per modo** (decisione dell'utente, 17/09):
-  **414** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1368** (xl) · **1728** (xxl).
+  **375** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1280** (xl) · **1920** (xxl).
+  Scelte incrociando due vincoli posti dall'utente: la larghezza più rappresentativa degli
+  utilizzatori italiani e la presenza fra i device di prototipazione di Figma.
+  Le quote sono di Statcounter per l'Italia, agosto 2026 — mobile 375×812 **15,12 %** (prima),
+  414×896 12,37 %, 360×800 7,51 %, 390×844 7,48 %; desktop 1920×1080 **22,07 %** (prima),
+  1536×864 11,54 %, 1366×768 7,57 %, 1280×720 3,78 %; tablet 800×1280 10,46 %,
+  1280×800 10,33 %, 768×1024 8,93 % (v. `PIANO-FASE-3.md` per i riferimenti).
+  1280 tiene xl perché 1536 e 1366 cadono anch'esse in xl e 1280 è la tela che Figma
+  presenta; 744 e 834 restano perché sono le uniche larghezze di tablet dentro sm e md.
+  ⚠ **L'identità dei preset Figma non è verificata**: l'API dei plugin non espone
+  `prototypeDevice` e la pagina di aiuto di Figma non elenca le misure. I nomi (iPhone,
+  iPad mini/Pro, MacBook Air, Desktop) vanno confermati nel pannello dei preset dell'app.
   La tela da **360 è stata tolta**: era servita in fase di sviluppo del kit per provare la
   tenuta alle larghezze minime, non è una tela di progetto. Si può ancora *misurare* a 360
   (la sonda lo fa), ma non si compone. Alcuni frame xs includono
   `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
   ⚠ Le varianti `breakpoint=xs` della library sono disegnate su **360**: dove l'altezza di un
   figlio dipende dalla larghezza va bloccato il rapporto (`lockAspectRatio()`), altrimenti a
-  414 la variante resta alta come a 360 — succedeva all'immagine del boxed.
+  375 la variante resta alta come a 360 — succedeva all'immagine del boxed.
+- **Geometria del kit alle sei tele canoniche** (misurata sul DOM):
+  container **375 · 540 · 720 · 960 · 1140 · 1320**; riga = container − 24;
+  `BS/container/inset-x` **12 · 114 · 69 · 44 · 82 · 312**;
+  slide a traccia piena (03a) **351 · 516 · 336 · 296 · 356 · 306**;
+  slide col rientro delle frecce (05a) **351 · 516 · 336 · 296 · 292,66 · 342,66**;
+  larghezza della timeline **351 · 516 · 696 · 936 · 926 · 1076**.
 - **Le altezze dei campi del form non vengono dal padding: sono dichiarate.**
   `.form-control:not(textarea) { height: 2.5rem }` → **40**, e
   `.form-control-lg.input-search { min-height: calc(1.5em + 1rem + …) }` → **50** a fs 20.
@@ -229,10 +276,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   + intestazione + 24 (il `padding` della `.swiper`) + card + 24 + il `margin-bottom` della
   `.swiper` (4 su `track`, 24 su `default`) + 38 di controlli. Verificato al centesimo su due
   fasce di `sub-investitori`.
-- **Container e riga alle sette tele** (misurati): container **360 · 414 · 540 · 720 · 960 ·
-  1140 · 1320**, contenuto della riga = `container − 24`, `.swiper` = `riga + 48` (sborda 12
-  oltre il container), slide = `(riga − 24·(n−1)) / n`. Da qui escono le slide del kit:
-  336 · 390 · 516 · 336 · 296 · 356 · 306.
+- **Container e riga** (misurati): contenuto della riga = `container − 24`, `.swiper` =
+  `riga + 48` per i caroselli a traccia piena (sborda 12 oltre il container fino a sm, 24 da
+  sm), slide = `(riga − 24·(n−1)) / n`. Le misure alle sei tele canoniche stanno sopra.
 - **Il `slidesPerView` del kit ha tre profili**, coi breakpoint Swiper **768 · 992 · 1400**:
   **1·2·3·4** (caroselli 00 · 02 · 03), **1·2·3·3** (01 · 05 · 06), **1·2·2·2** (04). A sm si
   vede **una** slide sola, non due.
@@ -244,7 +290,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `-1.5rem … 0.25rem` a `0 … 1.5rem`, quindi il margine negativo che annullava il padding
   sparisce e quello inferiore passa da 4 a 24: **+44** sulla fascia a xl e xxl.
 - **La timeline è `col-12 col-xl-10 offset-xl-1`**: da xl l'albero è 10 colonne su 12, quindi
-  **più stretto** (926 a 1368, 1076 a 1728, contro 936 a lg) e più alto.
+  **più stretto** (926 a 1280, 1076 a 1920, contro 936 a lg) e più alto.
 - **Le «Pagine di esempio» Figma NON sono repliche del kit**: sono mockup editoriali del
   sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non

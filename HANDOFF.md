@@ -988,3 +988,90 @@ Corretto; i tre stati ora fanno 195.5 × 113.47 con l'immagine 187.5 × 105.47.
 La didascalia della slide era un `atom-text-block-element` alto **17** con padding 32 ai
 lati; il kit ha uno `span` 16/150% centrato, alto **24**. Sostituita: la slide torna alla
 formula del kit, `ratio + 24 + 24`.
+
+## 17/09 — le sei tele, scelte sui dati
+
+L'utente ha chiesto una tela per breakpoint che fosse insieme la più rappresentativa degli
+utilizzatori italiani e presente fra i device di prototipazione di Figma. Ho preso le quote
+di Statcounter per l'Italia ad agosto 2026 (mobile, desktop, tablet) e ho incrociato:
+**375 · 744 · 834 · 1024 · 1280 · 1920**. 375 e 1920 sono le prime risoluzioni delle due
+famiglie (15,12 % e 22,07 %, ciascuna il doppio o il triplo della seconda); 1280 tiene xl
+perché 1536, 1366 e 1280 cadono tutte lì; 744 e 834 restano perché sono le uniche larghezze
+di tablet dentro sm e md.
+
+**Quello che non ho potuto verificare**: che siano esattamente sei preset del pannello di
+Figma. L'API dei plugin non espone `prototypeDevice` in questo ambiente e la pagina di aiuto
+di Figma non elenca le misure. I nomi che ho in testa (iPhone, iPad mini/Pro, MacBook Air,
+Desktop) sono una mia ricostruzione: **va confermata nell'app**. Se un preset non c'è, si
+sposta la tela e con essa i valori delle variabili, non la struttura.
+
+Adeguate `BS/container/inset-x`, `mod-cardset/carousel/slide-width` e `mod-v-steps/max-width`
+ai nuovi modi. E `foglia-manager` è passato dalla tela 360 a 375: da +67,82 a **−0,19**.
+
+## 17/09 — il testo segnaposto falsava le misure
+
+L'intro di `sub-investitori` a 375 dava 405,51 contro 432,30. Non era la struttura: il
+sottotitolo era ancora «Altro eventuale titolo» del componente. Corto, non andava a capo.
+Messo il testo del kit («Tutto sulle nostre attività e i nostri risultati.»): va a capo in
+due righe e la fascia chiude a −0,79 a xs, −0,59 a sm, +0,22 a md, **0 esatto** a lg/xl/xxl.
+
+Stessa cosa sulle card del 05a: «Lorem ipsum dolor» invece di «Unità di corrispondenza
+recapitate». A xl la card restava 183 dove il kit fa 207,20.
+
+**È una legge di metodo, non un episodio**: sotto lg quasi ogni altezza è una funzione di
+quante righe fa una frase. Prima di misurare una fascia si porta dentro il testo del kit.
+
+## 17/09 — due caroselli, due larghezze di slide
+
+Scoperto misurando il 05a a 1280: la slide è 292,66, non 356 come il 03a sulla stessa
+pagina. Il `.swiper` del 03a **esce** dal box di contenuto (12 a xs, 24 da sm); quello del
+05a **rientra** di 71 a xl e 86 a xxl per lasciare fuori le frecce, e a xxl mostra tre slide
+invece di quattro. Una sola variabile di larghezza per tutti i caroselli era un errore mio:
+ora ce ne sono due profili, e lo slot delle card è centrato, così i 95 di margine a xl e i
+110 a xxl vengono da sé.
+
+Un inciampo utile: dopo il binding la card a xxl restava 306. Non era il binding —
+`comp-card/default/card-max-width` la tagliava. La larghezza resa è
+`min(slide-width, card-max-width)`: vanno lette entrambe.
+
+## 17/09 — l'intestazione di fascia era in Bold
+
+La fascia 03a a 375 dava 556 contro 524,81, e tutto stava nell'intestazione: 156 contro
+120,81, cioè il titolo in tre righe invece di due. Due cause, entrambe vere:
+
+1. il titolo usava `heading/heading-2` (**Bold**). Nel kit `h2` di base è 700, ma **28 su 32**
+   portano `.fw-medium` → 500, e tutte le intestazioni di fascia sono fra quelle. Nuovo stile
+   `heading/heading-2-medium`;
+2. la variante centrata aveva 16 di padding destro e sinistro sulla riga del testo, che il kit
+   non ha. Rimossi.
+
+La stessa intestazione sta in ogni fascia: la correzione ha chiuso anche la timeline a 744
+(da 1232 a 1196) e vale su 124 istanze.
+
+## 17/09 — il footer, chiuso senza aggiungere varianti
+
+Era lo scarto più grosso che restava (+48,70 a md) e sta in tutte e dieci le pagine.
+CODA 4.41 diceva «servono uno stato per md e uno per xl». **Non era vero**: i due stati
+servivano solo perché quattro cose erano modellate come costanti.
+
+- Il padding verticale era 40 fisso; il kit ha 24 e 40 da md → variabile.
+- Lo stacco fra la fascia del marchio e la griglia era 16; il kit 24 e 40 da md → variabile.
+- Le due colonne dei link avevano `minWidth: 960`, quindi impilavano **sempre**. A 336 (il box
+  di `col-md-6` a 834) impilano sotto md e vanno a fianco a md: è il comportamento del kit,
+  con una variante sola.
+- Le tre colonne della variante da lg erano `FILL`, cioè sempre 4/4/4; il kit è 3/5/4 da xl →
+  `FIXED` legate a tre variabili per modo.
+
+Più due difetti di contenuto: la prima colonna era alta 84 contro 72 (il logo senza la sua
+area da 24, la social bar a 36 con tondi da 24 o 36 invece di 32, gap 32 invece di 16), e lo
+slot `logos` aveva **una badge su due** — con quella presente che portava l'immagine dell'altra
+stirata a 220×110. Caricata la badge vera del kit e messa su tutti i frame.
+
+Da **+22,31 / +11,91 / +48,70 / +0,20 / +24,20 / +0,20** a **+0,41 al massimo**.
+
+Lezione da tenere: *un padding o un gap che cambia a un breakpoint è una variabile, non una
+variante*; e *impilare in una `WRAP` si governa col `minWidth`*.
+
+`sub-investitori` sta a **−7,42 / +1,59 / +2,60 / +2,38 / −5,62 / −5,62** alle sei tele, con
+le fasce 3 e 4 ancora segnaposto (alte quanto il kit) e gli scarti rimasti tutti nominati.
+Prossimo passo: le altre nove pagine, cominciando dal portare dentro il testo del kit (4.46).

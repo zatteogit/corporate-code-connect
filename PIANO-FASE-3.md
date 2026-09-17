@@ -679,3 +679,127 @@ quello del kit.
 | **1024** (lg) | 4770.79 | 4768.41 | **+2.38** |
 | 1368 (xl) | 4878.79 | 4884.41 | **−5.62** |
 | 1728 (xxl) | 4678.79 | 4684.41 | **−5.62** |
+
+---
+
+## Le sei tele canoniche, scelte sui dati (17/09)
+
+Richiesta dell'utente: *«per ogni breakpoint scegliamo una larghezza di tela, anche
+adeguando le relative variabili per ogni modo, che sia la più rappresentativa in questo
+momento storico degli utilizzatori in Italia del nostro sito e contemporaneamente sia
+rappresentata in Figma da uno dei device di prototipazione»*.
+
+I due vincoli si incrociano così:
+
+| modo | tela | perché |
+|---|---|---|
+| xs | **375** | la prima risoluzione mobile in Italia (15,12 %), il doppio della seconda che cade in xs |
+| sm | **744** | nessuna risoluzione di telefono o tablet diffusa cade in sm; 744 è la larghezza di tablet dentro sm |
+| md | **834** | 820×1180 (3,32 %) e la famiglia iPad 11" stanno in md; 834 è la misura di prototipazione |
+| lg | **1024** | 768×1024 (8,93 %) in verticale e la famiglia iPad 12,9"; unica larghezza di tablet in lg |
+| xl | **1280** | 1536×864 (11,54 %), 1366×768 (7,57 %) e 1280×720 (3,78 %) cadono tutte in xl; 1280 è la tela che Figma presenta |
+| xxl | **1920** | la prima risoluzione desktop in Italia (22,07 %), tre volte la seconda |
+
+Le quote sono di Statcounter per l'Italia, agosto 2026:
+
+- Statcounter, *Mobile Screen Resolution Stats Italy* — <https://gs.statcounter.com/screen-resolution-stats/mobile/italy>
+- Statcounter, *Desktop Screen Resolution Stats Italy* — <https://gs.statcounter.com/screen-resolution-stats/desktop/italy>
+- Statcounter, *Tablet Screen Resolution Stats Italy* — <https://gs.statcounter.com/screen-resolution-stats/tablet/italy>
+
+⚠ **Il lato Figma non è verificato.** L'API dei plugin non espone `prototypeDevice` in questo
+ambiente e la pagina di aiuto di Figma (*Set prototype device and background settings*,
+<https://help.figma.com/hc/en-us/articles/21158597546391>) non elenca le misure dei preset.
+Che 375 · 744 · 834 · 1024 · 1280 · 1920 siano *esattamente* sei preset del pannello è una
+mia ricostruzione: va confermata nell'app. Se un preset non c'è, la tela si sposta e con
+essa i valori delle variabili qui sotto — non la struttura.
+
+### Variabili adeguate ai nuovi modi
+
+| variabile | xs | sm | md | lg | xl | xxl |
+|---|---|---|---|---|---|---|
+| `BS/container/inset-x` | 12 | 114 | 69 | 44 | 82 | 312 |
+| `mod-cardset/carousel/slide-width` (03a) | 351 | 516 | 336 | 296 | 356 | 306 |
+| `mod-cardset/carousel/slide-width-outer-nav` (05a) | 351 | 516 | 336 | 296 | 292,66 | 342,66 |
+| `mod-v-steps/max-width` | 351 | 516 | 696 | 936 | 926 | 1076 |
+
+La seconda variabile è nuova: **due caroselli sulla stessa pagina non hanno la stessa
+larghezza di slide**. Il `.swiper` di 03a esce dal box di contenuto (12 a xs, 24 da sm);
+quello di 05a *rientra* di 71 a xl e 86 a xxl per lasciare fuori le frecce, e a xxl mostra
+tre slide invece di quattro. Lo slot delle card è centrato (`primaryAxisAlignItems: CENTER`):
+i 95 di margine a xl e i 110 a xxl vengono da sé, e coincidono col rientro del kit più i 24
+di padding della `.swiper`.
+
+## Due difetti nell'intestazione di fascia, chiusi
+
+Misurando `sub-investitori` a 375 la fascia 03a dava 556 contro 524,81. Tutto lo scarto era
+nell'intestazione: **156 contro 120,81**.
+
+1. **Peso**: il titolo usava `heading/heading-2`, cioè **Bold**. Nel kit l'`h2.heading` di
+   base è 700, ma **28 su 32** portano `.fw-medium` → 500, e tutte le intestazioni di fascia
+   sono fra quelle. Nuovo stile **`heading/heading-2-medium`** (28 / Medium / 130 %), applicato
+   ai tre varianti `type=full`. Il gemello Bold resta, come `heading/heading-3-strong` accanto
+   a `heading/heading-3`.
+2. **Padding laterale**: la variante `alignment=center` aveva 16 di padding destro e sinistro
+   sulla riga del testo. Il kit non li ha (`.content-heading` misura 351 a 375, con l'h2 a
+   351). Rimossi: il titolo recupera 32 di larghezza e sta in due righe come nel browser.
+
+Effetto misurato: 03a a 375 da 556 a 520 (kit 524,81) e la timeline a 744 da 1232 a 1196
+(kit 1192,41) — la stessa intestazione sta in ogni fascia, quindi la correzione vale su 124
+istanze.
+
+## Il footer, chiuso (era CODA 4.41)
+
+Il footer valeva fino a **+48,70** e sta in tutte e dieci le pagine. Aperto in due, come il
+kit: `comp-footer-main` (`.section-footer-info`) e `comp-footer-bottom` (`.section-footer-extra`).
+
+**`comp-footer-bottom`** — tre difetti, tutti di contenuto e di ritmo:
+- lo slot `logos` aveva **una** badge su due, e quella che c'era portava l'immagine dell'altra
+  stirata a 220×110. Caricata la badge vera del kit (`webranking-badge@2x.webp`) e messa su
+  tutti i sei frame più il pilota; le due badge ora sono 220×110 e 150×70 (199,19×99,59 e
+  135,81×63,38 a 375, dove il kit le scala in blocco di 0,9054);
+- il gap fra il copyright e i link era 24, nel kit è **16** (`gap-3`), mentre i 24 separano la
+  fila delle badge dal blocco di testo (`row g-4`). Le due colonne sono ora raccolte in un
+  `col-testi` con gap 16;
+- risultato: **275,59 · 246 · 246 · 158 · 158 · 158**, cioè il kit al centesimo a tutte e sei
+  le tele.
+
+**`comp-footer-main`** — quattro difetti:
+- la prima colonna era alta 84 contro 72: il logo stava senza la sua `.footer-media-area` (24
+  di altezza con l'immagine da 16 centrata), la social bar era alta 36 con cinque tondi da 24
+  (o 36) invece di 32, e il gap era 32 invece di 16. Ricostruita: area 24, gap legato a
+  `comp-footer-main/brand-gap` (16 fino a sm, 24 da md), barra 208×32 col passo del kit
+  (3 + 32·5 + 10,5·4 + 3);
+- il padding verticale era 40 fisso: il kit ha `.row my-4` (24) e da md `.my-md-3 + .py-md-4`
+  (40). Legato a `comp-footer-main/block-padding-y`;
+- lo stacco fra la fascia del marchio e la griglia dei link era 16: il kit ha 24 e da md
+  aggiunge `.mb-md-3` (40). Legato a `comp-footer-main/rows-gap`;
+- le due colonne dei link avevano `minWidth: 960`, quindi impilavano sempre. Portate a **336**
+  (il box di contenuto di `col-md-6` a 834): impilano sotto md e vanno a fianco a md, che è il
+  comportamento del kit — **senza aggiungere una variante**;
+- la variante `md` (che nel kit vale da lg) teneva tre colonne `FILL`, cioè sempre 4/4/4. Il
+  kit è 4/4/4 a lg e **3/5/4 da xl**. Le tre colonne sono ora `FIXED` con la larghezza legata
+  a `comp-footer-main/col-{1,2,3}/width` (296/296/296 · 261/451/356 · 306/526/416).
+
+Il footer passa da **+22,31 / +11,91 / +48,70 / +0,20 / +24,20 / +0,20** a
+**+0,41 / +0,41 / +0,20 / +0,20 / +0,20 / +0,20**.
+
+## Dove sta `sub-investitori` adesso
+
+| tela | Figma | kit | Δ | intro | 05a | fascia 3 | fascia 4 | timeline | 03a | footer |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 375 | 5096,26 | 5103,69 | **−7,42** | −0,79 | −5,42 | 0 | 0 | +3,19 | −4,81 | +0,41 |
+| 744 | 4872,48 | 4870,89 | **+1,59** | −0,59 | −1,02 | +0,01 | 0 | +3,59 | −0,81 | +0,41 |
+| 834 | 5182,79 | 5180,19 | **+2,60** | +0,22 | −1,02 | +0,01 | 0 | +3,59 | −0,41 | +0,20 |
+| 1024 | 4770,79 | 4768,41 | **+2,38** | 0 | −1,02 | +0,01 | 0 | +3,59 | −0,41 | +0,20 |
+| 1280 | 4878,79 | 4884,41 | **−5,62** | 0 | −1,02 | +0,01 | 0 | −4,41 | −0,41 | +0,20 |
+| 1920 | 4678,79 | 4684,41 | **−5,62** | 0 | −1,02 | +0,01 | 0 | −4,41 | −0,41 | +0,20 |
+
+Le fasce 3 e 4 sono ancora segnaposto, alti esattamente quanto il kit (v. CODA 4.40).
+Gli scarti che restano sono nominati: la timeline (±3,6 / −4,4, CODA 4.24), l'intestazione
+del 05a a 375 (−5,42: tre righe da 36 contro 109,22, cioè il titolo va a capo allo stesso
+punto ma con l'interlinea arrotondata), il 03a a 375 (−4,81) e il −1,02 costante del 05a.
+
+`foglia-manager` è passato dalla tela 360 a **375**: da +67,82 a **−0,19**.
+
+La page «Pagine del kit» è in ordine: nove frame in fila a `y = 0`, gutter 100, niente
+sciolto.
