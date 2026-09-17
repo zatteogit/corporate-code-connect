@@ -429,3 +429,37 @@ una regola scritta, e questa è la conferma che va applicata ogni volta.
 
 Il vecchio rilievo K5 si è chiuso da sé: i titoli delle card semplici portano già
 `heading/heading-4`, che è l'`h4.fw-medium` del kit.
+
+### Cancellazioni, abstract, CTA e la proposta sul tema (17/09, fine giornata)
+
+**Cancellato**, dopo aver ri-censito ogni voce (e la regola ha pagato due volte):
+
+- `comp-card-portrait` `img-ratio=3:2` (due varianti): nel kit non esiste né la classe né
+  l'uso. ⚠ Una istanza però c'era, dentro `mod-masonry-gallery`: **prima ripuntata a 4:3**,
+  che è il rapporto orizzontale che il masonry del kit usa davvero (le sue sorgenti sono
+  518×388, 518×518, 518×291 e 518×690 — cioè 4:3, 1:1, 16:9 e 3:4).
+- `.atom-intro-boxed-element` `has-img=false, bg-color=default` (quattro varianti, non tre:
+  anche quella a lg): testo su fondo bianco, che nel kit non esiste — la forma piana ha
+  sempre la fascia. Zero istanze su Componenti e su Moduli.
+- **Le «copie rotte» di `neutral/97|98` non esistono più**: il censimento trova solo la
+  catena viva (`Primitive/colors/greyscale/97|98` → `Semantic/colors/neutral/97|98`). Erano
+  già state chiuse nella passata delle fondamenta, e la lista era invecchiata.
+
+**L'abstract dell'intro**: cercato in tutto il kit — la parola non compare, nessuna pagina
+ha quella striscia, e i due candidati (`.content`, `content-evidence`) sono altra cosa.
+Spostato in **Backup** con la descrizione aggiornata, e aperto `EVOLUTIVE.md`.
+
+**I CTA**: il kit ne rende **zero o uno** (cinque include, nove provini). Aggiunte a
+`.atom-main-headings` le booleane `has-CTA` (default sì) e `has-2nd-CTA` (default no). Il
+secondo resta perché la descrizione del modulo dichiara «CTA (fino a 2)»: è una evolutiva,
+non un residuo. **Non** ho aggiunto la booleana per l'occhiello: nei moduli di testa del kit
+il `.caption` non c'è, e inventarlo sarebbe stato il contrario del metodo.
+
+**`PROPOSTA-TEMA.md`**: censimento e percorso per la decisione «in Theme solo ciò che cambia
+col tema». 132 variabili, **62 identiche nei due modi** (sette numeriche) e 70 che cambiano,
+riducibili a **34 coppie** di cui le prime quattro coprono 33 variabili. Il criterio e i
+quattro passi vengono da `posteit-code-connect/PROPOSTA-TEMA.md`, che corregge il taglio per
+tipo con quello per comportamento. Niente è ancora migrato: la Plugin API non sa spostare
+una variabile fra collection, quindi è ricrea → ribinda → cancella, a consumatori zero.
+
+**`CODA.md`**: la coda prioritizzata, con le famiglie pesate sugli usi reali nel kit.
