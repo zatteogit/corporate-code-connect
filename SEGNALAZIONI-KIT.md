@@ -116,3 +116,45 @@ toglierlo, e soprattutto chiarire quale delle due configurazioni del file è que
 il primo carosello dello stesso file dichiara `1400: { slidesPerView: 4 }`.
 
 Rilevato il 17/09 estraendo le configurazioni di tutti e sette i caroselli.
+
+## 10. `.swiper-wrap-controls`: la classe è annunciata nel changelog, ma non esiste nel markup
+
+Il changelog (riga 39) dichiara:
+
+> Predisposto un wrap esteso con classe `.swiper-wrap-controls` intorno al blocco controlli
+> con background `#f5f5f7` limitato ai cutpoint più piccoli (fino a SM incluso).
+
+Il CSS c'è, in due punti:
+
+```css
+.section-module .swiper-wrap-controls        { background-color: #f5f5f7 }
+@media (min-width: 768px) {
+  .section-module .swiper-wrap-controls      { background-color: transparent }
+}
+```
+
+Ma la classe **non compare in nessun file HTML del pacchetto**: cercata in tutto `dist/`,
+sta solo in `core.css`, `core.min.css`, `_base-element.scss` e nel changelog. Nei quattordici
+caroselli il blocco dei controlli è un `div` con sole utility Bootstrap
+(`d-flex flex-column-reverse … flex-md-row justify-content-between row-gap-4`), senza wrap.
+
+Conseguenza per chi disegna: **il fondo grigio dei controlli a xs non si vede da nessuna
+parte**, ed è stato giustamente lasciato fuori dalla library. Da chiarire se il wrap va
+aggiunto al markup o la regola va tolta.
+
+Rilevato il 17/09 costruendo l'asse `slides` del carosello.
+
+## 11. Il bottone solo-icona è quadrato solo per larghezza, non per altezza
+
+```css
+.btn.btn-cta        { --bs-btn-padding-x: auto; --bs-btn-padding-y: auto; width: 2.875rem }
+.btn.btn-sm.btn-cta { --bs-btn-padding-x: auto; --bs-btn-padding-y: auto; width: 2.375rem }
+```
+
+`--bs-btn-padding-x: auto` non è un valore valido per `padding` — Bootstrap lo inserisce in
+`padding: var(--bs-btn-padding-y) var(--bs-btn-padding-x)`, e la dichiarazione intera viene
+scartata dal parser. Il risultato giusto esce lo stesso, ma per un'altra strada: la `width`
+esplicita e la `height` di `.btn-sm` (`2.375rem`). Funziona, ma è fragile: basta che
+qualcuno tolga la `width` e il bottone torna largo quanto icona + padding di default.
+
+Rilevato il 17/09 cercando come rendere quadrati i bottoni della barra del carosello.
