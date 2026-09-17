@@ -1,0 +1,65 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	margin-top	margin-bottom	margin-left	margin-right	row-gap	column-gap	errore
+index	360	light	0	#swiper001	0	section swiper-container position-relative	360	755.9063	0	1109.0625	0px	32px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .section-wrap	0	section-wrap	360	755.9063	0	1109.0625	0px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .container	0	container	360	755.9063	0	1109.0625	0px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .row	0	row g-4	360	755.9063	0	1109.0625	-24px	0px	-12px	-12px	normal	normal	
+index	360	light	0	#swiper001 .col-12	0	col-12	360	157.2188	0	1133.0625	24px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .col-12	1	col-12	360	550.6875	0	1314.2813	24px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .content-heading	0	content-heading separator text-center	336	157.2188	12	1133.0625	0px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	360	466.6875	0	1290.2813	-24px	8px	-12px	-12px	normal	normal	
+index	360	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	336	418.6875	12	1314.2813	0px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	418.6875	12	1314.2813	0px	0px	0px	24px	normal	normal	
+index	360	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-next	336	418.6875	372	1314.2813	0px	0px	0px	24px	normal	normal	
+index	360	light	0	#swiper001 .swiper-slide	2	swiper-slide	336	418.6875	732	1314.2813	0px	0px	0px	24px	normal	normal	
+index	360	light	0	#swiper001 .swiper-slide	3	swiper-slide	336	418.6875	1092	1314.2813	0px	0px	0px	24px	normal	normal	
+index	360	light	0	#swiper001 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	140	1780.9688	0px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .swiper-action	0	swiper-action d-flex justify-content-center	336	38	12	1826.9688	0px	0px	0px	0px	normal	normal	
+index	360	light	0	#swiper001 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	336	38	12	1764.9688	0px	0px	0px	0px	8px	8px	
+index	834	light	0	#swiper001	0	section swiper-container position-relative	834	653.5	0	1115.9688	0px	48px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .section-wrap	0	section-wrap	834	653.5	0	1115.9688	0px	0px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .container	0	container	720	653.5	57	1115.9688	0px	0px	57px	57px	normal	normal	
+index	834	light	0	#swiper001 .row	0	row g-4	720	653.5	57	1115.9688	-24px	0px	-12px	-12px	normal	normal	
+index	834	light	0	#swiper001 .col-12	0	col-12	720	120.8125	57	1139.9688	24px	0px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .col-12	1	col-12	720	484.6875	57	1284.7813	24px	0px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .content-heading	0	content-heading separator text-center	696	120.8125	69	1139.9688	0px	0px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	466.6875	45	1260.7813	-24px	4px	-24px	-24px	normal	normal	
+index	834	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	696	418.6875	69	1284.7813	0px	0px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	418.6875	69	1284.7813	0px	0px	0px	24px	normal	normal	
+index	834	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	418.6875	429	1284.7813	0px	0px	0px	24px	normal	normal	
+index	834	light	0	#swiper001 .swiper-slide	2	swiper-slide	336	418.6875	789	1284.7813	0px	0px	0px	24px	normal	normal	
+index	834	light	0	#swiper001 .swiper-slide	3	swiper-slide	336	418.6875	1149	1284.7813	0px	0px	0px	24px	normal	normal	
+index	834	light	0	#swiper001 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	377	1747.4688	0px	0px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	69	1731.4688	0px	0px	0px	0px	normal	normal	
+index	834	light	0	#swiper001 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	681	1731.4688	0px	0px	0px	0px	8px	8px	
+index	1024	light	0	#swiper001	0	section swiper-container position-relative	1024	594.5781	0	1115.9688	0px	48px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .section-wrap	0	section-wrap	1024	594.5781	0	1115.9688	0px	0px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .container	0	container	960	594.5781	32	1115.9688	0px	0px	32px	32px	normal	normal	
+index	1024	light	0	#swiper001 .row	0	row g-4	960	594.5781	32	1115.9688	-24px	0px	-12px	-12px	normal	normal	
+index	1024	light	0	#swiper001 .col-12	0	col-12	960	84.4063	32	1139.9688	24px	0px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .col-12	1	col-12	960	462.1719	32	1248.375	24px	0px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .content-heading	0	content-heading separator text-center	936	84.4063	44	1139.9688	0px	0px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	444.1719	20	1224.375	-24px	4px	-24px	-24px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	936	396.1719	44	1248.375	0px	0px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	396.1719	44	1248.375	0px	0px	0px	24px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	396.1719	364	1248.375	0px	0px	0px	24px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	396.1719	684	1248.375	0px	0px	0px	24px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-slide	3	swiper-slide	296	396.1719	1004	1248.375	0px	0px	0px	24px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	472	1688.5469	0px	0px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	44	1672.5469	0px	0px	0px	0px	normal	normal	
+index	1024	light	0	#swiper001 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	896	1672.5469	0px	0px	0px	0px	8px	8px	
+index	1728	light	0	#swiper001	0	section swiper-container position-relative	1728	654.9375	0	1183.9688	0px	48px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .section-wrap	0	section-wrap	1728	654.9375	0	1183.9688	0px	0px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .container	0	container	1320	654.9375	204	1183.9688	0px	0px	204px	204px	normal	normal	
+index	1728	light	0	#swiper001 .row	0	row g-4	1320	654.9375	204	1183.9688	-24px	0px	-12px	-12px	normal	normal	
+index	1728	light	0	#swiper001 .col-12	0	col-12	1320	84.4063	204	1207.9688	24px	0px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .col-12	1	col-12	1320	522.5313	204	1316.375	24px	0px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .content-heading	0	content-heading separator text-center	1296	84.4063	216	1207.9688	0px	0px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	460.5313	192	1316.375	0px	24px	-24px	-24px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	1296	412.5313	216	1340.375	0px	0px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	416	412.5313	216	1340.375	0px	0px	0px	24px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	416	412.5313	656	1340.375	0px	0px	0px	24px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	416	412.5313	1096	1340.375	0px	0px	0px	24px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-slide	3	swiper-slide	416	412.5313	1536	1340.375	0px	0px	0px	24px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	824	1816.9063	0px	0px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	216	1800.9063	0px	0px	0px	0px	normal	normal	
+index	1728	light	0	#swiper001 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	1428	1800.9063	0px	0px	0px	0px	8px	8px	

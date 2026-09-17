@@ -561,3 +561,56 @@ si guarda **`main > *`**. E i margini del kit fra le fasce qui non sono uniformi
 margine per singolo elemento.
 
 Resta aperto il footer a **xs** (+68 sul pilota a 360).
+
+---
+
+## 17/09 — caroselli: l'asse `slides`, e quattro difetti sotto
+
+Chiusa la parte centrale della famiglia più pesante del kit (233 usi). Resoconto lungo in
+`scratchpad/famiglie/caroselli.md`, Parte II. In breve:
+
+**Quello che è stato costruito.** `mod-cardset-carousel` aveva **una** variante (`slides=3`).
+Adesso ne ha quattro — `slides = 1 · 2 · 3 · 4` — sulle tele del kit 360 · 834 · 1024 · 1728,
+ognuna col modo di `Layout` appuntato (xs · md · lg · xxl). Le slide sono in `FILL`: la
+larghezza non è scritta da nessuna parte, la divide l'auto-layout con la stessa formula del
+kit, e infatti escono da sole le quattro misurate sul DOM — **336 · 336 · 296 · 306**.
+
+**Quello che era sbagliato e non si vedeva.** Il ritmo verticale. In Figma era 40 sopra e 40
+sotto la traccia, uguale ovunque; nel kit cambia due volte, perché il `.swiper` ha margini
+negativi che cambiano a 576 e a 1200:
+
+| | intestazione → card | card → controlli |
+|---|---|---|
+| < 576 | 24 | **32** |
+| 576–1199 | 24 | **28** |
+| ≥ 1200 | **48** | **48** |
+
+E la traccia grigia: non è un pannello, è un `::after` alto `100% − 5rem` a `top: 2.5rem`,
+cioè **più corto delle card di 16 per parte**, non più alto. In Figma era il contrario.
+
+**I quattro difetti chiusi strada facendo**, tutti nei controlli:
+
+1. la variabile `atom-carousel-bar/breakpoint` valeva `xl` da lg in su, ma quella variante
+   **non esiste**: l'istanza ricadeva sul default `xs` e i controlli restavano impilati
+   (124 invece di 38);
+2. padding laterale 24/16 dove il kit è a filo con la traccia;
+3. bottoni a taglia `default` (46) dove il kit usa `btn-sm` (38), e gap 16 invece di 8;
+4. a xs la riga misurava 116 invece di 100: `row-gap-4` è 24, e la colonna della CTA —
+   vuota a xs — teneva l'altezza vecchia e comandava la riga.
+
+Dopo: **38 da md in su, 100 a xs. I numeri del kit al pixel.**
+
+**Un difetto aggirato, non curato.** Il kit ha una forma quadrata per il bottone solo-icona
+(`.btn-cta` 46, `.btn-sm.btn-cta` 38); `comp-standard-button` non ce l'ha. Il `minWidth` è
+stato portato a 38 sulle 18 varianti `size=sm` (sulle `default` resta 46: sono i due valori
+del kit), ma la larghezza delle istanze del rail è un `FIXED 38` messo a mano. La cura è un
+asse forma sul bottone — CODA 4.11, famiglia bottoni.
+
+**Residui nominati**: l'intestazione di fascia è 4–5 px più bassa del kit a tutte e quattro
+le tele (famiglia intestazioni); `slides=3` copre lg *e* xl ma il ritmo xl è 48/48;
+`slides=1` copre xs *e* sm ma il ritmo sm è 24/28. È il prezzo di un asse solo, ed è il
+prezzo della decisione presa: sta scritto, non nascosto.
+
+**Prossimo passo.** Le tracce che mancano (`bg-track-over`, `swiper-cover01`), i contenuti
+di slide diversi dalla card, e l'equalizzazione JS del carosello `00`. Poi la famiglia
+`visual` (72 usi).

@@ -1,0 +1,33 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	padding-right	background-color	errore
+index	360	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	360	466.6875	0	1290.2813	24px	24px	12px	12px	rgba(0, 0, 0, 0)	
+index	360	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	336	418.6875	12	1314.2813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	360	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	418.6875	12	1314.2813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	360	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-next	336	418.6875	372	1314.2813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	360	light	0	#swiper001 .swiper-slide	2	swiper-slide	336	418.6875	732	1314.2813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	360	light	0	#swiper001 .swiper-slide	3	swiper-slide	336	418.6875	1092	1314.2813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	360	light	0	#swiper001 .swiper-wrap-controls												nessun elemento
+index	360	light	0	#swiper001 .section-wrap	0	section-wrap	360	755.9063	0	1109.0625	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	834	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	466.6875	45	1260.7813	24px	24px	24px	24px	rgba(0, 0, 0, 0)	
+index	834	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	696	418.6875	69	1284.7813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	834	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	418.6875	69	1284.7813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	834	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	418.6875	429	1284.7813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	834	light	0	#swiper001 .swiper-slide	2	swiper-slide	336	418.6875	789	1284.7813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	834	light	0	#swiper001 .swiper-slide	3	swiper-slide	336	418.6875	1149	1284.7813	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	834	light	0	#swiper001 .swiper-wrap-controls												nessun elemento
+index	834	light	0	#swiper001 .section-wrap	0	section-wrap	834	653.5	0	1115.9688	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1024	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	444.1719	20	1224.375	24px	24px	24px	24px	rgba(0, 0, 0, 0)	
+index	1024	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	936	396.1719	44	1248.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1024	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	396.1719	44	1248.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1024	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	396.1719	364	1248.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1024	light	0	#swiper001 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	396.1719	684	1248.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1024	light	0	#swiper001 .swiper-slide	3	swiper-slide	296	396.1719	1004	1248.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1024	light	0	#swiper001 .swiper-wrap-controls												nessun elemento
+index	1024	light	0	#swiper001 .section-wrap	0	section-wrap	1024	594.5781	0	1115.9688	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1728	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	460.5313	192	1316.375	24px	24px	24px	24px	rgba(0, 0, 0, 0)	
+index	1728	light	0	#swiper001 .swiper-wrapper	0	swiper-wrapper	1296	412.5313	216	1340.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1728	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	416	412.5313	216	1340.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1728	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	416	412.5313	656	1340.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1728	light	0	#swiper001 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	416	412.5313	1096	1340.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1728	light	0	#swiper001 .swiper-slide	3	swiper-slide	416	412.5313	1536	1340.375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	
+index	1728	light	0	#swiper001 .swiper-wrap-controls												nessun elemento
+index	1728	light	0	#swiper001 .section-wrap	0	section-wrap	1728	654.9375	0	1183.9688	0px	0px	0px	0px	rgba(0, 0, 0, 0)	

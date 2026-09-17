@@ -68,6 +68,24 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Le varianti di un COMPONENT_SET in auto-layout orizzontale a larghezza fissa si
   schiacciano** quando se ne aggiunge una, se i figli sono `FILL` (1325 → 663, il 17/09).
   Set a HUG e varianti `FIXED`, poi si rilegge la larghezza di ognuna.
+- **Un nodo i cui figli sono tutti `ABSOLUTE` non può fare HUG**: l'altezza precipita a 1.
+  Misurato il 17/09 su `comp-card-portrait`. In una fila di slide, una card tiene l'altezza
+  in `FIXED` e le altre la seguono in `FILL`.
+- **`minWidth` non si può sovrascrivere su un'istanza** (`This property cannot be overridden
+  in an instance: min-size`): si cambia sul componente, oppure si mette la larghezza a
+  `FIXED` — ma solo se il `minWidth` non la blocca prima. Il `minWidth` è un pavimento, non
+  una misura: `HUG` può comunque uscirne più largo.
+- **Una colonna di auto-layout rimasta senza figli tiene l'ultima altezza avuta** e detta
+  quella della riga (46 invece di 38, misurato sui controlli a xs). Si mette a `FILL`: così
+  segue la riga invece di comandarla.
+- **Una proprietà di variante legata a una variabile STRING che vale un'opzione inesistente
+  ricade in silenzio sulla variante di default.** `atom-carousel-bar/breakpoint` valeva `xl`
+  su lg/xl/xxl, ma l'insieme ha solo `xs` e `md`: da lg in su i controlli tornavano impilati.
+  Dopo ogni binding, leggere il valore *risolto* sull'istanza, non quello scritto.
+- **Un `::after` non è la scatola che lo porta**: nel kit la traccia dipinta dei caroselli è
+  uno pseudo-elemento posizionato sulla `.swiper` (`top: 2.5rem; height: calc(100% - 5rem)`),
+  quindi *più corta* delle card, non più alta. Si modella con un frame assoluto a `(-24,-24)`
+  grande `contenuto + 48` e padding `40/0/40/0`, con `constraints` `STRETCH/STRETCH`.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

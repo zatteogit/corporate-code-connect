@@ -79,3 +79,127 @@ per sette caroselli.
    figli, e non a xs.
 3. I controlli (`.swiper-wrap-controls`) hanno un fondo `#f5f5f7` a xs e sono trasparenti da
    lg: già visto misurando l'intro con carosello, da verificare qui.
+
+---
+
+# Parte II — l'asse `slides` costruito (17/09, dopo la decisione dell'utente)
+
+Decisione presa: **`slides` sui caroselli, `breakpoint` altrove**; una famiglia con assi;
+tele del kit; profondità una famiglia per volta. Qui sotto, quello che è stato misurato e
+scritto.
+
+## 6. Il ritmo verticale non è uno solo: cambia a 576 e a 1200
+
+Il pezzo che mancava non era la scala delle slide — era il **ritmo**, che il kit cambia due
+volte e che in Figma era fisso a 40/40. Tutto viene da `swiper-corporate.css`, sul
+`.swiper[data-pi-position=track]` (e dal `.row.g-4` che mette 24 fra le due colonne):
+
+| | margine `.swiper` | intestazione → card | card → controlli |
+|---|---|---|---|
+| < 576 (xs) | `-1.5rem -.75rem .5rem` | 24 − 24 + 24 = **24** | 24 + 8 = **32** |
+| 576 – 1199 | `-1.5rem -1.5rem .25rem` | **24** | 24 + 4 = **28** |
+| ≥ 1200 (xl, xxl) | `0 -1.5rem 1.5rem` | 24 + 0 + 24 = **48** | 24 + 24 = **48** |
+
+Verificato sul DOM di `#swiper002` (`carosello-002-flusso.tsv`): a 360 e 834 e 1024 la
+`.swiper` sta **24 sopra** la sua colonna (il margine negativo la tira su), a 1728 no —
+e infatti a 1728 il distacco dall'intestazione è 48, non 24.
+
+## 7. Il `bg-track` non è la scatola: è uno `::after`
+
+L'errore vecchio in Figma era dipingere la traccia come un pannello dentro una scatola con
+padding 64. Il kit la fa con uno pseudo-elemento sulla `.swiper`:
+
+```
+.bg-track.swiper::after { top: 2.5rem; height: calc(100% - 5rem);
+                          width: calc(100% + 3.5rem); left: -1.75rem; border-radius: 0 }
+@media (min-width: 576px) { width: 100%; left: 0; border-radius: 20px }
+```
+
+Con `100%` riferito alla **scatola di padding della `.swiper`**, che è `card + 48` in
+altezza e `track + 48` in larghezza. Quindi, misurato in pixel rispetto alle card:
+
+- **verticale, a ogni larghezza**: la fascia grigia comincia **16 sotto** il bordo alto
+  delle card e finisce **16 sopra** il bordo basso. È *più corta* delle card, non più alta.
+- **orizzontale da sm in su**: larga `track + 48`, sporge 24 per lato, raggio **20**.
+- **orizzontale a xs**: larga `track + 80`, sporge 40 per lato, raggio **0** (a tutta tela).
+
+In Figma si codifica esattamente così: `bg-wrap` assoluto a `(-24, -24)`, grande
+`track+48 × card+48`, padding `40/0/40/0`, con dentro `x/atom-cardset-bg` a `FILL/FILL`.
+Le `constraints` `STRETCH/STRETCH` fanno il resto quando la variante cambia larghezza.
+
+## 8. Le quattro varianti
+
+`mod-cardset-carousel` (`4486:17502`), asse **`slides`**, tele del kit e modo `Layout`
+appuntato su ognuna:
+
+| `slides` | tela | modo | pad ↔ | track | slide | bg | g1 | g2 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 360 | xs | 12 | 336 | **336** | 416 @ −40, r 0 | 24 | 32 |
+| 2 | 834 | md | 69 | 696 | **336** | 744 @ −24, r 20 | 24 | 28 |
+| 3 | 1024 | lg | 44 | 936 | **296** | 984 @ −24, r 20 | 24 | 28 |
+| 4 | 1728 | xxl | 216 | 1296 | **306** | 1344 @ −24, r 20 | 48 | 48 |
+
+Le larghezze di slide **non sono scritte**: le card sono `FILL` e l'auto-layout le divide,
+che è la stessa formula del kit — `slide = (track − 24·(n−1)) / n`. Le quattro colonne
+misurate sul kit (336 · 336 · 296 · 306) escono da sole.
+
+## 9. Quattro difetti trovati e chiusi
+
+1. **`atom-carousel-bar/breakpoint`** (variabile `Layout`) valeva `xl` sui modi lg/xl/xxl,
+   ma l'insieme `.atom-card-carousel-controls` **non ha una variante `xl`**: da lg in su
+   l'istanza ricadeva sul default `xs` e i controlli restavano impilati (124 invece di 38).
+   Portata a `md` su lg/xl/xxl — l'àncora è il `flex-md-row` del markup, che ha due soli
+   stati.
+2. **Padding laterale dei controlli**: 24 o 16 a seconda della variante, mentre nel kit la
+   riga è **a filo** con la traccia (CTA a sinistra sul bordo, frecce a destra sul bordo).
+   Azzerato su tutte e sette le varianti.
+3. **Bottoni della barra alla taglia sbagliata**: `size=default` (46) dove il kit usa
+   `btn-sm` (38). Tutti i caroselli del kit, 13 su 13, usano `btn btn-icon btn-sm`.
+   Portati a `sm`, e il gap del rail da 16 a **8** (`gap-2`).
+4. **Riga xs dei controlli a 116 invece di 100**: il `row-gap-4` è 24 e non 32, e la colonna
+   della CTA — vuota a xs, perché la CTA scende sotto — restava alta 46 e dettava l'altezza
+   della riga. Messa a `FILL` verticale: **100 esatti, come il kit**.
+
+Dopo i quattro: `.atom-card-carousel-controls` misura **38** da md in su e **100** a xs,
+cioè i numeri del kit al pixel.
+
+## 10. Un difetto trovato e aggirato: il bottone solo-icona
+
+Il kit ha una forma quadrata per il bottone senza etichetta:
+
+```
+.btn.btn-cta            { width: 2.875rem }    /* 46 × 46 */
+.btn.btn-sm.btn-cta     { width: 2.375rem }    /* 38 × 38 */
+```
+
+`comp-standard-button` **non ce l'ha**: con `show-label=false` resta largo quanto icona +
+padding (56 a taglia default, 52 a `sm`), e il `minWidth` valeva 46 su *tutte* le 36
+varianti. Due mosse:
+
+- `minWidth` portato a **38** sulle 18 varianti `size=sm` (sulle `default` resta 46: sono
+  esattamente i due valori del kit);
+- sulle istanze del rail, larghezza **FIXED 38** — un aggiramento, non la cura.
+
+La cura è un asse forma sul bottone (`shape=label|icon`), e **non si fa dentro la famiglia
+caroselli**: `comp-standard-button` è usato ovunque. Sta in coda come voce della famiglia
+bottoni.
+
+## 11. Residui, nominati
+
+| # | residuo | dove | perché resta |
+|---|---|---|---|
+| a | `comp-intestazione-fascia` è **−5.22 / −4.81 / −4.41 / −4.41** più bassa del kit alle quattro tele | famiglia intestazioni | non è questa famiglia |
+| b | `slides=3` copre lg **e xl**, ma a xl il ritmo è 48/48 e non 24/28 | asse `slides` | un asse solo per scelta dell'utente; servirebbe `breakpoint` in più |
+| c | `slides=1` copre xs **e sm**, ma a sm il ritmo è 24/28 e non 24/32 | idem | idem |
+| d | padding verticale del modulo 48 (xs) / 64, la `.section` del kit ne ha 24 sopra e 0 sotto | convenzione della page «Moduli» | vale per **tutti** i moduli: è una decisione di libreria, non di famiglia |
+| e | le card dello slot sono alte 369 a ogni tela | contenuto illustrativo | l'altezza vera la porta la pagina in fase 3 |
+| f | `.atom-autoplay-control` è 46×46 (sarebbe 38 da `btn-sm.btn-cta`) | rail | **spento** di default: il kit lo tiene commentato in tutti e 18 i file |
+| g | le varianti `overflow=false` del rail sono alte 62 | rail | non toccate, non misurate: stati fuori dal carosello base |
+
+## 12. Una trappola nuova, da ricordare
+
+**Una card i cui figli sono tutti `ABSOLUTE` non può fare HUG in verticale**: mettendola a
+HUG l'altezza precipita a 1. `comp-card-portrait` è fatta così (immagine come fill del
+frame, testo e bottone assoluti). Quindi, in una fila di slide, **una card tiene l'altezza
+in `FIXED` e le altre la seguono in `FILL`** — è l'unico modo per avere insieme lo stretch
+dello Swiper e un'altezza determinata.

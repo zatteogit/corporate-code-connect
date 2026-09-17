@@ -20,7 +20,7 @@ Il peso delle famiglie non è un'opinione: è il numero di occorrenze della clas
 
 | # | Famiglia | Usi nel kit | Sponda nel kit | Note |
 |---|---|---|---|---|
-| 1.1 | **caroselli / swiper** | **233** | `ui-carousel`, `carousel-swiper-00.html` | è anche l'unico punto dove il kit usa l'equalizzazione JS delle altezze; la sonda li ferma già sulla slide 0 |
+| 1.1 | **caroselli / swiper** | **233** | `ui-carousel`, `carousel-swiper-00.html` | **in corso.** Asse `slides=1·2·3·4` su `mod-cardset-carousel` **chiuso** il 17/09 (ritmo, `bg-track`, controlli: kit al pixel). Restano le altre tracce (`bg-track-over`, `swiper-cover01`), il contenuto di slide non-card, e l'equalizzazione JS del carosello `00` |
 | 1.2 | **visual** | **72** | `ui-visual` | `mod-visual-accent`, `mod-visual-minimal` (3 varianti, l'unica famiglia con un asse `type` già sensato) |
 | 1.3 | **box** | 14 | `ui-box` (`box-rack`) | è anche la striscia di loghi del `rack-module` che manca nell'intro fotografica |
 | 1.4 | **contextual** | 10 | `ui-contextual` | |
@@ -60,7 +60,9 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.7 | `.comp-pill-button` ritirato col punto davanti: cancellare o tenere | da decidere |
 | 4.8 | Evolutive (`EVOLUTIVE.md`): l'abstract dell'intro | da portare al team |
 | 4.9 | `SEGNALAZIONI-KIT.md`: otto voci da mandare al team HTML | da mandare |
-| 4.10 | **I moduli non portano il breakpoint, lo portano gli atomi**: asse `breakpoint` sui moduli, o pagine composte dagli atomi? | **aperta dal pilota della fase 3** |
+| 4.10 | **I moduli non portano il breakpoint, lo portano gli atomi** | **decisa il 17/09**: `slides` sui caroselli, `breakpoint` altrove. Resta il prezzo, nominato: un asse solo non distingue lg da xl (ritmo 28 contro 48) né xs da sm |
+| 4.11 | **Forma solo-icona del bottone** (`btn-cta`: quadrato 46 / 38): `comp-standard-button` non ce l'ha, oggi si aggira con un `FIXED 38` sulle istanze | famiglia bottoni, da fare prima di P3 |
+| 4.12 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
 
 ---
 
@@ -68,5 +70,5 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 
 Fondamenta · pulizia del file · bottoni · pill-button · rail · card (due passate) · tema
 scuro (modello) · header e footer · **intro** (boxed, fotografica, moduli, forma piana) ·
-briciole · titoli. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
+briciole · titoli · **caroselli (asse `slides`)**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
 sulle immagini a 0×0, e l'appuntamento del modo `Layout` sulle varianti di breakpoint.
