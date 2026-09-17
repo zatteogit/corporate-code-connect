@@ -351,3 +351,18 @@ si ferma un livello sopra. Avevo aggiunto quattro rettangoli doppioni, che stava
 lui: tre scatti «bianchi» di fila che avevo preso per un problema di rendering. Rimossi.
 Quando lo scatto contraddice i numeri, di solito i numeri non hanno guardato abbastanza in
 profondità.
+
+### Intro fotografica, secondo giro: sm, md e il padding contato due volte (17/09)
+
+Aggiunte le due varianti che mancavano: **sm (744)** impilata come il kit sotto md
+(container 540, foto 516×220) e **md (834)** con la foto a tutta sezione (container 720,
+colonna 300, pannello 324). Le due booleane `is-carousel` e `has-card-overlay` passano a
+default **false**, che è il caso normale del kit.
+
+Trovato per strada un errore che valeva per tutta la famiglia: in Bootstrap la `.row`
+annulla coi margini negativi il padding del `.container`, quindi a lg la colonna comincia a
+**32** e il suo contenuto a **44**. In Figma il container teneva il suo padding 12 e la
+colonna partiva da 44, col testo a 56 — dodici pixel a destra ovunque. Corretto sulle
+quattro varianti lg (e il pannello `bg` riportato a `x=-12` perché resti a 20 come nel kit).
+È la stessa cosa già vista sull'atomo boxed, dove si era chiusa mettendo il gap a 24: **il
+padding del container non si modella due volte**.

@@ -298,10 +298,26 @@ lezione è la solita, al contrario: **quando lo scatto contraddice i numeri, il 
 numeri che non hanno guardato abbastanza in profondità** — l'albero letto a profondità 3
 non mostrava il `bg`, che sta a profondità 4.
 
+### Completata (secondo giro)
+
+- **`sm` (744)** e **`md` (834)** create: la prima impilata come il kit sotto md (container
+  540, foto **516×220**), la seconda con la foto a tutta sezione (container 720, colonna
+  **300** = col-md-5 di 720, pannello **324**). Numeri verificati contro il kit uno per uno:
+  container 720@57 · col 300@57 · testo@69 · pannello 324@45.
+- **Le due booleane** `is-carousel` e `has-card-overlay` passano a default **false**: nel
+  kit l'intro fotografica normale non è un carosello e non ha card sovrapposte.
+- **Il padding del container**: in Bootstrap la `.row` annulla coi margini negativi il
+  padding del `.container`, quindi la colonna comincia a **32** (a lg) e il suo contenuto a
+  **44**. In Figma il container teneva il padding 12 e la colonna partiva da 44, col testo a
+  56: dodici pixel a destra per tutta la famiglia. Corretto sulle quattro varianti lg, e il
+  pannello `bg` riportato a `x=-12` perché continui a cadere a 20 come nel kit. È la stessa
+  correzione fatta sull'atomo boxed col gap 24: **il padding del container non si modella
+  due volte**.
+
 ### Aperto, per questa forma
 
-1. Mancano `sm` (744, impilata) e `md` (834, foto a tutta sezione): la forma fotografica ha
-   due impaginazioni, e in Figma esistono solo i due estremi.
+1. Le varianti `md` esistono per il solo overlay `dark` (il caso più usato del kit, 16 su
+   36): gli altri tre a md si fanno con la stessa ricetta, se servono.
 2. Il `.rack-module` del kit (la striscia di loghi in basso) non c'è in Figma; in compenso
    c'è un `.atom-card-overlay` che nel kit, dentro l'intro, non esiste — `card-overlay` nel
    kit è roba della card-portrait. Le due booleane `is-carousel` e `has-card-overlay` hanno
