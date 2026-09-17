@@ -43,6 +43,9 @@ const TEMI = arg('temi', arg('tema', 'light')).split(',').map(t => t.trim()).fil
 // scorrere muove anche i caroselli e le animazioni al viewport: ogni altra misura si
 // fa a pagina fermja. La colonna `scroll` del TSV dice a che offset è stata presa.
 const SCORRI = Number(arg('scorri', 0))
+// `--risali=N` torna su di N pixel DOPO essere scesi: l'header sticky del kit si
+// rimostra sullo scroll-up, quindi lo stato «scroll» non si vede scendendo e basta.
+const RISALI = Number(arg('risali', 0))
 if (!SELETTORI.length) { console.error('serve --selettori=".card,.container"'); process.exit(2) }
 let errori = 0
 const artefattiWrap = []
@@ -131,6 +134,10 @@ try {
         if (SCORRI > 0) {
           await pg.evaluate(y => window.scrollTo(0, y), SCORRI)
           await pg.waitForTimeout(600)   // lo sticky del kit reagisce su scroll, non subito
+          if (RISALI > 0) {
+            await pg.evaluate(y => window.scrollTo(0, y), Math.max(0, SCORRI - RISALI))
+            await pg.waitForTimeout(600)
+          }
         }
         await pg.waitForTimeout(400)
 
@@ -157,7 +164,7 @@ try {
           return fuori
         }, { SELETTORI, STILI, MAX })
 
-        for (const m of misure) righe.push({ pagina: nome, larghezza: L, tema: TEMA, scroll: SCORRI, ...m })
+        for (const m of misure) righe.push({ pagina: nome, larghezza: L, tema: TEMA, scroll: RISALI ? `${SCORRI}-${RISALI}` : SCORRI, ...m })
       } catch (e) {
         righe.push({ pagina: nome, larghezza: L, tema: TEMA, errore: e.message })
         errori++

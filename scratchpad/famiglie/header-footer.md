@@ -49,6 +49,37 @@ pagina vetrina `footer.shtml`; `info-with-image` è usata da
 | F5 | `footer-section-info-with-image` è una terza forma del giallo che Figma non può modellare finché il kit non consegna l'include | aperto sul kit |
 | F6 | Il giallo in Figma è legato a `colors/brand/giallo-poste` (library remota, pantone-3965-c) = `#eedc00` = `$color_secondary_87` del kit: **stesso valore, carrier diverso** | legittimo, ma va saputo: un cambio di quel token remoto cambia il footer |
 
+## Lo sticky, misurato
+
+La sonda ora sa scendere e risalire (`--scorri=900 --risali=250`), e con quella sequenza
+lo stato si vede. Il kit lo fa con una trasformata su un involucro **fisso**:
+
+```
+header.sticky .sticky-wrap            position: fixed; top: 0; z-index: 11;
+                                      transform: translateY(0); transition: all .25s
+       ⤷ .sticky-mid                  transform: translateY(-2.75rem)   → −44
+       ⤷ .sticky-mid.scrollDown       transform: translateY(-6rem)       → −96
+```
+
+Cioè **tre** stati, non due: fermo in cima (entrambe le fasce), risalendo (la striscia
+federata esce, il navbar resta appeso a `top: 0`), scendendo (esce tutto). Misurato a
+1368 dopo giù-900/su-250: `.sticky-wrap` è `fixed` con la classe `sticky-mid`, la
+striscia federata sta a `top: −44` e il navbar a `top: 0`.
+
+E le due fasce hanno un fondo, che in Figma mancava:
+
+| fascia del kit | altezza | fondo |
+|---|--:|---|
+| `header .section-fedbar` | `min-height: 2.75rem` = 44 | **`#f2f8ff`** (= `$color_primary_97`) |
+| `header .section-navbar` | `height: 3.25rem` = 52 (64 da md) | **`#eedc00`** (il giallo) |
+
+| # | Rilievo | Stato |
+|---|---|---|
+| H6 | `comp-header-main` e `comp-header-barra-federata` **non avevano fill** | **corretto**: giallo `colors/brand/giallo-poste` sul navbar (lo stesso carrier del footer), `colors/subtle/97` sulla striscia federata |
+| H7 | L'altezza dell'header era **52 fissi**, non legata al token che già esisteva | **corretto**: legata a `comp-header/main/container-height`; un'istanza in un frame appuntato a `md` adesso rende **64**, come il kit |
+| H8 | `state=default|scroll` sono **due** stati dove il kit ne ha **tre** (fermo · risalita · discesa), e hanno geometria identica | **da decidere**: il terzo stato va aggiunto, o si dichiara che la discesa non si modella perché l'header esce dallo schermo |
+| H9 | **Il logo del footer era legato al token dell'header** (`comp-header/main/logo-height`), su 4 varianti di `comp-footer-main` più 2 in `mod-footer`. Nel kit è un'**altra** immagine: 128×16 costante | **corretto a metà**: creato `comp-footer/logo/height` = 16 e rilegato. La larghezza **non** si può legare: l'istanza di library ha il rapporto bloccato e rende 118,4 invece di 128 (rapporto 7,4:1 contro 8:1). Aperta `SEGNALAZIONI-LIBRARY.md §1` per avere l'asset giusto |
+
 ## Una domanda aperta che si chiude qui
 
 Nel rapporto sul tema scuro avevo scritto che `body/background/alt` in light
