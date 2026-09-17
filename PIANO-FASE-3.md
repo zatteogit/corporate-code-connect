@@ -383,3 +383,110 @@ con «a che larghezza».
 ⚠ Nota sul `track-over`: a differenza del `track`, **non** ha `margin-top: -1.5rem`, quindi
 fra intestazione e carosello restano 24 in più. Anatomia della fascia 4:
 24 + 60.41 + **24** + 630 + 4 + 38 = 780.41.
+
+---
+
+## Tutti i breakpoint: il meccanismo, e `sub-investitori` alle sei tele (17/09)
+
+Per comporre una pagina a ogni larghezza non serve un frame disegnato per larghezza: serve
+che **gli assi responsive dei componenti seguano il modo `Layout` appuntato sul frame**. Tre
+cose l'hanno reso possibile, più due trappole.
+
+### 1. Il container e la riga, misurati alle sette tele
+
+| tela | container | x | contenuto riga | `.swiper` | slide | per vista |
+|---|---|---|---|---|---|---|
+| 360 | 360 | 0 | **336** | 360 | **336** | 1 |
+| 414 | 414 | 0 | **390** | 414 | **390** | 1 |
+| 744 | 540 | 102 | **516** | 564 | **516** | 1 |
+| 834 | 720 | 57 | **696** | 744 | **336** | 2 |
+| 1024 | 960 | 32 | **936** | 984 | **296** | 3 |
+| 1368 | 1140 | 114 | **1116** | 1164 | **356** | 3 |
+| 1728 | 1320 | 204 | **1296** | 1344 | **306** | 4 |
+
+Il contenuto della riga è sempre `container − 24` (i 12 di padding delle colonne), la
+`.swiper` è `riga + 48` (24 di padding per lato, e sborda 12 oltre il container), e la slide
+è `(riga − 24·(n−1)) / n`: a 1728 fa 306, a 1368 fa 356, a 1024 fa 296. Tutte le misure
+del kit escono da questa formula.
+
+### 2. Il `slidesPerView` del kit ha **tre profili**, non uno
+
+Dai file `-opt.html` (breakpoint Swiper **768 · 992 · 1400**):
+
+| profilo | caroselli | xs | sm | md | lg | xl | xxl |
+|---|---|---|---|---|---|---|---|
+| **A** 1·2·3·4 | 00 · 02 · 03 | 1 | 1 | 2 | 3 | 3 | 4 |
+| **B** 1·2·3·3 | 01 · 05 · 06 | 1 | 1 | 2 | 3 | 3 | 3 |
+| **C** 1·2·2·2 | **04** | 1 | 1 | 2 | 2 | 2 | 2 |
+
+Tre variabili `Layout` nuove — `mod-cardset/carousel/slides-1234`, `-123`, `-12` — da legare
+alla proprietà `slides`. Così la fascia sceglie da sé quante slide mostrare, e il profilo è
+una scelta di composizione (quale carosello è) e non di larghezza.
+
+### 3. Il rientro del carosello è una variabile, e le varianti non appuntano più il modo
+
+`mod-cardset-carousel` aveva il padding orizzontale **scritto** per variante (12 · 69 · 44 ·
+216) e ogni variante **appuntava** il proprio modo `Layout`. Due conseguenze: una variante
+serviva una sola tela, e un'istanza dentro un frame a xs restava sulla geometria di lg.
+
+Ora il padding è legato a `mod-cardset/carousel/padding-x` = **12 · 114 · 69 · 44 · 126 ·
+216** (misurato: `(tela − contenuto riga) / 2`) e le dieci varianti **non appuntano** più il
+modo. Verificato: la stessa variante dentro sei frame appuntati dà contenuto **336 · 516 ·
+696 · 936 · 1116 · 1296**, cioè il kit a ogni larghezza.
+
+### 4. Due variabili avevano i valori sbagliati, e una era un mio doppione
+
+- **`mod-intro/default/show-breadcrumbs`** diceva `false` fino a md. Nel kit la briciola è
+  `.breadcrumb.d-none.d-sm-block`: **compare da sm**. Corretta.
+- **`mod-cardset/carousel/show-2nd-col`** diceva `true` da sm. I breakpoint dello Swiper
+  partono da **768**: a sm si vede **una** slide sola, larga tutto il contenuto della riga
+  (516 a 744). Corretta.
+- **`atom-v-steps/breakpoint`**, che avevo creato stamattina, duplicava
+  `mod-v-steps/breakpoint` (valori identici). Rimossa, le sei istanze ripuntate a quella che
+  c'era già.
+
+⚠ Resta da decidere `BS/container/min-content-width`, che a sm vale **246** — cioè due slide
+in 516. È un token `BS/*` con consumatori sconosciuti: non l'ho toccato, ma porta lo stesso
+errore di `show-2nd-col`.
+
+### 5. L'intro boxed: tre assi, tutti e tre funzione della larghezza
+
+`breakpoint`, `bg-color` e (per `mode=minimal`) `has-img` sono tutti dettati dal kit dentro
+`@media (min-width: 992px)`: lo sfondo `#f5f5f7` e l'immagine nascosta del minimal esistono
+solo da lg. Legati a variabili (`mod-intro/boxed/bg-color`,
+`mod-intro/boxed/minimal-has-img`). Risultato: l'intro cade **esatta a md, lg, xl e xxl**.
+
+E un difetto vero, che si vedeva solo alle tele larghe: il frame `img` aveva il **rapporto
+640:390 bloccato**, quindi a `FILL` in larghezza l'altezza cresceva — 499.69 a xl, 609.38 a
+xxl. Nel kit da lg l'altezza è **390 dichiarati** (`height: 390px`, `img` in
+`position: absolute`). `unlockAspectRatio()` sulle varianti lg: l'intro torna **454** a lg,
+xl e xxl. Sotto lg il rapporto resta, perché lì l'immagine è davvero proporzionale.
+
+### 6. La trappola che costa ogni volta
+
+**Un cambio di variante guidato da una variabile azzera gli altri override dell'istanza.**
+Già scritto in `CLAUDE.md` per `has-image`/`has-p`; qui è tornato su `has-breadcrumbs`, che
+a md/xl/xxl era rimasto acceso (+56) perché il passaggio a quel modo l'aveva riportato al
+default. Regola di fase 3: **dopo ogni cambio di modo, ri-applicare gli override di contenuto
+del frame.**
+
+### Stato: `sub-investitori` alle sei tele
+
+| tela | pagina | kit | scarto | intro |
+|---|---|---|---|---|
+| 360 (xs) | 5501.74 | 5081.78 | +419.96 | −26.78 |
+| 744 (sm) | 5196.98 | 4870.89 | +326.09 | −0.59 |
+| 834 (md) | 5522.29 | 5180.19 | +342.10 | **+0.22** |
+| **1024 (lg)** | **4770.79** | **4768.41** | **+2.38** | **0** |
+| 1368 (xl) | 4790.79 | 4884.41 | −93.62 | **0** |
+| 1728 (xxl) | 4623.79 | 4684.41 | −60.62 | **0** |
+
+Il meccanismo regge: header, intro, timeline e footer si ricompongono da soli. **Quello che
+resta è il contenuto delle due fasce di carosello a ogni larghezza**: l'intestazione cambia
+numero di righe (il titolo del 05a fa 2 righe a 1024 e 3 a 360) e la card cambia altezza col
+suo contenuto, e nessuna delle due è ancora stata misurata sotto lg. Più il footer, che a xs
+è il residuo già noto.
+
+Prossimo passo, nell'ordine: misurare l'anatomia delle due fasce di carosello alle sette tele
+(intestazione, card, controlli), come è stato fatto a 1024; poi le stesse per il `04b`,
+quando sarà deciso il 4.40.

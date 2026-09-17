@@ -131,6 +131,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un `<br />` del kit non è un `\n` di Figma.** `\n` apre un **capoverso** e vi si somma
   `paragraphSpacing` (24 sugli stili di questa library): un titolo su due righe veniva 96
   invece di 72. Il capo di riga dentro lo stesso capoverso è **`\u2028`** (line separator).
+- **Un frame col `targetAspectRatio` bloccato non regge `FILL`**: a larghezza piena
+  l'altezza cresce col rapporto. L'immagine del boxed aveva 640:390 bloccato e a xl veniva
+  499.69 invece di 390. Si toglie con `unlockAspectRatio()` — ma solo dove il kit dichiara
+  l'altezza; dove è davvero proporzionale il blocco va tenuto.
+- **Appuntare il modo `Layout` su una variante la lega a una sola tela.** Le varianti di
+  `mod-cardset-carousel` appuntavano il proprio modo, quindi un'istanza dentro un frame a xs
+  restava sulla geometria di lg. Slegate, col rientro orizzontale legato a una variabile per
+  modo: **una variante serve tutte le larghezze**. Vale anche per i **frame di fascia**
+  dentro un frame di pagina: se appuntano, non seguono la pagina.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -196,6 +205,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   + intestazione + 24 (il `padding` della `.swiper`) + card + 24 + il `margin-bottom` della
   `.swiper` (4 su `track`, 24 su `default`) + 38 di controlli. Verificato al centesimo su due
   fasce di `sub-investitori`.
+- **Container e riga alle sette tele** (misurati): container **360 · 414 · 540 · 720 · 960 ·
+  1140 · 1320**, contenuto della riga = `container − 24`, `.swiper` = `riga + 48` (sborda 12
+  oltre il container), slide = `(riga − 24·(n−1)) / n`. Da qui escono le slide del kit:
+  336 · 390 · 516 · 336 · 296 · 356 · 306.
+- **Il `slidesPerView` del kit ha tre profili**, coi breakpoint Swiper **768 · 992 · 1400**:
+  **1·2·3·4** (caroselli 00 · 02 · 03), **1·2·3·3** (01 · 05 · 06), **1·2·2·2** (04). A sm si
+  vede **una** slide sola, non due.
 - **Le «Pagine di esempio» Figma NON sono repliche del kit**: sono mockup editoriali del
   sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non

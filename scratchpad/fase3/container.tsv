@@ -1,0 +1,36 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-left	padding-right	margin-left	errore
+sub-investitori	360	light	0	#swiper003 .container	0	container	360	524.8125	0	3780.25	12px	12px	0px	
+sub-investitori	360	light	0	#swiper003 .row	0	row g-4	360	524.8125	0	3780.25	0px	0px	-12px	
+sub-investitori	360	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	360	272	0	3925.0625	12px	12px	-12px	
+sub-investitori	360	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	224	12	3949.0625	0px	0px	0px	
+sub-investitori	360	light	0	#swiper003 .content-heading	0	content-heading separator text-center	336	120.8125	12	3804.25	0px	0px	0px	
+sub-investitori	414	light	0	#swiper003 .container	0	container	414	524.8125	0	3572.6094	12px	12px	0px	
+sub-investitori	414	light	0	#swiper003 .row	0	row g-4	414	524.8125	0	3572.6094	0px	0px	-12px	
+sub-investitori	414	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	414	272	0	3717.4219	12px	12px	-12px	
+sub-investitori	414	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	390	224	12	3741.4219	0px	0px	0px	
+sub-investitori	414	light	0	#swiper003 .content-heading	0	content-heading separator text-center	390	120.8125	12	3596.6094	0px	0px	0px	
+sub-investitori	744	light	0	#swiper003 .container	0	container	540	494.8125	102	3648.4844	12px	12px	102px	
+sub-investitori	744	light	0	#swiper003 .row	0	row g-4	540	494.8125	102	3648.4844	0px	0px	-12px	
+sub-investitori	744	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	246	90	3793.2969	24px	24px	-24px	
+sub-investitori	744	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	198	114	3817.2969	0px	0px	0px	
+sub-investitori	744	light	0	#swiper003 .content-heading	0	content-heading separator text-center	516	120.8125	114	3672.4844	0px	0px	0px	
+sub-investitori	834	light	0	#swiper003 .container	0	container	720	422.4063	57	4050.9844	12px	12px	57px	
+sub-investitori	834	light	0	#swiper003 .row	0	row g-4	720	422.4063	57	4050.9844	0px	0px	-12px	
+sub-investitori	834	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	272	45	4159.3906	24px	24px	-24px	
+sub-investitori	834	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	224	69	4183.3906	0px	0px	0px	
+sub-investitori	834	light	0	#swiper003 .content-heading	0	content-heading separator text-center	696	84.4063	69	4074.9844	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .container	0	container	960	422.4063	32	3847.2031	12px	12px	32px	
+sub-investitori	1024	light	0	#swiper003 .row	0	row g-4	960	422.4063	32	3847.2031	0px	0px	-12px	
+sub-investitori	1024	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	272	20	3955.6094	24px	24px	-24px	
+sub-investitori	1024	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	224	44	3979.6094	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .content-heading	0	content-heading separator text-center	936	84.4063	44	3871.2031	0px	0px	0px	
+sub-investitori	1368	light	0	#swiper003 .container	0	container	1140	466.4063	114	3943.2031	12px	12px	114px	
+sub-investitori	1368	light	0	#swiper003 .row	0	row g-4	1140	466.4063	114	3943.2031	0px	0px	-12px	
+sub-investitori	1368	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	272	102	4075.6094	24px	24px	-24px	
+sub-investitori	1368	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	356	224	126	4099.6094	0px	0px	0px	
+sub-investitori	1368	light	0	#swiper003 .content-heading	0	content-heading separator text-center	1116	84.4063	126	3967.2031	0px	0px	0px	
+sub-investitori	1728	light	0	#swiper003 .container	0	container	1320	466.4063	204	3743.2031	12px	12px	204px	
+sub-investitori	1728	light	0	#swiper003 .row	0	row g-4	1320	466.4063	204	3743.2031	0px	0px	-12px	
+sub-investitori	1728	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	272	192	3875.6094	24px	24px	-24px	
+sub-investitori	1728	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	306	224	216	3899.6094	0px	0px	0px	
+sub-investitori	1728	light	0	#swiper003 .content-heading	0	content-heading separator text-center	1296	84.4063	216	3767.2031	0px	0px	0px	
