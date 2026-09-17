@@ -100,12 +100,58 @@ renderizzato con l'attributo attivo, non leggendo il CSS.
 
 ---
 
-## Che cosa manca prima di poter cancellare qualcosa
+## Censimento dei riferimenti (10 pagine, sola lettura)
 
-Le voci C4, C5, C6, R5 finiscono in una lista di eliminazione solo dopo il
-**censimento dei riferimenti**, che questa sessione non ha fatto: gli alias fra
-variabili si leggono dal dump REST, ma **stili e nodi no**. Zero binding su nodi non
-vuol dire inutilizzato — il livello dei componenti tiene vive le variabili
-attraverso gli alias, e la lista da cancellare è l'intersezione dei due zeri.
-Serve una passata `use_figma` per pagina (10 pagine, in parallelo, una sola
-`setCurrentPageAsync` per chiamata).
+Una passata `use_figma` per pagina, in parallelo, una sola `setCurrentPageAsync` per
+chiamata: **226.772 nodi, 443.967 binding** letti. La lista da cancellare è
+l'intersezione di due zeri — nessun alias fra variabili (dal dump REST) **e** nessun
+binding sui nodi.
+
+| Variabile | alias entranti | binding sui nodi | verdetto |
+|---|--:|--:|---|
+| `black/0-alpha-5`, `cool-gray/28`, `cool-gray/58`, `cool-gray/95`, `purple/30`, `purple/70`, `vivid-green/80`, `powder-blue/95` | 0 | **0** | **eliminabili**: nessun riferimento da nessuna parte, nessuna ancora nel kit |
+| `midnight-blue/18`, `red/60`, `red/70`, `vivid-green/20`, `orange/80` | 0 | 1 ciascuna | l'unico consumatore è il **campione** `sw` sulla tavola «WIP - Showcase», cioè la tavola che documenta la palette: si documentano da sole |
+| `greyscale/70` | 1 (`Semantic/colors/neutral/70`) | 1 (campione) | viva in Figma, senza ancora nel kit: **decisione**, non pulizia |
+| `elevation/{x,y,blur,spread,color}/1`, `shadow/color/1` | 1 ciascuna | **0** | vive solo attraverso `comp-card/default/elevation/*` a xs (R5). Sistemato R5, l'intera catena resta senza riferimenti |
+| `Semantic/colors/neutral/97|98` — **copie nascoste** | 0 | **44** (38 + 6) | vedi sotto |
+
+### C7 risolto: due copie, una rotta e ancora usata
+
+Le due copie omonime non sono ambigue una volta lette per intero:
+
+| | copia viva | copia nascosta |
+|---|---|---|
+| `neutral/97` | `17017:42`, descritta, → `greyscale/97` | `2927:34318`, `hiddenFromPublishing: true`, senza descrizione, → `2790:3049` **che il file non contiene** |
+| `neutral/98` | `17017:43`, descritta, → `greyscale/98` | `4418:33995`, idem, → `4418:33994` **assente** |
+
+Le copie nascoste sono residuo di una ricostruzione precedente — ma **44 nodi le
+legano ancora** (38 per la 97, quasi tutti `x/atom-cardset-bg` e `row` sulla page WIP;
+6 per la 98). Sono nodi che risolvono un valore attraverso una catena morta. Prima si
+ri-legano alle copie vive, poi si cancellano le nascoste: nell'ordine inverso i nodi
+perdono il valore.
+
+> **Limite dichiarato**: il censimento gira con `skipInvisibleInstanceChildren = true`,
+> quindi un binding che esistesse **solo** come override su un figlio invisibile di
+> un'istanza non sarebbe contato. I main dei componenti vengono percorsi comunque, per
+> cui tutto ciò che la library usa davvero è nel conto; il rischio residuo riguarda
+> soltanto gli override.
+
+---
+
+## Eseguito il 17/09 (scritture verificate in una chiamata separata)
+
+Solo le voci senza decisione di disegno dentro. Stato di partenza stampato prima di
+scrivere; valori riletti dopo, in un'altra chiamata.
+
+| Voce | Scrittura | Verifica |
+|---|---|---|
+| R1 | creati `Primitive/utility/rem/50` = 800, `Primitive/radius/pill` → rem/50, `Semantic/corner/pill` → radius/pill (scope `CORNER_RADIUS`, pubblicato, descrizione che avverte di non confonderlo con `corner/full`) | `corner/pill` risolve **800** attraverso `radius/pill → utility/rem/50` |
+| C2 | creato `Primitive/colors/white/100-alpha-80` = `#ffffffcc` | alfa 0.8 ✓ |
+| C3 | `colors/white/100-alpha-90` portata da 0.900 a **230/255 = 0.901961**, con la descrizione che nomina il residuo | ✓ |
+| R2 | `corner/streight` → **`corner/straight`** | rinominata, nessun `corner/streight` residuo |
+
+Dopo queste quattro, il join dei colori non ha più righe «solo kit»: **la palette del
+kit è coperta al 100%** (38 valori distinti su 38).
+
+Restano da decidere, e quindi non toccate: T1 (h2 a 32 da md), R5 (ombra della card a
+xs), L1, L2, L3, C1 (vocabolario dei gradini), e ogni cancellazione.

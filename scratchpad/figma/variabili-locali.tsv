@@ -1,4 +1,4 @@
-collection	nome	tipo	valori (xs/sm/md/lg/xl/xxl · Mode 1 · Mode 1 · light/dark · Mode 1)	scopes	descrizione
+collection	nome	tipo	valori (Mode 1 · light/dark · Mode 1 · Mode 1 · xs/sm/md/lg/xl/xxl)	scopes	descrizione
 Data	misc/copyright-year	STRING	2026	ALL_SCOPES	Current copyright year displayed in the footer
 Data	misc/PST-full	STRING	PST 17,89€	ALL_SCOPES	Full label text for PST (Poste Service Token) display
 Data	misc/PST-value	STRING	17,89€	ALL_SCOPES	Numeric value of the PST indicator
@@ -174,13 +174,15 @@ Primitive	colors/vivid-green/80	COLOR	#acd6bb		Light vivid green (L80), positive
 Primitive	colors/vivid-green/90	COLOR	#ccebc3		Very light vivid green (L90), success surface tint
 Primitive	colors/white/100	COLOR	#ffffff		Pure white, used as base background and inverted text color
 Primitive	colors/white/100-alpha-0	COLOR	#ffffff00		Fully transparent white, used for fade-out transitions
-Primitive	colors/white/100-alpha-90	COLOR	#ffffffe5		Semi-transparent white at 90% opacity, used for overlays and frosted surfaces
+Primitive	colors/white/100-alpha-80	COLOR	#ffffffcc		$color_overlay_light_80 = #ffffffcc.
+Primitive	colors/white/100-alpha-90	COLOR	#ffffffe6		$color_overlay_light_90 = #ffffffe6, cioè alfa 230/255 = 0.901961.
 Primitive	radius/0	FLOAT	-> Primitive/utility/rem/0	CORNER_RADIUS	No border radius (0px), sharp corners
 Primitive	radius/1	FLOAT	-> Primitive/utility/rem/,25	CORNER_RADIUS	Extra small border radius, minimal rounding
 Primitive	radius/2	FLOAT	-> Primitive/utility/rem/,5	CORNER_RADIUS	Small border radius, subtle rounding for inputs and chips
 Primitive	radius/3	FLOAT	-> Primitive/utility/rem/1	CORNER_RADIUS	Medium border radius, standard rounding for cards
 Primitive	radius/4	FLOAT	-> Primitive/utility/rem/1,5	CORNER_RADIUS	Large border radius, pronounced rounding for buttons
 Primitive	radius/5	FLOAT	-> Primitive/utility/rem/2	CORNER_RADIUS	Extra large border radius, pill-shaped elements
+Primitive	radius/pill	FLOAT	-> Primitive/utility/rem/50	CORNER_RADIUS	$border-radius-pill = 50rem. Usato dal kit come .rounded-pill in 18 file.
 Primitive	shadow/blur/1	FLOAT	24	EFFECT_FLOAT	Shadow blur radius: 24px (soft diffused shadow)
 Primitive	shadow/color/1	COLOR	#00000014	EFFECT_COLOR	Shadow color at 8% opacity, used for subtle elevation
 Primitive	shadow/color/2	COLOR	#0000001f	EFFECT_COLOR	Shadow color at 12% opacity, used for prominent elevation
@@ -234,6 +236,7 @@ Primitive	utility/rem/3,75	FLOAT	60		3.75rem = 60px
 Primitive	utility/rem/4	FLOAT	64		4rem = 64px — extra large spacing
 Primitive	utility/rem/4,5	FLOAT	72		4.5rem = 72px
 Primitive	utility/rem/5	FLOAT	80		5rem = 80px — maximum spacing
+Primitive	utility/rem/50	FLOAT	800		50rem. Gradino del pill: $border-radius-pill nel kit.
 Primitive	utility/rem/6	FLOAT	96	ALL_SCOPES	
 Primitive	utility/rem/7	FLOAT	112	ALL_SCOPES	
 Semantic	border/default	FLOAT	-> Primitive/stroke/2	ALL_SCOPES	Default border width, standard input and card borders
@@ -269,9 +272,10 @@ Semantic	colors/primary/50	COLOR	-> Primitive/colors/ultramarine-blue/50	ALL_SCO
 Semantic	colors/primary/60	COLOR	-> Primitive/colors/ultramarine-blue/60	ALL_SCOPES	Primary color at L60, lighter primary for hover states
 Semantic	colors/subtle/97	COLOR	-> Primitive/colors/ice-blue/97	ALL_SCOPES	Subtle background (L97), secondary surface layer
 Semantic	corner/full	FLOAT	-> Primitive/radius/5	ALL_SCOPES	Fully rounded corners, pill-shaped or circular elements
+Semantic	corner/pill	FLOAT	-> Primitive/radius/pill	CORNER_RADIUS	Angolo completamente stondato (.rounded-pill). Non confondere con corner/full, che vale 32px.
 Semantic	corner/rounded	FLOAT	-> Primitive/radius/2	ALL_SCOPES	Rounded corners, standard rounding for cards and inputs
 Semantic	corner/smooth	FLOAT	-> Primitive/radius/3	ALL_SCOPES	Smooth rounded corners, pronounced rounding for buttons and chips
-Semantic	corner/streight	FLOAT	-> Primitive/radius/0	ALL_SCOPES	No corner radius (0px), sharp 90° corners
+Semantic	corner/straight	FLOAT	-> Primitive/radius/0	ALL_SCOPES	No corner radius (0px), sharp 90° corners
 Semantic	corner/subtle	FLOAT	-> Primitive/radius/1	ALL_SCOPES	Subtle corner radius, minimal rounding for large containers
 Semantic	elevation/blur/1	FLOAT	-> Primitive/shadow/blur/1	ALL_SCOPES	Elevation level 1 — blur radius for subtle shadow
 Semantic	elevation/blur/2	FLOAT	-> Primitive/shadow/blur/1	ALL_SCOPES	Elevation level 2 — blur radius for prominent shadow

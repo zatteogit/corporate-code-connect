@@ -86,9 +86,28 @@ Che cosa no, in ordine di peso:
    ancora; 5 token di `Theme` con colore letterale; due `Semantic/colors/neutral/97|98`
    omonime, una delle quali aliasa un id che il file non contiene.
 
-**Niente è stato scritto su Figma**: tutte le voci qui sopra sono misure, e le
-eliminazioni aspettano il censimento dei riferimenti (alias + stili + nodi), che va
-fatto con una passata `use_figma` per pagina.
+**Censimento dei riferimenti fatto**: 10 pagine in parallelo, **226.772 nodi e 443.967
+binding** letti (con `skipInvisibleInstanceChildren = true`, limite dichiarato nel
+rapporto). Otto primitivi non hanno né alias né binding — eliminabili; cinque sono
+usati solo dal proprio campione sulla tavola «WIP - Showcase»; la catena
+`elevation/*/1` vive solo attraverso l'ombra della card a xs. E le due copie nascoste
+di `Semantic/colors/neutral/97|98` — quelle che aliasano un id che il file non
+contiene — sono **ancora legate a 44 nodi**: prima si ri-legano alle copie vive, poi si
+cancellano.
+
+**Scritto su Figma** (solo ciò che non conteneva una decisione di disegno; stato di
+partenza stampato prima, riletto in una chiamata separata dopo):
+
+- creati `utility/rem/50` = 800, `radius/pill`, `corner/pill` — il pill mancava e il kit
+  lo usa in 18 file; `corner/pill` risolve 800 e la descrizione avverte di non
+  confonderlo con `corner/full`, che vale 32;
+- creato `colors/white/100-alpha-80` (`#ffffffcc` = `$color_overlay_light_80`);
+- `colors/white/100-alpha-90` portata da 0.900 a 230/255 = **0.901961**, il valore che
+  il kit compila davvero;
+- `corner/streight` → `corner/straight`.
+
+Dopo queste quattro **la palette del kit è coperta al 100%**: nel join non resta una
+sola riga «solo kit».
 
 Aperto per l'utente: i punti 1–6 sono decisioni, non esecuzioni meccaniche (vedi il
 rapporto). Sul tema chiaro/scuro: il kit **ce l'ha** (39 regole `[data-bs-theme=dark]`,
