@@ -157,19 +157,40 @@ try {
         const misure = await pg.evaluate(({ SELETTORI, STILI, MAX }) => {
           const n4 = x => Math.round(x * 10000) / 10000
           const fuori = []
+          // Uno pseudo-elemento non ha un riquadro da chiedere al DOM: si scrive
+          // `.sel::before`, si interroga l'host e si ricompone la scatola dal
+          // calcolato (content + padding + bordo), perché è lì che il kit mette
+          // pallini, tracce e separatori.
+          const px = v => { const n = parseFloat(v); return Number.isFinite(n) ? n : 0 }
           for (const sel of SELETTORI) {
+            const mp = sel.match(/^(.*?)::(before|after)$/)
+            const selHost = mp ? mp[1].trim() : sel
+            const pseudo = mp ? '::' + mp[2] : null
             let els = []
-            try { els = [...document.querySelectorAll(sel)] } catch (e) { fuori.push({ sel, errore: 'selettore non valido' }); continue }
+            try { els = [...document.querySelectorAll(selHost)] } catch (e) { fuori.push({ sel, errore: 'selettore non valido' }); continue }
             if (!els.length) { fuori.push({ sel, errore: 'nessun elemento' }); continue }
             els.slice(0, MAX).forEach((el, i) => {
               const r = el.getBoundingClientRect()
-              const cs = getComputedStyle(el)
+              const cs = getComputedStyle(el, pseudo)
               const stili = {}
               for (const s of STILI) stili[s] = cs.getPropertyValue(s).trim()
+              let w, h, x, y
+              if (pseudo) {
+                if (cs.content === 'none') { fuori.push({ sel, i, errore: 'pseudo assente' }); return }
+                const bw = px(cs.borderLeftWidth) + px(cs.borderRightWidth) + px(cs.paddingLeft) + px(cs.paddingRight)
+                const bh = px(cs.borderTopWidth) + px(cs.borderBottomWidth) + px(cs.paddingTop) + px(cs.paddingBottom)
+                w = n4(px(cs.width) + (cs.boxSizing === 'border-box' ? 0 : bw))
+                h = n4(px(cs.height) + (cs.boxSizing === 'border-box' ? 0 : bh))
+                // `left`/`top` di uno pseudo assoluto sono relativi all'host
+                x = cs.left === 'auto' ? n4(r.left) : n4(r.left + px(cs.left))
+                y = cs.top === 'auto' ? n4(r.top + window.scrollY) : n4(r.top + window.scrollY + px(cs.top))
+              } else {
+                w = n4(r.width); h = n4(r.height); x = n4(r.left); y = n4(r.top + window.scrollY)
+              }
               fuori.push({
                 sel, i,
                 cls: (el.className || '').toString().replace(/\s+/g, ' ').trim().slice(0, 80),
-                w: n4(r.width), h: n4(r.height), x: n4(r.left), y: n4(r.top + window.scrollY),
+                w, h, x, y,
                 ...stili,
               })
             })

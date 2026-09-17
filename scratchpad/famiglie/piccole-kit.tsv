@@ -1,0 +1,73 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	border-width	border-bottom-width	font-size	line-height	margin-top	background-color	errore
+sub-investitori	360	light	0	.timeline	0	timeline mt-3 mt-xl-4	336	1200	12	2540.25	0px	0px	0px	0px	0px	16px	24px	16px	rgba(0, 0, 0, 0)	
+sub-investitori	360	light	0	.timeline-tree	0	timeline-tree	336	1200	12	2540.25	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	360	light	0	.timeline-tree > li	0	row	360	200	0	2540.25	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	360	light	0	.timeline-tree > li	1	row	360	200	0	2740.25	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	360	light	0	.timeline-tree > li	2	row	360	200	0	2940.25	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	360	light	0	.table-wrap																nessun elemento
+sub-investitori	360	light	0	.table																nessun elemento
+sub-investitori	360	light	0	.table thead th																nessun elemento
+sub-investitori	360	light	0	.table tbody td																nessun elemento
+sub-investitori	360	light	0	.table tbody tr																nessun elemento
+sub-investitori	1024	light	0	.timeline	0	timeline mt-3 mt-xl-4	936	1044	44	2731.2031	0px	0px	0px	0px	0px	16px	24px	16px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	.timeline-tree	0	timeline-tree	936	1044	44	2731.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	.timeline-tree > li	0	row	960	174	32	2731.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	.timeline-tree > li	1	row	960	174	32	2905.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	.timeline-tree > li	2	row	960	174	32	3079.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1024	light	0	.table-wrap																nessun elemento
+sub-investitori	1024	light	0	.table																nessun elemento
+sub-investitori	1024	light	0	.table thead th																nessun elemento
+sub-investitori	1024	light	0	.table tbody td																nessun elemento
+sub-investitori	1024	light	0	.table tbody tr																nessun elemento
+sub-investitori	1728	light	0	.timeline	0	timeline mt-3 mt-xl-4	1076	1044	326	2627.2031	0px	0px	0px	0px	0px	16px	24px	24px	rgba(0, 0, 0, 0)	
+sub-investitori	1728	light	0	.timeline-tree	0	timeline-tree	1076	1044	326	2627.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1728	light	0	.timeline-tree > li	0	row	1100	174	314	2627.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1728	light	0	.timeline-tree > li	1	row	1100	174	314	2801.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1728	light	0	.timeline-tree > li	2	row	1100	174	314	2975.2031	0px	0px	0px	0px	0px	16px	24px	0px	rgba(0, 0, 0, 0)	
+sub-investitori	1728	light	0	.table-wrap																nessun elemento
+sub-investitori	1728	light	0	.table																nessun elemento
+sub-investitori	1728	light	0	.table thead th																nessun elemento
+sub-investitori	1728	light	0	.table tbody td																nessun elemento
+sub-investitori	1728	light	0	.table tbody tr																nessun elemento
+foglia-comunicati	360	light	0	.timeline																nessun elemento
+foglia-comunicati	360	light	0	.timeline-tree																nessun elemento
+foglia-comunicati	360	light	0	.timeline-tree > li																nessun elemento
+foglia-comunicati	360	light	0	.table-wrap	0	table-wrap table-responsive table-overflow-end	336	529	12	2836.9688	0px	0px	0px	0px 2px 0px 0px	0px	18px	27px	16px	rgba(0, 0, 0, 0)	
+foglia-comunicati	360	light	0	.table	0	table table-hover table-bordered	445.1875	529	12	2836.9688	0px	0px	0px	1px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	360	light	0	.table thead th	0		123.8906	106	12.5	2837.4688	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	360	light	0	.table thead th	1		106.7656	106	136.3906	2837.4688	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	360	light	0	.table thead th	2		106.7656	106	243.1563	2837.4688	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	360	light	0	.table tbody td	0		106.7656	52	136.3906	2943.4688	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	360	light	0	.table tbody td	1		106.7656	52	243.1563	2943.4688	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	360	light	0	.table tbody td	2		106.7656	52	349.9219	2943.4688	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	360	light	0	.table tbody tr	0		444.1875	52	12.5	2943.4688	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	360	light	0	.table tbody tr	1		444.1875	133	12.5	2995.4688	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	360	light	0	.table tbody tr	2		444.1875	52	12.5	3128.4688	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1024	light	0	.timeline																nessun elemento
+foglia-comunicati	1024	light	0	.timeline-tree																nessun elemento
+foglia-comunicati	1024	light	0	.timeline-tree > li																nessun elemento
+foglia-comunicati	1024	light	0	.table-wrap	0	table-wrap table-responsive	936	313	44	1657.6719	0px	0px	0px	0px	0px	18px	27px	16px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1024	light	0	.table	0	table table-hover table-bordered	936	313	44	1657.6719	0px	0px	0px	1px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1024	light	0	.table thead th	0		375.4063	52	44.5	1658.1719	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	1024	light	0	.table thead th	1		161.4531	52	419.9063	1658.1719	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	1024	light	0	.table thead th	2		165.3594	52	581.3594	1658.1719	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	1024	light	0	.table tbody td	0		161.4531	52	419.9063	1710.1719	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	1024	light	0	.table tbody td	1		165.3594	52	581.3594	1710.1719	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	1024	light	0	.table tbody td	2		232.7813	52	746.7188	1710.1719	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	1024	light	0	.table tbody tr	0		935	52	44.5	1710.1719	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1024	light	0	.table tbody tr	1		935	52	44.5	1762.1719	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1024	light	0	.table tbody tr	2		935	52	44.5	1814.1719	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1728	light	0	.timeline																nessun elemento
+foglia-comunicati	1728	light	0	.timeline-tree																nessun elemento
+foglia-comunicati	1728	light	0	.timeline-tree > li																nessun elemento
+foglia-comunicati	1728	light	0	.table-wrap	0	table-wrap table-responsive	1296	313	216	1632.4844	0px	0px	0px	0px	0px	18px	27px	16px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1728	light	0	.table	0	table table-hover table-bordered	1296	313	216	1632.4844	0px	0px	0px	1px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1728	light	0	.table thead th	0		519.9531	52	216.5	1632.9844	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	1728	light	0	.table thead th	1		223.6094	52	736.4531	1632.9844	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	1728	light	0	.table thead th	2		229.0313	52	960.0625	1632.9844	12px	12px	12px	1px	1px	18px	27px	0px	rgb(243, 243, 243)	
+foglia-comunicati	1728	light	0	.table tbody td	0		223.6094	52	736.4531	1684.9844	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	1728	light	0	.table tbody td	1		229.0313	52	960.0625	1684.9844	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	1728	light	0	.table tbody td	2		322.4063	52	1189.0938	1684.9844	12px	12px	12px	1px	1px	18px	27px	0px	rgb(255, 255, 255)	
+foglia-comunicati	1728	light	0	.table tbody tr	0		1295	52	216.5	1684.9844	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1728	light	0	.table tbody tr	1		1295	52	216.5	1736.9844	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	
+foglia-comunicati	1728	light	0	.table tbody tr	2		1295	52	216.5	1788.9844	0px	0px	0px	1px 0px	1px	18px	27px	0px	rgba(0, 0, 0, 0)	

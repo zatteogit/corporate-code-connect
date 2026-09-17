@@ -1,0 +1,169 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	margin-top	margin-left	margin-bottom	padding-top	padding-bottom	font-size	line-height	font-weight	display	align-items	gap	background-image	background-size	errore
+sub-investitori	360	light	0	.timeline .tl-element	0	col-12 col-md-6 mb-4 tl-element tl-left	0	0	0	0	0px	0px	24px	0px	0px	16px	24px	400	none	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element	1	col-12 col-md-6 mb-4 tl-element tl-right	360	176	0	2540.25	0px	0px	24px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element	2	col-12 col-md-6 mb-4 tl-element tl-left	360	176	0	2740.25	0px	0px	24px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element	3	col-12 col-md-6 mb-4 tl-element tl-right	0	0	0	0	0px	0px	24px	0px	0px	16px	24px	400	none	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element	4	col-12 col-md-6 mb-4 tl-element tl-left	0	0	0	0	0px	0px	24px	0px	0px	16px	24px	400	none	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element	5	col-12 col-md-6 mb-4 tl-element tl-right	360	176	0	2940.25	0px	0px	24px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card	0	card h-100 shadow-none	334	176	14	2540.25	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card	1	card h-100 shadow-none	334	176	14	2740.25	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card	2	card h-100 shadow-none	334	176	14	2940.25	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card	3	card h-100 shadow-none	334	176	14	3140.25	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card	4	card h-100 shadow-none	334	176	14	3340.25	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card	5	card h-100 shadow-none	334	176	14	3540.25	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-body	0	card-body	334	142	14	2512.25	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-body	1	card-body	334	142	14	2712.25	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-body	2	card-body	334	142	14	2912.25	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-body	3	card-body	334	142	14	3112.25	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-body	4	card-body	334	142	14	3312.25	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-body	5	card-body	334	142	14	3512.25	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-footer	0	card-footer	334	62	14	2654.25	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-footer	1	card-footer	334	62	14	2854.25	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-footer	2	card-footer	334	62	14	3054.25	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-footer	3	card-footer	334	62	14	3254.25	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-footer	4	card-footer	334	62	14	3454.25	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .card-footer	5	card-footer	334	62	14	3654.25	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-date	0	card-date	89	20	30	2530.25	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-date	1	card-date	89	20	30	2730.25	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-date	2	card-date	89	20	30	2930.25	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-date	3	card-date	89	20	30	3130.25	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-date	4	card-date	89	20	30	3330.25	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-date	5	card-date	89	20	30	3530.25	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-title	0	card-title h4 fw-medium	302	78	30	2568.25	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-title	1	card-title h4 fw-medium	302	78	30	2768.25	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-title	2	card-title h4 fw-medium	302	78	30	2968.25	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-title	3	card-title h4 fw-medium	302	78	30	3168.25	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-title	4	card-title h4 fw-medium	302	78	30	3368.25	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .card-title	5	card-title h4 fw-medium	302	78	30	3568.25	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .btn.btn-link	0	btn btn-icon btn-sm btn-link	149.5	38	30	2662.25	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .btn.btn-link	1	btn btn-icon btn-sm btn-link	149.5	38	30	2862.25	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .btn.btn-link	2	btn btn-icon btn-sm btn-link	149.5	38	30	3062.25	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .btn.btn-link	3	btn btn-icon btn-sm btn-link	149.5	38	30	3262.25	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .btn.btn-link	4	btn btn-icon btn-sm btn-link	149.5	38	30	3462.25	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	360	light	0	.timeline .tl-element .btn.btn-link	5	btn btn-icon btn-sm btn-link	149.5	38	30	3662.25	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element	0	col-12 col-md-6 mb-4 tl-element tl-left	360	176	24	2778.9844	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element	1	col-12 col-md-6 mb-4 tl-element tl-right	360	176	384	2778.9844	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element	2	col-12 col-md-6 mb-4 tl-element tl-left	360	176	24	2978.9844	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element	3	col-12 col-md-6 mb-4 tl-element tl-right	360	176	384	2978.9844	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element	4	col-12 col-md-6 mb-4 tl-element tl-left	360	176	24	3178.9844	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element	5	col-12 col-md-6 mb-4 tl-element tl-right	360	176	384	3178.9844	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card	0	card h-100 shadow-none	334	176	398	2778.9844	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card	1	card h-100 shadow-none	334	176	38	2978.9844	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card	2	card h-100 shadow-none	334	176	398	3178.9844	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card	3	card h-100 shadow-none	334	176	38	3378.9844	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card	4	card h-100 shadow-none	334	176	398	3578.9844	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card	5	card h-100 shadow-none	334	176	38	3778.9844	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-body	0	card-body	334	142	398	2750.9844	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-body	1	card-body	334	142	38	2950.9844	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-body	2	card-body	334	142	398	3150.9844	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-body	3	card-body	334	142	38	3350.9844	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-body	4	card-body	334	142	398	3550.9844	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-body	5	card-body	334	142	38	3750.9844	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-footer	0	card-footer	334	62	398	2892.9844	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-footer	1	card-footer	334	62	38	3092.9844	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-footer	2	card-footer	334	62	398	3292.9844	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-footer	3	card-footer	334	62	38	3492.9844	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-footer	4	card-footer	334	62	398	3692.9844	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .card-footer	5	card-footer	334	62	38	3892.9844	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-date	0	card-date	89	20	414	2768.9844	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-date	1	card-date	89	20	267	2968.9844	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-date	2	card-date	89	20	414	3168.9844	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-date	3	card-date	89	20	267	3368.9844	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-date	4	card-date	89	20	414	3568.9844	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-date	5	card-date	89	20	267	3768.9844	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-title	0	card-title h4 fw-medium	302	78	414	2806.9844	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-title	1	card-title h4 fw-medium	302	78	54	3006.9844	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-title	2	card-title h4 fw-medium	302	78	414	3206.9844	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-title	3	card-title h4 fw-medium	302	78	54	3406.9844	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-title	4	card-title h4 fw-medium	302	78	414	3606.9844	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .card-title	5	card-title h4 fw-medium	302	78	54	3806.9844	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .btn.btn-link	0	btn btn-icon btn-sm btn-link	149.5	38	414	2900.9844	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .btn.btn-link	1	btn btn-icon btn-sm btn-link	149.5	38	206.5	3100.9844	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .btn.btn-link	2	btn btn-icon btn-sm btn-link	149.5	38	414	3300.9844	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .btn.btn-link	3	btn btn-icon btn-sm btn-link	149.5	38	206.5	3500.9844	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .btn.btn-link	4	btn btn-icon btn-sm btn-link	149.5	38	414	3700.9844	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	768	light	0	.timeline .tl-element .btn.btn-link	5	btn btn-icon btn-sm btn-link	149.5	38	206.5	3900.9844	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element	0	col-12 col-md-6 mb-4 tl-element tl-left	480	150	32	2731.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element	1	col-12 col-md-6 mb-4 tl-element tl-right	480	150	512	2731.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element	2	col-12 col-md-6 mb-4 tl-element tl-left	480	150	32	2905.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element	3	col-12 col-md-6 mb-4 tl-element tl-right	480	150	512	2905.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element	4	col-12 col-md-6 mb-4 tl-element tl-left	480	150	32	3079.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element	5	col-12 col-md-6 mb-4 tl-element tl-right	480	150	512	3079.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card	0	card h-100 shadow-none	454	150	526	2731.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card	1	card h-100 shadow-none	454	150	46	2905.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card	2	card h-100 shadow-none	454	150	526	3079.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card	3	card h-100 shadow-none	454	150	46	3253.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card	4	card h-100 shadow-none	454	150	526	3427.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card	5	card h-100 shadow-none	454	150	46	3601.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-body	0	card-body	454	116	526	2703.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-body	1	card-body	454	116	46	2877.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-body	2	card-body	454	116	526	3051.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-body	3	card-body	454	116	46	3225.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-body	4	card-body	454	116	526	3399.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-body	5	card-body	454	116	46	3573.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-footer	0	card-footer	454	62	526	2819.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-footer	1	card-footer	454	62	46	2993.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-footer	2	card-footer	454	62	526	3167.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-footer	3	card-footer	454	62	46	3341.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-footer	4	card-footer	454	62	526	3515.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .card-footer	5	card-footer	454	62	46	3689.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-date	0	card-date	89	20	542	2721.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-date	1	card-date	89	20	395	2895.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-date	2	card-date	89	20	542	3069.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-date	3	card-date	89	20	395	3243.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-date	4	card-date	89	20	542	3417.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-date	5	card-date	89	20	395	3591.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-title	0	card-title h4 fw-medium	422	52	542	2759.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-title	1	card-title h4 fw-medium	422	52	62	2933.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-title	2	card-title h4 fw-medium	422	52	542	3107.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-title	3	card-title h4 fw-medium	422	52	62	3281.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-title	4	card-title h4 fw-medium	422	52	542	3455.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .card-title	5	card-title h4 fw-medium	422	52	62	3629.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .btn.btn-link	0	btn btn-icon btn-sm btn-link	149.5	38	542	2827.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .btn.btn-link	1	btn btn-icon btn-sm btn-link	149.5	38	334.5	3001.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .btn.btn-link	2	btn btn-icon btn-sm btn-link	149.5	38	542	3175.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .btn.btn-link	3	btn btn-icon btn-sm btn-link	149.5	38	334.5	3349.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .btn.btn-link	4	btn btn-icon btn-sm btn-link	149.5	38	542	3523.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1024	light	0	.timeline .tl-element .btn.btn-link	5	btn btn-icon btn-sm btn-link	149.5	38	334.5	3697.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element	0	col-12 col-md-6 mb-4 tl-element tl-left	550	150	314	2627.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element	1	col-12 col-md-6 mb-4 tl-element tl-right	550	150	864	2627.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element	2	col-12 col-md-6 mb-4 tl-element tl-left	550	150	314	2801.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element	3	col-12 col-md-6 mb-4 tl-element tl-right	550	150	864	2801.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element	4	col-12 col-md-6 mb-4 tl-element tl-left	550	150	314	2975.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element	5	col-12 col-md-6 mb-4 tl-element tl-right	550	150	864	2975.2031	0px	0px	24px	0px	0px	16px	24px	400	flex	center	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card	0	card h-100 shadow-none	524	150	878	2627.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card	1	card h-100 shadow-none	524	150	328	2801.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card	2	card h-100 shadow-none	524	150	878	2975.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card	3	card h-100 shadow-none	524	150	328	3149.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card	4	card h-100 shadow-none	524	150	878	3323.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card	5	card h-100 shadow-none	524	150	328	3497.2031	0px	2px	0px	0px	0px	16px	24px	400	flex	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-body	0	card-body	524	116	878	2599.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-body	1	card-body	524	116	328	2773.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-body	2	card-body	524	116	878	2947.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-body	3	card-body	524	116	328	3121.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-body	4	card-body	524	116	878	3295.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-body	5	card-body	524	116	328	3469.2031	-28px	0px	0px	16px	8px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-footer	0	card-footer	524	62	878	2715.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-footer	1	card-footer	524	62	328	2889.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-footer	2	card-footer	524	62	878	3063.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-footer	3	card-footer	524	62	328	3237.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-footer	4	card-footer	524	62	878	3411.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .card-footer	5	card-footer	524	62	328	3585.2031	0px	0px	0px	8px	16px	16px	24px	400	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-date	0	card-date	89	20	894	2617.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-date	1	card-date	89	20	747	2791.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-date	2	card-date	89	20	894	2965.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-date	3	card-date	89	20	747	3139.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-date	4	card-date	89	20	894	3313.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-date	5	card-date	89	20	747	3487.2031	0px	0px	0px	0px	0px	16px	22.4px	400	inline	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-title	0	card-title h4 fw-medium	492	52	894	2655.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-title	1	card-title h4 fw-medium	492	52	344	2829.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-title	2	card-title h4 fw-medium	492	52	894	3003.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-title	3	card-title h4 fw-medium	492	52	344	3177.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-title	4	card-title h4 fw-medium	492	52	894	3351.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .card-title	5	card-title h4 fw-medium	492	52	344	3525.2031	0px	0px	0px	0px	0px	20px	26px	500	block	normal	normal	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .btn.btn-link	0	btn btn-icon btn-sm btn-link	149.5	38	894	2723.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .btn.btn-link	1	btn btn-icon btn-sm btn-link	149.5	38	686.5	2897.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .btn.btn-link	2	btn btn-icon btn-sm btn-link	149.5	38	894	3071.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .btn.btn-link	3	btn btn-icon btn-sm btn-link	149.5	38	686.5	3245.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .btn.btn-link	4	btn btn-icon btn-sm btn-link	149.5	38	894	3419.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
+sub-investitori	1728	light	0	.timeline .tl-element .btn.btn-link	5	btn btn-icon btn-sm btn-link	149.5	38	686.5	3593.2031	0px	0px	0px	6px	6px	16px	24px	600	flex	center	4px	none	auto	
