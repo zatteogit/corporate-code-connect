@@ -133,7 +133,7 @@ try {
               fuori.push({
                 sel, i,
                 cls: (el.className || '').toString().replace(/\s+/g, ' ').trim().slice(0, 80),
-                w: n4(r.width), h: n4(r.height), x: n4(r.left),
+                w: n4(r.width), h: n4(r.height), x: n4(r.left), y: n4(r.top + window.scrollY),
                 ...stili,
               })
             })
@@ -154,7 +154,7 @@ try {
   for (const f of artefatti) if (existsSync(f)) unlinkSync(f)
 }
 
-const colonne = ['pagina', 'larghezza', 'sel', 'i', 'cls', 'w', 'h', 'x', ...STILI, 'errore']
+const colonne = ['pagina', 'larghezza', 'sel', 'i', 'cls', 'w', 'h', 'x', 'y', ...STILI, 'errore']
 const tsv = [colonne.join('\t'), ...righe.map(r => colonne.map(c => (r[c] ?? '')).join('\t'))].join('\n') + '\n'
 process.stdout.write(tsv)
 if (OUT) { mkdirSync(join(ROOT, OUT, '..'), { recursive: true }); writeFileSync(join(ROOT, OUT), tsv) }
