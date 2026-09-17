@@ -100,6 +100,8 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.36 | ~~**`comp-intestazione-fascia` alta 80 contro 84.41**~~ | **fatta il 17/09**: la `.separator` del kit è un `::after` assoluto 48×8 in cima a 24 di padding, non un blocco in flusso da 8 con 8 di gap; e la caption ha 4 di stacco, non 8 di padding sul titolo. Ora 84 con caption e 96 senza (kit 84.41 / 96.81). Vale per 124 istanze |
 | 4.37 | **Il footer «solo extra» a 158** non esiste: `mod-footer` ha `default` (451) e `mini` (197.5), ma `foglia-educazione-finanziaria` ha la fascia info alta zero | serve per quella pagina |
 | 4.38 | ~~**`comp-card-icon`: didascalia a `label/caption` (20) col fill `default`**~~ | **fatta il 17/09**: il kit la rende 16/150% corsiva (24) e #5d5e61. Nuovo stile `asset-specific/card/italic-caption`, fill `comp-card/text/lighter`. Card 183 contro 183.20 |
+| 4.39 | ~~**`.atom-intro-boxed-element` senza `has-breadcrumbs`**~~ | **fatta il 17/09**: due include del kit su cinque hanno la briciola, tre no. Aggiunta; e nelle varianti `xs` la riga resta spenta e non la segue, perché nel kit è `d-none d-sm-block` |
+| 4.40 | **L'asse `slides` di `mod-cardset-carousel` confonde «quante se ne vedono» con «a che larghezza»**: la fascia 4 di `sub-investitori` a 1024 mostra **due** slide (la slide-griglia del 04 con tre card), e servirebbe la geometria di `slides=2` sulla tela di 1024. Unica fascia di carosello ancora a segnaposto | riapre la 4.10 |
 | 4.16 | ~~**Padding verticale dei moduli**~~ | vedi 4.33 |
 
 ---

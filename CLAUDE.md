@@ -128,6 +128,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   dopo un errore a metà ciclo, `itemSpacing` e le rimozioni già eseguite erano tornate
   come prima. Lo stato si rilegge comunque prima di riscrivere, ma non si ricostruisce
   «la parte che era passata».
+- **Un `<br />` del kit non è un `\n` di Figma.** `\n` apre un **capoverso** e vi si somma
+  `paragraphSpacing` (24 sugli stili di questa library): un titolo su due righe veniva 96
+  invece di 72. Il capo di riga dentro lo stesso capoverso è **`\u2028`** (line separator).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -185,6 +188,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   La `.nav-tabs` è alta etichetta + 16 (52 a xs, 58 da md) e il suo
   `padding: .188rem` con `margin: -.188rem` si annullano: sono lo spazio dell'anello
   di focus, non layout.
+- **La `.separator` dei titoli di fascia è un `::after` assoluto**: `.separator { padding-top:
+  1.5rem }` e `:after { position: absolute; top: 0; height: .5rem; width: 3rem; background:
+  #eedc00 }`. La barretta gialla **sta dentro i 24 di padding**, non li aggiunge: con la
+  caption (che ha `margin-bottom: .25rem`) l'intestazione fa 84.41, senza fa 24 + titolo.
+- **L'anatomia di una fascia di carosello**: 24 (il `padding-top` della `.content-heading`)
+  + intestazione + 24 (il `padding` della `.swiper`) + card + 24 + il `margin-bottom` della
+  `.swiper` (4 su `track`, 24 su `default`) + 38 di controlli. Verificato al centesimo su due
+  fasce di `sub-investitori`.
 - **Le «Pagine di esempio» Figma NON sono repliche del kit**: sono mockup editoriali del
   sito (contenuti e sezioni diversi; alcune pagine — Governance, Carriere, Media, Cerca,
   Glossario… — non esistono nel kit). Un confronto di altezze pagina contro pagina qui non

@@ -316,3 +316,70 @@ Il titolo del `05a` va a capo con un `<br />`. Scritto in Figma come `\n` divent
 **capoverso**, e `paragraphSpacing` (24 su questo stile) si aggiunge: il titolo veniva **96**
 invece di 72. Si usa **` `** (line separator), che è un capo di riga dentro lo stesso
 capoverso.
+
+## Terza pagina: `sub-investitori @1024`, quattro fasce su sei vere (17/09)
+
+| fascia | Figma | kit | scarto |
+|---|---|---|---|
+| header (spazio riservato) | 108 | 108 | **0** |
+| 1 · intro boxed | **454** | **454** | **0** |
+| *margine* | 24 | 24 | |
+| 2 · carosello 05a | **393** | 394.02 | −1.02 |
+| *margine* | 72 | 72 | |
+| 3 · immagine segnaposto del kit | *segnaposto* 606.38 | 606.38 | — |
+| *margine* | 72 | 72 | |
+| 4 · carosello 04b (slide-griglia) | *segnaposto* 780.41 | 780.41 | — |
+| *margine* | 72 | 72 | |
+| 5 · timeline | **1196** | 1192.41 | +3.59 |
+| *margine* | 72 | 72 | |
+| 6 · carosello 03a | **422** | 422.41 | −0.41 |
+| *margine* | 48 | 48 | |
+| footer | 451 | 450.80 | +0.20 |
+| **pagina** | **4770.79** | **4768.41** | **+2.38** |
+
+Il totale è la somma esatta dei residui già nominati: −1.02 e −0.41 di conversione rem→px
+sulle intestazioni, +3.59 della timeline (i 4px che Figma non può togliere, meno 0.41), +0.20
+del footer. **Nessuno scarto nuovo.**
+
+### `has-breadcrumbs`, e la briciola che a xs non c'è
+
+L'intro boxed veniva **510** contro i **454** del kit: la differenza, **56**, è la briciola
+(24 + 32 di stacco). Nel kit due include su cinque la hanno
+(`module-intro-boxed-minimal-01`, `module-intro-01`) e tre no (`boxed-01`, `boxed-02`,
+`photo-01`): è una variabile, e mancava. Aggiunta `has-breadcrumbs` su
+`.atom-intro-boxed-element`.
+
+⚠ E qui la prima versione ha **rotto il pilota a 360**: legare la visibilità della riga a una
+booleana con default `true` l'ha **accesa nelle varianti xs**, dove era spenta — +88 sul
+frame. Nel kit la briciola è `.breadcrumb.d-none.d-sm-block`: **sotto sm non esiste**.
+Quindi nelle varianti `breakpoint=xs` la riga resta spenta e **non segue** la booleana, che
+vale da sm in su. Rimisurato: intro a 360 di nuovo **335.45** contro 336.05.
+
+### Il ritmo a xs è 32, non 48
+
+Il contenitore `main` del pilota a 360 aveva gap e padding **48**, copiati da 1024. La legge
+del ritmo dice **2rem** sotto md: **32**. Corretto, e il frame passa da 2672.77 a **2640.77**.
+Resta **+67.82**, che è il footer a xs (+68.41) meno lo 0.60 dell'intro: l'unico residuo vero
+di quella pagina, già in coda.
+
+### Stato dei frame
+
+| frame | Figma | kit | scarto |
+|---|---|---|---|
+| `foglia-manager @1024` | 1632.31 | 1631.89 | +0.42 |
+| `foglia-manager @360` | 2640.77 | 2572.95 | **+67.82** (footer a xs) |
+| `comunicati @1024` | 2342.75 | 2342.55 | +0.20 |
+| `sub-investitori @1024` | 4770.79 | 4768.41 | **+2.38** |
+
+### Perché la fascia 4 resta a segnaposto
+
+`carousel-swiper-04b` mette **tre card per slide** in una `.row.g-4`: a 1024 sono due slide
+da 456 con card da 178 a passo 202, e la `.swiper` è `bg-track bg-track-over`. Il modulo ha
+`pi-position=track-over` solo per `slides=1` e `slides=2`, e l'asse `slides` è legato alla
+larghezza (1→360, 2→834, 3→1024, 4→1728): qui servirebbe la geometria di `slides=2` sulla
+tela di 1024. È la decisione 4.10 che torna: l'asse `slides` confonde «quante se ne vedono»
+con «a che larghezza».
+
+⚠ Nota sul `track-over`: a differenza del `track`, **non** ha `margin-top: -1.5rem`, quindi
+fra intestazione e carosello restano 24 in più. Anatomia della fascia 4:
+24 + 60.41 + **24** + 630 + 4 + 38 = 780.41.

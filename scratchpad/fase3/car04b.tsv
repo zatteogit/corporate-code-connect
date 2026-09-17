@@ -1,0 +1,14 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	margin-bottom	errore
+sub-investitori	1024	light	0	#swiper004	0	section swiper-container position-relative	1024	780.4063	0	1730.3906	0px	0px	96px	
+sub-investitori	1024	light	0	#swiper004 .content-heading	0	content-heading separator	936	60.4063	44	1754.3906	24px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over swiper-cover01 card-set swiper-initialized swiper-	984	630	20	1838.7969	24px	24px	4px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	456	582	44	1862.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	456	582	524	1862.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide .row	0	row g-4	480	606	32	1838.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-slide .row	1	row g-4	480	606	512	1838.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card	0	card h-100	456	178	44	1862.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card	1	card h-100	456	178	44	2064.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .card	2	card h-100	456	178	44	2266.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-wrap-controls										nessun elemento
+sub-investitori	1024	light	0	#swiper004 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	44	2472.7969	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper004 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	0	38	980	2472.7969	0px	0px	0px	
