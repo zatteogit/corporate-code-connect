@@ -1,0 +1,13 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	margin-bottom	margin-top	errore
+sub-investitori	1024	light	0	#swiper003	0	section swiper-container position-relative	1024	422.4063	0	3847.2031	0px	0px	48px	0px	
+sub-investitori	1024	light	0	#swiper003 .content-heading	0	content-heading separator text-center	936	84.4063	44	3871.2031	24px	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	272	20	3955.6094	24px	24px	4px	-24px	
+sub-investitori	1024	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	224	44	3979.6094	0px	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	224	364	3979.6094	0px	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	224	684	3979.6094	0px	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .card	0	card	296	224	44	3979.6094	0px	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .card	1	card	296	224	364	3979.6094	0px	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .card	2	card	296	224	684	3979.6094	0px	0px	0px	0px	
+sub-investitori	1024	light	0	#swiper003 .swiper-wrap-controls											nessun elemento
+sub-investitori	1024	light	0	#swiper003 .section-wrap > .container > .row > *	0	col-12	960	84.4063	32	3871.2031	0px	0px	0px	24px	
+sub-investitori	1024	light	0	#swiper003 .section-wrap > .container > .row > *	1	col-12	960	290	32	3979.6094	0px	0px	0px	24px	

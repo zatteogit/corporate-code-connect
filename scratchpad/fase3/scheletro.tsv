@@ -1,0 +1,23 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	margin-top	position	top	margin-bottom	padding-bottom	errore
+foglia-educazione-finanziaria	1024	light	0	body	0		1024	5458.4063	0	0	108px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	main	0		1024	5144.4063	0	108	0px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	body > header	0	sticky	1024	0	0	108	0px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	header .sticky-wrap	0	sticky-wrap	1024	108	0	0	0px	0px	fixed	0px	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	header > *	0	sticky-wrap	1024	108	0	0	0px	0px	fixed	0px	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	footer > *	0	section section-footer section-footer-info	1024	0	0	5300.4063	0px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	footer > *	1	section section-footer section-footer-extra	1024	158	0	5300.4063	0px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	footer > *	2		0	0	0	0	0px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	footer > *	3		0	0	0	0	0px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	footer .section-footer-info	0	section section-footer section-footer-info	1024	0	0	5300.4063	0px	0px	static	auto	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	footer .section-footer-extra	0	section section-footer section-footer-extra	1024	158	0	5300.4063	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	body	0		1024	1631.8906	0	0	108px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	main	0		1024	1025.0938	0	108	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	body > header	0	sticky	1024	0	0	108	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	header .sticky-wrap	0	sticky-wrap	1024	108	0	0	0px	0px	fixed	0px	0px	0px	
+foglia-manager	1024	light	0	header > *	0	sticky-wrap	1024	108	0	0	0px	0px	fixed	0px	0px	0px	
+foglia-manager	1024	light	0	footer > *	0	section section-footer section-footer-info	1024	292.7969	0	1181.0938	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	footer > *	1	section section-footer section-footer-extra	1024	158	0	1473.8906	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	footer > *	2		0	0	0	0	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	footer > *	3		0	0	0	0	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	footer .section-footer-info	0	section section-footer section-footer-info	1024	292.7969	0	1181.0938	0px	0px	static	auto	0px	0px	
+foglia-manager	1024	light	0	footer .section-footer-extra	0	section section-footer section-footer-extra	1024	158	0	1473.8906	0px	0px	static	auto	0px	0px	

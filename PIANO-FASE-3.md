@@ -131,3 +131,87 @@ fasce vere — header e intro fotografica — cadono **esatte**.
 Il metro funziona: quando una fascia è vera, cade entro mezzo pixel; quando è un segnaposto,
 il totale resta confrontabile. **Il prossimo lavoro utile non è comporre altre pagine: è la
 famiglia swiper**, che trasforma i segnaposto in fasce vere su sette pagine.
+
+---
+
+## La legge del ritmo di pagina, e perché i margini dichiarati non servono (17/09)
+
+Rimisurata la pila di **tutte e dieci le pagine** a 1024 (`scratchpad/fase3/pila-fasce-1024.md`,
+dati in `scratchpad/fase3/pile-1024.tsv`). Tre cose, in ordine di importanza.
+
+### 1. Lo spazio dell'header non è dell'header
+
+`header .sticky-wrap` è **`position: fixed`**, alto 108, a `y=0`; `body > header` è alto
+**zero**. I 108 di spazio vengono da **`body { padding-top: 108px }`**. Quindi nel frame di
+pagina i 108 sono spazio riservato, non la scatola di un modulo — comporlo come primo figlio
+di un auto-layout verticale dà lo stesso risultato, ma la ragione è un'altra, e a 360 il
+valore è 96.
+
+### 2. Il ritmo fra le fasce è una regola, non una tabella
+
+```css
+main .section                                                  { margin-bottom: 2rem }   /* 32 */
+main .section:has(+ .section)                                  { margin-bottom: 4rem }   /* 64 */
+main .section:has(+ .section-bg, + .section-visual, + .section-module) { margin-bottom: 2rem }
+main .section-bg|visual|module:has(+ .section)                 { margin-bottom: 2rem }
+main .section-bg|visual|module:has(+ .section-bg|visual|module){ margin-bottom: 0 }
+main .section-bg|visual|module:last-child                      { margin-bottom: 0 }
+main .section.section-bg                                       { padding: 2rem 0 }
+@media (min-width: 768px) { gli stessi valori diventano 3rem / 6rem / 3rem, e il padding 3rem }
+```
+
+Cioè da md: **96 fra due fasce normali**, **48 fra una normale e una «speciale»** (fondo,
+visual, modulo, contesto) e **0 fra due speciali**. Il padding verticale delle fasce con
+fondo (**48**) è del fondo, non del modulo.
+
+### 3. Ma il gap **vero** non è il margine dichiarato: si legge dalle `y`
+
+| fascia successiva | margine dichiarato | gap misurato |
+|---|---|---|
+| dopo una fascia normale, prima di una normale | 96 | **96** |
+| prima di un carosello | 48 | **24** |
+| dopo un carosello, prima di una normale | 96 | **72** |
+| fra due speciali | 0 | **0** |
+
+La differenza è sempre **24**, ed è la `.swiper`: `padding: 1.5rem 1.5rem` da sm
+(`swiper-corporate.css`). La scatola della fascia di un carosello **contiene già** 24 sopra e
+24 sotto, che il gap visivo non deve ripetere. Quindi: **in fase 3 i distanziatori si
+prendono dalla tabella dei gap misurati**, non dalla legge dei margini — la legge spiega,
+la misura comanda.
+
+Conseguenza sui moduli: `mod-cardset-carousel` portava **64/64** (48/48 a xs). Portato a
+**24/24** (0 a xs, dove la regola della `.swiper` non si applica). E
+`mod-cardset-columns`, `mod-cardset-rows`, `mod-gallery`, `mod-infografica`, `mod-lancio`,
+`mod-masonry-gallery`, `mod-v-steps` portavano 64/64 dove il kit non ha padding di sezione:
+azzerati. **Questa è la decisione 4.16, risolta da una misura e non da un gusto.**
+
+### 4. L'anatomia di una fascia di carosello
+
+Misurata su `#swiper003` di `sub-investitori` a 1024 (fascia **422.41**):
+
+| pezzo | valore |
+|---|---|
+| gutter della `.row.g-4` prima del titolo | **24** |
+| `.content-heading.separator` | **84.41** |
+| `.swiper` (24 di padding + card 224 + 24) | **272** |
+| `margin-bottom` della `.swiper` | **4** |
+| riga dei controlli | **38** |
+| **fascia** | **422.41** |
+
+24 + 84.41 + 272 + 4 + 38 = **422.41**, al centesimo. Quindi una fascia di carosello si
+compone con due pezzi — `comp-intestazione-fascia` e `mod-cardset-carousel` — e l'altezza
+la decide la **card nello slot**: qui 296×224.
+
+### 5. `menu` e `foglia-manager` sono la stessa pila
+
+`menu.shtml` è `foglia-manager.shtml` **più il drilldown dentro `<header>`**, che è `fixed` e
+non occupa flusso: entrambe le pagine fanno 203.78 + 773.31 + 450.80 = **1631.89**. Comporre
+quella fascia da 773.31 chiude **due pagine su dieci**.
+
+### 6. Il footer non è uno
+
+- otto pagine: `.section-footer-info` **292.80** + `.section-footer-extra` **158** = **450.80**
+- `foglia-educazione-finanziaria`: la fascia info è alta **zero** → footer **158**
+- `footer.shtml`: **835.61** (la vetrina, con tutto acceso)
+
+`mod-footer` ha già `variant=default|mini` (451 / 197.5): il caso «solo extra» a 158 non c'è.
