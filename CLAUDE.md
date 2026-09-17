@@ -146,10 +146,15 @@ state **ri-misurate su questo kit**, non copiate.
   (provato e sbagliato il 17/09: solo il flag allarga di 4px).
 - **L'equalizzazione delle altezze è JavaScript e a xs è spenta** (`utilita.js:329`
   `doEqualize`: scrive `min-height`, e a xs lo rimette ad `auto` se non c'è
-  `.equalize-forced` o un antenato `.content-overflow`). Nel Corporate il meccanismo è
-  usato **in un solo file**: `dist/includes/object/carousel-swiper-00.html`, coi gruppi
-  `equalize-group-1…4`. In Figma si riproduce con `layoutSizingVertical: 'FILL'` **sui
-  figli** — e non a xs.
+  `.equalize-forced` o un antenato `.content-overflow`). ⚠ **Nel Corporate non è usata da
+  nessuna parte.** Le uniche classi `.equalize-group-1…4` stanno in
+  `carousel-swiper-00.html`, ma `equalizeCycle` le incrocia solo con `.panel-cards`,
+  `.keybtn` e `.panel-cards.mode-ctaset .cards-wrap.panel-wrap`, e dentro quei gruppi ci
+  sono solo `.card.card-icon`: il selettore composto non trova nulla e la funzione esce
+  sulla guardia. Misurato sul DOM il 17/09: `min-height: auto` su ogni card a 360, 1024 e
+  1728. **La classe c'è, il comportamento no** — non c'è niente da riprodurre in Figma.
+  (Il censimento precedente diceva «usato in un solo file»: contava le classi, non gli
+  effetti. Una classe presente non è un meccanismo attivo.)
 - **Responsive su griglia Bootstrap**: `FILL` in larghezza e `HUG` in altezza come
   default; il limite lo dà il **container**, non l'elemento; colonne pari → l'auto-layout
   fa da sé; quando non sono pari si usa `minWidth`/`maxWidth`, e il `minWidth` impila

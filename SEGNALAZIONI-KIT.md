@@ -158,3 +158,34 @@ esplicita e la `height` di `.btn-sm` (`2.375rem`). Funziona, ma è fragile: bast
 qualcuno tolga la `width` e il bottone torna largo quanto icona + padding di default.
 
 Rilevato il 17/09 cercando come rendere quadrati i bottoni della barra del carosello.
+
+## 12. `.equalize-group` nel carosello 00 non equalizza niente
+
+`dist/includes/object/carousel-swiper-00.html` mette `equalize-group equalize-group-1…4`
+sui quattro wrapper dei tab (`#swiper0001`…`#swiper0004`). Ma `start-script.js` invoca
+l'equalizzazione solo così:
+
+```js
+equalizeCycle('.equalize-group', '.panel-cards');
+equalizeCycle('.equalize-group', '.keybtn');
+equalizeCycle('.equalize-group', '.panel-cards.mode-ctaset .cards-wrap.panel-wrap');
+```
+
+e `equalizeCycle` compone il selettore `${myclass}-${i} ${mycardclass}`, cioè
+`.equalize-group-1 .panel-cards` e simili, con una guardia
+`if (document.querySelectorAll(tgtcycle).length > 0)`.
+
+Dentro quei quattro gruppi ci sono **solo `.card.card-icon`**: nessun `.panel-cards`,
+nessun `.keybtn`. Il selettore composto non trova nulla, la guardia scatta, e
+`doEqualize` non viene mai chiamata.
+
+Verificato sul DOM renderizzato, non leggendo il CSS: `min-height` vale **`auto`** su ogni
+`.card`, `.card-body` e `.swiper-slide` di `#swiper0001`, a 360, 1024 e 1728.
+
+Sono le uniche quattro occorrenze di `.equalize-group` in tutto `dist/`. O manca la riga
+`equalizeCycle('.equalize-group', '.card-icon')` in `start-script.js`, o le classi sul
+markup sono un residuo da togliere. Nel dubbio: oggi le quattro card di ogni tab si
+allineano da sole perché hanno lo stesso contenuto, ma con contenuti diversi non si
+allineerebbero.
+
+Rilevato il 17/09 chiudendo la famiglia caroselli.

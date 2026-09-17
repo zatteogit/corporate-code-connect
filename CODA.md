@@ -20,7 +20,7 @@ Il peso delle famiglie non è un'opinione: è il numero di occorrenze della clas
 
 | # | Famiglia | Usi nel kit | Sponda nel kit | Note |
 |---|---|---|---|---|
-| 1.1 | **caroselli / swiper** | **233** | `ui-carousel`, `carousel-swiper-00.html` | **in corso.** `mod-cardset-carousel` ha i due assi del kit — `slides=1·2·3·4` e `pi-position=track|track-over|default` — per **10 varianti**, con ritmo, banda e controlli al pixel. Aggiunto `.atom-swiper-slide-grid` (la slide-griglia del `04`, unico contenuto non-card del kit: censite tutte e quattordici le slide). **Resta solo** l'equalizzazione JS del carosello `00` |
+| 1.1 | **caroselli / swiper** | **233** | `ui-carousel`, `carousel-swiper-00.html` | ✅ **chiusa il 17/09.** Due assi del kit (`slides=1·2·3·4` × `pi-position=track|track-over|default`, 10 varianti), `.atom-swiper-slide-grid` per l'unico contenuto non-card, stato bloccato dei controlli, controlli esposti. L'equalizzazione del `00` **non esiste**: la classe c'è, il comportamento no (SEGNALAZIONI §12) |
 | 1.2 | **visual** | **72** | `ui-visual` | `mod-visual-accent`, `mod-visual-minimal` (3 varianti, l'unica famiglia con un asse `type` già sensato) |
 | 1.3 | **box** | 14 | `ui-box` (`box-rack`) | è anche la striscia di loghi del `rack-module` che manca nell'intro fotografica |
 | 1.4 | **contextual** | 10 | `ui-contextual` | |
@@ -63,7 +63,8 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.10 | **I moduli non portano il breakpoint, lo portano gli atomi** | **decisa il 17/09**: `slides` sui caroselli, `breakpoint` altrove. Resta il prezzo, nominato: un asse solo non distingue lg da xl (ritmo 28 contro 48) né xs da sm |
 | 4.11 | **Forma solo-icona del bottone** (`btn-cta`: quadrato 46 / 38): `comp-standard-button` non ce l'ha, oggi si aggira con un `FIXED 38` sulle istanze | famiglia bottoni, da fare prima di P3 |
 | 4.12 | **`comp-card-simple-text`**: riga data alta 34 dove il kit ne ha 22.4, e distacco dal titolo 8 dove il kit ha 16 (`mb-3`). Netto +2 per card | famiglia card, misurato il 17/09 |
-| 4.13 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
+| 4.13 | **`justify-content-xxl-center` del carosello 00**: unica occorrenza del kit, centra la CTA da 1400. Booleano sull'atomo o scarto nominato? | da decidere quando si compone `index` |
+| 4.14 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
 
 ---
 

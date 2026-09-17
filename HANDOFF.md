@@ -698,3 +698,33 @@ section: zero.
 
 **Della famiglia resta** l'equalizzazione JS del carosello `00` — unico posto del kit che la
 usa, e a xs è spenta.
+
+## 17/09 — caroselli: l'equalizzazione era una classe senza comportamento
+
+Ultima voce della famiglia, e si è chiusa al contrario di come me l'aspettavo.
+
+**Il `00` non equalizza niente.** La voce in coda — e quella in `CLAUDE.md` — diceva che il
+carosello `00` è l'unico posto dove il kit usa l'equalizzazione JS. Era un censimento di
+classi, non di effetti: `equalizeCycle` incrocia `.equalize-group-N` solo con
+`.panel-cards`, `.keybtn` e `.panel-cards.mode-ctaset .cards-wrap.panel-wrap`, e dentro quei
+quattro gruppi ci sono solo `.card.card-icon`. Il selettore composto non trova nulla e la
+guardia fa uscire la funzione. Verificato sul DOM: `min-height: auto` su ogni card a 360,
+1024 e 1728. Corretta la voce in `CLAUDE.md`, aperta la §12 di `SEGNALAZIONI-KIT.md`.
+
+**Ma la misura ne ha scoperto un altro, e vero: la barra bloccata.** Quando le slide ci
+stanno tutte, Swiper aggiunge `swiper-button-lock` e `swiper-pagination-lock` e il CSS li
+manda a `display: none`: resta la sola CTA. Succede a quattro caroselli su quattordici, in
+tre pagine su dieci — il `04` da md, i tre `05` da lg, il `00` a xxl.
+
+Due correzioni: **l'istanza dei controlli è ora esposta** su tutte e dieci le varianti (dal
+pannello si arriva a `has-CTA`, `has-carousel-controls`, `show-dots`), e la variante
+`has-carousel-controls=false, breakpoint=md` **aveva la CTA centrata** dove il kit la tiene a
+sinistra — si centra solo a xs. Messa `pi-position=track-over, slides=2` nello stato
+bloccato, perché è il carosello `04` a 834.
+
+**Residuo nominato**: il `00` ha `justify-content-xxl-center`, unica occorrenza del kit, che
+da 1400 centra la CTA. L'atomo segue gli altri quattro; il caso resta da decidere.
+
+**La famiglia caroselli è chiusa.** Quello che resta appartiene ad altre famiglie: il +2 per
+card di `comp-card-simple-text`, i 4–5 di `comp-intestazione-fascia`, la forma solo-icona del
+bottone. Prossima: **visual** (72 usi).

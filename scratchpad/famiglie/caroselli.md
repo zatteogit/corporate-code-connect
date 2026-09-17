@@ -381,3 +381,69 @@ stato solo misurato.
    `03b` del kit usa `card-simple-comunicato-01`. È contenuto, non geometria.
 3. `mod-gallery` è uno Swiper ma è un'altra famiglia: ha le miniature, e per quelle esistono
    già le varianti `has-thumbs` dei controlli.
+
+---
+
+# Parte V — l'equalizzazione che non equalizza, e lo stato che mancava
+
+## 24. Il `00` non equalizza niente
+
+La voce in coda diceva: «il carosello `00` è l'unico posto dove il kit usa l'equalizzazione
+JS delle altezze». **Era un censimento di classi, non di effetti.**
+
+`carousel-swiper-00.html` mette `equalize-group equalize-group-1…4` sui quattro wrapper dei
+tab. Ma `start-script.js` chiama l'equalizzazione solo con tre bersagli —`.panel-cards`,
+`.keybtn`, `.panel-cards.mode-ctaset .cards-wrap.panel-wrap` — e `equalizeCycle` compone
+`${gruppo}-${i} ${bersaglio}`, con una guardia sulla lunghezza. Dentro quei gruppi ci sono
+**solo `.card.card-icon`**: il selettore composto non trova nulla, `doEqualize` non parte.
+
+Verificato sul DOM, non sul JS: **`min-height: auto`** su ogni `.card`, `.card-body` e
+`.swiper-slide` di `#swiper0001`, a 360, 1024 e 1728.
+
+Quindi **non c'è niente da riprodurre in Figma**. Corretta la voce in `CLAUDE.md` e aperta
+la §12 di `SEGNALAZIONI-KIT.md`.
+
+## 25. Ma la misura ne ha scoperto un altro: la barra bloccata
+
+Misurando il `00` a 1728 sono saltate fuori una barra larga 0 e una pagination 0×0. È lo
+**stato bloccato** di Swiper: quando le slide ci stanno tutte, aggiunge
+`swiper-button-lock` e `swiper-pagination-lock`, e il CSS li manda a `display: none`.
+Resta la sola CTA.
+
+Non è marginale. Succede a quattro caroselli su quattordici, e sono in tre pagine su dieci:
+
+| carosello | slide | per vista | bloccato da |
+|---|---|---|---|
+| 00 | 4 | 1/2/3/4 | **xxl** (index) |
+| 04 | 2 | 1/2/2/2 | **md** (index, investitori) |
+| 05a · 05b · 05c | 3 | 1/2/3/3 | **lg** (investitori, sostenibilità, customerexp) |
+
+Misurato su `#swiper004`: a 360 la barra è quella piena (100), da 834 in su dots e frecce
+hanno `display: none` e resta la CTA **a sinistra**, sul bordo della traccia — 38 di altezza.
+
+## 26. Due correzioni
+
+1. **L'istanza dei controlli è ora esposta** su tutte e dieci le varianti del modulo: dal
+   pannello si arriva a `has-CTA`, `has-carousel-controls` e `show-dots`, che è esattamente
+   quello che serve per lo stato bloccato. Prima bisognava entrare nell'istanza.
+2. **La variante `has-carousel-controls=false, breakpoint=md` aveva la CTA centrata**: era
+   `counterAxisAlignItems: CENTER`. Nel kit da md in su la CTA sta a sinistra (`.swiper-action`
+   si restringe al contenuto dentro un `justify-content-between`), e si centra **solo a xs**,
+   dove è larga tutta la traccia con `justify-content-center`. Portata a `MIN`.
+
+E `pi-position=track-over, slides=2` — che è il carosello `04` a 834 — è stato messo nello
+stato bloccato: è quello che rende il kit a quella larghezza.
+
+## 27. Un residuo nuovo, nominato
+
+Il carosello `00` ha `justify-content-xxl-center` sulla riga dei controlli: **da 1400 in su
+centra la CTA** invece di lasciarla a sinistra. È l'unica occorrenza in tutto il kit, uno su
+quattordici. Gli altri quattro caroselli bloccati la tengono a sinistra. La variante
+dell'atomo segue la maggioranza; il caso del `00` resta da decidere — un booleano
+`cta-centered`, oppure lo si lascia come scarto quando si comporrà `index`.
+
+## 28. La famiglia è chiusa
+
+Restano solo cose che non sono di questa famiglia: il +2 per card di
+`comp-card-simple-text`, i 4–5 di `comp-intestazione-fascia`, la forma solo-icona del
+bottone. E `mod-gallery`, che è uno Swiper ma è un'altra famiglia.
