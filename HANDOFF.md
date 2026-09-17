@@ -45,6 +45,49 @@ contenuti segnaposto e altre sezioni). Le pagine Figma sono mockup editoriali, e
 hanno nessun corrispettivo nel kit. Il metodo di Poste.it (frame di pagina = replica del kit,
 confronto al pixel) **non si applica così com'è**: serve una decisione su cosa confrontare.
 
+## 17/09 — bottoni, rail, card, tema scuro
+
+Tre decisioni dell'utente eseguite, ognuna misurata prima e verificata dopo in una
+chiamata separata. Rapporti per famiglia in `scratchpad/famiglie/`.
+
+**Bottoni** (`bottoni.md`): nomi delle varianti portati sui selettori del kit
+(`primary · primary-accent · primary-basic · secondary · tertiary · link`, taglie
+`default · sm`), `primary-basic` al valore pieno `#c5cee1` con un token nuovo —
+`atom-button/surface/transparent` non si poteva toccare perché fa **due** mestieri, e
+14 istanze sopra le foto lo usano a opacità 0,6 — e quattro stili nuovi
+`label/button-*` coi valori misurati sul kit, invece di spostare uno stile condiviso
+che indossano 185 nodi.
+
+**Rail** (`pill-button.md`): `comp-pill-button` non ha ancora nel kit. Rifà il bottone
+standard a 32 dove il kit ha **38**, e il 38 non è derivato: `.btn.btn-sm` dichiara
+`height: 2.375rem` mentre il suo box chiederebbe 40. Le 16 chip del rail sono passate a
+`comp-standard-button size=sm`, il set è uscito dalla libreria pubblicata
+(`.comp-pill-button`), e il template Code Connect del rail — che inventava `nav-rail`,
+`btn-outline-secondary` e un pacchetto `corporate-ui` — è riscritto sul markup vero.
+
+**Card** (`card.md`): `comp-card/default/card-spacer` passava a 32 da lg in su; il kit
+ha `$card-spacer` a 1rem senza media query e il DOM lo conferma a tutte e sette le
+larghezze. Portato a 16 in tutti i modi (55 legature su sette famiglie). Il ritmo
+verticale interno invece era già giusto: 16 fra il contenuto del body e quello del
+footer su entrambe le sponde.
+
+**Tema scuro** (`tema-scuro.md`): nel kit `data-bs-theme="dark"` non sta mai sulla
+pagina — sta su una fascia che dipinge da sé (`.bg-primary` = `#03338f`, una foto con
+overlay, l'intro `concept-photo`) e ribalta testi, icone e bottoni; la card lì resta
+**bianca**. In Figma il dark era un tema di pagina su quattro blu inventati
+(`#001133`, `#142850`, `#0d1d3d`): portati sui valori del kit. Restano 65 variabili da
+passare con lo stesso metro, e due letterali senza ancora.
+
+Alla sonda sono state aggiunte tre cose che servono da qui in poi: `--provini=` (rende i
+frammenti della vetrina ricostruendo l'involucro del viewer), la `y` (senza non si
+confronta un ritmo verticale) e `--temi=light,dark` (mette l'attributo che il kit
+ascolta e misura lo stesso provino nei due temi).
+
+⚠ **I 53 documenti Code Connect sono impalcatura inventata**: citano nodi veri e
+generano markup che non è quello del kit (`btn-lg`, `btn-outline-secondary`,
+`rounded-pill px-4`, import da pacchetti inesistenti). Due sono stati rifatti; gli altri
+si rifanno famiglia per famiglia, come coda di ogni passata.
+
 ## 17/09 — pulizia del file e prima famiglia
 
 **Tolte dal branch**, su decisione dell'utente: le page **«Pagine di esempio»** e
