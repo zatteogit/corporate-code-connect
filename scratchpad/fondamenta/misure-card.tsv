@@ -1,0 +1,10 @@
+pagina	larghezza	sel	i	cls	w	h	x	box-shadow	errore
+index	360	.card	0	card card-icon m-auto w-100	336	183.2031	12	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	
+index	360	.card	1	card card-icon m-auto w-100	336	183.2031	372	none	
+index	360	.card	2	card card-icon m-auto w-100	336	183.2031	732	none	
+index	414	.card	0	card card-icon m-auto w-100	378	183.2031	18	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	
+index	414	.card	1	card card-icon m-auto w-100	378	183.2031	432	none	
+index	414	.card	2	card card-icon m-auto w-100	378	183.2031	846	none	
+index	1368	.card	0	card card-icon m-auto w-100	292.6563	207.2031	221	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	
+index	1368	.card	1	card card-icon m-auto w-100	292.6563	207.2031	537.6563	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	
+index	1368	.card	2	card card-icon m-auto w-100	292.6563	207.2031	854.3125	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	

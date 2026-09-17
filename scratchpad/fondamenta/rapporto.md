@@ -203,5 +203,55 @@ scrivere; valori riletti dopo, in un'altra chiamata.
 Dopo queste quattro, il join dei colori non ha più righe «solo kit»: **la palette del
 kit è coperta al 100%** (38 valori distinti su 38).
 
-Restano da decidere, e quindi non toccate: T1 (h2 a 32 da md), R5 (ombra della card a
-xs), L1, L2, L3, C1 (vocabolario dei gradini), e ogni cancellazione.
+### Secondo giro, dopo le decisioni dell'utente
+
+| Voce | Decisione | Scrittura | Verifica |
+|---|---|---|---|
+| Blu primary | Figma segue il kit | creato `Semantic/colors/primary/30` → `ultramarine-blue/30`; **27 coppie (token, modo)** di `Theme` ripuntate su di esso, `atom-dot/*` in light lasciate su `/25` | nessun token di `Theme` risolve più `#00297a` tranne i due `atom-dot` voluti; 28 coppie ora su `#03338f` |
+| T1 | h2 fisso a 28 | `headings/font-size/heading-2` = 28 in tutti e sei i modi; creato `mod-intro/heading-2/font-size` (28 fino a sm, 32 da md) | riletti: 28/28/28/28/28/28 e 28/28/32/32/32/32 |
+| R5 | ombra uguale a tutti i modi | `comp-card/default/elevation/{x,y,blur,spread,color}` a xs portate su `elevation/*/2` | 0 · 3 · 24 · nero 12% in tutti i modi = `$card-box-shadow` |
+| Pulizia | rilegare, non cancellare | 44 nodi (43 su WIP + 1 su «Pagine di esempio») ripuntati dalle copie rotte di `neutral/97|98` a quelle vive | le copie rotte rendevano già `#f5f5f7` e `#fafafa`: **la rilegatura è a resa zero**, come doveva essere |
+| L2/L3 | 6 colonne = convenzione | descrizione esplicita su `BS/grid/column-count`; `BS/col/*` e `BS/col-inner/*` a xs ricalcolate sulla tela dichiarata (414 − 2×12 = 390) invece dei numeri di sm | `col/12` 539 → 390, `col-inner/12` 515 → 366 |
+
+**Due onestà da mettere a verbale.**
+
+1. **Le descrizioni dei token dicevano già una parte di quello che ho «scoperto».**
+   `BS/grid/column-count` conteneva «xs/sm use 6 visualization columns … Do not read the
+   compact grid as a change to `$grid-columns`», e `BS/breakpoint/width` dice «xs uses the
+   360px design floor. Contract value, not a canvas width». Il mio censimento aveva la
+   colonna «descrizione» nel TSV e non l'ha letta. L2 e L1 restano rilievi — la griglia di
+   disegno entra comunque nell'aritmetica delle colonne, e 360 non è la soglia di
+   Bootstrap — ma **erano già annotati**, non ignorati.
+2. **Il ricalcolo delle colonne a xs ha un raggio d'azione che andava previsto prima.**
+   Il modo predefinito di `Layout` è **xs**, e da `BS/col-inner/*` dipendono
+   `comp-card/default/card-max-width`, `mod-intro/headings/width`,
+   `mod-intro/abstract/width`, `mod-v-steps/*`, `textblock/max-width`. Cambiare le
+   colonne a xs ha cambiato quei valori su ogni istanza non appuntata a un altro modo.
+
+Sulla card ho quindi misurato il DOM invece di fidarmi dell'aritmetica
+(`tools/gate/misura_elementi.mjs`, nuovo, stesso protocollo della sonda delle pagine):
+
+| tela | `.card` renderizzata | `.container` |
+|--:|--:|--:|
+| 360 | **336** (x = 12: riempie esattamente il contenuto) | 360 |
+| 414 | **378** (x = 18: sei pixel per lato in più) | 414 |
+| 1368 | 292,66 | 1140 |
+
+Due larghezze dentro lo stesso breakpoint che **non coincidono**: a xs la card è fluida,
+e qualunque numero per-modo lì è sbagliato per costruzione. Né il vecchio valore (425,
+più largo del contenuto: impossibile) né quello che il ricalcolo aveva prodotto (301)
+descrivono il kit. `comp-card/default/card-max-width` a xs ora punta a `BS/col/12` — cioè
+al contenuto pieno — **come tetto, non come misura**, e la descrizione lo dice. Il
+modello giusto è `FILL` sul componente, ed è lavoro del passo 2 (famiglie).
+
+Il DOM ha anche confermato le altre due scritture: `h2` è 28px a 360, 414 e 744 e
+**32px solo in `.module-intro`** a 1368; l'ombra della card è
+`rgba(0,0,0,0.12) 0 3px 24px 0` **anche a 360**.
+
+> Da inseguire nel passo 2: alle larghezze ≤744 solo la **prima** card del set ha
+> l'ombra, a 1368 ce l'hanno tutte e tre. È uno stato del carosello, non un
+> breakpoint: va capito prima di modellare `mod-cardset-carousel`.
+
+Restano da decidere, e quindi non toccate: L1 (la soglia xs a 360 contro lo 0 di
+Bootstrap, oggi dichiarata «design floor» nella descrizione), C1 (vocabolario dei
+gradini), e ogni cancellazione — la lista provata è pronta e ferma.

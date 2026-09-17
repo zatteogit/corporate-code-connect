@@ -120,6 +120,33 @@ come nel kit. Sono 21 alias da riportare a `ultramarine-blue/30` — oppure, se 
 più scuro è una scelta più recente del kit, è il kit a dover cambiare. **Serve una
 decisione: non ho toccato niente.**
 
+### Eseguito dopo le decisioni (17/09, seconda parte)
+
+- **Blu**: creato `Semantic/colors/primary/30` → `ultramarine-blue/30`; **27 coppie
+  (token, modo)** di `Theme` ripuntate; `atom-dot/*` in light restano su `/25` perché
+  `.tag-dot` è davvero `#00297a`. Verifica: nessun altro token risolve `#00297a`.
+- **h2**: `headings/font-size/heading-2` = 28 in tutti i modi; il 32 dell'intro è
+  diventato `mod-intro/heading-2/font-size` (28 fino a sm, 32 da md). Confermato sul DOM.
+- **Ombra card**: `elevation/*` uguale in tutti i modi (0 · 3 · 24 · nero 12%).
+  Confermato sul DOM anche a 360.
+- **44 nodi rilegati** dalle copie rotte di `neutral/97|98` a quelle vive, a resa zero
+  (le rotte rendevano già `#f5f5f7` e `#fafafa`). Le copie rotte **non** sono state
+  cancellate, come deciso.
+- **Griglia**: la convenzione a 6 colonne è scritta nel token; `BS/col*` a xs
+  ricalcolate sulla tela dichiarata (390 di contenuto) invece dei numeri di sm.
+
+⚠ Due cose da ricordare, scritte per esteso nel rapporto: le **descrizioni dei token**
+dicevano già una parte dei rilievi su griglia e soglia xs (il censimento non le aveva
+lette), e il ricalcolo delle colonne a xs **si propaga** a `card-max-width`,
+`mod-intro/*`, `mod-v-steps/*`, `textblock/max-width`, perché il modo predefinito di
+`Layout` è xs. Sulla card ho misurato il DOM: 336 su tela 360, **378** su tela 414 —
+due larghezze nello stesso breakpoint, quindi a xs la card è **fluida** e il token ora
+è un tetto (`BS/col/12`) in attesa del `FILL` sul componente.
+
+Sonda nuova: `tools/gate/misura_elementi.mjs` — riquadri e stili calcolati di qualunque
+selettore, alle sette larghezze, stesso protocollo della sonda delle pagine. È lo
+strumento del passo 2.
+
 ### Tema chiaro/scuro: i due «scuri» non sono la stessa cosa
 
 Su 131 variabili di `Theme`, 71 cambiano fra light e dark. Ma nel kit il blocco grande

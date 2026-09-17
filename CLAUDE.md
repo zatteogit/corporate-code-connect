@@ -44,6 +44,11 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   verifica in una chiamata separata, stato di partenza stampato prima di scrivere.
 - **Ri-censire una voce prima di eseguirla**; un censimento che accusa mezza popolazione
   descrive il proprio predicato.
+- **Leggere la descrizione del token prima di chiamarlo indocumentato**: su questa
+  library le descrizioni contengono già le scelte deliberate (la griglia a 6 colonne, la
+  soglia xs come «design floor»). Un rilievo resta un rilievo, ma cambia di tono.
+- **Il modo predefinito di `Layout` è `xs`**: cambiare un valore a xs si propaga a ogni
+  istanza non appuntata a un altro modo. Prima di scrivere, seguire gli alias entranti.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -83,5 +88,6 @@ editoriali di «Pagine di esempio» restano come sono.
 | `FIGMA_TOKEN=… node tools/figma/variabili.mjs [--modo=dark] [--rileggi]` | variabili locali dalla REST → `scratchpad/figma/variabili-locali.tsv` + `.dtcg.json` (un modo per esecuzione) |
 | `python3 tools/figma/join_colori.py` | join per valore palette kit ⇄ colori Figma, con regola dell'ancora → `scratchpad/fondamenta/colori-join.tsv` |
 | `node tools/gate/scatta_pagine.mjs [--pagine=] [--larghezze=] [--rifai] [--solo-misure]` | scatti a scala 1 + `scratchpad/ciclo-schermate/kit-altezze.tsv` |
+| `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine= --selettori= [--stili=] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti) |
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |

@@ -1,4 +1,4 @@
-collection	nome	tipo	valori (Mode 1 · light/dark · Mode 1 · Mode 1 · xs/sm/md/lg/xl/xxl)	scopes	descrizione
+collection	nome	tipo	valori (Mode 1 · light/dark · xs/sm/md/lg/xl/xxl · Mode 1 · Mode 1)	scopes	descrizione
 Data	misc/copyright-year	STRING	2026	ALL_SCOPES	Current copyright year displayed in the footer
 Data	misc/PST-full	STRING	PST 17,89€	ALL_SCOPES	Full label text for PST (Poste Service Token) display
 Data	misc/PST-value	STRING	17,89€	ALL_SCOPES	Numeric value of the PST indicator
@@ -14,36 +14,36 @@ Layout	atom-icon/size/xl	FLOAT	96 | 96 | 96 | 96 | 96 | 96	ALL_SCOPES	Icon size 
 Layout	base-text/default-li-spacing	FLOAT	-> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5	ALL_SCOPES	Default list-item spacing in ordered/unordered lists
 Layout	base-text/default-p-spacing	FLOAT	-> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5	ALL_SCOPES	Default paragraph spacing between text blocks
 Layout	BS/breakpoint/width	FLOAT	360 | 576 | 768 | 992 | 1200 | 1400		Framework threshold for each Layout mode. sm–xxl mirror $grid-breakpoints; xs uses the 360px design floor. Contract value, not a canvas width.
-Layout	BS/col-inner/1	FLOAT	21 | 21 | 36 | 56 | 71 | 86	WIDTH_HEIGHT,GAP	Inner width of 1 column (without gutter)
-Layout	BS/col-inner/10	FLOAT	425 | 426 | 576 | 776 | 926 | 1076	WIDTH_HEIGHT,GAP	Inner width of 10 columns
-Layout	BS/col-inner/11	FLOAT	470 | 471 | 636 | 856 | 1021 | 1186	WIDTH_HEIGHT,GAP	Inner width of 11 columns
-Layout	BS/col-inner/12	FLOAT	515 | 516 | 696 | 936 | 1116 | 1296	WIDTH_HEIGHT,GAP	Inner width of 12 columns (full content width)
-Layout	BS/col-inner/2	FLOAT	66 | 66 | 96 | 136 | 166 | 196	WIDTH_HEIGHT,GAP	Inner width of 2 columns (without outer gutters)
-Layout	BS/col-inner/3	FLOAT	111 | 111 | 156 | 216 | 261 | 306	WIDTH_HEIGHT,GAP	Inner width of 3 columns
-Layout	BS/col-inner/4	FLOAT	156 | 156 | 216 | 296 | 356 | 416	WIDTH_HEIGHT,GAP	Inner width of 4 columns
-Layout	BS/col-inner/5	FLOAT	201 | 201 | 276 | 376 | 451 | 526	WIDTH_HEIGHT,GAP	Inner width of 5 columns
-Layout	BS/col-inner/6	FLOAT	245 | 246 | 336 | 456 | 546 | 636	WIDTH_HEIGHT,GAP	Inner width of 6 columns
-Layout	BS/col-inner/7	FLOAT	290 | 291 | 396 | 536 | 641 | 746	WIDTH_HEIGHT,GAP	Inner width of 7 columns
-Layout	BS/col-inner/8	FLOAT	335 | 336 | 456 | 616 | 736 | 856	WIDTH_HEIGHT,GAP	Inner width of 8 columns
-Layout	BS/col-inner/9	FLOAT	380 | 381 | 516 | 696 | 831 | 966	WIDTH_HEIGHT,GAP	Inner width of 9 columns
-Layout	BS/col/1	FLOAT	45 | 45 | 60 | 80 | 95 | 110	WIDTH_HEIGHT,GAP	Width of 1 grid column (including gutter)
-Layout	BS/col/10	FLOAT	449 | 450 | 600 | 800 | 950 | 1100	WIDTH_HEIGHT,GAP	Width of 10 grid columns
-Layout	BS/col/11	FLOAT	494 | 495 | 660 | 880 | 1045 | 1210	WIDTH_HEIGHT,GAP	Width of 11 grid columns
-Layout	BS/col/12	FLOAT	539 | 540 | 720 | 960 | 1140 | 1320	WIDTH_HEIGHT,GAP	Width of 12 grid columns (full width)
-Layout	BS/col/2	FLOAT	90 | 90 | 120 | 160 | 190 | 220	WIDTH_HEIGHT,GAP	Width of 2 grid columns
-Layout	BS/col/3	FLOAT	135 | 135 | 180 | 240 | 285 | 330	WIDTH_HEIGHT,GAP	Width of 3 grid columns
-Layout	BS/col/4	FLOAT	180 | 180 | 240 | 320 | 380 | 440	WIDTH_HEIGHT,GAP	Width of 4 grid columns
-Layout	BS/col/5	FLOAT	225 | 225 | 300 | 400 | 475 | 550	WIDTH_HEIGHT,GAP	Width of 5 grid columns
-Layout	BS/col/6	FLOAT	269 | 270 | 360 | 480 | 570 | 660	WIDTH_HEIGHT,GAP	Width of 6 grid columns
-Layout	BS/col/7	FLOAT	314 | 315 | 420 | 560 | 665 | 770	WIDTH_HEIGHT,GAP	Width of 7 grid columns
-Layout	BS/col/8	FLOAT	359 | 360 | 480 | 640 | 760 | 880	WIDTH_HEIGHT,GAP	Width of 8 grid columns
-Layout	BS/col/9	FLOAT	404 | 405 | 540 | 720 | 855 | 990	WIDTH_HEIGHT,GAP	Width of 9 grid columns
+Layout	BS/col-inner/1	FLOAT	8.5 | 21 | 36 | 56 | 71 | 86	WIDTH_HEIGHT,GAP	Larghezza di 1 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/10	FLOAT	301 | 426 | 576 | 776 | 926 | 1076	WIDTH_HEIGHT,GAP	Larghezza di 10 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/11	FLOAT	333.5 | 471 | 636 | 856 | 1021 | 1186	WIDTH_HEIGHT,GAP	Larghezza di 11 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/12	FLOAT	366 | 516 | 696 | 936 | 1116 | 1296	WIDTH_HEIGHT,GAP	Larghezza di 12 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/2	FLOAT	41 | 66 | 96 | 136 | 166 | 196	WIDTH_HEIGHT,GAP	Larghezza di 2 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/3	FLOAT	73.5 | 111 | 156 | 216 | 261 | 306	WIDTH_HEIGHT,GAP	Larghezza di 3 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/4	FLOAT	106 | 156 | 216 | 296 | 356 | 416	WIDTH_HEIGHT,GAP	Larghezza di 4 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/5	FLOAT	138.5 | 201 | 276 | 376 | 451 | 526	WIDTH_HEIGHT,GAP	Larghezza di 5 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/6	FLOAT	171 | 246 | 336 | 456 | 546 | 636	WIDTH_HEIGHT,GAP	Larghezza di 6 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/7	FLOAT	203.5 | 291 | 396 | 536 | 641 | 746	WIDTH_HEIGHT,GAP	Larghezza di 7 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/8	FLOAT	236 | 336 | 456 | 616 | 736 | 856	WIDTH_HEIGHT,GAP	Larghezza di 8 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col-inner/9	FLOAT	268.5 | 381 | 516 | 696 | 831 | 966	WIDTH_HEIGHT,GAP	Larghezza di 9 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/1	FLOAT	32.5 | 45 | 60 | 80 | 95 | 110	WIDTH_HEIGHT,GAP	Larghezza di 1 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/10	FLOAT	325 | 450 | 600 | 800 | 950 | 1100	WIDTH_HEIGHT,GAP	Larghezza di 10 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/11	FLOAT	357.5 | 495 | 660 | 880 | 1045 | 1210	WIDTH_HEIGHT,GAP	Larghezza di 11 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/12	FLOAT	390 | 540 | 720 | 960 | 1140 | 1320	WIDTH_HEIGHT,GAP	Larghezza di 12 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/2	FLOAT	65 | 90 | 120 | 160 | 190 | 220	WIDTH_HEIGHT,GAP	Larghezza di 2 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/3	FLOAT	97.5 | 135 | 180 | 240 | 285 | 330	WIDTH_HEIGHT,GAP	Larghezza di 3 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/4	FLOAT	130 | 180 | 240 | 320 | 380 | 440	WIDTH_HEIGHT,GAP	Larghezza di 4 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/5	FLOAT	162.5 | 225 | 300 | 400 | 475 | 550	WIDTH_HEIGHT,GAP	Larghezza di 5 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/6	FLOAT	195 | 270 | 360 | 480 | 570 | 660	WIDTH_HEIGHT,GAP	Larghezza di 6 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/7	FLOAT	227.5 | 315 | 420 | 560 | 665 | 770	WIDTH_HEIGHT,GAP	Larghezza di 7 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/8	FLOAT	260 | 360 | 480 | 640 | 760 | 880	WIDTH_HEIGHT,GAP	Larghezza di 8 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
+Layout	BS/col/9	FLOAT	292.5 | 405 | 540 | 720 | 855 | 990	WIDTH_HEIGHT,GAP	Larghezza di 9 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.
 Layout	BS/container/default-width	FLOAT	-> Layout/BS/viewport/default-width | 540 | 720 | 960 | 1140 | 1320	WIDTH_HEIGHT	Bootstrap container width per Layout mode. sm–xxl mirror $container-max-widths; xs follows BS/viewport/default-width because Bootstrap has no xs max-width.
 Layout	BS/container/margin	FLOAT	-> Primitive/utility/rem/,75 | -> Primitive/utility/rem/,75 | -> Primitive/utility/rem/,75 | -> Primitive/utility/rem/,75 | -> Primitive/utility/rem/,75 | -> Primitive/utility/rem/,75	GAP	Half-gutter edge offset used by Figma layout grids; mirrors Bootstrap per-side container padding ($container-padding-x / 2) = 12px.
 Layout	BS/container/max-width	FLOAT	9999 | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width	WIDTH_HEIGHT	Maximum container constraint. xs is intentionally unbounded (9999); sm–xxl alias BS/container/default-width. Figma responsive guard, not a standalone Bootstrap scalar.
 Layout	BS/container/min-content-width	FLOAT	336 | 246 | 336 | 296 | 356 | 306	WIDTH_HEIGHT	Minimum content width within the container (excluding margins)
 Layout	BS/container/min-width	FLOAT	360 | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width | -> Layout/BS/container/default-width	WIDTH_HEIGHT	Minimum responsive-frame constraint. xs is 360px; sm–xxl alias BS/container/default-width. Figma-only canvas guard, not a direct Bootstrap token.
-Layout	BS/grid/column-count	FLOAT	6 | 6 | 12 | 12 | 12 | 12	GAP	Design-grid column count. xs/sm use 6 visualization columns; md–xxl use Bootstrap&#39;s 12. Do not read the compact grid as a change to $grid-columns.
+Layout	BS/grid/column-count	FLOAT	6 | 6 | 12 | 12 | 12 | 12	GAP	Colonne della griglia di DISEGNO, non del framework: Bootstrap 5 ha 12 colonne a ogni breakpoint (e la documentazione del kit lo dichiara, docs/responsive.shtml). Le 6 colonne di xs e sm sono una convenzione di redazione delle tavole e non vanno usate per l&#39;aritmetica delle larghezze, che resta su 12 (v. BS/col/*).
 Layout	BS/grid/gutter	FLOAT	-> Primitive/utility/rem/1,5 | -> Primitive/utility/rem/1,5 | -> Primitive/utility/rem/1,5 | -> Primitive/utility/rem/1,5 | -> Primitive/utility/rem/1,5 | -> Primitive/utility/rem/1,5	GAP	Bootstrap grid gutter: $grid-gutter-width = 1.5rem = 24px in every Layout mode.
 Layout	BS/spacer/0	FLOAT	0 | 0 | 0 | 0 | 0 | 0	GAP	Spacer 0 — no spacing (0px)
 Layout	BS/spacer/1	FLOAT	-> Primitive/utility/rem/,25 | -> Primitive/utility/rem/,25 | -> Primitive/utility/rem/,25 | -> Primitive/utility/rem/,25 | -> Primitive/utility/rem/,25 | -> Primitive/utility/rem/,25	GAP	Spacer level 1 — extra small spacing
@@ -60,13 +60,13 @@ Layout	BS/viewport/default-height	FLOAT	800 | 1133 | 1194 | 1366 | 912 | 1117	WI
 Layout	BS/viewport/default-width	FLOAT	414 | 744 | 834 | 1024 | 1368 | 1728	WIDTH_HEIGHT	Default viewport width for the current breakpoint
 Layout	BS/viewport/max-width	FLOAT	575 | 767 | 991 | 1199 | 1399 | 3000	WIDTH_HEIGHT	Maximum viewport width for the current breakpoint
 Layout	BS/viewport/min-width	FLOAT	360 | -> Layout/BS/breakpoint/width | -> Layout/BS/breakpoint/width | -> Layout/BS/breakpoint/width | -> Layout/BS/breakpoint/width | -> Layout/BS/breakpoint/width	WIDTH_HEIGHT	Minimum viewport width for the current breakpoint
-Layout	comp-card/default/card-max-width	FLOAT	-> Layout/BS/col-inner/10 | -> Layout/BS/col-inner/10 | -> Layout/BS/col-inner/6 | -> Layout/BS/col-inner/4 | -> Layout/BS/col-inner/4 | -> Layout/BS/col-inner/3	ALL_SCOPES	Maximum width constraint for card components
+Layout	comp-card/default/card-max-width	FLOAT	-> Layout/BS/col/12 | -> Layout/BS/col-inner/10 | -> Layout/BS/col-inner/6 | -> Layout/BS/col-inner/4 | -> Layout/BS/col-inner/4 | -> Layout/BS/col-inner/3	ALL_SCOPES	Larghezza massima della card. A xs è un TETTO, non una misura: sul DOM del kit la card sta a 336 su una tela da 360 e a 378 su una da 414 — due larghezze dentro lo stesso breakpoint che non coincidono, quindi lì la card è fluida e il numero serve solo a non farla uscire dal container (BS/col/12 = contenuto pieno). Da sm in su il valore è una frazione di colonna vera.
 Layout	comp-card/default/card-spacer	FLOAT	-> Layout/BS/spacer/3 | -> Layout/BS/spacer/3 | -> Layout/BS/spacer/3 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5 | -> Layout/BS/spacer/5	GAP	Internal spacing between card content elements
-Layout	comp-card/default/elevation/blur	FLOAT	-> Semantic/elevation/blur/1 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2	EFFECT_FLOAT	Card shadow blur radius
-Layout	comp-card/default/elevation/color	COLOR	-> Semantic/elevation/color/1 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2	EFFECT_COLOR	Card shadow color
-Layout	comp-card/default/elevation/spread	FLOAT	-> Semantic/elevation/spread/1 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2	EFFECT_FLOAT	Card shadow spread radius
-Layout	comp-card/default/elevation/x	FLOAT	-> Semantic/elevation/x/1 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2	EFFECT_FLOAT	Card shadow X offset
-Layout	comp-card/default/elevation/y	FLOAT	-> Semantic/elevation/y/1 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2	EFFECT_FLOAT	Card shadow Y offset
+Layout	comp-card/default/elevation/blur	FLOAT	-> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2 | -> Semantic/elevation/blur/2	EFFECT_FLOAT	Card shadow blur radius
+Layout	comp-card/default/elevation/color	COLOR	-> Semantic/elevation/color/2 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2 | -> Semantic/elevation/color/2	EFFECT_COLOR	Card shadow color
+Layout	comp-card/default/elevation/spread	FLOAT	-> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2 | -> Semantic/elevation/spread/2	EFFECT_FLOAT	Card shadow spread radius
+Layout	comp-card/default/elevation/x	FLOAT	-> Semantic/elevation/x/2 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2 | -> Semantic/elevation/x/2	EFFECT_FLOAT	Card shadow X offset
+Layout	comp-card/default/elevation/y	FLOAT	-> Semantic/elevation/y/2 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2 | -> Semantic/elevation/y/2	EFFECT_FLOAT	Card shadow Y offset
 Layout	comp-card/spacer/x	FLOAT	-> Layout/BS/spacer/3 | -> Layout/BS/spacer/3 | -> Layout/BS/spacer/3 | -> Layout/BS/spacer/3 | -> Layout/BS/spacer/3 | -> Layout/BS/spacer/3	GAP	Horizontal card content padding; aliases Bootstrap spacer 3 (16px).
 Layout	comp-footer/breakpoint	STRING	xs | xs | xs | md | md | md	ALL_SCOPES	Current breakpoint for footer layout adaptation
 Layout	comp-graph/breakpoint	STRING	xs | xs | md | md | md | md	ALL_SCOPES	Current breakpoint for graph/chart component layout
@@ -86,7 +86,7 @@ Layout	global/default-spacer	FLOAT	-> Layout/BS/spacer/5 | -> Layout/BS/spacer/5
 Layout	headings/font-size/display-5	FLOAT	-> Primitive/text/font-size/2 | -> Primitive/text/font-size/2 | -> Primitive/text/font-size/2 | -> Primitive/text/font-size/2 | -> Primitive/text/font-size/2 | -> Primitive/text/font-size/2	ALL_SCOPES	
 Layout	headings/font-size/display-6	FLOAT	-> Primitive/text/font-size/3 | -> Primitive/text/font-size/3 | -> Primitive/text/font-size/3 | -> Primitive/text/font-size/3 | -> Primitive/text/font-size/3 | -> Primitive/text/font-size/3	ALL_SCOPES	
 Layout	headings/font-size/heading-1	FLOAT	-> Primitive/text/font-size/5 | -> Primitive/text/font-size/5 | -> Primitive/text/font-size/5 | -> Primitive/text/font-size/5 | -> Primitive/text/font-size/5 | -> Primitive/text/font-size/5	ALL_SCOPES	
-Layout	headings/font-size/heading-2	FLOAT	-> Primitive/text/font-size/7 | -> Primitive/text/font-size/7 | -> Primitive/text/font-size/6 | -> Primitive/text/font-size/6 | -> Primitive/text/font-size/6 | -> Primitive/text/font-size/6	FONT_SIZE	Font size for heading level 2 (responsive per breakpoint)
+Layout	headings/font-size/heading-2	FLOAT	-> Primitive/text/font-size/7 | -> Primitive/text/font-size/7 | -> Primitive/text/font-size/7 | -> Primitive/text/font-size/7 | -> Primitive/text/font-size/7 | -> Primitive/text/font-size/7	FONT_SIZE	h2 = 1.75rem (28px) in ogni breakpoint. I 32px del kit valgono SOLO per .module-intro .module-heading h2 da md in su: quelli stanno in mod-intro/heading-2/font-size.
 Layout	headings/font-size/heading-3	FLOAT	-> Primitive/text/font-size/8 | -> Primitive/text/font-size/8 | -> Primitive/text/font-size/8 | -> Primitive/text/font-size/8 | -> Primitive/text/font-size/8 | -> Primitive/text/font-size/8	ALL_SCOPES	
 Layout	headings/font-size/heading-4	FLOAT	-> Primitive/utility/rem/1,25 | -> Primitive/utility/rem/1,25 | -> Primitive/utility/rem/1,25 | -> Primitive/utility/rem/1,25 | -> Primitive/utility/rem/1,25 | -> Primitive/utility/rem/1,25	ALL_SCOPES	
 Layout	headings/font-size/heading-5	FLOAT	-> Primitive/utility/rem/1 | -> Primitive/utility/rem/1 | -> Primitive/utility/rem/1 | -> Primitive/utility/rem/1 | -> Primitive/utility/rem/1 | -> Primitive/utility/rem/1	ALL_SCOPES	
@@ -105,6 +105,7 @@ Layout	mod-intro/background/breakpoint	STRING	xs | xs | xs | lg | lg | lg	ALL_SC
 Layout	mod-intro/boxed/breakpoint	STRING	xs | sm | md | lg | lg | lg	ALL_SCOPES	Current breakpoint for boxed intro layout adaptation
 Layout	mod-intro/boxed/col-spacing	FLOAT	0 | 0 | 0 | -> Layout/BS/spacer/7 | -> Layout/BS/spacer/7 | -> Layout/BS/spacer/8	GAP	Column spacing in boxed intro two-column layout
 Layout	mod-intro/default/show-breadcrumbs	BOOLEAN	false | false | false | true | true | true	ALL_SCOPES	Toggle breadcrumb navigation visibility in intro module
+Layout	mod-intro/heading-2/font-size	FLOAT	-> Primitive/text/font-size/7 | -> Primitive/text/font-size/7 | -> Primitive/text/font-size/6 | -> Primitive/text/font-size/6 | -> Primitive/text/font-size/6 | -> Primitive/text/font-size/6	FONT_SIZE	Il titolo del modulo intro: 28px fino a sm, 32px da md in su (@media min-width 768px .module-intro .module-heading h2 { font-size: 2rem }).
 Layout	mod-intro/headings/width	FLOAT	-> Layout/BS/col-inner/12 | -> Layout/BS/col-inner/12 | -> Layout/BS/col-inner/12 | -> Layout/BS/col-inner/5 | -> Layout/BS/col-inner/5 | -> Layout/BS/col-inner/5	WIDTH_HEIGHT	Maximum width of heading text in intro module
 Layout	mod-lancio/breakpoint	STRING	xs | xs | xs | lg | lg | lg	ALL_SCOPES	Current breakpoint for lancio (launch/hero) module layout
 Layout	mod-masonry-gallery/show-2nd-col	BOOLEAN	false | false | true | true | true | true	ALL_SCOPES	Show second column in masonry gallery grid
@@ -261,12 +262,11 @@ Semantic	colors/neutral/70	COLOR	-> Primitive/colors/greyscale/70	ALL_SCOPES	Lig
 Semantic	colors/neutral/80	COLOR	-> Primitive/colors/greyscale/80	ALL_SCOPES	Light neutral (L80), input borders and dividers
 Semantic	colors/neutral/90	COLOR	-> Primitive/colors/greyscale/90	ALL_SCOPES	Very light neutral (L90), subtle background differentiation
 Semantic	colors/neutral/95	COLOR	-> Primitive/colors/greyscale/95	ALL_SCOPES	Near-white neutral (L95), alternate section backgrounds
-Semantic	colors/neutral/97	COLOR	-> (id VariableID:2790:3049 non risolto)	ALL_SCOPES	
 Semantic	colors/neutral/97	COLOR	-> Primitive/colors/greyscale/97	FRAME_FILL,SHAPE_FILL,TEXT_FILL,STROKE_COLOR	Neutral 97 surface, border and inverted-text role backed by $color_neutral_97.
-Semantic	colors/neutral/98	COLOR	-> (id VariableID:4418:33994 non risolto)	ALL_SCOPES	
 Semantic	colors/neutral/98	COLOR	-> Primitive/colors/greyscale/98	FRAME_FILL,SHAPE_FILL	Subtle neutral surface backed by $color_neutral_98.
 Semantic	colors/neutral/99	COLOR	-> Primitive/colors/greyscale/99	ALL_SCOPES	Almost white neutral (L99), page background
 Semantic	colors/primary/25	COLOR	-> Primitive/colors/ultramarine-blue/25	ALL_SCOPES	Primary color at L25, darkest brand shade for high-contrast elements
+Semantic	colors/primary/30	COLOR	-> Primitive/colors/ultramarine-blue/30	ALL_SCOPES	Primary a L30 (#03338f). È il blu dell&#39;interfaccia del kit: $color_primary_25, 63 usi nelle scss — bottoni, etichette, icone, bordi, testi primari. Non confondere con primary/25 (#00297a), che nel kit vale solo per .tag-dot.
 Semantic	colors/primary/33	COLOR	-> Primitive/colors/ultramarine-blue/33	ALL_SCOPES	Primary color at L33, core brand color for interactive elements
 Semantic	colors/primary/50	COLOR	-> Primitive/colors/ultramarine-blue/50	ALL_SCOPES	Primary color at L50, mid tone for links and active indicators
 Semantic	colors/primary/60	COLOR	-> Primitive/colors/ultramarine-blue/60	ALL_SCOPES	Primary color at L60, lighter primary for hover states
@@ -287,47 +287,47 @@ Semantic	elevation/x/1	FLOAT	-> Primitive/shadow/direction/1	ALL_SCOPES	Elevatio
 Semantic	elevation/x/2	FLOAT	-> Primitive/shadow/direction/0	ALL_SCOPES	Elevation level 2 — X offset for prominent shadow
 Semantic	elevation/y/1	FLOAT	-> Primitive/shadow/direction/1	ALL_SCOPES	Elevation level 1 — Y offset for subtle shadow
 Semantic	elevation/y/2	FLOAT	-> Primitive/shadow/direction/2	ALL_SCOPES	Elevation level 2 — Y offset for prominent shadow
-Theme	atom-accordion/element-bottom-border/active	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	STROKE_COLOR	Active/expanded accordion item border color
+Theme	atom-accordion/element-bottom-border/active	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	STROKE_COLOR	Active/expanded accordion item border color
 Theme	atom-accordion/element-bottom-border/default	COLOR	-> Semantic/colors/neutral/80 | -> Semantic/colors/neutral/40	STROKE_COLOR	Default bottom border color for accordion items
 Theme	atom-breadcrumbs/darker	COLOR	-> Semantic/colors/neutral/10 | -> Semantic/colors/neutral/100	TEXT_FILL	Breadcrumb current/active item text color
 Theme	atom-breadcrumbs/link	COLOR	-> Semantic/colors/neutral/30 | -> Semantic/colors/neutral/100	TEXT_FILL	Breadcrumb link text color
 Theme	atom-button/border/corner	FLOAT	-> Semantic/corner/full | -> Semantic/corner/full	CORNER_RADIUS	Button border corner radius
-Theme	atom-button/border/default	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/subtle/97	STROKE_COLOR	Default button border color (outline variant)
+Theme	atom-button/border/default	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/subtle/97	STROKE_COLOR	Default button border color (outline variant)
 Theme	atom-button/border/hover	COLOR	-> Semantic/colors/primary/50 | -> Primitive/colors/ultramarine-blue/60	STROKE_COLOR	Button border color on hover
 Theme	atom-button/border/lighter	COLOR	-> Semantic/colors/neutral/80 | -> Semantic/colors/neutral/90	STROKE_COLOR	Light button border for subtle variants
-Theme	atom-button/border/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	STROKE_COLOR	Primary button border color
+Theme	atom-button/border/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	STROKE_COLOR	Primary button border color
 Theme	atom-button/border/width	FLOAT	-> Semantic/border/default | -> Semantic/border/default	STROKE_FLOAT	Button border stroke width
-Theme	atom-button/icon/accent	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/primary/25	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color for accent/secondary buttons
+Theme	atom-button/icon/accent	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/primary/30	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color for accent/secondary buttons
 Theme	atom-button/icon/accent-hover	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/50	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color for accent button on hover
 Theme	atom-button/icon/disabled	COLOR	-> Semantic/colors/neutral/80 | -> Semantic/colors/neutral/60	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color for disabled buttons
 Theme	atom-button/icon/hover	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/60	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color on button hover
-Theme	atom-button/icon/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/primary/25	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color for buttons on dark backgrounds
-Theme	atom-button/icon/inverted-accent	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/primary/25	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Accent icon on dark backgrounds
+Theme	atom-button/icon/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/primary/30	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color for buttons on dark backgrounds
+Theme	atom-button/icon/inverted-accent	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/primary/30	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Accent icon on dark backgrounds
 Theme	atom-button/icon/inverted-hover	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Inverted button icon color on hover
-Theme	atom-button/icon/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color inside primary buttons
+Theme	atom-button/icon/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color inside primary buttons
 Theme	atom-button/surface/accent	COLOR	-> Semantic/colors/accent/87 | -> Semantic/colors/accent/87	FRAME_FILL	Accent/secondary button background
 Theme	atom-button/surface/accent-hover	COLOR	-> Semantic/colors/accent/95 | -> Semantic/colors/accent/95	FRAME_FILL	Accent button background on hover
 Theme	atom-button/surface/disabled	COLOR	-> Semantic/colors/subtle/97 | -> Semantic/colors/neutral/40	FRAME_FILL	Disabled button background
 Theme	atom-button/surface/hover	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/50	FRAME_FILL	Button background on hover
 Theme	atom-button/surface/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/neutral/100	FRAME_FILL	Button background for dark surfaces
-Theme	atom-button/surface/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	FRAME_FILL	Primary button background fill
+Theme	atom-button/surface/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	FRAME_FILL	Primary button background fill
 Theme	atom-button/surface/transparent	COLOR	#03338f33 | #ffffff99	FRAME_FILL	Transparent button background (ghost variant)
 Theme	atom-dot/active	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL	Active pagination dot color (current page)
 Theme	atom-dot/default	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/80	FRAME_FILL,SHAPE_FILL	Default pagination dot color (inactive)
 Theme	atom-dot/hover	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/50	FRAME_FILL,SHAPE_FILL	Pagination dot color on hover
 Theme	atom-icon/active	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/60	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Active/selected icon color
-Theme	atom-icon/default	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Default icon color
-Theme	atom-icon/lighter	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/primary/25	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Lighter icon for secondary contexts
-Theme	atom-label/accent	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/primary/25	TEXT_FILL	Accent colored label
+Theme	atom-icon/default	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Default icon color
+Theme	atom-icon/lighter	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/primary/30	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Lighter icon for secondary contexts
+Theme	atom-label/accent	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/primary/30	TEXT_FILL	Accent colored label
 Theme	atom-label/accent-hover	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/50	TEXT_FILL	Accent label on hover
 Theme	atom-label/default	COLOR	-> Semantic/colors/neutral/10 | -> Semantic/colors/neutral/100	TEXT_FILL	Default label text color
 Theme	atom-label/disabled	COLOR	-> Semantic/colors/neutral/80 | -> Semantic/colors/neutral/70	TEXT_FILL	Disabled label text color
 Theme	atom-label/hover	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/60	TEXT_FILL	Label color on hover
-Theme	atom-label/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/primary/25	TEXT_FILL	Label color on dark backgrounds
+Theme	atom-label/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/primary/30	TEXT_FILL	Label color on dark backgrounds
 Theme	atom-label/inverted-hover	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/neutral/100	TEXT_FILL	Inverted label color on hover
 Theme	atom-label/lighter	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/neutral/95	TEXT_FILL	Lighter label for tertiary information
-Theme	atom-label/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary colored label text
-Theme	atom-selection-element/default	COLOR	-> Primitive/colors/ultramarine-blue/25 | -> Primitive/colors/white/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Default checkbox/radio border color
+Theme	atom-label/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary colored label text
+Theme	atom-selection-element/default	COLOR	-> Semantic/colors/primary/30 | -> Primitive/colors/white/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Default checkbox/radio border color
 Theme	atom-selection-element/error	COLOR	-> Semantic/colors/feedback/alert-40 | -> Semantic/colors/feedback/alert-40	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Selection element in error state
 Theme	atom-selection-element/inverted	COLOR	-> Primitive/colors/white/100 | -> Primitive/colors/white/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Checkbox/radio on dark backgrounds
 Theme	atom-selection-element/valid	COLOR	-> Semantic/colors/feedback/success-40 | -> Semantic/colors/feedback/success-40	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Selection element in valid/checked state
@@ -335,16 +335,16 @@ Theme	atom-selection-element/warning	COLOR	-> Semantic/colors/feedback/evidence-
 Theme	atom-separator/default	COLOR	-> Semantic/colors/neutral/90 | -> Semantic/colors/neutral/60	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Default horizontal/vertical separator color
 Theme	atom-stock-pill/negative	COLOR	-> Semantic/colors/neutral/30 | -> Semantic/colors/neutral/30	ALL_SCOPES	Negative stock change indicator (red)
 Theme	atom-stock-pill/positive	COLOR	-> Semantic/colors/feedback/success-40 | -> Semantic/colors/feedback/success-40	FRAME_FILL	Positive stock change indicator (green)
-Theme	atom-tab/active-indicator/default	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Color of the active tab indicator line
+Theme	atom-tab/active-indicator/default	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Color of the active tab indicator line
 Theme	atom-tab/active-indicator/width	FLOAT	-> Semantic/border/default | -> Semantic/border/default	WIDTH_HEIGHT	Width/thickness of the active tab indicator
-Theme	atom-textblock-element/border/evidence	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	STROKE_COLOR	Left border accent for evidence/info text blocks
+Theme	atom-textblock-element/border/evidence	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	STROKE_COLOR	Left border accent for evidence/info text blocks
 Theme	atom-textblock-element/border/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/neutral/100	STROKE_COLOR	Left border for text blocks on dark surfaces
 Theme	base-text/darker	COLOR	-> Semantic/colors/neutral/10 | -> Semantic/colors/neutral/100	TEXT_FILL	Darker text variant for emphasized content
 Theme	base-text/default	COLOR	-> Semantic/colors/neutral/30 | -> Semantic/colors/neutral/99	TEXT_FILL	Default body text color
 Theme	base-text/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/neutral/100	TEXT_FILL	Inverted text color for dark surfaces
 Theme	base-text/lighter	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/neutral/90	TEXT_FILL	Lighter text for secondary/tertiary content
 Theme	base-text/link	COLOR	-> Semantic/colors/primary/33 | -> Semantic/colors/accent/87	TEXT_FILL	Text color for hyperlinks and interactive text
-Theme	base-text/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary-colored text for brand emphasis
+Theme	base-text/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary-colored text for brand emphasis
 Theme	body/background/alt	COLOR	-> Semantic/colors/neutral/95 | #142850	FRAME_FILL	Alternate background for section differentiation
 Theme	body/background/alt-2	COLOR	-> Semantic/colors/subtle/97 | #142850	FRAME_FILL	Second alternate background for deeper nesting
 Theme	body/background/default	COLOR	-> Semantic/colors/neutral/100 | #001133	FRAME_FILL	Default page background color
@@ -356,13 +356,13 @@ Theme	comp-card/icon/accent	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/co
 Theme	comp-card/icon/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Inverted icon color for cards on dark surfaces
 Theme	comp-card/icon/lighter	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Lighter icon within cards for secondary actions
 Theme	comp-card/icon/linked	COLOR	-> Semantic/colors/primary/33 | -> Semantic/colors/accent/87	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Icon color for linked/clickable card indicators
-Theme	comp-card/icon/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Primary icon color within cards
+Theme	comp-card/icon/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Primary icon color within cards
 Theme	comp-card/spacer/x	FLOAT	-> Layout/BS/spacer/3 | -> Layout/BS/spacer/3	GAP	
 Theme	comp-card/surface/accent	COLOR	-> Semantic/colors/accent/87 | -> Semantic/colors/accent/87	FRAME_FILL	Accent-colored card background
 Theme	comp-card/surface/background-transparent	COLOR	#fafcfee0 | #0d1d3de0	FRAME_FILL	Transparent card background for ghost cards
 Theme	comp-card/surface/default	COLOR	-> Semantic/colors/neutral/100 | #0d1d3d	FRAME_FILL	Default card background color
 Theme	comp-card/surface/hover	COLOR	#ffffff33 | #ffffff33	FRAME_FILL	Card background on hover/focus
-Theme	comp-card/surface/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/primary/25	FRAME_FILL	Primary-colored card background
+Theme	comp-card/surface/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/primary/30	FRAME_FILL	Primary-colored card background
 Theme	comp-card/text/accent	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/neutral/40	TEXT_FILL	Accent text color within cards
 Theme	comp-card/text/darker	COLOR	-> Theme/base-text/darker | -> Semantic/colors/neutral/100	TEXT_FILL	Darker text in cards for emphasis
 Theme	comp-card/text/default	COLOR	-> Theme/base-text/default | -> Semantic/colors/neutral/99	TEXT_FILL	Default text color within cards
@@ -370,7 +370,7 @@ Theme	comp-card/text/inverted	COLOR	-> Semantic/colors/neutral/99 | -> Semantic/
 Theme	comp-card/text/lighter	COLOR	-> Theme/base-text/lighter | -> Semantic/colors/neutral/95	TEXT_FILL	Lighter text in cards for secondary info
 Theme	comp-card/text/link	COLOR	-> Semantic/colors/primary/33 | -> Semantic/colors/accent/87	TEXT_FILL	Link text color within cards
 Theme	comp-card/text/paragraph-spacing	FLOAT	-> Layout/BS/spacer/1 | -> Layout/BS/spacer/1	PARAGRAPH_SPACING	Paragraph spacing for card text content
-Theme	comp-card/text/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary-colored text in cards
+Theme	comp-card/text/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary-colored text in cards
 Theme	comp-header/icon/background-default	COLOR	-> Semantic/colors/accent/95 | -> Semantic/colors/accent/95	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Background fill for header icon buttons
 Theme	comp-header/icon/background-hover	COLOR	-> Semantic/colors/neutral/100 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Background fill for header icon on hover
 Theme	comp-header/icon/default	COLOR	-> Semantic/colors/neutral/10 | -> Semantic/colors/neutral/100	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Default header icon color
@@ -379,7 +379,7 @@ Theme	comp-header/text/active	COLOR	-> Semantic/colors/primary/33 | -> Semantic/
 Theme	comp-header/text/active-indicator	COLOR	-> Semantic/colors/primary/33 | -> Semantic/colors/neutral/100	TEXT_FILL	Color of the active page indicator in header nav
 Theme	comp-header/text/default	COLOR	-> Semantic/colors/neutral/10 | -> Semantic/colors/neutral/100	TEXT_FILL	Default header navigation text color
 Theme	comp-header/text/hover	COLOR	-> Semantic/colors/primary/50 | -> Semantic/colors/primary/50	TEXT_FILL	Header navigation text on hover
-Theme	comp-input/field-border/active	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/accent/87	STROKE_COLOR	Input border when focused/active
+Theme	comp-input/field-border/active	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/accent/87	STROKE_COLOR	Input border when focused/active
 Theme	comp-input/field-border/default	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/neutral/90	STROKE_COLOR	Default input border color
 Theme	comp-input/field-border/error	COLOR	-> Semantic/colors/feedback/alert-40 | -> Semantic/colors/feedback/alert-40	STROKE_COLOR	Input border in error state
 Theme	comp-input/field-border/valid	COLOR	-> Semantic/colors/feedback/success-40 | -> Semantic/colors/feedback/success-40	STROKE_COLOR	Input border in valid state
@@ -407,14 +407,14 @@ Theme	comp-intestazione/inverted	COLOR	-> Semantic/colors/neutral/100 | -> Seman
 Theme	comp-intestazione/lighter	COLOR	-> Semantic/colors/neutral/30 | -> Semantic/colors/neutral/90	TEXT_FILL	Lighter section heading for subtitles
 Theme	comp-intestazione/link	COLOR	-> Semantic/colors/primary/33 | -> Semantic/colors/accent/87	TEXT_FILL	Link color within section headings
 Theme	comp-intestazione/paragraph-spacing	FLOAT	-> Layout/BS/spacer/3 | -> Layout/BS/spacer/3	PARAGRAPH_SPACING	Paragraph spacing in section heading blocks
-Theme	comp-intestazione/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary-colored section heading
+Theme	comp-intestazione/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/100	TEXT_FILL	Primary-colored section heading
 Theme	comp-intestazione/separator	COLOR	-> Semantic/colors/accent/87 | -> Semantic/colors/accent/87	FRAME_FILL	Separator line color in section headings
 Theme	comp-intro/abstract/surface	COLOR	-> Semantic/colors/neutral/98 | -> Theme/body/background/alt	FRAME_FILL	Background color of the intro abstract area
 Theme	comp-intro/abstract/text	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/neutral/97	TEXT_FILL	Text color in the intro abstract block
 Theme	comp-intro/headings-col/surface	COLOR	#fafcfee0 | #fafcfee0	FRAME_FILL	Background surface for the intro headings column
 Theme	comp-intro/text/default	COLOR	-> Semantic/colors/neutral/20 | -> Semantic/colors/neutral/100	TEXT_FILL	Default text color in intro module
 Theme	comp-intro/text/lighter	COLOR	-> Semantic/colors/neutral/40 | -> Semantic/colors/neutral/99	TEXT_FILL	Lighter text in intro for supporting content
-Theme	comp-intro/text/primary	COLOR	-> Semantic/colors/primary/25 | -> Semantic/colors/neutral/99	TEXT_FILL	Primary-colored text in intro module
+Theme	comp-intro/text/primary	COLOR	-> Semantic/colors/primary/30 | -> Semantic/colors/neutral/99	TEXT_FILL	Primary-colored text in intro module
 Theme	comp-nav-v/active-indicator	COLOR	-> Semantic/colors/primary/33 | -> Semantic/colors/accent/87	FRAME_FILL,SHAPE_FILL,STROKE_COLOR	Active indicator color for vertical navigation items
 Theme	comp-visual/surface/accent	COLOR	-> Semantic/colors/accent/87 | -> Semantic/colors/accent/87	FRAME_FILL	Accent surface color for the visual/hero module
 Theme	utility-browser/foreground/default	COLOR	-> Semantic/colors/neutral/10 | -> Semantic/colors/neutral/100	SHAPE_FILL,TEXT_FILL,STROKE_COLOR	Foreground for Safari browser mock chrome: brand navy in light mode, white in dark mode.

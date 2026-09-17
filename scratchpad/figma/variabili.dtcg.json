@@ -6,11 +6,11 @@
       "fileKey": "O5pxcEoEBZW5F8VgBo6LiT",
       "modo": "(primo modo di ogni collection)",
       "modePerCollection": {
-        "Semantic": "Mode 1",
-        "Theme": "light",
         "Primitive": "Mode 1",
+        "Theme": "light",
+        "Layout": "xs",
         "Data": "Mode 1",
-        "Layout": "xs"
+        "Semantic": "Mode 1"
       },
       "modi": [
         "Mode 1",
@@ -24,2256 +24,20 @@
         "xxl"
       ],
       "collections": [
-        "Semantic",
-        "Theme",
         "Primitive",
+        "Theme",
+        "Layout",
         "Data",
-        "Layout"
+        "Semantic"
       ],
       "dichiarate": 419,
-      "emesse": 417,
-      "rifiutate": 2,
-      "rifiuti": [
-        {
-          "token": "Semantic/colors/neutral/97",
-          "perche": "alias verso VariableID:2790:3049, non presente fra le variabili del file (remota o cancellata-ma-ancora-legata)"
-        },
-        {
-          "token": "Semantic/colors/neutral/98",
-          "perche": "alias verso VariableID:4418:33994, non presente fra le variabili del file (remota o cancellata-ma-ancora-legata)"
-        }
-      ],
+      "emesse": 419,
+      "rifiutate": 0,
+      "rifiuti": [],
       "avvertenza": "stili di testo ed effetto NON sono variabili: sono compositi senza modi e non compaiono qui."
     }
   },
   "tokens": {
-    "Semantic": {
-      "border": {
-        "none": {
-          "$value": "{Primitive.stroke.0}",
-          "$type": "number",
-          "$description": "No border width (0px)",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        },
-        "thin": {
-          "$value": "{Primitive.stroke.1}",
-          "$type": "number",
-          "$description": "Thin border, subtle separation between elements",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        },
-        "default": {
-          "$value": "{Primitive.stroke.2}",
-          "$type": "number",
-          "$description": "Default border width, standard input and card borders",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        },
-        "medium": {
-          "$value": "{Primitive.stroke.3}",
-          "$type": "number",
-          "$description": "Medium border, emphasized interactive elements",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        },
-        "thick": {
-          "$value": "{Primitive.stroke.4}",
-          "$type": "number",
-          "$description": "Thick border, heavy emphasis and active indicators",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        }
-      },
-      "colors": {
-        "primary": {
-          "25": {
-            "$value": "{Primitive.colors.ultramarine-blue.25}",
-            "$type": "color",
-            "$description": "Primary color at L25, darkest brand shade for high-contrast elements",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "33": {
-            "$value": "{Primitive.colors.ultramarine-blue.33}",
-            "$type": "color",
-            "$description": "Primary color at L33, core brand color for interactive elements",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "50": {
-            "$value": "{Primitive.colors.ultramarine-blue.50}",
-            "$type": "color",
-            "$description": "Primary color at L50, mid tone for links and active indicators",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "60": {
-            "$value": "{Primitive.colors.ultramarine-blue.60}",
-            "$type": "color",
-            "$description": "Primary color at L60, lighter primary for hover states",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          }
-        },
-        "brand": {
-          "giallo-poste": {
-            "$value": "{colors.🎨 Brand.PosteItaliane.pantone-3965-c}",
-            "$type": "color",
-            "$description": "Poste Italiane brand yellow (Giallo Poste)",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "blu-poste": {
-            "$value": "{colors.🎨 Brand.PosteItaliane.pantone-2728-c}",
-            "$type": "color",
-            "$description": "Poste Italiane brand blue (Blu Poste)",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          }
-        },
-        "accent": {
-          "87": {
-            "$value": "{Primitive.colors.luminous-yellow.87}",
-            "$type": "color",
-            "$description": "Accent color at L87, used for highlighted surfaces and badges",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "95": {
-            "$value": "{Primitive.colors.luminous-yellow.95}",
-            "$type": "color",
-            "$description": "Accent color at L95, subtle accent tint for backgrounds",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          }
-        },
-        "neutral": {
-          "10": {
-            "$value": "{Primitive.colors.greyscale.10}",
-            "$type": "color",
-            "$description": "Darkest neutral (L10), primary text on light backgrounds",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "20": {
-            "$value": "{Primitive.colors.greyscale.20}",
-            "$type": "color",
-            "$description": "Dark neutral text role backed by $color_neutral_20.",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ],
-                "codeSyntax": {
-                  "WEB": "$color_neutral_20"
-                }
-              }
-            }
-          },
-          "30": {
-            "$value": "{Primitive.colors.greyscale.30}",
-            "$type": "color",
-            "$description": "Dark neutral (L30), secondary text and strong borders",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "40": {
-            "$value": "{Primitive.colors.greyscale.40}",
-            "$type": "color",
-            "$description": "Medium-dark neutral (L40), tertiary text and placeholder content",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "60": {
-            "$value": "{Primitive.colors.greyscale.60}",
-            "$type": "color",
-            "$description": "Mid neutral (L60), disabled content and subtle icons",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "70": {
-            "$value": "{Primitive.colors.greyscale.70}",
-            "$type": "color",
-            "$description": "Light-mid neutral (L70), decorative borders",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "80": {
-            "$value": "{Primitive.colors.greyscale.80}",
-            "$type": "color",
-            "$description": "Light neutral (L80), input borders and dividers",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "90": {
-            "$value": "{Primitive.colors.greyscale.90}",
-            "$type": "color",
-            "$description": "Very light neutral (L90), subtle background differentiation",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "95": {
-            "$value": "{Primitive.colors.greyscale.95}",
-            "$type": "color",
-            "$description": "Near-white neutral (L95), alternate section backgrounds",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "97": {
-            "$value": "{Primitive.colors.greyscale.97}",
-            "$type": "color",
-            "$description": "Neutral 97 surface, border and inverted-text role backed by $color_neutral_97.",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "TEXT_FILL",
-                  "STROKE_COLOR"
-                ],
-                "codeSyntax": {
-                  "WEB": "$color_neutral_97"
-                }
-              }
-            }
-          },
-          "98": {
-            "$value": "{Primitive.colors.greyscale.98}",
-            "$type": "color",
-            "$description": "Subtle neutral surface backed by $color_neutral_98.",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL"
-                ],
-                "codeSyntax": {
-                  "WEB": "$color_neutral_98"
-                }
-              }
-            }
-          },
-          "99": {
-            "$value": "{Primitive.colors.greyscale.99}",
-            "$type": "color",
-            "$description": "Almost white neutral (L99), page background",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          },
-          "100": {
-            "$value": "{Primitive.colors.white.100}",
-            "$type": "color",
-            "$description": "Pure white neutral, card and modal surfaces",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          }
-        },
-        "subtle": {
-          "97": {
-            "$value": "{Primitive.colors.ice-blue.97}",
-            "$type": "color",
-            "$description": "Subtle background (L97), secondary surface layer",
-            "$extensions": {
-              "com.figma": {
-                "hiddenFromPublishing": true
-              }
-            }
-          }
-        },
-        "feedback": {
-          "alert-40": {
-            "$value": "{Primitive.colors.red.40}",
-            "$type": "color",
-            "$description": "Alert/error red, communicates critical issues and destructive actions"
-          },
-          "success-40": {
-            "$value": "{Primitive.colors.forest-green.40}",
-            "$type": "color",
-            "$description": "Success green, communicates positive outcomes and confirmations"
-          },
-          "evidence-40": {
-            "$value": "{Primitive.colors.orange.50}",
-            "$type": "color",
-            "$description": "Evidence/info purple, communicates informational highlights"
-          }
-        }
-      },
-      "corner": {
-        "straight": {
-          "$value": "{Primitive.radius.0}",
-          "$type": "number",
-          "$description": "No corner radius (0px), sharp 90° corners",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        },
-        "subtle": {
-          "$value": "{Primitive.radius.1}",
-          "$type": "number",
-          "$description": "Subtle corner radius, minimal rounding for large containers",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true
-            }
-          }
-        },
-        "rounded": {
-          "$value": "{Primitive.radius.2}",
-          "$type": "number",
-          "$description": "Rounded corners, standard rounding for cards and inputs",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true
-            }
-          }
-        },
-        "smooth": {
-          "$value": "{Primitive.radius.3}",
-          "$type": "number",
-          "$description": "Smooth rounded corners, pronounced rounding for buttons and chips",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        },
-        "full": {
-          "$value": "{Primitive.radius.5}",
-          "$type": "number",
-          "$description": "Fully rounded corners, pill-shaped or circular elements",
-          "$extensions": {
-            "com.figma": {
-              "unitless": true,
-              "hiddenFromPublishing": true
-            }
-          }
-        },
-        "pill": {
-          "$value": "{Primitive.radius.pill}",
-          "$type": "number",
-          "$description": "Angolo completamente stondato (.rounded-pill). Non confondere con corner/full, che vale 32px.",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "CORNER_RADIUS"
-              ],
-              "unitless": true
-            }
-          }
-        }
-      },
-      "elevation": {
-        "x": {
-          "1": {
-            "$value": "{Primitive.shadow.direction.1}",
-            "$type": "number",
-            "$description": "Elevation level 1 — X offset for subtle shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          },
-          "2": {
-            "$value": "{Primitive.shadow.direction.0}",
-            "$type": "number",
-            "$description": "Elevation level 2 — X offset for prominent shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          }
-        },
-        "y": {
-          "1": {
-            "$value": "{Primitive.shadow.direction.1}",
-            "$type": "number",
-            "$description": "Elevation level 1 — Y offset for subtle shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          },
-          "2": {
-            "$value": "{Primitive.shadow.direction.2}",
-            "$type": "number",
-            "$description": "Elevation level 2 — Y offset for prominent shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          }
-        },
-        "blur": {
-          "1": {
-            "$value": "{Primitive.shadow.blur.1}",
-            "$type": "number",
-            "$description": "Elevation level 1 — blur radius for subtle shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          },
-          "2": {
-            "$value": "{Primitive.shadow.blur.1}",
-            "$type": "number",
-            "$description": "Elevation level 2 — blur radius for prominent shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          }
-        },
-        "spread": {
-          "1": {
-            "$value": "{Primitive.shadow.spread.0}",
-            "$type": "number",
-            "$description": "Elevation level 1 — spread for subtle shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          },
-          "2": {
-            "$value": "{Primitive.shadow.spread.0}",
-            "$type": "number",
-            "$description": "Elevation level 2 — spread for prominent shadow",
-            "$extensions": {
-              "com.figma": {
-                "unitless": true
-              }
-            }
-          }
-        },
-        "color": {
-          "1": {
-            "$value": "{Primitive.shadow.color.1}",
-            "$type": "color",
-            "$description": "Elevation level 1 — shadow color (light)"
-          },
-          "2": {
-            "$value": "{Primitive.shadow.color.2}",
-            "$type": "color",
-            "$description": "Elevation level 2 — shadow color (darker)"
-          }
-        }
-      }
-    },
-    "Theme": {
-      "base-text": {
-        "default": {
-          "$value": "{Semantic.colors.neutral.30}",
-          "$type": "color",
-          "$description": "Default body text color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "darker": {
-          "$value": "{Semantic.colors.neutral.10}",
-          "$type": "color",
-          "$description": "Darker text variant for emphasized content",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "inverted": {
-          "$value": "{Semantic.colors.neutral.100}",
-          "$type": "color",
-          "$description": "Inverted text color for dark surfaces",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "lighter": {
-          "$value": "{Semantic.colors.neutral.40}",
-          "$type": "color",
-          "$description": "Lighter text for secondary/tertiary content",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "primary": {
-          "$value": "{Semantic.colors.primary.25}",
-          "$type": "color",
-          "$description": "Primary-colored text for brand emphasis",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "link": {
-          "$value": "{Semantic.colors.primary.33}",
-          "$type": "color",
-          "$description": "Text color for hyperlinks and interactive text",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        }
-      },
-      "body": {
-        "background": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Default page background color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "default-transparent": {
-            "$value": "#ffffff00",
-            "$type": "color",
-            "$description": "Transparent variant of page background for overlays",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "alt": {
-            "$value": "{Semantic.colors.neutral.95}",
-            "$type": "color",
-            "$description": "Alternate background for section differentiation",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "alt-2": {
-            "$value": "{Semantic.colors.subtle.97}",
-            "$type": "color",
-            "$description": "Second alternate background for deeper nesting",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "atom-accordion": {
-        "element-bottom-border": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.80}",
-            "$type": "color",
-            "$description": "Default bottom border color for accordion items",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "active": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Active/expanded accordion item border color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "atom-breadcrumbs": {
-        "link": {
-          "$value": "{Semantic.colors.neutral.30}",
-          "$type": "color",
-          "$description": "Breadcrumb link text color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "darker": {
-          "$value": "{Semantic.colors.neutral.10}",
-          "$type": "color",
-          "$description": "Breadcrumb current/active item text color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        }
-      },
-      "atom-button": {
-        "border": {
-          "default": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Default button border color (outline variant)",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "primary": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Primary button border color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "hover": {
-            "$value": "{Semantic.colors.primary.50}",
-            "$type": "color",
-            "$description": "Button border color on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "lighter": {
-            "$value": "{Semantic.colors.neutral.80}",
-            "$type": "color",
-            "$description": "Light button border for subtle variants",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "width": {
-            "$value": "{Semantic.border.default}",
-            "$type": "number",
-            "$description": "Button border stroke width",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_FLOAT"
-                ],
-                "unitless": true
-              }
-            }
-          },
-          "corner": {
-            "$value": "{Semantic.corner.full}",
-            "$type": "number",
-            "$description": "Button border corner radius",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "CORNER_RADIUS"
-                ],
-                "unitless": true
-              }
-            }
-          }
-        },
-        "icon": {
-          "primary": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Icon color inside primary buttons",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "hover": {
-            "$value": "{Semantic.colors.primary.50}",
-            "$type": "color",
-            "$description": "Icon color on button hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "accent": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Icon color for accent/secondary buttons",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "accent-hover": {
-            "$value": "{Semantic.colors.primary.50}",
-            "$type": "color",
-            "$description": "Icon color for accent button on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "inverted": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Icon color for buttons on dark backgrounds",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "inverted-hover": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Inverted button icon color on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "inverted-accent": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Accent icon on dark backgrounds",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "disabled": {
-            "$value": "{Semantic.colors.neutral.80}",
-            "$type": "color",
-            "$description": "Icon color for disabled buttons",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        },
-        "surface": {
-          "primary": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Primary button background fill",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "hover": {
-            "$value": "{Semantic.colors.primary.50}",
-            "$type": "color",
-            "$description": "Button background on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "accent": {
-            "$value": "{Semantic.colors.accent.87}",
-            "$type": "color",
-            "$description": "Accent/secondary button background",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "inverted": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Button background for dark surfaces",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "accent-hover": {
-            "$value": "{Semantic.colors.accent.95}",
-            "$type": "color",
-            "$description": "Accent button background on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "transparent": {
-            "$value": "#03338f33",
-            "$type": "color",
-            "$description": "Transparent button background (ghost variant)",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "disabled": {
-            "$value": "{Semantic.colors.subtle.97}",
-            "$type": "color",
-            "$description": "Disabled button background",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "atom-dot": {
-        "active": {
-          "$value": "{Semantic.colors.primary.25}",
-          "$type": "color",
-          "$description": "Active pagination dot color (current page)",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL"
-              ]
-            }
-          }
-        },
-        "default": {
-          "$value": "{Semantic.colors.primary.25}",
-          "$type": "color",
-          "$description": "Default pagination dot color (inactive)",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL"
-              ]
-            }
-          }
-        },
-        "hover": {
-          "$value": "{Semantic.colors.primary.50}",
-          "$type": "color",
-          "$description": "Pagination dot color on hover",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL"
-              ]
-            }
-          }
-        }
-      },
-      "atom-icon": {
-        "default": {
-          "$value": "{Semantic.colors.primary.25}",
-          "$type": "color",
-          "$description": "Default icon color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        },
-        "active": {
-          "$value": "{Semantic.colors.primary.50}",
-          "$type": "color",
-          "$description": "Active/selected icon color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        },
-        "lighter": {
-          "$value": "{Semantic.colors.neutral.40}",
-          "$type": "color",
-          "$description": "Lighter icon for secondary contexts",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        }
-      },
-      "atom-label": {
-        "primary": {
-          "$value": "{Semantic.colors.primary.25}",
-          "$type": "color",
-          "$description": "Primary colored label text",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "default": {
-          "$value": "{Semantic.colors.neutral.10}",
-          "$type": "color",
-          "$description": "Default label text color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "lighter": {
-          "$value": "{Semantic.colors.neutral.40}",
-          "$type": "color",
-          "$description": "Lighter label for tertiary information",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "hover": {
-          "$value": "{Semantic.colors.primary.50}",
-          "$type": "color",
-          "$description": "Label color on hover",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "inverted": {
-          "$value": "{Semantic.colors.neutral.100}",
-          "$type": "color",
-          "$description": "Label color on dark backgrounds",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "inverted-hover": {
-          "$value": "{Semantic.colors.neutral.100}",
-          "$type": "color",
-          "$description": "Inverted label color on hover",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "accent": {
-          "$value": "{Semantic.colors.primary.25}",
-          "$type": "color",
-          "$description": "Accent colored label",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "accent-hover": {
-          "$value": "{Semantic.colors.primary.50}",
-          "$type": "color",
-          "$description": "Accent label on hover",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "disabled": {
-          "$value": "{Semantic.colors.neutral.80}",
-          "$type": "color",
-          "$description": "Disabled label text color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        }
-      },
-      "atom-stock-pill": {
-        "positive": {
-          "$value": "{Semantic.colors.feedback.success-40}",
-          "$type": "color",
-          "$description": "Positive stock change indicator (green)",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL"
-              ]
-            }
-          }
-        },
-        "negative": {
-          "$value": "{Semantic.colors.neutral.30}",
-          "$type": "color",
-          "$description": "Negative stock change indicator (red)"
-        }
-      },
-      "atom-selection-element": {
-        "default": {
-          "$value": "{Primitive.colors.ultramarine-blue.25}",
-          "$type": "color",
-          "$description": "Default checkbox/radio border color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        },
-        "inverted": {
-          "$value": "{Primitive.colors.white.100}",
-          "$type": "color",
-          "$description": "Checkbox/radio on dark backgrounds",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        },
-        "error": {
-          "$value": "{Semantic.colors.feedback.alert-40}",
-          "$type": "color",
-          "$description": "Selection element in error state",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        },
-        "valid": {
-          "$value": "{Semantic.colors.feedback.success-40}",
-          "$type": "color",
-          "$description": "Selection element in valid/checked state",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        },
-        "warning": {
-          "$value": "{Semantic.colors.feedback.evidence-40}",
-          "$type": "color",
-          "$description": "Selection element in warning state",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        }
-      },
-      "atom-separator": {
-        "default": {
-          "$value": "{Semantic.colors.neutral.90}",
-          "$type": "color",
-          "$description": "Default horizontal/vertical separator color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        }
-      },
-      "atom-tab": {
-        "active-indicator": {
-          "default": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Color of the active tab indicator line",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "width": {
-            "$value": "{Semantic.border.default}",
-            "$type": "number",
-            "$description": "Width/thickness of the active tab indicator",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "WIDTH_HEIGHT"
-                ],
-                "unitless": true
-              }
-            }
-          }
-        }
-      },
-      "atom-textblock-element": {
-        "border": {
-          "evidence": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Left border accent for evidence/info text blocks",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "inverted": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Left border for text blocks on dark surfaces",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "comp-card": {
-        "border": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.97}",
-            "$type": "color",
-            "$description": "Default card border color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "width": {
-            "$value": "{Semantic.border.none}",
-            "$type": "number",
-            "$description": "Card border stroke width",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_FLOAT"
-                ],
-                "unitless": true
-              }
-            }
-          },
-          "corner": {
-            "$value": "{Semantic.corner.smooth}",
-            "$type": "number",
-            "$description": "Card border corner radius",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "CORNER_RADIUS"
-                ],
-                "unitless": true
-              }
-            }
-          }
-        },
-        "icon": {
-          "primary": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Primary icon color within cards",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "inverted": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Inverted icon color for cards on dark surfaces",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "linked": {
-            "$value": "{Semantic.colors.primary.33}",
-            "$type": "color",
-            "$description": "Icon color for linked/clickable card indicators",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "lighter": {
-            "$value": "{Semantic.colors.neutral.40}",
-            "$type": "color",
-            "$description": "Lighter icon within cards for secondary actions",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "accent": {
-            "$value": "{Semantic.colors.neutral.40}",
-            "$type": "color",
-            "$description": "Accent icon color within cards",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        },
-        "spacer": {
-          "x": {
-            "$value": "{Layout.BS.spacer.3}",
-            "$type": "number",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "GAP"
-                ],
-                "unitless": true
-              }
-            }
-          }
-        },
-        "surface": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Default card background color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "primary": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Primary-colored card background",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "accent": {
-            "$value": "{Semantic.colors.accent.87}",
-            "$type": "color",
-            "$description": "Accent-colored card background",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "hover": {
-            "$value": "#ffffff33",
-            "$type": "color",
-            "$description": "Card background on hover/focus",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "background-transparent": {
-            "$value": "#fafcfee0",
-            "$type": "color",
-            "$description": "Transparent card background for ghost cards",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          }
-        },
-        "text": {
-          "default": {
-            "$value": "{Theme.base-text.default}",
-            "$type": "color",
-            "$description": "Default text color within cards",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "darker": {
-            "$value": "{Theme.base-text.darker}",
-            "$type": "color",
-            "$description": "Darker text in cards for emphasis",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "inverted": {
-            "$value": "{Semantic.colors.neutral.99}",
-            "$type": "color",
-            "$description": "Inverted text for cards on dark surfaces",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "lighter": {
-            "$value": "{Theme.base-text.lighter}",
-            "$type": "color",
-            "$description": "Lighter text in cards for secondary info",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "primary": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Primary-colored text in cards",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "link": {
-            "$value": "{Semantic.colors.primary.33}",
-            "$type": "color",
-            "$description": "Link text color within cards",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "accent": {
-            "$value": "{Semantic.colors.neutral.40}",
-            "$type": "color",
-            "$description": "Accent text color within cards",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "paragraph-spacing": {
-            "$value": "{Layout.BS.spacer.1}",
-            "$type": "number",
-            "$description": "Paragraph spacing for card text content",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "PARAGRAPH_SPACING"
-                ],
-                "unitless": true
-              }
-            }
-          }
-        }
-      },
-      "comp-header": {
-        "icon": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Default header icon color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "hover": {
-            "$value": "{Semantic.colors.primary.50}",
-            "$type": "color",
-            "$description": "Header icon color on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "background-default": {
-            "$value": "{Semantic.colors.accent.95}",
-            "$type": "color",
-            "$description": "Background fill for header icon buttons",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "background-hover": {
-            "$value": "{Semantic.colors.neutral.100}",
-            "$type": "color",
-            "$description": "Background fill for header icon on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        },
-        "text": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Default header navigation text color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "active": {
-            "$value": "{Semantic.colors.primary.33}",
-            "$type": "color",
-            "$description": "Active/current header nav item color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "hover": {
-            "$value": "{Semantic.colors.primary.50}",
-            "$type": "color",
-            "$description": "Header navigation text on hover",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "active-indicator": {
-            "$value": "{Semantic.colors.primary.33}",
-            "$type": "color",
-            "$description": "Color of the active page indicator in header nav",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "comp-input": {
-        "label": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Default input field label color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "error": {
-            "$value": "{Semantic.colors.feedback.alert-40}",
-            "$type": "color",
-            "$description": "Input label in error state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "valid": {
-            "$value": "{Semantic.colors.feedback.success-40}",
-            "$type": "color",
-            "$description": "Input label in valid state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "warning": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Input label in warning state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        },
-        "field-border": {
-          "active": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Input border when focused/active",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "default": {
-            "$value": "{Semantic.colors.neutral.40}",
-            "$type": "color",
-            "$description": "Default input border color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "error": {
-            "$value": "{Semantic.colors.feedback.alert-40}",
-            "$type": "color",
-            "$description": "Input border in error state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "valid": {
-            "$value": "{Semantic.colors.feedback.success-40}",
-            "$type": "color",
-            "$description": "Input border in valid state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "warning": {
-            "$value": "{Semantic.colors.feedback.evidence-40}",
-            "$type": "color",
-            "$description": "Input border in warning state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        },
-        "placeholder": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.40}",
-            "$type": "color",
-            "$description": "Placeholder text color in inputs",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        },
-        "icon": {
-          "default": {
-            "$value": "{Primitive.colors.greyscale.10}",
-            "$type": "color",
-            "$description": "Default icon color within inputs",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "inverted": {
-            "$value": "{Primitive.colors.white.100}",
-            "$type": "color",
-            "$description": "Inverted input icon on dark backgrounds",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "error": {
-            "$value": "{Semantic.colors.feedback.alert-40}",
-            "$type": "color",
-            "$description": "Input icon in error state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "valid": {
-            "$value": "{Semantic.colors.feedback.success-40}",
-            "$type": "color",
-            "$description": "Input icon in valid state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          },
-          "warning": {
-            "$value": "{Semantic.colors.feedback.evidence-40}",
-            "$type": "color",
-            "$description": "Input icon in warning state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL",
-                  "SHAPE_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        },
-        "value": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Default input value text color",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "error": {
-            "$value": "{Semantic.colors.feedback.alert-40}",
-            "$type": "color",
-            "$description": "Input value text in error state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "valid": {
-            "$value": "{Semantic.colors.feedback.success-40}",
-            "$type": "color",
-            "$description": "Input value text in valid state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "warning": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Input value text in warning state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        },
-        "supporting-text": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Default helper/supporting text below inputs"
-          },
-          "error": {
-            "$value": "{Semantic.colors.feedback.alert-40}",
-            "$type": "color",
-            "$description": "Supporting text in error state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "valid": {
-            "$value": "{Semantic.colors.feedback.success-40}",
-            "$type": "color",
-            "$description": "Supporting text in valid state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "warning": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Supporting text in warning state",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "comp-intestazione": {
-        "separator": {
-          "$value": "{Semantic.colors.accent.87}",
-          "$type": "color",
-          "$description": "Separator line color in section headings",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL"
-              ]
-            }
-          }
-        },
-        "default": {
-          "$value": "{Semantic.colors.neutral.10}",
-          "$type": "color",
-          "$description": "Default section heading text color",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "inverted": {
-          "$value": "{Semantic.colors.neutral.100}",
-          "$type": "color",
-          "$description": "Inverted section heading on dark surfaces",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "lighter": {
-          "$value": "{Semantic.colors.neutral.30}",
-          "$type": "color",
-          "$description": "Lighter section heading for subtitles",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "primary": {
-          "$value": "{Semantic.colors.primary.25}",
-          "$type": "color",
-          "$description": "Primary-colored section heading",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "link": {
-          "$value": "{Semantic.colors.primary.33}",
-          "$type": "color",
-          "$description": "Link color within section headings",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "TEXT_FILL"
-              ]
-            }
-          }
-        },
-        "paragraph-spacing": {
-          "$value": "{Layout.BS.spacer.3}",
-          "$type": "number",
-          "$description": "Paragraph spacing in section heading blocks",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "PARAGRAPH_SPACING"
-              ],
-              "unitless": true
-            }
-          }
-        }
-      },
-      "comp-intro": {
-        "abstract": {
-          "surface": {
-            "$value": "{Semantic.colors.neutral.98}",
-            "$type": "color",
-            "$description": "Background color of the intro abstract area",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          },
-          "text": {
-            "$value": "{Semantic.colors.neutral.40}",
-            "$type": "color",
-            "$description": "Text color in the intro abstract block",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        },
-        "text": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.20}",
-            "$type": "color",
-            "$description": "Default text color in intro module",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "lighter": {
-            "$value": "{Semantic.colors.neutral.40}",
-            "$type": "color",
-            "$description": "Lighter text in intro for supporting content",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          },
-          "primary": {
-            "$value": "{Semantic.colors.primary.25}",
-            "$type": "color",
-            "$description": "Primary-colored text in intro module",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "TEXT_FILL"
-                ]
-              }
-            }
-          }
-        },
-        "headings-col": {
-          "surface": {
-            "$value": "#fafcfee0",
-            "$type": "color",
-            "$description": "Background surface for the intro headings column",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "comp-nav-v": {
-        "active-indicator": {
-          "$value": "{Semantic.colors.primary.33}",
-          "$type": "color",
-          "$description": "Active indicator color for vertical navigation items",
-          "$extensions": {
-            "com.figma": {
-              "scopes": [
-                "FRAME_FILL",
-                "SHAPE_FILL",
-                "STROKE_COLOR"
-              ]
-            }
-          }
-        }
-      },
-      "comp-visual": {
-        "surface": {
-          "accent": {
-            "$value": "{Semantic.colors.accent.87}",
-            "$type": "color",
-            "$description": "Accent surface color for the visual/hero module",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "FRAME_FILL"
-                ]
-              }
-            }
-          }
-        }
-      },
-      "utility-browser": {
-        "foreground": {
-          "default": {
-            "$value": "{Semantic.colors.neutral.10}",
-            "$type": "color",
-            "$description": "Foreground for Safari browser mock chrome: brand navy in light mode, white in dark mode.",
-            "$extensions": {
-              "com.figma": {
-                "scopes": [
-                  "SHAPE_FILL",
-                  "TEXT_FILL",
-                  "STROKE_COLOR"
-                ]
-              }
-            }
-          }
-        }
-      }
-    },
     "Primitive": {
       "colors": {
         "white": {
@@ -3664,48 +1428,1733 @@
         }
       }
     },
-    "Data": {
-      "person": {
-        "manager-full-name": {
-          "$value": "Anna Rita Aversano",
-          "$type": "string",
-          "$description": "Full name of the responsible manager displayed in official contexts",
+    "Theme": {
+      "base-text": {
+        "default": {
+          "$value": "{Semantic.colors.neutral.30}",
+          "$type": "color",
+          "$description": "Default body text color",
           "$extensions": {
             "com.figma": {
               "scopes": [
-                "TEXT_CONTENT"
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "darker": {
+          "$value": "{Semantic.colors.neutral.10}",
+          "$type": "color",
+          "$description": "Darker text variant for emphasized content",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "inverted": {
+          "$value": "{Semantic.colors.neutral.100}",
+          "$type": "color",
+          "$description": "Inverted text color for dark surfaces",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "lighter": {
+          "$value": "{Semantic.colors.neutral.40}",
+          "$type": "color",
+          "$description": "Lighter text for secondary/tertiary content",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "primary": {
+          "$value": "{Semantic.colors.primary.30}",
+          "$type": "color",
+          "$description": "Primary-colored text for brand emphasis",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "link": {
+          "$value": "{Semantic.colors.primary.33}",
+          "$type": "color",
+          "$description": "Text color for hyperlinks and interactive text",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
               ]
             }
           }
         }
       },
-      "misc": {
-        "site-domain": {
-          "$value": "posteitaliane.it",
-          "$type": "string",
-          "$description": "Primary website domain URL used in links and references",
+      "body": {
+        "background": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Default page background color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "default-transparent": {
+            "$value": "#ffffff00",
+            "$type": "color",
+            "$description": "Transparent variant of page background for overlays",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "alt": {
+            "$value": "{Semantic.colors.neutral.95}",
+            "$type": "color",
+            "$description": "Alternate background for section differentiation",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "alt-2": {
+            "$value": "{Semantic.colors.subtle.97}",
+            "$type": "color",
+            "$description": "Second alternate background for deeper nesting",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "atom-accordion": {
+        "element-bottom-border": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.80}",
+            "$type": "color",
+            "$description": "Default bottom border color for accordion items",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "active": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Active/expanded accordion item border color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "atom-breadcrumbs": {
+        "link": {
+          "$value": "{Semantic.colors.neutral.30}",
+          "$type": "color",
+          "$description": "Breadcrumb link text color",
           "$extensions": {
             "com.figma": {
               "scopes": [
-                "TEXT_CONTENT"
+                "TEXT_FILL"
               ]
             }
           }
         },
-        "copyright-year": {
-          "$value": "2026",
-          "$type": "string",
-          "$description": "Current copyright year displayed in the footer"
+        "darker": {
+          "$value": "{Semantic.colors.neutral.10}",
+          "$type": "color",
+          "$description": "Breadcrumb current/active item text color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "atom-button": {
+        "border": {
+          "default": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Default button border color (outline variant)",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "primary": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Primary button border color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "hover": {
+            "$value": "{Semantic.colors.primary.50}",
+            "$type": "color",
+            "$description": "Button border color on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "lighter": {
+            "$value": "{Semantic.colors.neutral.80}",
+            "$type": "color",
+            "$description": "Light button border for subtle variants",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "width": {
+            "$value": "{Semantic.border.default}",
+            "$type": "number",
+            "$description": "Button border stroke width",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_FLOAT"
+                ],
+                "unitless": true
+              }
+            }
+          },
+          "corner": {
+            "$value": "{Semantic.corner.full}",
+            "$type": "number",
+            "$description": "Button border corner radius",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "CORNER_RADIUS"
+                ],
+                "unitless": true
+              }
+            }
+          }
         },
-        "PST-full": {
-          "$value": "PST 17,89€",
-          "$type": "string",
-          "$description": "Full label text for PST (Poste Service Token) display"
+        "icon": {
+          "primary": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Icon color inside primary buttons",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "hover": {
+            "$value": "{Semantic.colors.primary.50}",
+            "$type": "color",
+            "$description": "Icon color on button hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "accent": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Icon color for accent/secondary buttons",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "accent-hover": {
+            "$value": "{Semantic.colors.primary.50}",
+            "$type": "color",
+            "$description": "Icon color for accent button on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "inverted": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Icon color for buttons on dark backgrounds",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "inverted-hover": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Inverted button icon color on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "inverted-accent": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Accent icon on dark backgrounds",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "disabled": {
+            "$value": "{Semantic.colors.neutral.80}",
+            "$type": "color",
+            "$description": "Icon color for disabled buttons",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
         },
-        "PST-value": {
-          "$value": "17,89€",
-          "$type": "string",
-          "$description": "Numeric value of the PST indicator"
+        "surface": {
+          "primary": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Primary button background fill",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "hover": {
+            "$value": "{Semantic.colors.primary.50}",
+            "$type": "color",
+            "$description": "Button background on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "accent": {
+            "$value": "{Semantic.colors.accent.87}",
+            "$type": "color",
+            "$description": "Accent/secondary button background",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "inverted": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Button background for dark surfaces",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "accent-hover": {
+            "$value": "{Semantic.colors.accent.95}",
+            "$type": "color",
+            "$description": "Accent button background on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "transparent": {
+            "$value": "#03338f33",
+            "$type": "color",
+            "$description": "Transparent button background (ghost variant)",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "disabled": {
+            "$value": "{Semantic.colors.subtle.97}",
+            "$type": "color",
+            "$description": "Disabled button background",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "atom-dot": {
+        "active": {
+          "$value": "{Semantic.colors.primary.25}",
+          "$type": "color",
+          "$description": "Active pagination dot color (current page)",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "default": {
+          "$value": "{Semantic.colors.primary.25}",
+          "$type": "color",
+          "$description": "Default pagination dot color (inactive)",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        },
+        "hover": {
+          "$value": "{Semantic.colors.primary.50}",
+          "$type": "color",
+          "$description": "Pagination dot color on hover",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "atom-icon": {
+        "default": {
+          "$value": "{Semantic.colors.primary.30}",
+          "$type": "color",
+          "$description": "Default icon color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        },
+        "active": {
+          "$value": "{Semantic.colors.primary.50}",
+          "$type": "color",
+          "$description": "Active/selected icon color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        },
+        "lighter": {
+          "$value": "{Semantic.colors.neutral.40}",
+          "$type": "color",
+          "$description": "Lighter icon for secondary contexts",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      },
+      "atom-label": {
+        "primary": {
+          "$value": "{Semantic.colors.primary.30}",
+          "$type": "color",
+          "$description": "Primary colored label text",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "default": {
+          "$value": "{Semantic.colors.neutral.10}",
+          "$type": "color",
+          "$description": "Default label text color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "lighter": {
+          "$value": "{Semantic.colors.neutral.40}",
+          "$type": "color",
+          "$description": "Lighter label for tertiary information",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "hover": {
+          "$value": "{Semantic.colors.primary.50}",
+          "$type": "color",
+          "$description": "Label color on hover",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "inverted": {
+          "$value": "{Semantic.colors.neutral.100}",
+          "$type": "color",
+          "$description": "Label color on dark backgrounds",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "inverted-hover": {
+          "$value": "{Semantic.colors.neutral.100}",
+          "$type": "color",
+          "$description": "Inverted label color on hover",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "accent": {
+          "$value": "{Semantic.colors.primary.30}",
+          "$type": "color",
+          "$description": "Accent colored label",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "accent-hover": {
+          "$value": "{Semantic.colors.primary.50}",
+          "$type": "color",
+          "$description": "Accent label on hover",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "disabled": {
+          "$value": "{Semantic.colors.neutral.80}",
+          "$type": "color",
+          "$description": "Disabled label text color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        }
+      },
+      "atom-stock-pill": {
+        "positive": {
+          "$value": "{Semantic.colors.feedback.success-40}",
+          "$type": "color",
+          "$description": "Positive stock change indicator (green)",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL"
+              ]
+            }
+          }
+        },
+        "negative": {
+          "$value": "{Semantic.colors.neutral.30}",
+          "$type": "color",
+          "$description": "Negative stock change indicator (red)"
+        }
+      },
+      "atom-selection-element": {
+        "default": {
+          "$value": "{Semantic.colors.primary.30}",
+          "$type": "color",
+          "$description": "Default checkbox/radio border color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        },
+        "inverted": {
+          "$value": "{Primitive.colors.white.100}",
+          "$type": "color",
+          "$description": "Checkbox/radio on dark backgrounds",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        },
+        "error": {
+          "$value": "{Semantic.colors.feedback.alert-40}",
+          "$type": "color",
+          "$description": "Selection element in error state",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        },
+        "valid": {
+          "$value": "{Semantic.colors.feedback.success-40}",
+          "$type": "color",
+          "$description": "Selection element in valid/checked state",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        },
+        "warning": {
+          "$value": "{Semantic.colors.feedback.evidence-40}",
+          "$type": "color",
+          "$description": "Selection element in warning state",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      },
+      "atom-separator": {
+        "default": {
+          "$value": "{Semantic.colors.neutral.90}",
+          "$type": "color",
+          "$description": "Default horizontal/vertical separator color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      },
+      "atom-tab": {
+        "active-indicator": {
+          "default": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Color of the active tab indicator line",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "width": {
+            "$value": "{Semantic.border.default}",
+            "$type": "number",
+            "$description": "Width/thickness of the active tab indicator",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "WIDTH_HEIGHT"
+                ],
+                "unitless": true
+              }
+            }
+          }
+        }
+      },
+      "atom-textblock-element": {
+        "border": {
+          "evidence": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Left border accent for evidence/info text blocks",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "inverted": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Left border for text blocks on dark surfaces",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "comp-card": {
+        "border": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.97}",
+            "$type": "color",
+            "$description": "Default card border color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "width": {
+            "$value": "{Semantic.border.none}",
+            "$type": "number",
+            "$description": "Card border stroke width",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_FLOAT"
+                ],
+                "unitless": true
+              }
+            }
+          },
+          "corner": {
+            "$value": "{Semantic.corner.smooth}",
+            "$type": "number",
+            "$description": "Card border corner radius",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "CORNER_RADIUS"
+                ],
+                "unitless": true
+              }
+            }
+          }
+        },
+        "icon": {
+          "primary": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Primary icon color within cards",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "inverted": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Inverted icon color for cards on dark surfaces",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "linked": {
+            "$value": "{Semantic.colors.primary.33}",
+            "$type": "color",
+            "$description": "Icon color for linked/clickable card indicators",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "lighter": {
+            "$value": "{Semantic.colors.neutral.40}",
+            "$type": "color",
+            "$description": "Lighter icon within cards for secondary actions",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "accent": {
+            "$value": "{Semantic.colors.neutral.40}",
+            "$type": "color",
+            "$description": "Accent icon color within cards",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "spacer": {
+          "x": {
+            "$value": "{Layout.BS.spacer.3}",
+            "$type": "number",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "GAP"
+                ],
+                "unitless": true
+              }
+            }
+          }
+        },
+        "surface": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Default card background color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "primary": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Primary-colored card background",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "accent": {
+            "$value": "{Semantic.colors.accent.87}",
+            "$type": "color",
+            "$description": "Accent-colored card background",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "hover": {
+            "$value": "#ffffff33",
+            "$type": "color",
+            "$description": "Card background on hover/focus",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "background-transparent": {
+            "$value": "#fafcfee0",
+            "$type": "color",
+            "$description": "Transparent card background for ghost cards",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "text": {
+          "default": {
+            "$value": "{Theme.base-text.default}",
+            "$type": "color",
+            "$description": "Default text color within cards",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "darker": {
+            "$value": "{Theme.base-text.darker}",
+            "$type": "color",
+            "$description": "Darker text in cards for emphasis",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "inverted": {
+            "$value": "{Semantic.colors.neutral.99}",
+            "$type": "color",
+            "$description": "Inverted text for cards on dark surfaces",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "lighter": {
+            "$value": "{Theme.base-text.lighter}",
+            "$type": "color",
+            "$description": "Lighter text in cards for secondary info",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "primary": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Primary-colored text in cards",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "link": {
+            "$value": "{Semantic.colors.primary.33}",
+            "$type": "color",
+            "$description": "Link text color within cards",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "accent": {
+            "$value": "{Semantic.colors.neutral.40}",
+            "$type": "color",
+            "$description": "Accent text color within cards",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "paragraph-spacing": {
+            "$value": "{Layout.BS.spacer.1}",
+            "$type": "number",
+            "$description": "Paragraph spacing for card text content",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "PARAGRAPH_SPACING"
+                ],
+                "unitless": true
+              }
+            }
+          }
+        }
+      },
+      "comp-header": {
+        "icon": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Default header icon color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "hover": {
+            "$value": "{Semantic.colors.primary.50}",
+            "$type": "color",
+            "$description": "Header icon color on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "background-default": {
+            "$value": "{Semantic.colors.accent.95}",
+            "$type": "color",
+            "$description": "Background fill for header icon buttons",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "background-hover": {
+            "$value": "{Semantic.colors.neutral.100}",
+            "$type": "color",
+            "$description": "Background fill for header icon on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "text": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Default header navigation text color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "active": {
+            "$value": "{Semantic.colors.primary.33}",
+            "$type": "color",
+            "$description": "Active/current header nav item color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "hover": {
+            "$value": "{Semantic.colors.primary.50}",
+            "$type": "color",
+            "$description": "Header navigation text on hover",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "active-indicator": {
+            "$value": "{Semantic.colors.primary.33}",
+            "$type": "color",
+            "$description": "Color of the active page indicator in header nav",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "comp-input": {
+        "label": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Default input field label color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "error": {
+            "$value": "{Semantic.colors.feedback.alert-40}",
+            "$type": "color",
+            "$description": "Input label in error state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "valid": {
+            "$value": "{Semantic.colors.feedback.success-40}",
+            "$type": "color",
+            "$description": "Input label in valid state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "warning": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Input label in warning state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "field-border": {
+          "active": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Input border when focused/active",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "default": {
+            "$value": "{Semantic.colors.neutral.40}",
+            "$type": "color",
+            "$description": "Default input border color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "error": {
+            "$value": "{Semantic.colors.feedback.alert-40}",
+            "$type": "color",
+            "$description": "Input border in error state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "valid": {
+            "$value": "{Semantic.colors.feedback.success-40}",
+            "$type": "color",
+            "$description": "Input border in valid state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "warning": {
+            "$value": "{Semantic.colors.feedback.evidence-40}",
+            "$type": "color",
+            "$description": "Input border in warning state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "placeholder": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.40}",
+            "$type": "color",
+            "$description": "Placeholder text color in inputs",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "icon": {
+          "default": {
+            "$value": "{Primitive.colors.greyscale.10}",
+            "$type": "color",
+            "$description": "Default icon color within inputs",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "inverted": {
+            "$value": "{Primitive.colors.white.100}",
+            "$type": "color",
+            "$description": "Inverted input icon on dark backgrounds",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "error": {
+            "$value": "{Semantic.colors.feedback.alert-40}",
+            "$type": "color",
+            "$description": "Input icon in error state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "valid": {
+            "$value": "{Semantic.colors.feedback.success-40}",
+            "$type": "color",
+            "$description": "Input icon in valid state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          },
+          "warning": {
+            "$value": "{Semantic.colors.feedback.evidence-40}",
+            "$type": "color",
+            "$description": "Input icon in warning state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
+        },
+        "value": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Default input value text color",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "error": {
+            "$value": "{Semantic.colors.feedback.alert-40}",
+            "$type": "color",
+            "$description": "Input value text in error state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "valid": {
+            "$value": "{Semantic.colors.feedback.success-40}",
+            "$type": "color",
+            "$description": "Input value text in valid state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "warning": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Input value text in warning state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "supporting-text": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Default helper/supporting text below inputs"
+          },
+          "error": {
+            "$value": "{Semantic.colors.feedback.alert-40}",
+            "$type": "color",
+            "$description": "Supporting text in error state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "valid": {
+            "$value": "{Semantic.colors.feedback.success-40}",
+            "$type": "color",
+            "$description": "Supporting text in valid state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "warning": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Supporting text in warning state",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "comp-intestazione": {
+        "separator": {
+          "$value": "{Semantic.colors.accent.87}",
+          "$type": "color",
+          "$description": "Separator line color in section headings",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL"
+              ]
+            }
+          }
+        },
+        "default": {
+          "$value": "{Semantic.colors.neutral.10}",
+          "$type": "color",
+          "$description": "Default section heading text color",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "inverted": {
+          "$value": "{Semantic.colors.neutral.100}",
+          "$type": "color",
+          "$description": "Inverted section heading on dark surfaces",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "lighter": {
+          "$value": "{Semantic.colors.neutral.30}",
+          "$type": "color",
+          "$description": "Lighter section heading for subtitles",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "primary": {
+          "$value": "{Semantic.colors.primary.30}",
+          "$type": "color",
+          "$description": "Primary-colored section heading",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "link": {
+          "$value": "{Semantic.colors.primary.33}",
+          "$type": "color",
+          "$description": "Link color within section headings",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_FILL"
+              ]
+            }
+          }
+        },
+        "paragraph-spacing": {
+          "$value": "{Layout.BS.spacer.3}",
+          "$type": "number",
+          "$description": "Paragraph spacing in section heading blocks",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "PARAGRAPH_SPACING"
+              ],
+              "unitless": true
+            }
+          }
+        }
+      },
+      "comp-intro": {
+        "abstract": {
+          "surface": {
+            "$value": "{Semantic.colors.neutral.98}",
+            "$type": "color",
+            "$description": "Background color of the intro abstract area",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          },
+          "text": {
+            "$value": "{Semantic.colors.neutral.40}",
+            "$type": "color",
+            "$description": "Text color in the intro abstract block",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "text": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.20}",
+            "$type": "color",
+            "$description": "Default text color in intro module",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "lighter": {
+            "$value": "{Semantic.colors.neutral.40}",
+            "$type": "color",
+            "$description": "Lighter text in intro for supporting content",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          },
+          "primary": {
+            "$value": "{Semantic.colors.primary.30}",
+            "$type": "color",
+            "$description": "Primary-colored text in intro module",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ]
+              }
+            }
+          }
+        },
+        "headings-col": {
+          "surface": {
+            "$value": "#fafcfee0",
+            "$type": "color",
+            "$description": "Background surface for the intro headings column",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "comp-nav-v": {
+        "active-indicator": {
+          "$value": "{Semantic.colors.primary.33}",
+          "$type": "color",
+          "$description": "Active indicator color for vertical navigation items",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "FRAME_FILL",
+                "SHAPE_FILL",
+                "STROKE_COLOR"
+              ]
+            }
+          }
+        }
+      },
+      "comp-visual": {
+        "surface": {
+          "accent": {
+            "$value": "{Semantic.colors.accent.87}",
+            "$type": "color",
+            "$description": "Accent surface color for the visual/hero module",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "utility-browser": {
+        "foreground": {
+          "default": {
+            "$value": "{Semantic.colors.neutral.10}",
+            "$type": "color",
+            "$description": "Foreground for Safari browser mock chrome: brand navy in light mode, white in dark mode.",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "SHAPE_FILL",
+                  "TEXT_FILL",
+                  "STROKE_COLOR"
+                ]
+              }
+            }
+          }
         }
       }
     },
@@ -3816,9 +3265,9 @@
         },
         "col": {
           "1": {
-            "$value": 45,
+            "$value": 32.5,
             "$type": "number",
-            "$description": "Width of 1 grid column (including gutter)",
+            "$description": "Larghezza di 1 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3830,9 +3279,9 @@
             }
           },
           "2": {
-            "$value": 90,
+            "$value": 65,
             "$type": "number",
-            "$description": "Width of 2 grid columns",
+            "$description": "Larghezza di 2 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3844,9 +3293,9 @@
             }
           },
           "3": {
-            "$value": 135,
+            "$value": 97.5,
             "$type": "number",
-            "$description": "Width of 3 grid columns",
+            "$description": "Larghezza di 3 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3858,9 +3307,9 @@
             }
           },
           "4": {
-            "$value": 180,
+            "$value": 130,
             "$type": "number",
-            "$description": "Width of 4 grid columns",
+            "$description": "Larghezza di 4 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3872,9 +3321,9 @@
             }
           },
           "5": {
-            "$value": 225,
+            "$value": 162.5,
             "$type": "number",
-            "$description": "Width of 5 grid columns",
+            "$description": "Larghezza di 5 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3886,9 +3335,9 @@
             }
           },
           "6": {
-            "$value": 269,
+            "$value": 195,
             "$type": "number",
-            "$description": "Width of 6 grid columns",
+            "$description": "Larghezza di 6 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3900,9 +3349,9 @@
             }
           },
           "7": {
-            "$value": 314,
+            "$value": 227.5,
             "$type": "number",
-            "$description": "Width of 7 grid columns",
+            "$description": "Larghezza di 7 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3914,9 +3363,9 @@
             }
           },
           "8": {
-            "$value": 359,
+            "$value": 260,
             "$type": "number",
-            "$description": "Width of 8 grid columns",
+            "$description": "Larghezza di 8 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3928,9 +3377,9 @@
             }
           },
           "9": {
-            "$value": 404,
+            "$value": 292.5,
             "$type": "number",
-            "$description": "Width of 9 grid columns",
+            "$description": "Larghezza di 9 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3942,9 +3391,9 @@
             }
           },
           "10": {
-            "$value": 449,
+            "$value": 325,
             "$type": "number",
-            "$description": "Width of 10 grid columns",
+            "$description": "Larghezza di 10 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3956,9 +3405,9 @@
             }
           },
           "11": {
-            "$value": 494,
+            "$value": 357.5,
             "$type": "number",
-            "$description": "Width of 11 grid columns",
+            "$description": "Larghezza di 11 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3970,9 +3419,9 @@
             }
           },
           "12": {
-            "$value": 539,
+            "$value": 390,
             "$type": "number",
-            "$description": "Width of 12 grid columns (full width)",
+            "$description": "Larghezza di 12 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -3986,9 +3435,9 @@
         },
         "col-inner": {
           "1": {
-            "$value": 21,
+            "$value": 8.5,
             "$type": "number",
-            "$description": "Inner width of 1 column (without gutter)",
+            "$description": "Larghezza di 1 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4000,9 +3449,9 @@
             }
           },
           "2": {
-            "$value": 66,
+            "$value": 41,
             "$type": "number",
-            "$description": "Inner width of 2 columns (without outer gutters)",
+            "$description": "Larghezza di 2 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4014,9 +3463,9 @@
             }
           },
           "3": {
-            "$value": 111,
+            "$value": 73.5,
             "$type": "number",
-            "$description": "Inner width of 3 columns",
+            "$description": "Larghezza di 3 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4028,9 +3477,9 @@
             }
           },
           "4": {
-            "$value": 156,
+            "$value": 106,
             "$type": "number",
-            "$description": "Inner width of 4 columns",
+            "$description": "Larghezza di 4 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4042,9 +3491,9 @@
             }
           },
           "5": {
-            "$value": 201,
+            "$value": 138.5,
             "$type": "number",
-            "$description": "Inner width of 5 columns",
+            "$description": "Larghezza di 5 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4056,9 +3505,9 @@
             }
           },
           "6": {
-            "$value": 245,
+            "$value": 171,
             "$type": "number",
-            "$description": "Inner width of 6 columns",
+            "$description": "Larghezza di 6 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4070,9 +3519,9 @@
             }
           },
           "7": {
-            "$value": 290,
+            "$value": 203.5,
             "$type": "number",
-            "$description": "Inner width of 7 columns",
+            "$description": "Larghezza di 7 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4084,9 +3533,9 @@
             }
           },
           "8": {
-            "$value": 335,
+            "$value": 236,
             "$type": "number",
-            "$description": "Inner width of 8 columns",
+            "$description": "Larghezza di 8 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4098,9 +3547,9 @@
             }
           },
           "9": {
-            "$value": 380,
+            "$value": 268.5,
             "$type": "number",
-            "$description": "Inner width of 9 columns",
+            "$description": "Larghezza di 9 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4112,9 +3561,9 @@
             }
           },
           "10": {
-            "$value": 425,
+            "$value": 301,
             "$type": "number",
-            "$description": "Inner width of 10 columns",
+            "$description": "Larghezza di 10 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4126,9 +3575,9 @@
             }
           },
           "11": {
-            "$value": 470,
+            "$value": 333.5,
             "$type": "number",
-            "$description": "Inner width of 11 columns",
+            "$description": "Larghezza di 11 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4140,9 +3589,9 @@
             }
           },
           "12": {
-            "$value": 515,
+            "$value": 366,
             "$type": "number",
-            "$description": "Inner width of 12 columns (full content width)",
+            "$description": "Larghezza di 12 colonne su 12 del container. A xs il container è fluido (max-width 9999): il valore è calcolato sulla tela dichiarata in BS/viewport/default-width — 414 meno i due margini da 12 = 390 di contenuto. Su una tela da 360 il contenuto è 336.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4174,7 +3623,7 @@
           "column-count": {
             "$value": 6,
             "$type": "number",
-            "$description": "Design-grid column count. xs/sm use 6 visualization columns; md–xxl use Bootstrap&#39;s 12. Do not read the compact grid as a change to $grid-columns.",
+            "$description": "Colonne della griglia di DISEGNO, non del framework: Bootstrap 5 ha 12 colonne a ogni breakpoint (e la documentazione del kit lo dichiara, docs/responsive.shtml). Le 6 colonne di xs e sm sono una convenzione di redazione delle tavole e non vanno usate per l&#39;aritmetica delle larghezze, che resta su 12 (v. BS/col/*).",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4408,7 +3857,7 @@
           "heading-2": {
             "$value": "{Primitive.text.font-size.7}",
             "$type": "number",
-            "$description": "Font size for heading level 2 (responsive per breakpoint)",
+            "$description": "h2 = 1.75rem (28px) in ogni breakpoint. I 32px del kit valgono SOLO per .module-intro .module-heading h2 da md in su: quelli stanno in mod-intro/heading-2/font-size.",
             "$extensions": {
               "com.figma": {
                 "scopes": [
@@ -4636,6 +4085,21 @@
             "$type": "string",
             "$description": "Breakpoint for intro background layout changes"
           }
+        },
+        "heading-2": {
+          "font-size": {
+            "$value": "{Primitive.text.font-size.7}",
+            "$type": "number",
+            "$description": "Il titolo del modulo intro: 28px fino a sm, 32px da md in su (@media min-width 768px .module-intro .module-heading h2 { font-size: 2rem }).",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FONT_SIZE"
+                ],
+                "unitless": true
+              }
+            }
+          }
         }
       },
       "mod-lancio": {
@@ -4677,7 +4141,7 @@
         "default": {
           "elevation": {
             "x": {
-              "$value": "{Semantic.elevation.x.1}",
+              "$value": "{Semantic.elevation.x.2}",
               "$type": "number",
               "$description": "Card shadow X offset",
               "$extensions": {
@@ -4690,7 +4154,7 @@
               }
             },
             "y": {
-              "$value": "{Semantic.elevation.y.1}",
+              "$value": "{Semantic.elevation.y.2}",
               "$type": "number",
               "$description": "Card shadow Y offset",
               "$extensions": {
@@ -4703,7 +4167,7 @@
               }
             },
             "blur": {
-              "$value": "{Semantic.elevation.blur.1}",
+              "$value": "{Semantic.elevation.blur.2}",
               "$type": "number",
               "$description": "Card shadow blur radius",
               "$extensions": {
@@ -4716,7 +4180,7 @@
               }
             },
             "spread": {
-              "$value": "{Semantic.elevation.spread.1}",
+              "$value": "{Semantic.elevation.spread.2}",
               "$type": "number",
               "$description": "Card shadow spread radius",
               "$extensions": {
@@ -4729,7 +4193,7 @@
               }
             },
             "color": {
-              "$value": "{Semantic.elevation.color.1}",
+              "$value": "{Semantic.elevation.color.2}",
               "$type": "color",
               "$description": "Card shadow color",
               "$extensions": {
@@ -4755,9 +4219,9 @@
             }
           },
           "card-max-width": {
-            "$value": "{Layout.BS.col-inner.10}",
+            "$value": "{Layout.BS.col.12}",
             "$type": "number",
-            "$description": "Maximum width constraint for card components",
+            "$description": "Larghezza massima della card. A xs è un TETTO, non una misura: sul DOM del kit la card sta a 336 su una tela da 360 e a 378 su una da 414 — due larghezze dentro lo stesso breakpoint che non coincidono, quindi lì la card è fluida e il numero serve solo a non farla uscire dal container (BS/col/12 = contenuto pieno). Da sm in su il valore è una frazione di colonna vera.",
             "$extensions": {
               "com.figma": {
                 "unitless": true
@@ -5066,6 +4530,558 @@
                 "unitless": true
               }
             }
+          }
+        }
+      }
+    },
+    "Data": {
+      "person": {
+        "manager-full-name": {
+          "$value": "Anna Rita Aversano",
+          "$type": "string",
+          "$description": "Full name of the responsible manager displayed in official contexts",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_CONTENT"
+              ]
+            }
+          }
+        }
+      },
+      "misc": {
+        "site-domain": {
+          "$value": "posteitaliane.it",
+          "$type": "string",
+          "$description": "Primary website domain URL used in links and references",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "TEXT_CONTENT"
+              ]
+            }
+          }
+        },
+        "copyright-year": {
+          "$value": "2026",
+          "$type": "string",
+          "$description": "Current copyright year displayed in the footer"
+        },
+        "PST-full": {
+          "$value": "PST 17,89€",
+          "$type": "string",
+          "$description": "Full label text for PST (Poste Service Token) display"
+        },
+        "PST-value": {
+          "$value": "17,89€",
+          "$type": "string",
+          "$description": "Numeric value of the PST indicator"
+        }
+      }
+    },
+    "Semantic": {
+      "border": {
+        "none": {
+          "$value": "{Primitive.stroke.0}",
+          "$type": "number",
+          "$description": "No border width (0px)",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        },
+        "thin": {
+          "$value": "{Primitive.stroke.1}",
+          "$type": "number",
+          "$description": "Thin border, subtle separation between elements",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        },
+        "default": {
+          "$value": "{Primitive.stroke.2}",
+          "$type": "number",
+          "$description": "Default border width, standard input and card borders",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        },
+        "medium": {
+          "$value": "{Primitive.stroke.3}",
+          "$type": "number",
+          "$description": "Medium border, emphasized interactive elements",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        },
+        "thick": {
+          "$value": "{Primitive.stroke.4}",
+          "$type": "number",
+          "$description": "Thick border, heavy emphasis and active indicators",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        }
+      },
+      "colors": {
+        "primary": {
+          "25": {
+            "$value": "{Primitive.colors.ultramarine-blue.25}",
+            "$type": "color",
+            "$description": "Primary color at L25, darkest brand shade for high-contrast elements",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "30": {
+            "$value": "{Primitive.colors.ultramarine-blue.30}",
+            "$type": "color",
+            "$description": "Primary a L30 (#03338f). È il blu dell&#39;interfaccia del kit: $color_primary_25, 63 usi nelle scss — bottoni, etichette, icone, bordi, testi primari. Non confondere con primary/25 (#00297a), che nel kit vale solo per .tag-dot.",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "33": {
+            "$value": "{Primitive.colors.ultramarine-blue.33}",
+            "$type": "color",
+            "$description": "Primary color at L33, core brand color for interactive elements",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "50": {
+            "$value": "{Primitive.colors.ultramarine-blue.50}",
+            "$type": "color",
+            "$description": "Primary color at L50, mid tone for links and active indicators",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "60": {
+            "$value": "{Primitive.colors.ultramarine-blue.60}",
+            "$type": "color",
+            "$description": "Primary color at L60, lighter primary for hover states",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          }
+        },
+        "brand": {
+          "giallo-poste": {
+            "$value": "{colors.🎨 Brand.PosteItaliane.pantone-3965-c}",
+            "$type": "color",
+            "$description": "Poste Italiane brand yellow (Giallo Poste)",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "blu-poste": {
+            "$value": "{colors.🎨 Brand.PosteItaliane.pantone-2728-c}",
+            "$type": "color",
+            "$description": "Poste Italiane brand blue (Blu Poste)",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          }
+        },
+        "accent": {
+          "87": {
+            "$value": "{Primitive.colors.luminous-yellow.87}",
+            "$type": "color",
+            "$description": "Accent color at L87, used for highlighted surfaces and badges",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "95": {
+            "$value": "{Primitive.colors.luminous-yellow.95}",
+            "$type": "color",
+            "$description": "Accent color at L95, subtle accent tint for backgrounds",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          }
+        },
+        "neutral": {
+          "10": {
+            "$value": "{Primitive.colors.greyscale.10}",
+            "$type": "color",
+            "$description": "Darkest neutral (L10), primary text on light backgrounds",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "20": {
+            "$value": "{Primitive.colors.greyscale.20}",
+            "$type": "color",
+            "$description": "Dark neutral text role backed by $color_neutral_20.",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "TEXT_FILL"
+                ],
+                "codeSyntax": {
+                  "WEB": "$color_neutral_20"
+                }
+              }
+            }
+          },
+          "30": {
+            "$value": "{Primitive.colors.greyscale.30}",
+            "$type": "color",
+            "$description": "Dark neutral (L30), secondary text and strong borders",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "40": {
+            "$value": "{Primitive.colors.greyscale.40}",
+            "$type": "color",
+            "$description": "Medium-dark neutral (L40), tertiary text and placeholder content",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "60": {
+            "$value": "{Primitive.colors.greyscale.60}",
+            "$type": "color",
+            "$description": "Mid neutral (L60), disabled content and subtle icons",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "70": {
+            "$value": "{Primitive.colors.greyscale.70}",
+            "$type": "color",
+            "$description": "Light-mid neutral (L70), decorative borders",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "80": {
+            "$value": "{Primitive.colors.greyscale.80}",
+            "$type": "color",
+            "$description": "Light neutral (L80), input borders and dividers",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "90": {
+            "$value": "{Primitive.colors.greyscale.90}",
+            "$type": "color",
+            "$description": "Very light neutral (L90), subtle background differentiation",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "95": {
+            "$value": "{Primitive.colors.greyscale.95}",
+            "$type": "color",
+            "$description": "Near-white neutral (L95), alternate section backgrounds",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "97": {
+            "$value": "{Primitive.colors.greyscale.97}",
+            "$type": "color",
+            "$description": "Neutral 97 surface, border and inverted-text role backed by $color_neutral_97.",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL",
+                  "TEXT_FILL",
+                  "STROKE_COLOR"
+                ],
+                "codeSyntax": {
+                  "WEB": "$color_neutral_97"
+                }
+              }
+            }
+          },
+          "98": {
+            "$value": "{Primitive.colors.greyscale.98}",
+            "$type": "color",
+            "$description": "Subtle neutral surface backed by $color_neutral_98.",
+            "$extensions": {
+              "com.figma": {
+                "scopes": [
+                  "FRAME_FILL",
+                  "SHAPE_FILL"
+                ],
+                "codeSyntax": {
+                  "WEB": "$color_neutral_98"
+                }
+              }
+            }
+          },
+          "99": {
+            "$value": "{Primitive.colors.greyscale.99}",
+            "$type": "color",
+            "$description": "Almost white neutral (L99), page background",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          },
+          "100": {
+            "$value": "{Primitive.colors.white.100}",
+            "$type": "color",
+            "$description": "Pure white neutral, card and modal surfaces",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          }
+        },
+        "subtle": {
+          "97": {
+            "$value": "{Primitive.colors.ice-blue.97}",
+            "$type": "color",
+            "$description": "Subtle background (L97), secondary surface layer",
+            "$extensions": {
+              "com.figma": {
+                "hiddenFromPublishing": true
+              }
+            }
+          }
+        },
+        "feedback": {
+          "alert-40": {
+            "$value": "{Primitive.colors.red.40}",
+            "$type": "color",
+            "$description": "Alert/error red, communicates critical issues and destructive actions"
+          },
+          "success-40": {
+            "$value": "{Primitive.colors.forest-green.40}",
+            "$type": "color",
+            "$description": "Success green, communicates positive outcomes and confirmations"
+          },
+          "evidence-40": {
+            "$value": "{Primitive.colors.orange.50}",
+            "$type": "color",
+            "$description": "Evidence/info purple, communicates informational highlights"
+          }
+        }
+      },
+      "corner": {
+        "straight": {
+          "$value": "{Primitive.radius.0}",
+          "$type": "number",
+          "$description": "No corner radius (0px), sharp 90° corners",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        },
+        "subtle": {
+          "$value": "{Primitive.radius.1}",
+          "$type": "number",
+          "$description": "Subtle corner radius, minimal rounding for large containers",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true
+            }
+          }
+        },
+        "rounded": {
+          "$value": "{Primitive.radius.2}",
+          "$type": "number",
+          "$description": "Rounded corners, standard rounding for cards and inputs",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true
+            }
+          }
+        },
+        "smooth": {
+          "$value": "{Primitive.radius.3}",
+          "$type": "number",
+          "$description": "Smooth rounded corners, pronounced rounding for buttons and chips",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        },
+        "full": {
+          "$value": "{Primitive.radius.5}",
+          "$type": "number",
+          "$description": "Fully rounded corners, pill-shaped or circular elements",
+          "$extensions": {
+            "com.figma": {
+              "unitless": true,
+              "hiddenFromPublishing": true
+            }
+          }
+        },
+        "pill": {
+          "$value": "{Primitive.radius.pill}",
+          "$type": "number",
+          "$description": "Angolo completamente stondato (.rounded-pill). Non confondere con corner/full, che vale 32px.",
+          "$extensions": {
+            "com.figma": {
+              "scopes": [
+                "CORNER_RADIUS"
+              ],
+              "unitless": true
+            }
+          }
+        }
+      },
+      "elevation": {
+        "x": {
+          "1": {
+            "$value": "{Primitive.shadow.direction.1}",
+            "$type": "number",
+            "$description": "Elevation level 1 — X offset for subtle shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          },
+          "2": {
+            "$value": "{Primitive.shadow.direction.0}",
+            "$type": "number",
+            "$description": "Elevation level 2 — X offset for prominent shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          }
+        },
+        "y": {
+          "1": {
+            "$value": "{Primitive.shadow.direction.1}",
+            "$type": "number",
+            "$description": "Elevation level 1 — Y offset for subtle shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          },
+          "2": {
+            "$value": "{Primitive.shadow.direction.2}",
+            "$type": "number",
+            "$description": "Elevation level 2 — Y offset for prominent shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          }
+        },
+        "blur": {
+          "1": {
+            "$value": "{Primitive.shadow.blur.1}",
+            "$type": "number",
+            "$description": "Elevation level 1 — blur radius for subtle shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          },
+          "2": {
+            "$value": "{Primitive.shadow.blur.1}",
+            "$type": "number",
+            "$description": "Elevation level 2 — blur radius for prominent shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          }
+        },
+        "spread": {
+          "1": {
+            "$value": "{Primitive.shadow.spread.0}",
+            "$type": "number",
+            "$description": "Elevation level 1 — spread for subtle shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          },
+          "2": {
+            "$value": "{Primitive.shadow.spread.0}",
+            "$type": "number",
+            "$description": "Elevation level 2 — spread for prominent shadow",
+            "$extensions": {
+              "com.figma": {
+                "unitless": true
+              }
+            }
+          }
+        },
+        "color": {
+          "1": {
+            "$value": "{Primitive.shadow.color.1}",
+            "$type": "color",
+            "$description": "Elevation level 1 — shadow color (light)"
+          },
+          "2": {
+            "$value": "{Primitive.shadow.color.2}",
+            "$type": "color",
+            "$description": "Elevation level 2 — shadow color (darker)"
           }
         }
       }

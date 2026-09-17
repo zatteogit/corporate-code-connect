@@ -1,0 +1,120 @@
+// Misura elementi del kit sul DOM renderizzato: riquadri e stili calcolati, alle
+// larghezze dei frame Figma. È la sonda che serve ai componenti, dove l'altezza di
+// pagina non dice niente: qui si chiede «quanto è larga questa card a 414» e
+// «di che colore è questo bottone», e si risponde col DOM, non col CSS letto.
+//
+// Stesso protocollo di scatta_pagine.mjs, perché le trappole sono le stesse:
+// immagini pigre forzate prima del parse, nessuno scroll (muove sticky e caroselli),
+// Swiper fermo sulla slide 0 e verificato, animazioni spente dopo.
+//
+// USO:
+//   node tools/gate/misura_elementi.mjs --pagine=index --larghezze=360,414 \
+//        --selettori='.card,.container' --stili=box-shadow,font-size
+//   node tools/gate/misura_elementi.mjs --vetrine=ui-cards --selettori='.card'
+//
+// Le vetrine (`docs/ui-*.shtml`) si passano con --vetrine; le pagine con --pagine
+// (nomi di scratchpad/pagine.tsv). L'uscita è un TSV su stdout e, con --out, anche
+// su file.
+import { existsSync, mkdirSync, readFileSync, writeFileSync, unlinkSync } from 'node:fs'
+import { join } from 'node:path'
+import { execFileSync, spawn } from 'node:child_process'
+import { preparaPagina, attendiImmagini } from './eager.mjs'
+import { trovaChromium } from './chromium.mjs'
+
+const ROOT = new URL('../..', import.meta.url).pathname
+const KIT = join(ROOT, 'html kit')
+const arg = (k, d) => (process.argv.find(a => a.startsWith(`--${k}=`)) || `=${d}`).split('=').slice(1).join('=')
+const PORTA = Number(arg('porta', 8279))
+const LARG = arg('larghezze', '360,414,744,834,1024,1368,1728').split(',').map(Number)
+const SELETTORI = arg('selettori', '').split(';').flatMap(s => s.split(',')).map(s => s.trim()).filter(Boolean)
+const STILI = arg('stili', '').split(',').map(s => s.trim()).filter(Boolean)
+const MAX = Number(arg('max', 6))          // quanti elementi per selettore
+const OUT = arg('out', '')
+if (!SELETTORI.length) { console.error('serve --selettori=".card,.container"'); process.exit(2) }
+
+const daTsv = readFileSync(join(ROOT, 'scratchpad', 'pagine.tsv'), 'utf8').trim().split('\n').map(r => r.split('\t'))
+const chiestePagine = arg('pagine', '') ? arg('pagine', '').split(',') : []
+const chiesteVetrine = arg('vetrine', '') ? arg('vetrine', '').split(',') : []
+const bersagli = [
+  ...daTsv.filter(([n]) => chiestePagine.includes(n)),
+  ...chiesteVetrine.map(v => [v, `/docs/${v.replace(/\.shtml$/, '')}.shtml`]),
+]
+if (!bersagli.length) { console.error('serve --pagine=… oppure --vetrine=…'); process.exit(2) }
+
+const { chromium } = await import('playwright-core')
+const srv = spawn('python3', ['-m', 'http.server', String(PORTA)], { cwd: KIT, stdio: 'ignore' })
+await new Promise(r => setTimeout(r, 800))
+const b = await chromium.launch({ executablePath: trovaChromium() })
+const righe = []
+const artefatti = []
+let errori = 0
+
+try {
+  for (const [nome, path] of bersagli) {
+    const file = `__misura_${nome.replace(/[^a-z0-9]/gi, '_')}.html`
+    try { execFileSync('node', [join(ROOT, 'tools', 'ssi_inline.mjs'), path, file], { cwd: ROOT, stdio: ['ignore', 'ignore', 'inherit'] }) }
+    catch (e) { console.error(`${nome}: ssi_inline: ${e.message}`); errori++; continue }
+    artefatti.push(join(KIT, file))
+
+    for (const L of LARG) {
+      const pg = await b.newPage({ viewport: { width: L, height: 1000 }, deviceScaleFactor: 1 })
+      try {
+        await preparaPagina(pg)
+        await pg.goto(`http://localhost:${PORTA}/${file}`, { waitUntil: 'networkidle', timeout: 45000 })
+        await attendiImmagini(pg)
+        await pg.evaluate(() => document.fonts && document.fonts.ready)
+        // i caroselli vanno fermati PRIMA di spegnere le transizioni, se no restano a metà corsa
+        await pg.evaluate(async () => {
+          const els = [...document.querySelectorAll('.swiper')].filter(e => e.swiper)
+          const attesa = ms => new Promise(r => setTimeout(r, ms))
+          for (let giro = 0; giro < 6 && els.length; giro++) {
+            for (const e of els) { try { e.swiper.autoplay && e.swiper.autoplay.stop(); e.swiper.slideTo(0, 0, false) } catch (_) {} }
+            await attesa(300)
+            if (els.every(e => e.swiper.activeIndex === 0 || (e.swiper.params.loop && e.swiper.realIndex === 0))) break
+          }
+        })
+        await pg.addStyleTag({ content: '*,*::before,*::after{animation:none!important;transition:none!important}' })
+        await pg.waitForTimeout(400)
+
+        const misure = await pg.evaluate(({ SELETTORI, STILI, MAX }) => {
+          const n4 = x => Math.round(x * 10000) / 10000
+          const fuori = []
+          for (const sel of SELETTORI) {
+            let els = []
+            try { els = [...document.querySelectorAll(sel)] } catch (e) { fuori.push({ sel, errore: 'selettore non valido' }); continue }
+            if (!els.length) { fuori.push({ sel, errore: 'nessun elemento' }); continue }
+            els.slice(0, MAX).forEach((el, i) => {
+              const r = el.getBoundingClientRect()
+              const cs = getComputedStyle(el)
+              const stili = {}
+              for (const s of STILI) stili[s] = cs.getPropertyValue(s).trim()
+              fuori.push({
+                sel, i,
+                cls: (el.className || '').toString().replace(/\s+/g, ' ').trim().slice(0, 80),
+                w: n4(r.width), h: n4(r.height), x: n4(r.left),
+                ...stili,
+              })
+            })
+          }
+          return fuori
+        }, { SELETTORI, STILI, MAX })
+
+        for (const m of misure) righe.push({ pagina: nome, larghezza: L, ...m })
+      } catch (e) {
+        righe.push({ pagina: nome, larghezza: L, errore: e.message })
+        errori++
+      }
+      await pg.close()
+    }
+  }
+} finally {
+  await b.close(); srv.kill()
+  for (const f of artefatti) if (existsSync(f)) unlinkSync(f)
+}
+
+const colonne = ['pagina', 'larghezza', 'sel', 'i', 'cls', 'w', 'h', 'x', ...STILI, 'errore']
+const tsv = [colonne.join('\t'), ...righe.map(r => colonne.map(c => (r[c] ?? '')).join('\t'))].join('\n') + '\n'
+process.stdout.write(tsv)
+if (OUT) { mkdirSync(join(ROOT, OUT, '..'), { recursive: true }); writeFileSync(join(ROOT, OUT), tsv) }
+console.error(`\n${righe.length} righe, ${errori} errori`)
+if (errori) process.exit(1)
