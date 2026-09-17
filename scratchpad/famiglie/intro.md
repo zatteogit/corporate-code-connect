@@ -90,12 +90,50 @@ misurata: la vecchia diceva che #f3f3f3 era «un residuo da chiudere», e non lo
 le varianti a 1325 `FIXED`. Da qui in avanti: dopo ogni `appendChild` su un set, si
 rilegge la larghezza delle varianti.
 
+## 5bis. Il pilota sul lg (geometria misurata, non stimata)
+
+Le quattro varianti `breakpoint=lg` dell'atomo boxed sono state portate sulla geometria
+del kit a 1024. Numeri del kit (DOM, `sub-investitori` e provino `uimoduleintro0001`):
+
+| cosa | kit | Figma prima | Figma dopo |
+|---|---|---|---|
+| tela | 1024 | 1045 | **1024** |
+| `.section-wrap` padding | 32 / 32 | 48 / 32 (e 48 / 0) | **32 / 32** |
+| stacco sotto la briciola | 32 | 48 | **32** |
+| container | 960 | 960 (pad 12/12, gap 64) | **960, pad 0, gap 24** |
+| colonna testo | 320 (contenuto 296) | 296 | **296** (maxWidth 296 già lì) |
+| colonna immagine | 640 | 576 | **640** |
+| immagine | 640×390, raggio 16 | 893×382 (sbordava dalla colonna) | **640×390** |
+| altezza totale, con briciola | 510 | 542 | **518** |
+| altezza totale, senza briciola | 454 | — | — |
+
+Il **residuo di 8px è nominato**: `.atom-breadcrumbs` è alto 32 dove la briciola del kit
+è alta 24 (più i suoi 32 di stacco = 56). Non è dell'intro: si chiude nella famiglia
+briciole. Stessa cosa per la variante `minimal`, che resta 327 contro i 266 del kit: 8
+della briciola, ~30 di `.atom-main-headings`, il resto dei due CTA su una riga sola.
+
+Due fatti del kit che reggono queste misure e vanno ricordati:
+- l'altezza 390 dell'immagine boxed è **dichiarata** (`height: 390px` da lg, con l'`img`
+  in `position: absolute`): non dipende dalla foto, quindi le misure restano valide
+  anche dove le foto non si caricano (v. `SEGNALAZIONI-KIT.md` §7, picsum.photos);
+- il raggio dell'immagine è `--bs-border-radius-lg` = `$border-radius-lg` = **1rem/16px**,
+  con `!important`.
+
+I due moduli sono passati a loro volta sulla tela 1024 (518 e 327), e la tavola è stata
+rifilata: `sez-intro` a 2272, `sez-extra` a x=3764, zero sovrapposizioni.
+
 ## 6. Aperto (in ordine di peso)
 
-1. **Geometria dei moduli**: `mod-intro-boxed/mode=default` è 1325×542 dove il kit
-   misura 454 di altezza (1024 e 1368) — 88px di troppo; `mode=minimal` è 359 contro
-   204. E 1325 non è nessuna delle sette tele. Va deciso se i moduli si portano su una
-   tela dichiarata (1368) e si rimisurano i padding, o se restano provini fuori scala.
+1. **La tela di ogni variante di breakpoint** (decisione di convenzione, aperta).
+   Censite le 19 famiglie `mod-*` della page Moduli: le larghezze vanno da 261 a 1728 e
+   **nessuna** è una delle sette tele del kit; nell'atomo intro tutte le dieci varianti
+   erano larghe **1045**, qualunque fosse il `breakpoint`. Finché la variante `xs` è
+   disegnata a 1045, contro il kit a 360 non si può misurare niente: il testo non va a
+   capo dove va a capo nel kit. Sul lg ho fatto il pilota (punto 5.10 qui sotto); per
+   gli altri modi serve la decisione, perché tocca tutte le famiglie.
+   **Nota**: 12 delle 19 famiglie portano ancora il nome di proprietà automatico
+   («Property 1»). Si ripuliscono famiglia per famiglia, quando si sa quale asse del kit
+   rappresentano — un rinomino in blocco metterebbe solo un nome diverso sul vuoto.
 2. **La forma piana non esiste in Figma**: `.module-intro` senza concept (1 pagina su 10
    + provino `uimoduleintro0006`) non ha né modulo né atomo. Non coincide col boxed
    minimal: altezza 170 contro 204, e la fascia c'è a ogni larghezza, non solo da lg.

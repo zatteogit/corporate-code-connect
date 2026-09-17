@@ -64,3 +64,21 @@ Misurato il 17/09 sul provino `uicard0001` con l'attributo attivo: `.card` rende
 `#ffffff` e `.card-title` rende `#ffffff`; `.card-text`, che non è un heading, resta
 `#46474a`. Nelle dieci pagine del kit non ci sono card dentro fasce scure, quindi il
 difetto è latente — ma la regola della card in dark esiste proprio per quel caso.
+
+## 7. Tutte le immagini editoriali arrivano da `picsum.photos`
+
+`dist/` e `docs/` contengono **118 riferimenti a `https://picsum.photos/…` in 37 file**
+(gli `<source>`/`<img>` di intro, card, gallerie, caroselli). Gli asset locali del
+pacchetto — 340 fra loghi, badge e icone — non comprendono **nessuna** foto editoriale.
+
+Conseguenza: il kit non rende in rete chiusa o offline. Ogni foto diventa una `img` alla
+sua dimensione intrinseca di fallback (misurata: 113×24, l'alt box), e chi misura il kit
+dietro un proxy vede pagine senza immagini. Dove la resa dipende dall'altezza dichiarata
+il danno non c'è — `.concept-boxed .img-module { height: 390px }` e l'immagine in
+`position: absolute` tengono la scatola — ma dove l'altezza la fa l'immagine, la pagina
+collassa.
+
+Rilevato il 17/09 misurando l'intro boxed: la scatola resta 640×390 anche senza immagine,
+quindi le misure restano valide, ma la verifica visiva no.
+
+Chiediamo: placeholder locali nel pacchetto (anche generati), almeno uno per proporzione.

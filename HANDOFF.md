@@ -281,3 +281,25 @@ contro i 454 misurati, e 1325 non è una tela del kit); la **forma piana**, che 
 non esiste affatto; l'asse della fotografica, che nel kit è `data-pi-overlay` con cinque
 casi (gradiente, light, dark, primary-accent) e non il tema; le larghezze incoerenti
 dell'atomo boxed (1325 con immagine, 1045 senza).
+
+### Intro, seconda parte: il pilota sulla geometria (17/09)
+
+Misurata la geometria vera del boxed a lg e portate su quella le quattro varianti
+`breakpoint=lg` dell'atomo, più i due moduli: tela **1024** (era 1045), `.section-wrap`
+32/32 (era 48/32), stacco della briciola 32 (era 48), container 960 con gap **24** (i due
+gutter del kit, non i 64 inventati), colonne 296 + 640, immagine **640×390** (era 893×382,
+e sbordava dalla colonna). Altezza 518 contro i 510 del kit, con il residuo di 8
+**nominato**: `.atom-breadcrumbs` è alto 32 dove la briciola del kit è 24.
+
+Da questo pilota esce la **domanda di convenzione** che vale per tutto il file: le 19
+famiglie `mod-*` sono larghe da 261 a 1728 e nessuna sta su una delle sette tele; nell'atomo
+intro tutte e dieci le varianti erano larghe 1045 *qualunque fosse il breakpoint*. Finché
+la variante `xs` è disegnata a 1045 non è confrontabile col kit a 360, perché il testo non
+va a capo dove va a capo lì. Il lg l'ho chiuso; gli altri modi aspettano la decisione.
+Nello stesso censimento: 12 famiglie su 19 hanno ancora il nome di proprietà automatico
+(«Property 1»), da ripulire famiglia per famiglia.
+
+Due fatti del kit trovati per strada: l'altezza 390 dell'immagine boxed è **dichiarata**
+(`height: 390px` da lg, `img` in `position: absolute`), quindi le misure valgono anche
+senza le foto; e **le foto del kit vengono tutte da picsum.photos** — 118 riferimenti in 37
+file, nessuna foto editoriale nel pacchetto (`SEGNALAZIONI-KIT.md` §7).
