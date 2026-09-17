@@ -82,3 +82,21 @@ Rilevato il 17/09 misurando l'intro boxed: la scatola resta 640×390 anche senza
 quindi le misure restano valide, ma la verifica visiva no.
 
 Chiediamo: placeholder locali nel pacchetto (anche generati), almeno uno per proporzione.
+
+## 8. Il grigio degli SVG inline non è il grigio del token
+
+Gli SVG scritti dentro il markup usano `#646568`: il pallino separatore delle briciole
+(`dist/assets/core/images/generic/icon-dot.svg`) e il chevron «indietro» della prima
+briciola, in 8 file (9 occorrenze) fra `dist/includes/object/module-intro-01.html`,
+`module-intro-boxed-minimal-01.html` e sei provini della vetrina.
+
+`#646568` **non è nella palette**: il grigio del testo delle briciole è
+`$color_neutral_40` = **#5d5e61**, e la resa del kit mette quindi un pallino di un grigio
+e un testo di un altro, a un gradino di distanza. In Figma il pallino è legato al token,
+quindi da quel lato la differenza resta aperta finché il kit non allinea l'SVG.
+
+Nello stesso punto: il chevron ha `viewBox="0 0 7 12"` ma il CSS gli impone
+`width: .875rem; height: .875rem` (14×14). Con `preserveAspectRatio` di serie il glifo
+rende **8.17×14** dentro una scatola di 14, cioè la scatola è più larga del glifo di 5.8px.
+Non è un difetto di resa, ma chi disegna deve sapere che la scatola dell'icona non è il
+glifo. Misurato il 17/09 sul provino `uipaths0001` a 1368.

@@ -107,9 +107,10 @@ del kit a 1024. Numeri del kit (DOM, `sub-investitori` e provino `uimoduleintro0
 | altezza totale, con briciola | 510 | 542 | **518** |
 | altezza totale, senza briciola | 454 | — | — |
 
-Il **residuo di 8px è nominato**: `.atom-breadcrumbs` è alto 32 dove la briciola del kit
-è alta 24 (più i suoi 32 di stacco = 56). Non è dell'intro: si chiude nella famiglia
-briciole. Stessa cosa per la variante `minimal`, che resta 327 contro i 266 del kit: 8
+Il **residuo di 8px era nominato**: `.atom-breadcrumbs` alto 32 dove la briciola del kit
+è alta 24 (più i suoi 32 di stacco = 56). **Chiuso lo stesso giorno** nella famiglia
+briciole (`scratchpad/famiglie/briciole.md`): le due varianti `lg, has-img=true` e il
+modulo `mode=default` misurano ora **1024×510**, cioè il kit al pixel. Stessa cosa per la variante `minimal`, che resta 327 contro i 266 del kit: 8
 della briciola, ~30 di `.atom-main-headings`, il resto dei due CTA su una riga sola.
 
 Due fatti del kit che reggono queste misure e vanno ricordati:

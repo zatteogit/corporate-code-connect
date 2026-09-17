@@ -303,3 +303,28 @@ Due fatti del kit trovati per strada: l'altezza 390 dell'immagine boxed è **dic
 (`height: 390px` da lg, `img` in `position: absolute`), quindi le misure valgono anche
 senza le foto; e **le foto del kit vengono tutte da picsum.photos** — 118 riferimenti in 37
 file, nessuna foto editoriale nel pacchetto (`SEGNALAZIONI-KIT.md` §7).
+
+### Briciole: la famiglia più piccola chiude il residuo dell'intro (17/09)
+
+`.breadcrumb` esiste nel kit in due soli include, entrambi dentro l'intro, e da **sm** in
+su (a xs è `d-none`). Misurata sul provino `uipaths0001`: `li` alto 24 (16px, lh 1.5,
+`$color_neutral_40`), la **prima** briciola maiuscola e semibold, le altre regular, il
+chevron in una scatola 14×14 col glifo reso 8.17×14, il pallino 6×6 a 8 dal bordo e il
+testo a 24, `.breadcrumb` con 32 di padding sotto → 56 in tutto.
+
+In Figma l'atomo era alto 32: prima briciola su uno stile a 125% di interlinea, le altre
+tutte semibold, il chevron schiacciato (6.5×11.5) e perfino fuori dalla sua scatola, gli
+stacchi a 22 invece di 28.5. Sistemato con **stili già esistenti** (`body/body-small-strong`
+e `body/body-small`), padding a zero, glifo riportato al rapporto 7:12 e stacchi a 12+6+10.
+Una briciola su tre aveva anche un **override locale** dello stile: si vedeva solo dallo
+scatto, non dai numeri.
+
+Effetto a valle: l'intro chiude il residuo di 8px. `mod-intro-boxed/mode=default` e le due
+varianti `lg, has-img=true` dell'atomo misurano ora **1024×510**, il kit al pixel.
+
+Verificato prima di toccarlo, e **non** era un rilievo: il fondo grigio `#e2e2e6` del pill
+`type=crumb` ha il paint invisibile. Quinta volta che la verifica smentisce la premessa —
+il conto si tiene perché è la parte del metodo che funziona.
+
+`SEGNALAZIONI-KIT.md` §8: gli SVG inline usano `#646568`, che non è nella palette (il
+testo delle briciole è `#5d5e61`), e il chevron ha un viewBox 7×12 dentro una scatola 14×14.
