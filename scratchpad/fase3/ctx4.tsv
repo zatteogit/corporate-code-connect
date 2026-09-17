@@ -1,0 +1,97 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-customerexp	375	light	0	.section-context	0	section section-context	375	922.6563	0	4152.125	
+foglia-customerexp	375	light	0	.section-context	1	section section-context section-bg bg-pattern	375	928.4531	0	5106.7813	
+foglia-customerexp	375	light	0	.section-context > .section-wrap	0	section-wrap	375	922.6563	0	4152.125	
+foglia-customerexp	375	light	0	.section-context > .section-wrap	1	section-wrap	375	864.4531	0	5138.7813	
+foglia-customerexp	375	light	0	.figure-table	0	figure-table figure-table-bordered	351	906.6563	12	4152.125	
+foglia-customerexp	375	light	0	.figure-table figcaption	0		351	46.7813	12	4152.125	
+foglia-customerexp	375	light	0	.figure-table .figure-description	0	figure-description	351	54	12	4206.9063	
+foglia-customerexp	375	light	0	.table-wrap	0	table-wrap table-responsive table-hover table-overflow-end	351	527.0938	12	4276.9063	
+foglia-customerexp	375	light	0	.figure-table table	0	table table-bordered	604.5313	527.0938	12	4276.9063	
+foglia-customerexp	375	light	0	.figure-table thead tr	0		603.5313	52	12.5	4277.4063	
+foglia-customerexp	375	light	0	.figure-table tbody tr	0		603.5313	79	12.5	4329.4063	
+foglia-customerexp	375	light	0	.figure-table tbody tr	1		603.5313	79	12.5	4408.4063	
+foglia-customerexp	375	light	0	.figure-table tbody tr	2		603.5313	79	12.5	4487.4063	
+foglia-customerexp	375	light	0	.figure-table tbody tr	3		603.5313	106	12.5	4566.4063	
+foglia-customerexp	375	light	0	.figure-table tbody tr	4		603.5313	79	12.5	4672.4063	
+foglia-customerexp	375	light	0	.figure-table tbody tr	5		603.5313	52.0938	12.5	4751.4063	
+foglia-customerexp	744	light	0	.section-context	0	section section-context	744	855.4688	0	3528.2344	
+foglia-customerexp	744	light	0	.section-context	1	section section-context section-bg bg-pattern	744	701.7656	0	4415.7031	
+foglia-customerexp	744	light	0	.section-context > .section-wrap	0	section-wrap	744	855.4688	0	3528.2344	
+foglia-customerexp	744	light	0	.section-context > .section-wrap	1	section-wrap	744	637.7656	0	4447.7031	
+foglia-customerexp	744	light	0	.figure-table	0	figure-table figure-table-bordered	516	839.4688	114	3528.2344	
+foglia-customerexp	744	light	0	.figure-table figcaption	0		516	23.3906	114	3528.2344	
+foglia-customerexp	744	light	0	.figure-table .figure-description	0	figure-description	516	54	114	3559.625	
+foglia-customerexp	744	light	0	.table-wrap	0	table-wrap table-responsive table-hover table-overflow-end	516	527.0938	114	3629.625	
+foglia-customerexp	744	light	0	.figure-table table	0	table table-bordered	604.5313	527.0938	114	3629.625	
+foglia-customerexp	744	light	0	.figure-table thead tr	0		603.5313	52	114.5	3630.125	
+foglia-customerexp	744	light	0	.figure-table tbody tr	0		603.5313	79	114.5	3682.125	
+foglia-customerexp	744	light	0	.figure-table tbody tr	1		603.5313	79	114.5	3761.125	
+foglia-customerexp	744	light	0	.figure-table tbody tr	2		603.5313	79	114.5	3840.125	
+foglia-customerexp	744	light	0	.figure-table tbody tr	3		603.5313	106	114.5	3919.125	
+foglia-customerexp	744	light	0	.figure-table tbody tr	4		603.5313	79	114.5	4025.125	
+foglia-customerexp	744	light	0	.figure-table tbody tr	5		603.5313	52.0938	114.5	4104.125	
+foglia-customerexp	834	light	0	.section-context	0	section section-context	834	767.875	0	3336.2031	
+foglia-customerexp	834	light	0	.section-context	1	section section-context section-bg bg-pattern	834	582.6406	0	4152.0781	
+foglia-customerexp	834	light	0	.section-context > .section-wrap	0	section-wrap	834	767.875	0	3336.2031	
+foglia-customerexp	834	light	0	.section-context > .section-wrap	1	section-wrap	834	486.6406	0	4200.0781	
+foglia-customerexp	834	light	0	.figure-table	0	figure-table figure-table-bordered	696	751.875	69	3336.2031	
+foglia-customerexp	834	light	0	.figure-table figcaption	0		696	23.3906	69	3336.2031	
+foglia-customerexp	834	light	0	.figure-table .figure-description	0	figure-description	696	27	69	3367.5938	
+foglia-customerexp	834	light	0	.table-wrap	0	table-wrap table-responsive table-hover	696	500.0938	69	3410.5938	
+foglia-customerexp	834	light	0	.figure-table table	0	table table-bordered	696	500.0938	69	3410.5938	
+foglia-customerexp	834	light	0	.figure-table thead tr	0		695	52	69.5	3411.0938	
+foglia-customerexp	834	light	0	.figure-table tbody tr	0		695	79	69.5	3463.0938	
+foglia-customerexp	834	light	0	.figure-table tbody tr	1		695	79	69.5	3542.0938	
+foglia-customerexp	834	light	0	.figure-table tbody tr	2		695	79	69.5	3621.0938	
+foglia-customerexp	834	light	0	.figure-table tbody tr	3		695	79	69.5	3700.0938	
+foglia-customerexp	834	light	0	.figure-table tbody tr	4		695	79	69.5	3779.0938	
+foglia-customerexp	834	light	0	.figure-table tbody tr	5		695	52.0938	69.5	3858.0938	
+foglia-customerexp	1024	light	0	.section-context	0	section section-context	1024	713.9688	0	3120.5156	
+foglia-customerexp	1024	light	0	.section-context	1	section section-context section-bg bg-pattern	1024	658.2031	0	3882.4844	
+foglia-customerexp	1024	light	0	.section-context > .section-wrap	0	section-wrap	1024	713.9688	0	3120.5156	
+foglia-customerexp	1024	light	0	.section-context > .section-wrap	1	section-wrap	1024	562.2031	0	3930.4844	
+foglia-customerexp	1024	light	0	.figure-table	0	figure-table figure-table-bordered	936	697.9688	44	3120.5156	
+foglia-customerexp	1024	light	0	.figure-table figcaption	0		936	23.3906	44	3120.5156	
+foglia-customerexp	1024	light	0	.figure-table .figure-description	0	figure-description	936	27	44	3151.9063	
+foglia-customerexp	1024	light	0	.table-wrap	0	table-wrap table-responsive table-hover	936	473.1875	44	3194.9063	
+foglia-customerexp	1024	light	0	.figure-table table	0	table table-bordered	936	473.1875	44	3194.9063	
+foglia-customerexp	1024	light	0	.figure-table thead tr	0		935	52	44.5	3195.4063	
+foglia-customerexp	1024	light	0	.figure-table tbody tr	0		935	79	44.5	3247.4063	
+foglia-customerexp	1024	light	0	.figure-table tbody tr	1		935	79	44.5	3326.4063	
+foglia-customerexp	1024	light	0	.figure-table tbody tr	2		935	52.0938	44.5	3405.4063	
+foglia-customerexp	1024	light	0	.figure-table tbody tr	3		935	79	44.5	3457.5	
+foglia-customerexp	1024	light	0	.figure-table tbody tr	4		935	79	44.5	3536.5	
+foglia-customerexp	1024	light	0	.figure-table tbody tr	5		935	52.0938	44.5	3615.5	
+foglia-customerexp	1280	light	0	.section-context	0	section section-context	1280	633.25	0	2781.8594	
+foglia-customerexp	1280	light	0	.section-context	1	section section-context section-bg bg-pattern	1280	582.6406	0	3463.1094	
+foglia-customerexp	1280	light	0	.section-context > .section-wrap	0	section-wrap	1280	633.25	0	2781.8594	
+foglia-customerexp	1280	light	0	.section-context > .section-wrap	1	section-wrap	1280	486.6406	0	3511.1094	
+foglia-customerexp	1280	light	0	.figure-table	0	figure-table figure-table-bordered	1116	617.25	82	2781.8594	
+foglia-customerexp	1280	light	0	.figure-table figcaption	0		1116	23.3906	82	2781.8594	
+foglia-customerexp	1280	light	0	.figure-table .figure-description	0	figure-description	1116	27	82	2813.25	
+foglia-customerexp	1280	light	0	.table-wrap	0	table-wrap table-responsive table-hover	1116	392.4688	82	2856.25	
+foglia-customerexp	1280	light	0	.figure-table table	0	table table-bordered	1116	392.4688	82	2856.25	
+foglia-customerexp	1280	light	0	.figure-table thead tr	0		1115	52	82.5	2856.75	
+foglia-customerexp	1280	light	0	.figure-table tbody tr	0		1115	52.0938	82.5	2908.75	
+foglia-customerexp	1280	light	0	.figure-table tbody tr	1		1115	52.0938	82.5	2960.8438	
+foglia-customerexp	1280	light	0	.figure-table tbody tr	2		1115	52.0938	82.5	3012.9375	
+foglia-customerexp	1280	light	0	.figure-table tbody tr	3		1115	79	82.5	3065.0313	
+foglia-customerexp	1280	light	0	.figure-table tbody tr	4		1115	52.0938	82.5	3144.0313	
+foglia-customerexp	1280	light	0	.figure-table tbody tr	5		1115	52.0938	82.5	3196.125	
+foglia-customerexp	1920	light	0	.section-context	0	section section-context	1920	606.3438	0	2670.7031	
+foglia-customerexp	1920	light	0	.section-context	1	section section-context section-bg bg-pattern	1920	557.4531	0	3325.0469	
+foglia-customerexp	1920	light	0	.section-context > .section-wrap	0	section-wrap	1920	606.3438	0	2670.7031	
+foglia-customerexp	1920	light	0	.section-context > .section-wrap	1	section-wrap	1920	461.4531	0	3373.0469	
+foglia-customerexp	1920	light	0	.figure-table	0	figure-table figure-table-bordered	1296	590.3438	312	2670.7031	
+foglia-customerexp	1920	light	0	.figure-table figcaption	0		1296	23.3906	312	2670.7031	
+foglia-customerexp	1920	light	0	.figure-table .figure-description	0	figure-description	1296	27	312	2702.0938	
+foglia-customerexp	1920	light	0	.table-wrap	0	table-wrap table-responsive table-hover	1296	365.5625	312	2745.0938	
+foglia-customerexp	1920	light	0	.figure-table table	0	table table-bordered	1296	365.5625	312	2745.0938	
+foglia-customerexp	1920	light	0	.figure-table thead tr	0		1295	52	312.5	2745.5938	
+foglia-customerexp	1920	light	0	.figure-table tbody tr	0		1295	52.0938	312.5	2797.5938	
+foglia-customerexp	1920	light	0	.figure-table tbody tr	1		1295	52.0938	312.5	2849.6875	
+foglia-customerexp	1920	light	0	.figure-table tbody tr	2		1295	52.0938	312.5	2901.7813	
+foglia-customerexp	1920	light	0	.figure-table tbody tr	3		1295	52.0938	312.5	2953.875	
+foglia-customerexp	1920	light	0	.figure-table tbody tr	4		1295	52.0938	312.5	3005.9688	
+foglia-customerexp	1920	light	0	.figure-table tbody tr	5		1295	52.0938	312.5	3058.0625	

@@ -1016,3 +1016,101 @@ I tre scarti in grassetto sono nominati: `+24,22` è la 4.75 (metrica del font s
 card 05b a xxl), `−36,37`/`−35,70` sono la 4.57 (foto del boxed-02, −32) più la 4.74 (05c,
 −4,1 costante). Il `−6,03` di `sub-investitori` da xl è la timeline (4.24). Tutto il resto è
 il residuo sub-pixel delle fasce composte, che si somma per pagina.
+
+## section-visual e section-context (17/09)
+
+### Il censimento, prima di tutto
+
+| classe | fasce | dove |
+|---|---|---|
+| `section-visual` | **2** | `index` 6 (due oggetti), `foglia-educazione-finanziaria` 3 (`mode-minimal`) |
+| `section-context` | **2** | `foglia-customerexp` 4 (una `figure-table`) e 5 (prosa su `bg-pattern`) |
+| `section-spit` | 3 | `index` 4, `foglia-customerexp` 2, `sub-sostenibilita` 5 — altra famiglia |
+
+**`section-context` non è una famiglia.** Nel CSS del kit la classe compare in **una sola
+regola**, e come selettore del ritmo: `main .section:has(+ .section-bg, + .section-visual,
++ .section-module, + .section-context) { margin-bottom: 3rem }`. Zero dichiarazioni proprie.
+È una marca semantica, non un componente. E «contextual» in Figma (`.atom-contextual-object`,
+`mod-contextual`) è un'altra cosa: il rail laterale di `foglia-manager` e `menu`.
+
+### section-visual: due forme, un modulo
+
+`.visual .visual-object` è `height: 25rem` (**400 fisso**) con `align-items: end`.
+`.visual.mode-minimal .visual-object` è `height: auto; min-height: 17rem` (**272**) con
+`align-items: center` e `flex-grow: 1` sul body. In Figma sono già le tre varianti di
+`mod-visual-minimal` (`single` · `double` · `triple`).
+
+**Quattro correzioni al modulo:**
+
+1. **Le tre varianti appuntavano `Layout` a lg.** Slegate.
+2. **Il pavimento delle colonne.** Il kit impila `col-12 col-md-6` sotto 768. Con una `WRAP`
+   il pavimento giusto è **384** (metà di 768: 2×384 supera ogni larghezza sm, che arriva a
+   767) e **360** a xs, perché a 375 un pavimento di 384 sborda di 9. Un solo token,
+   `mod-visual/minimal/col-min-width`, rende giusto anche il `triple` a tutte e sei le tele.
+   Lo stesso pavimento c'era, come letterale 384, anche sull'istanza dell'atomo dentro la
+   colonna: a xs la scatola del testo veniva 288 invece di 279.
+3. **Il container dentro il body.** `type=single` mette un `.container` dentro un
+   `.visual-body` che ha 48 di padding per lato: il contenitore vale `min(tela − 96,
+   container max-width)`, cioè 279 · 540 · 720 · 928 · 1140 · 1320. A xs e a lg lo strozzo
+   morde, quindi la colonna di testo è **255** e **517,33** e non i 366 e 536 di
+   `BS/col-inner`. Il `min-width` di 360 legato su quel container lo faceva sbordare di 81.
+   Pavimento rimosso, `mod-visual/minimal/text-width` corretto nei due modi.
+4. **Il velo e la freccia.** Il velo era un fill ad hoc per istanza, con tre bianchi diversi
+   (40 · 75 · 80 %). Il kit ha due sole opzioni e le accoppia al tema: `dark` = `#000` a 0,4
+   (e porta `data-bs-theme=dark`), `light` = `#fff` a 0,6. Nuova `mod-visual/overlay` nella
+   collection `Theme`. E il bottone dell'atomo non aveva la freccia: 187 invece di 214.
+
+**Le due fasce chiudono a zero esatto alle sei tele**: 272 costante (fef 3) e
+800 · 800 · 400 · 400 · 400 · 400 (index 6). Le scatole di testo combaciano col kit
+(279 · 648 · 321 · 416 · 544 · 864), tranne dove il kit stringe il body al testo
+(secondo oggetto a sm, entrambi a xxl): là il `.visual-body` è un flex item che fa
+shrink-to-fit e Figma tiene il frame a `FILL`. Non cambia altezza né resa visibile.
+
+### section-context: la fascia di prosa
+
+`foglia-customerexp` 5 è `section-context section-bg bg-pattern` in tema scuro. Anatomia,
+misurata:
+
+```
+section-bg/padding-y (32 · 32 · 48 · 48 · 48 · 48)
+  intestazione     55,20  =  24 (separator) + 31,20 (h3 24/130%)
+  stacco           32     (costante alle sei tele: 24 di gutter + gli 8 dell'h3 che collassano)
+  contenuto        Σ paragrafi + 24 × (n − 1)
+section-bg/padding-y
+```
+
+Colonna: `col-12 col-lg-8 offset-lg-2` → **351 · 516 · 696 · 616 · 736 · 856**. Nuovo token
+`page/body-column/lg-8-offset-2` (sei usi nel kit). A xs è un letterale 351 perché
+`BS/col-inner/12` vale 366: **i token di colonna a xs sono tarati su una tela di 390**, non
+sui 375 di progetto (CODA 4.86, da decidere).
+
+**Due cose scoperte qui valgono per tutta la prosa che resta:**
+
+- **L'interlinea in percentuale costa 0,2 per riga.** `body/body-default` era 140 % su 18 e
+  Figma arrotondava la riga a 25 invece di 25,2: 16 righe = −3,2, 28 righe = −5,6. Portato a
+  **PIXELS 25,1875**, il valore *usato* dal browser (1,4 × 18 agganciato alla griglia di
+  1/64). Resta solo l'arrotondamento a intero della scatola del TEXT, che è per paragrafo.
+- **`comp-intestazione-fascia type=full` non ha il livello di titolo**: è inchiodato a
+  `heading/heading-2-medium` (28). Due delle 25 intestazioni del kit sono `h3 fw-medium` (24),
+  entrambe in questa pagina. Per ora un override di stile sull'istanza; l'asse `title-level`
+  è un cambio di API (CODA 4.87).
+
+Il fondo `bg-section-pattern-01.jpg` non era nella library: caricato dal kit con
+`upload_assets` come fill immagine sulle sei fasce.
+
+| tela | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| fascia 5 | +1,55 | **+26,23** | +2,36 | +1,80 | +2,36 | +1,55 |
+| foglia-customerexp | −2,96 | −10,14 | −33,34 | −2,11 | −1,53 | −2,38 |
+
+Il **+26,23** a sm è una riga in più sul terzo paragrafo: stesso font (Inter 18,
+letter-spacing normale) e stessa colonna (516), ma il motore di testo di Figma ci mette 5
+righe dove il browser ne fa 4. È la 4.75.
+
+### Quello che resta di `section-context`
+
+La fascia 4 è una `figure-table figure-table-bordered`: figcaption + descrizione + tabella
+5 colonne × 6 righe + **due** `figure-extra`. Le altezze di riga cambiano per tela (52 · 79 ·
+106) perché dipendono da quante righe fa la cella più lunga, e sotto md la tabella scorre in
+orizzontale (604,53 dentro un box di 351). Non è lavoro da «contextual»: è la famiglia
+**tabelle**, con la 4.25 ancora aperta sulle larghezze di colonna. Va fatta come tale.

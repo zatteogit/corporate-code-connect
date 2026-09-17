@@ -291,6 +291,41 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   quindi la larghezza resa è `min(slide, 356)` e l'altezza è larghezza × 1,5. Vale anche per
   `.card.card-icon` (378). Prima di legare una larghezza di card al token della slide, si
   legge la `max-width` dichiarata: la resa è il **minimo** delle due.
+- **`section-context` non è una famiglia**: nel CSS del kit compare *solo* come selettore
+  nelle regole di ritmo, zero dichiarazioni proprie. E «contextual» in Figma è un'altra cosa
+  (il rail laterale). Prima di cercare il componente di una classe, si guarda se quella classe
+  **dichiara** qualcosa.
+- **Il `.visual` ha due forme, non due componenti**: `.visual .visual-object` è
+  `height: 25rem` (**400 fisso**) con `align-items: end`; `.visual.mode-minimal
+  .visual-object` è `height: auto; min-height: 17rem` (**272**) con `align-items: center` e
+  `flex-grow: 1` sul body. In Figma sono `mod-visual-minimal` `type=single` (272) e
+  `type=double`/`triple` (400 per oggetto).
+- **Impilare due colonne `col-md-6` in una `WRAP` si governa con un pavimento a due
+  valori**: **384** (metà del breakpoint md, 768) da sm in su — perché 2×384 supera ogni
+  larghezza sm, che arriva a 767 — e **360** a xs, il design floor della library, perché a 375
+  un pavimento di 384 sborda di 9. Un solo token (`mod-visual/minimal/col-min-width`) rende
+  giusto anche il `triple` (`col-md-6 col-xl-4`) a tutte e sei le tele.
+- **Un `.container` dentro un `.visual-body` non è il container di pagina**: i 48+48 di
+  padding del body lo strozzano, quindi vale `min(tela − 96, container max-width)`. A xs e a
+  lg morde lo strozzo (279 e 928 invece di 9999 e 960) e la colonna di testo è **255** e
+  **517,33**, non i 366 e 536 dei token Bootstrap. E un `min-width` di 360 su quel container
+  lo fa sbordare di 81.
+- **Il velo del `.visual-object` è accoppiato al tema, non è un asse a parte**:
+  `data-pi-overlay=dark` è `#000` a 0,4 e porta `data-bs-theme=dark`; `light` è `#fff` a 0,6.
+  Si modella con una variabile COLOR di `Theme` (`mod-visual/overlay`) e si sceglie
+  appuntando il modo sulla colonna. Tre bianchi ad hoc (40 · 75 · 80 %) erano tre errori.
+- **Un'interlinea in percentuale costa 0,2 per riga.** Figma arrotonda la riga a intero: 18 a
+  140 % rende **25** invece di 25,2, e un corpo di 28 righe perde 5,6. Scritta in **pixel**
+  (25,1875, il valore *usato* dal browser) resta solo l'arrotondamento a intero della scatola
+  del TEXT, che è **per paragrafo**. Sulla prosa la differenza è fra −5,6 e ~+1.
+- **`BS/col/*` e `BS/col-inner/*` a xs sono tarati su una tela di 390** (`col/12` = 390,
+  `col-inner/12` = 366) mentre la tela xs di progetto è **375**, cioè 351 di contenuto di
+  riga. Ogni consumatore a xs è **+15**: prima di legare una larghezza di colonna a xs, si
+  confronta il token con la misura (v. CODA 4.86).
+- **Un asset di pagina che la library non ha si può caricare dal kit**: `upload_assets` con
+  `count` e `nodeIds` mette il JPG come fill sui nodi indicati (`scaleMode: 'FILL'` = il
+  `background-size: cover` del CSS). Vale per fondi e pattern; icone e illustrazioni restano
+  istanze remote della library esterna.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

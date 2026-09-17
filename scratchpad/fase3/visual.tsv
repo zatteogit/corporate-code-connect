@@ -1,0 +1,145 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	.section-visual	0	section section-visual	375	800	0	3450.7813	
+index	375	light	0	.section-visual .section-wrap	0	section-wrap	375	800	0	3450.7813	
+index	375	light	0	.visual	0	visual	375	800	0	3450.7813	
+index	375	light	0	.visual-object	0	visual-object visual-overlay	375	400	0	3450.7813	
+index	375	light	0	.visual-object	1	visual-object visual-overlay	375	400	0	3850.7813	
+index	375	light	0	.visual-body	0	visual-body	375	227.2188	0	3623.5625	
+index	375	light	0	.visual-body	1	visual-body	375	227.2188	0	4023.5625	
+index	375	light	0	.visual-wrap	0	visual-wrap	279	109.2188	48	3647.5625	
+index	375	light	0	.visual-wrap	1	visual-wrap	279	38	48	3772.7813	
+index	375	light	0	.visual-wrap	2	visual-wrap	279	109.2188	48	4047.5625	
+index	375	light	0	.visual-wrap	3	visual-wrap	279	38	48	4172.7813	
+index	375	light	0	.visual-title	0	visual-title h2 fw-semibold	279	109.2188	48	3647.5625	
+index	375	light	0	.visual-title	1	visual-title h2 fw-semibold	279	109.2188	48	4047.5625	
+index	375	light	0	.visual-object .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3772.7813	
+index	375	light	0	.visual-object .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	48	4172.7813	
+index	744	light	0	.section-visual	0	section section-visual	744	800	0	3402.8438	
+index	744	light	0	.section-visual .section-wrap	0	section-wrap	744	800	0	3402.8438	
+index	744	light	0	.visual	0	visual	744	800	0	3402.8438	
+index	744	light	0	.visual-object	0	visual-object visual-overlay	744	400	0	3402.8438	
+index	744	light	0	.visual-object	1	visual-object visual-overlay	744	400	0	3802.8438	
+index	744	light	0	.visual-body	0	visual-body	744	190.8125	0	3612.0313	
+index	744	light	0	.visual-body	1	visual-body	666.3281	154.4063	0	4048.4375	
+index	744	light	0	.visual-wrap	0	visual-wrap	648	72.8125	48	3636.0313	
+index	744	light	0	.visual-wrap	1	visual-wrap	648	38	48	3724.8438	
+index	744	light	0	.visual-wrap	2	visual-wrap	570.3281	36.4063	48	4072.4375	
+index	744	light	0	.visual-wrap	3	visual-wrap	570.3281	38	48	4124.8438	
+index	744	light	0	.visual-title	0	visual-title h2 fw-semibold	648	72.8125	48	3636.0313	
+index	744	light	0	.visual-title	1	visual-title h2 fw-semibold	570.3281	36.4063	48	4072.4375	
+index	744	light	0	.visual-object .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3724.8438	
+index	744	light	0	.visual-object .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	48	4124.8438	
+index	834	light	0	.section-visual	0	section section-visual	834	400	0	3393.4375	
+index	834	light	0	.section-visual .section-wrap	0	section-wrap	834	400	0	3393.4375	
+index	834	light	0	.visual	0	visual	834	400	0	3393.4375	
+index	834	light	0	.visual-object	0	visual-object visual-overlay	417	400	0	3393.4375	
+index	834	light	0	.visual-object	1	visual-object visual-overlay	417	400	417	3393.4375	
+index	834	light	0	.visual-body	0	visual-body	417	227.2188	0	3566.2188	
+index	834	light	0	.visual-body	1	visual-body	417	190.8125	417	3602.625	
+index	834	light	0	.visual-wrap	0	visual-wrap	321	109.2188	48	3590.2188	
+index	834	light	0	.visual-wrap	1	visual-wrap	321	38	48	3715.4375	
+index	834	light	0	.visual-wrap	2	visual-wrap	321	72.8125	465	3626.625	
+index	834	light	0	.visual-wrap	3	visual-wrap	321	38	465	3715.4375	
+index	834	light	0	.visual-title	0	visual-title h2 fw-semibold	321	109.2188	48	3590.2188	
+index	834	light	0	.visual-title	1	visual-title h2 fw-semibold	321	72.8125	465	3626.625	
+index	834	light	0	.visual-object .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3715.4375	
+index	834	light	0	.visual-object .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	465	3715.4375	
+index	1024	light	0	.section-visual	0	section section-visual	1024	400	0	2942.8906	
+index	1024	light	0	.section-visual .section-wrap	0	section-wrap	1024	400	0	2942.8906	
+index	1024	light	0	.visual	0	visual	1024	400	0	2942.8906	
+index	1024	light	0	.visual-object	0	visual-object visual-overlay	512	400	0	2942.8906	
+index	1024	light	0	.visual-object	1	visual-object visual-overlay	512	400	512	2942.8906	
+index	1024	light	0	.visual-body	0	visual-body	512	190.8125	0	3152.0781	
+index	1024	light	0	.visual-body	1	visual-body	512	190.8125	512	3152.0781	
+index	1024	light	0	.visual-wrap	0	visual-wrap	416	72.8125	48	3176.0781	
+index	1024	light	0	.visual-wrap	1	visual-wrap	416	38	48	3264.8906	
+index	1024	light	0	.visual-wrap	2	visual-wrap	416	72.8125	560	3176.0781	
+index	1024	light	0	.visual-wrap	3	visual-wrap	416	38	560	3264.8906	
+index	1024	light	0	.visual-title	0	visual-title h2 fw-semibold	416	72.8125	48	3176.0781	
+index	1024	light	0	.visual-title	1	visual-title h2 fw-semibold	416	72.8125	560	3176.0781	
+index	1024	light	0	.visual-object .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3264.8906	
+index	1024	light	0	.visual-object .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	560	3264.8906	
+index	1280	light	0	.section-visual	0	section section-visual	1280	400	0	3109.875	
+index	1280	light	0	.section-visual .section-wrap	0	section-wrap	1280	400	0	3109.875	
+index	1280	light	0	.visual	0	visual	1280	400	0	3109.875	
+index	1280	light	0	.visual-object	0	visual-object visual-overlay	640	400	0	3109.875	
+index	1280	light	0	.visual-object	1	visual-object visual-overlay	640	400	640	3109.875	
+index	1280	light	0	.visual-body	0	visual-body	640	190.8125	0	3319.0625	
+index	1280	light	0	.visual-body	1	visual-body	640	190.8125	640	3319.0625	
+index	1280	light	0	.visual-wrap	0	visual-wrap	544	72.8125	48	3343.0625	
+index	1280	light	0	.visual-wrap	1	visual-wrap	544	38	48	3431.875	
+index	1280	light	0	.visual-wrap	2	visual-wrap	544	72.8125	688	3343.0625	
+index	1280	light	0	.visual-wrap	3	visual-wrap	544	38	688	3431.875	
+index	1280	light	0	.visual-title	0	visual-title h2 fw-semibold	544	72.8125	48	3343.0625	
+index	1280	light	0	.visual-title	1	visual-title h2 fw-semibold	544	72.8125	688	3343.0625	
+index	1280	light	0	.visual-object .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3431.875	
+index	1280	light	0	.visual-object .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	688	3431.875	
+index	1920	light	0	.section-visual	0	section section-visual	1920	400	0	3083.4375	
+index	1920	light	0	.section-visual .section-wrap	0	section-wrap	1920	400	0	3083.4375	
+index	1920	light	0	.visual	0	visual	1920	400	0	3083.4375	
+index	1920	light	0	.visual-object	0	visual-object visual-overlay	960	400	0	3083.4375	
+index	1920	light	0	.visual-object	1	visual-object visual-overlay	960	400	960	3083.4375	
+index	1920	light	0	.visual-body	0	visual-body	745.7031	154.4063	0	3329.0313	
+index	1920	light	0	.visual-body	1	visual-body	666.3281	154.4063	960	3329.0313	
+index	1920	light	0	.visual-wrap	0	visual-wrap	649.7031	36.4063	48	3353.0313	
+index	1920	light	0	.visual-wrap	1	visual-wrap	649.7031	38	48	3405.4375	
+index	1920	light	0	.visual-wrap	2	visual-wrap	570.3281	36.4063	1008	3353.0313	
+index	1920	light	0	.visual-wrap	3	visual-wrap	570.3281	38	1008	3405.4375	
+index	1920	light	0	.visual-title	0	visual-title h2 fw-semibold	649.7031	36.4063	48	3353.0313	
+index	1920	light	0	.visual-title	1	visual-title h2 fw-semibold	570.3281	36.4063	1008	3353.0313	
+index	1920	light	0	.visual-object .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3405.4375	
+index	1920	light	0	.visual-object .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	1008	3405.4375	
+foglia-educazione-finanziaria	375	light	0	.section-visual	0	section section-visual	375	272	0	5919.4063	
+foglia-educazione-finanziaria	375	light	0	.section-visual .section-wrap	0	section-wrap	375	272	0	5919.4063	
+foglia-educazione-finanziaria	375	light	0	.visual	0	visual mode-minimal	375	272	0	5919.4063	
+foglia-educazione-finanziaria	375	light	0	.visual-object	0	visual-object visual-overlay	375	272	0	5919.4063	
+foglia-educazione-finanziaria	375	light	0	.visual-body	0	visual-body	375	227.2188	0	5941.7969	
+foglia-educazione-finanziaria	375	light	0	.visual-wrap	0	visual-wrap	255	109.2188	60	5965.7969	
+foglia-educazione-finanziaria	375	light	0	.visual-wrap	1	visual-wrap	255	38	60	6091.0156	
+foglia-educazione-finanziaria	375	light	0	.visual-title	0	visual-title h2 fw-semibold	255	109.2188	60	5965.7969	
+foglia-educazione-finanziaria	375	light	0	.visual-object .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	60	6091.0156	
+foglia-educazione-finanziaria	744	light	0	.section-visual	0	section section-visual	744	272	0	5947.4375	
+foglia-educazione-finanziaria	744	light	0	.section-visual .section-wrap	0	section-wrap	744	272	0	5947.4375	
+foglia-educazione-finanziaria	744	light	0	.visual	0	visual mode-minimal	744	272	0	5947.4375	
+foglia-educazione-finanziaria	744	light	0	.visual-object	0	visual-object visual-overlay	744	272	0	5947.4375	
+foglia-educazione-finanziaria	744	light	0	.visual-body	0	visual-body	744	190.8125	0	5988.0313	
+foglia-educazione-finanziaria	744	light	0	.visual-wrap	0	visual-wrap	516	72.8125	114	6012.0313	
+foglia-educazione-finanziaria	744	light	0	.visual-wrap	1	visual-wrap	516	38	114	6100.8438	
+foglia-educazione-finanziaria	744	light	0	.visual-title	0	visual-title h2 fw-semibold	516	72.8125	114	6012.0313	
+foglia-educazione-finanziaria	744	light	0	.visual-object .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	114	6100.8438	
+foglia-educazione-finanziaria	834	light	0	.section-visual	0	section section-visual	834	272	0	4581.1719	
+foglia-educazione-finanziaria	834	light	0	.section-visual .section-wrap	0	section-wrap	834	272	0	4581.1719	
+foglia-educazione-finanziaria	834	light	0	.visual	0	visual mode-minimal	834	272	0	4581.1719	
+foglia-educazione-finanziaria	834	light	0	.visual-object	0	visual-object visual-overlay	834	272	0	4581.1719	
+foglia-educazione-finanziaria	834	light	0	.visual-body	0	visual-body	834	190.8125	0	4621.7656	
+foglia-educazione-finanziaria	834	light	0	.visual-wrap	0	visual-wrap	516	72.8125	69	4645.7656	
+foglia-educazione-finanziaria	834	light	0	.visual-wrap	1	visual-wrap	516	38	69	4734.5781	
+foglia-educazione-finanziaria	834	light	0	.visual-title	0	visual-title h2 fw-semibold	516	72.8125	69	4645.7656	
+foglia-educazione-finanziaria	834	light	0	.visual-object .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	69	4734.5781	
+foglia-educazione-finanziaria	1024	light	0	.section-visual	0	section section-visual	1024	272	0	4385.8281	
+foglia-educazione-finanziaria	1024	light	0	.section-visual .section-wrap	0	section-wrap	1024	272	0	4385.8281	
+foglia-educazione-finanziaria	1024	light	0	.visual	0	visual mode-minimal	1024	272	0	4385.8281	
+foglia-educazione-finanziaria	1024	light	0	.visual-object	0	visual-object visual-overlay	1024	272	0	4385.8281	
+foglia-educazione-finanziaria	1024	light	0	.visual-body	0	visual-body	1024	190.8125	0	4426.4219	
+foglia-educazione-finanziaria	1024	light	0	.visual-wrap	0	visual-wrap	517.3281	72.8125	60	4450.4219	
+foglia-educazione-finanziaria	1024	light	0	.visual-wrap	1	visual-wrap	517.3281	38	60	4539.2344	
+foglia-educazione-finanziaria	1024	light	0	.visual-title	0	visual-title h2 fw-semibold	517.3281	72.8125	60	4450.4219	
+foglia-educazione-finanziaria	1024	light	0	.visual-object .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	60	4539.2344	
+foglia-educazione-finanziaria	1280	light	0	.section-visual	0	section section-visual	1280	272	0	4294.6094	
+foglia-educazione-finanziaria	1280	light	0	.section-visual .section-wrap	0	section-wrap	1280	272	0	4294.6094	
+foglia-educazione-finanziaria	1280	light	0	.visual	0	visual mode-minimal	1280	272	0	4294.6094	
+foglia-educazione-finanziaria	1280	light	0	.visual-object	0	visual-object visual-overlay	1280	272	0	4294.6094	
+foglia-educazione-finanziaria	1280	light	0	.visual-body	0	visual-body	1280	190.8125	0	4335.2031	
+foglia-educazione-finanziaria	1280	light	0	.visual-wrap	0	visual-wrap	546	72.8125	82	4359.2031	
+foglia-educazione-finanziaria	1280	light	0	.visual-wrap	1	visual-wrap	546	38	82	4448.0156	
+foglia-educazione-finanziaria	1280	light	0	.visual-title	0	visual-title h2 fw-semibold	546	72.8125	82	4359.2031	
+foglia-educazione-finanziaria	1280	light	0	.visual-object .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	82	4448.0156	
+foglia-educazione-finanziaria	1920	light	0	.section-visual	0	section section-visual	1920	272	0	4340.1719	
+foglia-educazione-finanziaria	1920	light	0	.section-visual .section-wrap	0	section-wrap	1920	272	0	4340.1719	
+foglia-educazione-finanziaria	1920	light	0	.visual	0	visual mode-minimal	1920	272	0	4340.1719	
+foglia-educazione-finanziaria	1920	light	0	.visual-object	0	visual-object visual-overlay	1920	272	0	4340.1719	
+foglia-educazione-finanziaria	1920	light	0	.visual-body	0	visual-body	1920	190.8125	0	4380.7656	
+foglia-educazione-finanziaria	1920	light	0	.visual-wrap	0	visual-wrap	636	72.8125	312	4404.7656	
+foglia-educazione-finanziaria	1920	light	0	.visual-wrap	1	visual-wrap	636	38	312	4493.5781	
+foglia-educazione-finanziaria	1920	light	0	.visual-title	0	visual-title h2 fw-semibold	636	72.8125	312	4404.7656	
+foglia-educazione-finanziaria	1920	light	0	.visual-object .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	312	4493.5781	
