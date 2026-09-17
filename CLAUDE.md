@@ -215,6 +215,29 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   solo ridimensionando a larghezza `FIXED` e poi `lockAspectRatio()`. Ma su un nodo **dentro
   un'istanza** il rapporto torna quello del componente: la foto dell'intro boxed non si
   riproporziona per pagina (v. CODA 4.57).
+- **Due errori che si compensano passano il collaudo e poi ti presentano il conto.** I
+  caroselli avevano `gap-heading` 48 da xl (il kit ha 24) e `gap-controls` 48 (il kit ha 72):
+  la **somma** tornava, quindi ogni fascia misurava giusta. Si è visto solo componendo la
+  fascia 2 di `index`, dove l'intestazione sta **fuori** dal modulo e l'errore non si annulla
+  più. Quando una fascia torna, verificare gli **addendi**, non solo il totale.
+- **L'anatomia del carosello, in numeri** (verificata su 03a alle sei tele e sulla fascia 2 di
+  `index`): `paddingTop` del modulo **24** (è il gutter della `.row g-4`), stacco
+  intestazione → slide **24 sempre**, stacco slide → controlli **32 · 28 · 28 · 28 · 72 · 72**
+  (da xl il margine inferiore della `.swiper` passa da 4 a 24 e il blocco guadagna 44).
+- **Il carosello del kit ha tre assi, non due**: oltre a `slidesPerView` e alla geometria
+  della traccia c'è `data-pi-position` — `default` (nessun margine negativo in cima, 24 sotto),
+  `track` (−24 in cima, 4 sotto, e da xl come `default`), `track-over` (0 in cima, 4 sotto).
+  `default` vale **+44** sulla fascia rispetto a `track` fino a lg e **+0** da xl. Nel kit
+  solo **03b** è `default`; 04a e 04b sono `track-over`, tutti gli altri `track`.
+- **La larghezza della slide si ricava, non si misura una per una**:
+  `(traccia − 48 − 24·(n−1)) / n`, col padding della `.swiper` a **12** invece di 24 a xs.
+  Le due geometrie di traccia sono `full` (375 · 564 · 744 · 984 · 1164 · 1344) e `inset`
+  (uguale fino a lg, poi **974** e **1124**, perché da xl la `.swiper` rientra di 71 e 86 per
+  lasciare fuori le frecce). Cinque combinazioni in uso, cinque token.
+- **`.section-bg` dichiara 32 (xs/sm) e 48 (da md) di padding verticale, ma se contiene un
+  carosello ne rende 8 e 24 in cima**, perché il margine negativo della `.swiper` se ne mangia
+  24 e Figma non può far sbordare sopra il bordo. Il token sopra si scrive **ridotto**
+  (`section-bg/padding-top-with-track`), quello sotto pieno (`section-bg/padding-y`).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

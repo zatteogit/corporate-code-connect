@@ -1,0 +1,17 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	errore
+index	375	light	0	#swiper003	0	section swiper-container position-relative	375	524.8125	0	4258.7813	0px	0px	
+index	375	light	0	#swiper003 .container	0	container	375	524.8125	0	4258.7813	0px	0px	
+index	375	light	0	.section-bg.bg-neutral	0	section section-bg bg-neutral swiper-container position-relative	375	544.0625	0	557	32px	32px	
+index	375	light	0	.section-bg.bg-neutral .container	0	container	375	504.0625	0	565	0px	0px	
+index	834	light	0	#swiper003	0	section swiper-container position-relative	834	422.4063	0	3817.4375	0px	0px	
+index	834	light	0	#swiper003 .container	0	container	720	422.4063	57	3817.4375	0px	0px	
+index	834	light	0	.section-bg.bg-neutral	0	section section-bg bg-neutral swiper-container position-relative	834	513.9688	0	578	48px	48px	
+index	834	light	0	.section-bg.bg-neutral .container	0	container	720	441.9688	57	602	0px	0px	
+foglia-comunicati	375	light	0	#swiper003	0	section section-bg bg-neutral mb-0 swiper-container position-relative	375	542.8125	0	5506.3594	32px	32px	
+foglia-comunicati	375	light	0	#swiper003 .container	0	container	375	502.8125	0	5514.3594	0px	0px	
+foglia-comunicati	375	light	0	.section-bg.bg-neutral	0	section section-bg bg-neutral mb-0 swiper-container position-relative	375	542.8125	0	5506.3594	32px	32px	
+foglia-comunicati	375	light	0	.section-bg.bg-neutral .container	0	container	375	502.8125	0	5514.3594	0px	0px	
+foglia-comunicati	834	light	0	#swiper003	0	section section-bg bg-neutral mb-0 swiper-container position-relative	834	538.4063	0	3931.8125	48px	48px	
+foglia-comunicati	834	light	0	#swiper003 .container	0	container	720	466.4063	57	3955.8125	0px	0px	
+foglia-comunicati	834	light	0	.section-bg.bg-neutral	0	section section-bg bg-neutral mb-0 swiper-container position-relative	834	538.4063	0	3931.8125	48px	48px	
+foglia-comunicati	834	light	0	.section-bg.bg-neutral .container	0	container	720	466.4063	57	3955.8125	0px	0px	

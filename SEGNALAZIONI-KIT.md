@@ -272,3 +272,17 @@ cui due proprietà della stessa barra cambiano a soglie diverse: vale la pena
 confermarlo.
 
 Rilevato il 17/09 misurando `uitabs0001` a 360, 768, 1024 e 1728.
+
+## 18 — «Comumnicati stampa»: errore di battitura in due pagine su tre
+
+La caption del carosello dei comunicati è scritta **«Comumnicati stampa»** (con la *m* di
+troppo) in due pagine:
+
+- `dist/pages/index.shtml`, sezione `#swiper003`
+- `dist/pages/foglia-comunicati.shtml`, sezione `#swiper003`
+
+In `dist/pages/sub-investitori.shtml`, stessa sezione e stesso include, è scritta
+correttamente «Comunicati stampa».
+
+Non cambia la geometria (la caption è alta 20 in tutti i casi), ma è testo visibile in due
+delle dieci pagine di esempio. In Figma ho modellato la forma corretta.
