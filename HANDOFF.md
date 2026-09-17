@@ -406,3 +406,26 @@ Due scoperte che valgono oltre questa famiglia:
 Risultato, intro boxed contro il kit (Figma ha la briciola, le pagine no): **sm 550 contro
 550.8 · md 575 contro 574.8 · lg 510 contro 510**. A xs restano 27 px di differenza, tutta
 di contenuto: a 360 il `.content` del kit va su due righe.
+
+### Card, seconda passata: il titolo della card-icon era il doppio (17/09)
+
+La prima passata sulle card era stata fatta prima delle tre correzioni di strumento, quindi
+ho rimisurato quello che ne dipendeva.
+
+**`comp-card-icon`**: il kit ha due casi, distinti dall'icona — 96 con titolo 28/600, 64 con
+titolo 24/600 — con `.card-body` a padding 16 e stacchi 16. In Figma c'erano padding 32,
+stacchi 8, icone 48 e 64 e i titoli a **44 e 52**, per giunta sulle `.display-*` che nel kit
+non usa nessuno. Ora: padding 16, stacchi 16, icone 96 e 64, titoli su `heading/visual-title`
+(28/130%) e su `heading/heading-3-strong`, stile **nuovo** (Semi Bold 24/130%) perché
+`heading/heading-3` è lo stesso corpo in Medium e lì il kit vuole il 600.
+
+**`comp-card-portrait`**: il kit definisce otto rapporti e li usa tutti; Figma ne aveva sei.
+Creato il **9:10**, che è quello della card-portrait dei provini; segnalato che **3:2 non
+esiste nel kit**; mancano ancora 21:9 e 21:5. Tutte le varianti riportate a 336 con
+l'altezza esatta del rapporto.
+
+⚠ La trappola del set orizzontale ha colpito di nuovo (336 → 268 su undici varianti): è già
+una regola scritta, e questa è la conferma che va applicata ogni volta.
+
+Il vecchio rilievo K5 si è chiuso da sé: i titoli delle card semplici portano già
+`heading/heading-4`, che è l'`h4.fw-medium` del kit.

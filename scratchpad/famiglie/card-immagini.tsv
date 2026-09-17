@@ -1,0 +1,61 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	border-radius	font-size	font-weight	line-height	aspect-ratio	errore
+uicard0008	360	light	0	.card	0	card card-picture	304	544.5625	28	16	0px	0px	16px	16px	400	24px	auto	
+uicard0008	360	light	0	.card-img-top														nessun elemento
+uicard0008	360	light	0	.card img	0		636	315	-138	16	0px	0px	0px	16px	400	24px	auto	
+uicard0008	360	light	0	.card-body	0	card-body	304	167.5625	28	331	16px	8px	0px	16px	400	24px	auto	
+uicard0008	360	light	0	.card-title	0	card-title h4 fw-medium	272	52	44	347	0px	0px	0px	20px	500	26px	auto	
+uicard0008	360	light	0	.card-text	0	card-text	272	75.5625	44	415	0px	0px	0px	18px	400	25.2px	auto	
+uicard0008	744	light	0	.card	0	card card-picture	516	493.375	114	16	0px	0px	16px	16px	400	24px	auto	
+uicard0008	744	light	0	.card-img-top														nessun elemento
+uicard0008	744	light	0	.card img	0		636	315	54	16	0px	0px	0px	16px	400	24px	auto	
+uicard0008	744	light	0	.card-body	0	card-body	516	116.375	114	331	16px	8px	0px	16px	400	24px	auto	
+uicard0008	744	light	0	.card-title	0	card-title h4 fw-medium	484	26	130	347	0px	0px	0px	20px	500	26px	auto	
+uicard0008	744	light	0	.card-text	0	card-text	484	50.375	130	389	0px	0px	0px	18px	400	25.2px	auto	
+uicard0008	1024	light	0	.card	0	card card-picture	936	468.1875	44	24	0px	0px	16px	16px	400	24px	auto	
+uicard0008	1024	light	0	.card-img-top														nessun elemento
+uicard0008	1024	light	0	.card img	0		636	315	194	24	0px	0px	0px	16px	400	24px	auto	
+uicard0008	1024	light	0	.card-body	0	card-body	936	91.1875	44	339	16px	8px	0px	16px	400	24px	auto	
+uicard0008	1024	light	0	.card-title	0	card-title h4 fw-medium	904	26	60	355	0px	0px	0px	20px	500	26px	auto	
+uicard0008	1024	light	0	.card-text	0	card-text	904	25.1875	60	397	0px	0px	0px	18px	400	25.2px	auto	
+uicard0008	1368	light	0	.card	0	card card-picture	1116	468.1875	126	24	0px	0px	16px	16px	400	24px	auto	
+uicard0008	1368	light	0	.card-img-top														nessun elemento
+uicard0008	1368	light	0	.card img	0		636	315	366	24	0px	0px	0px	16px	400	24px	auto	
+uicard0008	1368	light	0	.card-body	0	card-body	1116	91.1875	126	339	16px	8px	0px	16px	400	24px	auto	
+uicard0008	1368	light	0	.card-title	0	card-title h4 fw-medium	1084	26	142	355	0px	0px	0px	20px	500	26px	auto	
+uicard0008	1368	light	0	.card-text	0	card-text	1084	25.1875	142	397	0px	0px	0px	18px	400	25.2px	auto	
+uicard0009	360	light	0	.card	0	card card-portrait ratio ratio-9x10 m-auto	304	337.7656	28	16	0px	0px	16px	16px	400	24px	auto	
+uicard0009	360	light	0	.card	1	card card-portrait ratio ratio-9x10 m-auto	304	337.7656	28	377.7656	0px	0px	16px	16px	400	24px	auto	
+uicard0009	360	light	0	.card-img-top														nessun elemento
+uicard0009	360	light	0	.card img														nessun elemento
+uicard0009	360	light	0	.card-body	0	card-body	304	150	28	203.7656	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	360	light	0	.card-body	1	card-body	304	142.25	28	573.2813	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	360	light	0	.card-title														nessun elemento
+uicard0009	360	light	0	.card-text	0	card-text fs-base	272	72	44	265.7656	0px	0px	0px	16px	400	24px	auto	
+uicard0009	360	light	0	.card-text	1	card-text fs-base	272	110.25	44	589.2813	0px	0px	0px	16px	400	24px	auto	
+uicard0009	744	light	0	.card	0	card card-portrait ratio ratio-9x10 m-auto	356	395.5469	194	16	0px	0px	16px	16px	400	24px	auto	
+uicard0009	744	light	0	.card	1	card card-portrait ratio ratio-9x10 m-auto	356	395.5469	194	435.5469	0px	0px	16px	16px	400	24px	auto	
+uicard0009	744	light	0	.card-img-top														nessun elemento
+uicard0009	744	light	0	.card img														nessun elemento
+uicard0009	744	light	0	.card-body	0	card-body	356	126	194	285.5469	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	744	light	0	.card-body	1	card-body	356	142.25	194	688.8438	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	744	light	0	.card-title														nessun elemento
+uicard0009	744	light	0	.card-text	0	card-text fs-base	324	48	210	347.5469	0px	0px	0px	16px	400	24px	auto	
+uicard0009	744	light	0	.card-text	1	card-text fs-base	324	110.25	210	704.8438	0px	0px	0px	16px	400	24px	auto	
+uicard0009	1024	light	0	.card	0	card card-portrait ratio ratio-9x10 m-auto	356	395.5469	94	24	0px	0px	16px	16px	400	24px	auto	
+uicard0009	1024	light	0	.card	1	card card-portrait ratio ratio-9x10 m-auto	356	395.5469	574	24	0px	0px	16px	16px	400	24px	auto	
+uicard0009	1024	light	0	.card-img-top														nessun elemento
+uicard0009	1024	light	0	.card img														nessun elemento
+uicard0009	1024	light	0	.card-body	0	card-body	356	126	94	293.5469	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	1024	light	0	.card-body	1	card-body	356	142.25	574	277.2969	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	1024	light	0	.card-title														nessun elemento
+uicard0009	1024	light	0	.card-text	0	card-text fs-base	324	48	110	355.5469	0px	0px	0px	16px	400	24px	auto	
+uicard0009	1024	light	0	.card-text	1	card-text fs-base	324	110.25	590	293.2969	0px	0px	0px	16px	400	24px	auto	
+uicard0009	1368	light	0	.card	0	card card-portrait ratio ratio-9x10 m-auto	356	395.5469	221	24	0px	0px	16px	16px	400	24px	auto	
+uicard0009	1368	light	0	.card	1	card card-portrait ratio ratio-9x10 m-auto	356	395.5469	791	24	0px	0px	16px	16px	400	24px	auto	
+uicard0009	1368	light	0	.card-img-top														nessun elemento
+uicard0009	1368	light	0	.card img														nessun elemento
+uicard0009	1368	light	0	.card-body	0	card-body	356	126	221	293.5469	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	1368	light	0	.card-body	1	card-body	356	142.25	791	277.2969	16px	16px	0px 0px 16px 16px	16px	400	24px	auto	
+uicard0009	1368	light	0	.card-title														nessun elemento
+uicard0009	1368	light	0	.card-text	0	card-text fs-base	324	48	237	355.5469	0px	0px	0px	16px	400	24px	auto	
+uicard0009	1368	light	0	.card-text	1	card-text fs-base	324	110.25	807	293.2969	0px	0px	0px	16px	400	24px	auto	

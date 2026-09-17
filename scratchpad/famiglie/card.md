@@ -61,3 +61,71 @@ Due volte su tre me n'ero accorto **dopo** aver scritto. La regola del progetto 
 misura, scrivi, verifica **in una chiamata separata** — non serve a confermare: serve a
 scoprire che la premessa era sbagliata, e va eseguita anche quando la premessa sembra
 ovvia.
+
+---
+
+## Seconda passata (17/09, dopo le tre correzioni di strumento)
+
+La prima passata era stata fatta **prima** che la sonda servisse i segnaposto delle foto,
+prima delle tele per breakpoint e prima dell'appuntamento del modo. Ri-misurato quello che
+dipendeva da quelle tre cose.
+
+### Le card con immagine, rimisurate
+
+| provino | che cos'è | misura del kit |
+|---|---|---|
+| `uicard0008` `card-picture` | immagine fissa **636×315** dentro la card (ritagliata), altezza della card dal testo: 544.6 (360) → 468.2 (da 1024) | — |
+| `uicard0009` `card-portrait` | **scatola a rapporto**: `.card.card-portrait.ratio.ratio-9x10` → 304×337.8 e 356×395.5; una terza variante è `ratio-4x5` → 356×445 | il rapporto è la misura |
+
+### `comp-card-icon`: il titolo era il doppio
+
+Il kit ha due casi (`code-html-ui-card-icon-case-01/02`), e li distingue la dimensione
+dell'icona:
+
+| caso del kit | icona | titolo | testo |
+|---|---|---|---|
+| case-01 | `.icon-xl` **96×96** | `span.h2.card-title.fw-semibold` = **28/36.4 peso 600** #03338f | `.caption` **16/20 peso 600** |
+| case-02 | `.icon-l` **64×64** | `span.h3.card-title.fw-semibold` = **24/31.2 peso 600** | idem |
+
+e in più: `.card-body` padding **16**, `.picture-wrap.mb-3` e `.card-wrap.mb-3` → stacchi
+**16**.
+
+In Figma: padding **32**, stacchi **8**, icone 48 e 64, e i titoli su `heading/display-6`
+(**44**) e `heading/display-5` (**52**) — cioè più del doppio del kit, e per giunta usando le
+`.display-*`, che nel kit **non sono usate da nessuna pagina** (`SEGNALAZIONI-KIT.md` §4).
+
+Scritto: padding 16, stacchi 16, `size=large` → icona **96** e titolo **`heading/visual-title`**
+(Semi Bold 28/130% = 36.4, i numeri esatti), `size=medium` → icona **64** e titolo
+**`heading/heading-3-strong`**, stile nuovo (Semi Bold 24/130% = 31.2) perché
+`heading/heading-3` è lo stesso corpo in Medium e il kit lì vuole il 600. Il testo passa a
+`label/caption` (16/125% = 20 Semi Bold), che coincide col `.caption` del kit. Le quattro
+varianti sono ora tutte larghe **216**, cioè quanto la card in una colonna `col-lg-3` a 1024.
+
+### `comp-card-portrait`: i rapporti
+
+Il kit definisce **otto** rapporti e li usa tutti: `16x9` (52 usi) · `1x1` (14) · `21x9` (14)
+· `4x3` (14) · `2x3` (5) · **`9x10` (5)** · `4x5` (4) · `21x5` (2).
+
+Figma ne aveva sei: `2:3 · 4:5 · 1:1 · 16:9 · 3:2 · 4:3`. Quindi:
+
+- **`9:10` mancava** ed è il rapporto della card-portrait dei provini: **creato** (default e
+  minimal), 336×373;
+- **`3:2` non esiste nel kit**: nessuna classe `.ratio-3x2`, nessun uso. Resta in lista fra le
+  cose da decidere (le cancellazioni sono congelate);
+- mancano ancora `21x9` e `21x5`, che nel kit valgono 16 usi in due: da valutare se
+  appartengono alla card o al visual.
+
+Tutte le varianti sono state riportate a **336** di larghezza con l'altezza esatta del
+rapporto (0.667 · 0.800 · 1.000 · 1.778 · 1.500 · 1.333 · 0.901).
+
+⚠ La trappola del set orizzontale ha colpito di nuovo: aggiungendo due varianti, le undici
+esistenti sono passate da 336 a **268**. È già una regola in `CLAUDE.md`; questa è la
+conferma che va applicata *ogni* volta, non solo quando ci si ricorda.
+
+### K5 si chiude da sé
+
+Il rilievo sui titoli delle card «che indossano `label/label-large` a 150%» non è più lo
+stato: `comp-card-simple-text` e `comp-card-simple-reactive` portano **`heading/heading-4`**
+(Medium 20/130% = 26), che è esattamente l'`h4.fw-medium` del kit. Restano da guardare
+`comp-card-link` (titolo su `heading/heading-3`) e `comp-card-mini` (`heading/heading-5`),
+quando si farà la passata sulle loro sponde nel kit.
