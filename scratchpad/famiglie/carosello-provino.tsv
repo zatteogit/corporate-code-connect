@@ -1,0 +1,57 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	background-color	errore
+uicarousel0001	360	light	0	.swiper	0	swiper bg-track bg-track-over card-set	328	302.75	16	16	24px	24px	12px	rgba(0, 0, 0, 0)	
+uicarousel0001	360	light	0	.swiper-wrapper	0	swiper-wrapper	304	254.75	28	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	360	light	0	.swiper-slide	0	swiper-slide	304	254.75	28	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	360	light	0	.swiper-slide	1	swiper-slide	304	254.75	332	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	360	light	0	.swiper-slide	2	swiper-slide	304	254.75	636	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	360	light	0	.swiper-wrap-controls											nessun elemento
+uicarousel0001	360	light	0	.swiper-pagination	0	swiper-pagination	0	16	28	342.75	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	360	light	0	.swiper-button-next											nessun elemento
+uicarousel0001	414	light	0	.swiper	0	swiper bg-track bg-track-over card-set	382	251.5625	16	16	24px	24px	12px	rgba(0, 0, 0, 0)	
+uicarousel0001	414	light	0	.swiper-wrapper	0	swiper-wrapper	358	203.5625	28	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	414	light	0	.swiper-slide	0	swiper-slide	358	203.5625	28	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	414	light	0	.swiper-slide	1	swiper-slide	358	203.5625	386	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	414	light	0	.swiper-slide	2	swiper-slide	358	203.5625	744	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	414	light	0	.swiper-wrap-controls											nessun elemento
+uicarousel0001	414	light	0	.swiper-pagination	0	swiper-pagination	0	16	28	291.5625	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	414	light	0	.swiper-button-next											nessun elemento
+uicarousel0001	744	light	0	.swiper	0	swiper bg-track bg-track-over card-set	564	226.375	90	16	24px	24px	24px	rgba(0, 0, 0, 0)	
+uicarousel0001	744	light	0	.swiper-wrapper	0	swiper-wrapper	516	178.375	114	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	744	light	0	.swiper-slide	0	swiper-slide	516	178.375	114	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	744	light	0	.swiper-slide	1	swiper-slide	516	178.375	630	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	744	light	0	.swiper-slide	2	swiper-slide	516	178.375	1146	40	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	744	light	0	.swiper-wrap-controls											nessun elemento
+uicarousel0001	744	light	0	.swiper-pagination	0	swiper-pagination	0	16	114	262.375	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	744	light	0	.swiper-button-next											nessun elemento
+uicarousel0001	834	light	0	.swiper	0	swiper bg-track bg-track-over card-set	744	226.375	45	24	24px	24px	24px	rgba(0, 0, 0, 0)	
+uicarousel0001	834	light	0	.swiper-wrapper	0	swiper-wrapper	696	178.375	69	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	834	light	0	.swiper-slide	0	swiper-slide	696	178.375	69	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	834	light	0	.swiper-slide	1	swiper-slide	696	178.375	765	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	834	light	0	.swiper-slide	2	swiper-slide	696	178.375	1461	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	834	light	0	.swiper-wrap-controls											nessun elemento
+uicarousel0001	834	light	0	.swiper-pagination	0	swiper-pagination	0	16	69	270.375	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	834	light	0	.swiper-button-next											nessun elemento
+uicarousel0001	1024	light	0	.swiper	0	swiper bg-track bg-track-over card-set	984	201.1875	20	24	24px	24px	24px	rgba(0, 0, 0, 0)	
+uicarousel0001	1024	light	0	.swiper-wrapper	0	swiper-wrapper	936	153.1875	44	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1024	light	0	.swiper-slide	0	swiper-slide	936	153.1875	44	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1024	light	0	.swiper-slide	1	swiper-slide	936	153.1875	980	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1024	light	0	.swiper-slide	2	swiper-slide	936	153.1875	1916	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1024	light	0	.swiper-wrap-controls											nessun elemento
+uicarousel0001	1024	light	0	.swiper-pagination	0	swiper-pagination	0	16	44	245.1875	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1024	light	0	.swiper-button-next											nessun elemento
+uicarousel0001	1368	light	0	.swiper	0	swiper bg-track bg-track-over card-set	1164	201.1875	102	24	24px	24px	24px	rgba(0, 0, 0, 0)	
+uicarousel0001	1368	light	0	.swiper-wrapper	0	swiper-wrapper	1116	153.1875	126	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1368	light	0	.swiper-slide	0	swiper-slide	1116	153.1875	126	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1368	light	0	.swiper-slide	1	swiper-slide	1116	153.1875	1242	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1368	light	0	.swiper-slide	2	swiper-slide	1116	153.1875	2358	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1368	light	0	.swiper-wrap-controls											nessun elemento
+uicarousel0001	1368	light	0	.swiper-pagination	0	swiper-pagination	0	16	126	265.1875	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1368	light	0	.swiper-button-next											nessun elemento
+uicarousel0001	1728	light	0	.swiper	0	swiper bg-track bg-track-over card-set	1344	201.1875	192	24	24px	24px	24px	rgba(0, 0, 0, 0)	
+uicarousel0001	1728	light	0	.swiper-wrapper	0	swiper-wrapper	1296	153.1875	216	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1728	light	0	.swiper-slide	0	swiper-slide	1296	153.1875	216	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1728	light	0	.swiper-slide	1	swiper-slide	1296	153.1875	1512	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1728	light	0	.swiper-slide	2	swiper-slide	1296	153.1875	2808	48	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1728	light	0	.swiper-wrap-controls											nessun elemento
+uicarousel0001	1728	light	0	.swiper-pagination	0	swiper-pagination	0	16	216	265.1875	0px	0px	0px	rgba(0, 0, 0, 0)	
+uicarousel0001	1728	light	0	.swiper-button-next											nessun elemento

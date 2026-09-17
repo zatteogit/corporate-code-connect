@@ -100,3 +100,19 @@ Nello stesso punto: il chevron ha `viewBox="0 0 7 12"` ma il CSS gli impone
 rende **8.17×14** dentro una scatola di 14, cioè la scatola è più larga del glifo di 5.8px.
 Non è un difetto di resa, ma chi disegna deve sapere che la scatola dell'icona non è il
 glifo. Misurato il 17/09 sul provino `uipaths0001` a 1368.
+
+## 9. Un commento di lavorazione rimasto nella config di produzione
+
+`dist/includes/object/carousel-swiper-00-opt.html:49` contiene, nella configurazione Swiper
+del secondo carosello:
+
+```js
+1400: { slidesPerView: 3 } // Qui volevi 3 invece di 4
+```
+
+Il commento è rivolto a una persona («qui volevi»), non al codice, ed è rimasto nel
+pacchetto distribuito. Non cambia la resa — il valore attivo è 3 — ma vale la pena
+toglierlo, e soprattutto chiarire quale delle due configurazioni del file è quella buona:
+il primo carosello dello stesso file dichiara `1400: { slidesPerView: 4 }`.
+
+Rilevato il 17/09 estraendo le configurazioni di tutti e sette i caroselli.
