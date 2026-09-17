@@ -326,3 +326,29 @@ non mostrava il `bg`, che sta a profondità 4.
    il modello del kit la foto è piena e il velo lo mette l'overlay. È contenuto, non
    struttura, ma va cambiata quando si fa la passata sugli asset.
 4. `col-xxl-4` da 1400: la colonna del testo passa da 5/12 a 4/12. Nessuna variante xxl.
+
+
+## 10. Chiusura della famiglia (17/09)
+
+- **`mod-intro-background`** passa a `overlay=dark` sulla tela 1024: nel kit tre pagine su
+  quattro usano `data-pi-overlay="dark"` (la quarta, `foglia-customerexp`,
+  `primary-accent`). Il set teneva ancora la vecchia larghezza 1728 con dentro una variante
+  da 1024: messo a HUG, e la `sez-intro` rifilata (margine destro 100).
+- **`.atom-intro-abstract`**: cercata l'ancora in tutto il kit (`dist` + provini), la parola
+  «abstract» **non compare da nessuna parte** e non esiste un blocco corrispondente. Ma la
+  descrizione del componente lo dichiara: *«Testo abstract dell'area intro (§4.5.6.1). Breve
+  testo introduttivo della pagina. Facoltativo, non presente di default»*. Non è materiale
+  vagante: è un elemento **previsto dalla RU e non implementato nel kit**. Resta, e va nella
+  lista delle cose da chiedere — non fra le cancellazioni.
+
+### Stato della famiglia
+
+| pezzo | stato |
+|---|---|
+| `.atom-intro-boxed-element` | 13 varianti sulle tele del kit ✔ |
+| `.atom-intro-photo-element` | 7 varianti (xs · sm · md-dark · lg×4 overlay) ✔ |
+| `.atom-intro-abstract` | previsto dalla RU, assente nel kit — da chiedere |
+| `mod-intro-boxed` | `mode=default|minimal`, tela 1024 ✔ |
+| `mod-intro-background` | `overlay=dark`, tela 1024 ✔ |
+| forma piana | componibile con `has-img=false, bg-color=alt` ✔ |
+| residuo aperto | il blocco di testo è 176 a ogni breakpoint (kit: 166.8 · 140.6 · 145.8 · 110.0) → famiglia **titoli** |

@@ -366,3 +366,19 @@ colonna partiva da 44, col testo a 56 — dodici pixel a destra ovunque. Corrett
 quattro varianti lg (e il pannello `bg` riportato a `x=-12` perché resti a 20 come nel kit).
 È la stessa cosa già vista sull'atomo boxed, dove si era chiusa mettendo il gap a 24: **il
 padding del container non si modella due volte**.
+
+### Intro: famiglia chiusa (17/09)
+
+`mod-intro-background` passa a `overlay=dark` sulla tela 1024 (tre pagine su quattro usano
+quel caso) e il suo set, che teneva ancora 1728 di larghezza attorno a una variante da 1024,
+torna a HUG; `sez-intro` rifilata.
+
+`.atom-intro-abstract`: cercata l'ancora in tutto il kit, «abstract» non compare da nessuna
+parte. Ma la descrizione del componente dice che è *«previsto dalla RU §4.5.6.1, facoltativo,
+non presente di default»*: quindi non è materiale vagante da cancellare, è un elemento della
+RU che il kit non implementa. Va nelle cose da chiedere, non nelle cancellazioni — ed è la
+seconda volta che **leggere la descrizione prima di accusare** cambia la conclusione.
+
+Resta un solo residuo, e non è dell'intro: il blocco di testo è alto 176 a ogni breakpoint
+dove il kit va da 110 a 167. È `.atom-main-headings`, cioè la famiglia **titoli** — il
+prossimo passo naturale.
