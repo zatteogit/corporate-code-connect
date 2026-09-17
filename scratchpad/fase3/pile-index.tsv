@@ -1,0 +1,145 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	body	0		375	6496.7813	0	0	
+index	375	light	0	body > main > *	0	visually-hidden	1	1	-1	95	
+index	375	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	375	461	0	96	
+index	375	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	375	544.0625	0	557	
+index	375	light	0	body > main > *	3	section swiper-container position-relative	375	713.1563	0	1109.0625	
+index	375	light	0	body > main > *	4	section section-bg section-spit bg-primary	375	692.8438	0	1854.2188	
+index	375	light	0	body > main > *	5	section swiper-container position-relative	375	863.7188	0	2555.0625	
+index	375	light	0	body > main > *	6	section section-visual	375	800	0	3450.7813	
+index	375	light	0	body > main > *	7	section swiper-container position-relative	375	524.8125	0	4258.7813	
+index	375	light	0	body > main > *	8	section	375	868	0	4847.5938	
+index	375	light	0	body > footer	0		375	749.1875	0	5747.5938	
+index	744	light	0	body	0		744	6283.25	0	0	
+index	744	light	0	body > main > *	0	visually-hidden	1	1	-1	95	
+index	744	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	744	424.5938	0	96	
+index	744	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	744	540.0625	0	520.5938	
+index	744	light	0	body > main > *	3	section swiper-container position-relative	744	765.625	0	1068.6563	
+index	744	light	0	body > main > *	4	section section-bg section-spit bg-primary	744	665.75	0	1866.2813	
+index	744	light	0	body > main > *	5	section swiper-container position-relative	744	830.8125	0	2540.0313	
+index	744	light	0	body > main > *	6	section section-visual	744	800	0	3402.8438	
+index	744	light	0	body > main > *	7	section swiper-container position-relative	744	494.8125	0	4210.8438	
+index	744	light	0	body > main > *	8	section	744	786	0	4769.6563	
+index	744	light	0	body > footer	0		744	695.5938	0	5587.6563	
+index	834	light	0	body	0		834	5850.6406	0	0	
+index	834	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+index	834	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	834	470	0	108	
+index	834	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	834	513.9688	0	578	
+index	834	light	0	body > main > *	3	section swiper-container position-relative	834	653.5	0	1115.9688	
+index	834	light	0	body > main > *	4	section section-bg section-spit bg-primary	834	765.1563	0	1817.4688	
+index	834	light	0	body > main > *	5	section swiper-container position-relative	834	738.8125	0	2606.625	
+index	834	light	0	body > main > *	6	section section-visual	834	400	0	3393.4375	
+index	834	light	0	body > main > *	7	section swiper-container position-relative	834	422.4063	0	3817.4375	
+index	834	light	0	body > main > *	8	section	834	808	0	4335.8438	
+index	834	light	0	body > footer	0		834	658.7969	0	5191.8438	
+index	1024	light	0	body	0		1024	5114.0938	0	0	
+index	1024	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+index	1024	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	1024	470	0	108	
+index	1024	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	1024	513.9688	0	578	
+index	1024	light	0	body > main > *	3	section swiper-container position-relative	1024	594.5781	0	1115.9688	
+index	1024	light	0	body > main > *	4	section section-bg section-spit bg-primary	1024	469.9375	0	1758.5469	
+index	1024	light	0	body > main > *	5	section swiper-container position-relative	1024	642.4063	0	2252.4844	
+index	1024	light	0	body > main > *	6	section section-visual	1024	400	0	2942.8906	
+index	1024	light	0	body > main > *	7	section swiper-container position-relative	1024	422.4063	0	3366.8906	
+index	1024	light	0	body > main > *	8	section	1024	730	0	3885.2969	
+index	1024	light	0	body > footer	0		1024	450.7969	0	4663.2969	
+index	1280	light	0	body	0		1280	5321.0781	0	0	
+index	1280	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+index	1280	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	1280	470	0	108	
+index	1280	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	1280	581.9688	0	578	
+index	1280	light	0	body > main > *	3	section swiper-container position-relative	1280	621.1563	0	1183.9688	
+index	1280	light	0	body > main > *	4	section section-bg section-spit bg-primary	1280	408.3438	0	1853.125	
+index	1280	light	0	body > main > *	5	section swiper-container position-relative	1280	776.4063	0	2285.4688	
+index	1280	light	0	body > main > *	6	section section-visual	1280	400	0	3109.875	
+index	1280	light	0	body > main > *	7	section swiper-container position-relative	1280	466.4063	0	3533.875	
+index	1280	light	0	body > main > *	8	section	1280	750	0	4096.2813	
+index	1280	light	0	body > footer	0		1280	426.7969	0	4894.2813	
+index	1920	light	0	body	0		1920	5118.6406	0	0	
+index	1920	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+index	1920	light	0	body > main > *	1	section section-module module-intro concept-photo module-overlay	1920	470	0	108	
+index	1920	light	0	body > main > *	2	section section-bg bg-neutral swiper-container position-relative	1920	581.9688	0	578	
+index	1920	light	0	body > main > *	3	section swiper-container position-relative	1920	654.9375	0	1183.9688	
+index	1920	light	0	body > main > *	4	section section-bg section-spit bg-primary	1920	423.125	0	1886.9063	
+index	1920	light	0	body > main > *	5	section swiper-container position-relative	1920	701.4063	0	2334.0313	
+index	1920	light	0	body > main > *	6	section section-visual	1920	400	0	3083.4375	
+index	1920	light	0	body > main > *	7	section swiper-container position-relative	1920	466.4063	0	3507.4375	
+index	1920	light	0	body > main > *	8	section	1920	574	0	4069.8438	
+index	1920	light	0	body > footer	0		1920	426.7969	0	4691.8438	
+foglia-customerexp	375	light	0	body	0		375	10726.0781	0	0	
+foglia-customerexp	375	light	0	body > main > *	0	visually-hidden	1	1	-1	95	
+foglia-customerexp	375	light	0	body > main > *	1	section section-module module-intro concept-boxed	375	432.2969	0	96	
+foglia-customerexp	375	light	0	body > main > *	2	section section-bg section-spit bg-primary	375	692.8438	0	528.2969	
+foglia-customerexp	375	light	0	body > main > *	3	section	375	2834.9844	0	1253.1406	
+foglia-customerexp	375	light	0	body > main > *	4	section section-context	375	922.6563	0	4152.125	
+foglia-customerexp	375	light	0	body > main > *	5	section section-context section-bg bg-pattern	375	928.4531	0	5106.7813	
+foglia-customerexp	375	light	0	body > main > *	6	section	375	390.4063	0	6067.2344	
+foglia-customerexp	375	light	0	body > main > *	7	section	375	1752.4688	0	6521.6406	
+foglia-customerexp	375	light	0	body > main > *	8	section section-module module-display concept-photo module-overlay	375	481.2188	0	8306.1094	
+foglia-customerexp	375	light	0	body > main > *	9	section	375	548	0	8819.3281	
+foglia-customerexp	375	light	0	body > main > *	10	section swiper-container position-relative	375	537.5625	0	9407.3281	
+foglia-customerexp	375	light	0	body > footer	0		375	749.1875	0	9976.8906	
+foglia-customerexp	744	light	0	body	0		744	9203.375	0	0	
+foglia-customerexp	744	light	0	body > main > *	0	visually-hidden	1	1	-1	95	
+foglia-customerexp	744	light	0	body > main > *	1	section section-module module-intro concept-boxed	744	526.7813	0	96	
+foglia-customerexp	744	light	0	body > main > *	2	section section-bg section-spit bg-primary	744	665.75	0	622.7813	
+foglia-customerexp	744	light	0	body > main > *	3	section	744	2143.7031	0	1320.5313	
+foglia-customerexp	744	light	0	body > main > *	4	section section-context	744	855.4688	0	3528.2344	
+foglia-customerexp	744	light	0	body > main > *	5	section section-context section-bg bg-pattern	744	701.7656	0	4415.7031	
+foglia-customerexp	744	light	0	body > main > *	6	section	744	390.4063	0	5149.4688	
+foglia-customerexp	744	light	0	body > main > *	7	section	744	1316.6563	0	5603.875	
+foglia-customerexp	744	light	0	body > main > *	8	section section-module module-display concept-photo module-overlay	744	444.8125	0	6952.5313	
+foglia-customerexp	744	light	0	body > main > *	9	section	744	380	0	7429.3438	
+foglia-customerexp	744	light	0	body > main > *	10	section swiper-container position-relative	744	626.4375	0	7849.3438	
+foglia-customerexp	744	light	0	body > footer	0		744	695.5938	0	8507.7813	
+foglia-customerexp	834	light	0	body	0		834	8136.3125	0	0	
+foglia-customerexp	834	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+foglia-customerexp	834	light	0	body > main > *	1	section section-module module-intro concept-boxed	834	550.7813	0	108	
+foglia-customerexp	834	light	0	body > main > *	2	section section-bg section-spit bg-primary	834	765.1563	0	658.7813	
+foglia-customerexp	834	light	0	body > main > *	3	section	834	1816.2656	0	1471.9375	
+foglia-customerexp	834	light	0	body > main > *	4	section section-context	834	767.875	0	3336.2031	
+foglia-customerexp	834	light	0	body > main > *	5	section section-context section-bg bg-pattern	834	582.6406	0	4152.0781	
+foglia-customerexp	834	light	0	body > main > *	6	section	834	183.2031	0	4782.7188	
+foglia-customerexp	834	light	0	body > main > *	7	section	834	1028.4688	0	5061.9219	
+foglia-customerexp	834	light	0	body > main > *	8	section section-module module-display concept-photo module-overlay	834	400	0	6138.3906	
+foglia-customerexp	834	light	0	body > main > *	9	section	834	308	0	6586.3906	
+foglia-customerexp	834	light	0	body > main > *	10	section swiper-container position-relative	834	463.125	0	6966.3906	
+foglia-customerexp	834	light	0	body > footer	0		834	658.7969	0	7477.5156	
+foglia-customerexp	1024	light	0	body	0		1024	7858.1406	0	0	
+foglia-customerexp	1024	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+foglia-customerexp	1024	light	0	body > main > *	1	section section-module module-intro concept-boxed	1024	454	0	108	
+foglia-customerexp	1024	light	0	body > main > *	2	section section-bg section-spit bg-primary	1024	469.9375	0	562	
+foglia-customerexp	1024	light	0	body > main > *	3	section	1024	1992.5781	0	1079.9375	
+foglia-customerexp	1024	light	0	body > main > *	4	section section-context	1024	713.9688	0	3120.5156	
+foglia-customerexp	1024	light	0	body > main > *	5	section section-context section-bg bg-pattern	1024	658.2031	0	3882.4844	
+foglia-customerexp	1024	light	0	body > main > *	6	section	1024	183.2031	0	4588.6875	
+foglia-customerexp	1024	light	0	body > main > *	7	section	1024	1126.8438	0	4867.8906	
+foglia-customerexp	1024	light	0	body > main > *	8	section section-module module-display concept-photo module-overlay	1024	400	0	6042.7344	
+foglia-customerexp	1024	light	0	body > main > *	9	section	1024	356	0	6490.7344	
+foglia-customerexp	1024	light	0	body > main > *	10	section swiper-container position-relative	1024	440.6094	0	6918.7344	
+foglia-customerexp	1024	light	0	body > footer	0		1024	450.7969	0	7407.3438	
+foglia-customerexp	1280	light	0	body	0		1280	7160.5625	0	0	
+foglia-customerexp	1280	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+foglia-customerexp	1280	light	0	body > main > *	1	section section-module module-intro concept-boxed	1280	454	0	108	
+foglia-customerexp	1280	light	0	body > main > *	2	section section-bg section-spit bg-primary	1280	408.3438	0	562	
+foglia-customerexp	1280	light	0	body > main > *	3	section	1280	1715.5156	0	1018.3438	
+foglia-customerexp	1280	light	0	body > main > *	4	section section-context	1280	633.25	0	2781.8594	
+foglia-customerexp	1280	light	0	body > main > *	5	section section-context section-bg bg-pattern	1280	582.6406	0	3463.1094	
+foglia-customerexp	1280	light	0	body > main > *	6	section	1280	183.2031	0	4093.75	
+foglia-customerexp	1280	light	0	body > main > *	7	section	1280	978.0938	0	4372.9531	
+foglia-customerexp	1280	light	0	body > main > *	8	section section-module module-display concept-photo module-overlay	1280	400	0	5399.0469	
+foglia-customerexp	1280	light	0	body > main > *	9	section	1280	284	0	5847.0469	
+foglia-customerexp	1280	light	0	body > main > *	10	section swiper-container position-relative	1280	482.7188	0	6203.0469	
+foglia-customerexp	1280	light	0	body > footer	0		1280	426.7969	0	6733.7656	
+foglia-customerexp	1920	light	0	body	0		1920	6953.4688	0	0	
+foglia-customerexp	1920	light	0	body > main > *	0	visually-hidden	1	1	-1	107	
+foglia-customerexp	1920	light	0	body > main > *	1	section section-module module-intro concept-boxed	1920	454	0	108	
+foglia-customerexp	1920	light	0	body > main > *	2	section section-bg section-spit bg-primary	1920	423.125	0	562	
+foglia-customerexp	1920	light	0	body > main > *	3	section	1920	1589.5781	0	1033.125	
+foglia-customerexp	1920	light	0	body > main > *	4	section section-context	1920	606.3438	0	2670.7031	
+foglia-customerexp	1920	light	0	body > main > *	5	section section-context section-bg bg-pattern	1920	557.4531	0	3325.0469	
+foglia-customerexp	1920	light	0	body > main > *	6	section	1920	183.2031	0	3930.5	
+foglia-customerexp	1920	light	0	body > main > *	7	section	1920	954.0938	0	4209.7031	
+foglia-customerexp	1920	light	0	body > main > *	8	section section-module module-display concept-photo module-overlay	1920	400	0	5211.7969	
+foglia-customerexp	1920	light	0	body > main > *	9	section	1920	236	0	5659.7969	
+foglia-customerexp	1920	light	0	body > main > *	10	section swiper-container position-relative	1920	510.875	0	5967.7969	
+foglia-customerexp	1920	light	0	body > footer	0		1920	426.7969	0	6526.6719	

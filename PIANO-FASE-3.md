@@ -803,3 +803,94 @@ punto ma con l'interlinea arrotondata), il 03a a 375 (−4,81) e il −1,02 cost
 
 La page «Pagine del kit» è in ordine: nove frame in fila a `y = 0`, gutter 100, niente
 sciolto.
+
+---
+
+## Le dieci pagine alle sei tele: 60 frame
+
+La page «Pagine del kit» ha ora **60 frame**, dieci pagine per sei tele, in fila a `y = 0`
+con gutter 100 dentro una pagina e 400 fra pagine. Niente sciolto.
+
+| pagina | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| index | −0,59 | −0,19 | +0,20 | +0,20 | +0,20 | +0,20 |
+| menu | −0,19 | −0,19 | +0,42 | +0,42 | +0,42 | +0,42 |
+| footer | −0,41 | −0,41 | −0,61 | −0,61 | −0,61 | −0,61 |
+| comunicati | −0,59 | −0,19 | +0,20 | +0,20 | +0,20 | +0,20 |
+| sub-investitori | −7,42 | +1,59 | +2,60 | +2,38 | −5,62 | −5,62 |
+| sub-sostenibilita | −0,38 | −0,18 | +0,42 | +0,20 | +0,20 | +0,20 |
+| foglia-comunicati | **0** | **0** | +0,61 | +0,61 | +0,61 | +0,61 |
+| foglia-customerexp | −0,40 | **−32,18** | **−31,58** | +0,20 | +0,20 | +0,20 |
+| foglia-educazione-finanziaria | −1 | −0,59 | **0** | **0** | **0** | **0** |
+| foglia-manager | −0,19 | −0,19 | +0,42 | +0,42 | +0,42 | +0,42 |
+
+**Cosa è vero in questi frame e cosa no.** Header, intro e footer sono istanze dei moduli, e
+misurano. Le fasce centrali di nove pagine su dieci sono **segnaposto grigi** alti esattamente
+quanto il kit, col nome della `section` che ci va: lo scheletro è fedele al pixel, il contenuto
+è da comporre (CODA 4.56). Solo `sub-investitori` ha moduli veri in ogni fascia — ed è per
+questo che è l'unica con scarti sopra l'unità: sono i residui nominati dei moduli
+(timeline ±3,6/−4,4, intestazione del 05a a xs −5,42, 03a a xs −4,81).
+
+### Come sono state costruite
+
+Un frame nuovo si **clona da un frame della stessa tela** di un'altra pagina che usi lo stesso
+intro. Così il modo di `Layout` non cambia, e quindi non cambia variante: il contenuto degli
+slot (le due badge del footer) e gli override booleani restano al loro posto. Clonare da
+un'altra tela li azzera tutti — è costato tre giri di correzioni su `foglia-manager` prima di
+capirlo.
+
+Gli abbinamenti usati:
+
+- intro **boxed** → si clona `sub-investitori`: `sub-sostenibilita`, `foglia-customerexp`,
+  `foglia-comunicati` (in modo «solo titolo»)
+- intro **fotografica** → si clona `comunicati`: `index`, `foglia-educazione-finanziaria`
+- intro **boxed minimal** → `foglia-manager` e `menu` (che nel kit hanno la stessa pila, tranne
+  la fascia 2 a 1920: 627 contro 679)
+- nessun intro → `footer`, che è la vetrina dei due template di footer
+
+### Le tre correzioni di modulo che hanno sbloccato le pagine
+
+1. **`mod-footer/has-info`** e **`comp-footer-bottom/has-partner-badges`** (chiudono CODA 4.37).
+   La prima spegne la fascia informativa: serve a `foglia-educazione-finanziaria`, il cui footer
+   è solo l'extra (275,59 · 246 · 246 · 158 · 158 · 158), e al «Footer slim» di `footer.shtml`.
+   La seconda toglie le badge partner: è la «Slim structure» che l'include del kit documenta a
+   commento. Insieme danno 152 · 112 · 72 · 72 · 72 · 72, il kit al centesimo.
+2. **`comp-footer/slim-breakpoint`** = xs · xs · md · md · md · md. Il footer extra «slim» va
+   in riga a **md** (`.flex-md-row`), quello pieno a **lg** (`col-lg-6`). Due soglie diverse
+   sullo stesso componente, due variabili.
+3. **`page/section-gap`** = 32 · 32 · 48 · 48 · 48 · 48, lo stacco fra due `section`.
+   ⚠ Non è `section/section-spacer`, che vale 48/64: legarlo per sbaglio aveva allungato
+   `foglia-manager` e `menu` di 16 per tela.
+
+Più due 32 mancanti nelle varianti **xs** e **sm** di `.atom-intro-photo-element`: i 32 della
+`section` sopra e il `pb-5` sotto il testo. Con quelli, le tre pagine col fotografico chiudono
+a ±1.
+
+### Due trappole nuove, misurate
+
+- **La sonda si ferma a 6 elementi per selettore.** `index` sembrava avere sei fasce e ne ha
+  **nove**: il divario finiva in un finto «gap» di 2328 prima del footer. Con `--max=12` la
+  pila è tornata. Quando i conti di una pila non tornano, la prima ipotesi è il tetto della
+  sonda.
+- **Il header è già responsive in `HUG`**: `comp-header-main` è 52 sotto md e 64 da md, quindi
+  l'istanza fa da sé i 96 e i 108 del `padding-top` del body. Bloccarlo a `FIXED` lo teneva a
+  108 anche a sm.
+
+### Gli scarti che restano, nominati
+
+- **`foglia-customerexp` a sm e md, −32,18 e −31,58**: la pagina usa
+  `module-intro-boxed-02`, la cui foto è 32 più alta (322,19 e 341 contro 290,19 e 309).
+  `targetAspectRatio` è in sola lettura, e su un nodo dentro un'istanza il rapporto torna
+  quello del componente: la foto non si riproporziona per pagina. Servirebbe un asse
+  `img-ratio` sull'atomo (CODA 4.57).
+- **`foglia-comunicati`, il fondo**: l'intro «solo titolo» del kit non ha sfondo, ma in Figma
+  `has-img=false` esiste solo con `bg-color=alt`, che lo dipinge. Le altezze tornano, il
+  colore no (CODA 4.59).
+- **`sub-investitori`**: i residui dei moduli, già nominati sopra.
+
+### Prossimo passo
+
+Comporre le fasce centrali, una famiglia per volta anziché una pagina per volta: i caroselli
+sono 14 fasce su nove pagine, le `section-context` e `section-visual` tornano in tre pagine
+ciascuna. Il censimento di quale profilo di carosello (traccia piena o rientro delle frecce)
+usa ogni fascia è la prima cosa da fare — v. CODA 4.51.

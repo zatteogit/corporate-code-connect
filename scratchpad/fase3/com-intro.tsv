@@ -1,0 +1,33 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+comunicati	375	light	0	.module-intro	0	section section-module module-intro concept-photo module-overlay	375	461	0	96	
+comunicati	375	light	0	.module-intro .container	0	container	375	429	0	128	
+comunicati	375	light	0	.module-intro .picture-wrap	0	picture-wrap	351	0	12	337	
+comunicati	375	light	0	.module-intro img	0		768	220	-196.5	337	
+comunicati	375	light	0	.module-intro img	1	img-fluid	80	68	28	473	
+comunicati	375	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	351	209	12	128	
+comunicati	375	light	0	.module-intro .module-heading	0	module-heading	351	115	12	128	
+comunicati	375	light	0	.module-intro .breadcrumb							nessun elemento
+comunicati	744	light	0	.module-intro	0	section section-module module-intro concept-photo module-overlay	744	424.5938	0	96	
+comunicati	744	light	0	.module-intro .container	0	container	540	392.5938	102	128	
+comunicati	744	light	0	.module-intro .picture-wrap	0	picture-wrap	516	0	114	300.5938	
+comunicati	744	light	0	.module-intro img	0		768	220	-12	300.5938	
+comunicati	744	light	0	.module-intro img	1	img-fluid	80	68	215	436.5938	
+comunicati	744	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	516	172.5938	114	128	
+comunicati	744	light	0	.module-intro .module-heading	0	module-heading	516	78.5938	114	128	
+comunicati	744	light	0	.module-intro .breadcrumb							nessun elemento
+comunicati	834	light	0	.module-intro	0	section section-module module-intro concept-photo module-overlay	834	470	0	108	
+comunicati	834	light	0	.module-intro .container	0	container	720	406	57	140	
+comunicati	834	light	0	.module-intro .picture-wrap	0	picture-wrap	396	0	369	140	
+comunicati	834	light	0	.module-intro img	0		991	470	-78.5	108	
+comunicati	834	light	0	.module-intro img	1	img-fluid	80	68	441	486	
+comunicati	834	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	276	406	69	140	
+comunicati	834	light	0	.module-intro .module-heading	0	module-heading	276	125.375	69	172	
+comunicati	834	light	0	.module-intro .breadcrumb							nessun elemento
+comunicati	1024	light	0	.module-intro	0	section section-module module-intro concept-photo module-overlay	1024	470	0	108	
+comunicati	1024	light	0	.module-intro .container	0	container	960	406	32	140	
+comunicati	1024	light	0	.module-intro .picture-wrap	0	picture-wrap	536	0	444	140	
+comunicati	1024	light	0	.module-intro img	0		2000	470	-488	108	
+comunicati	1024	light	0	.module-intro img	1	img-fluid	80	68	656	486	
+comunicati	1024	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	376	406	44	140	
+comunicati	1024	light	0	.module-intro .module-heading	0	module-heading	376	125.375	44	172	
+comunicati	1024	light	0	.module-intro .breadcrumb							nessun elemento

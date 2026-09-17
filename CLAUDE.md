@@ -188,6 +188,33 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   xl: `FILL` dà tre parti uguali a ogni larghezza. Si fissano (`FIXED`) e si lega la
   larghezza a una variabile per modo — è come la library già modella i container. Il prezzo
   è che fra due tele canoniche il componente non interpola: va nominato.
+- **La sonda si ferma a 6 elementi per selettore** (`--max`, predefinito 6). Una pagina con
+  più fasce perde la coda **in silenzio**: `index` sembrava averne 6 e ne ha 9, e il divario
+  finiva tutto in un finto «gap» di 2328 prima del footer. Quando i conti di una pila non
+  tornano, la prima ipotesi è il tetto della sonda, non la pagina.
+- **Clonare un frame di pagina della *stessa* tela non azzera niente**; clonarlo da un'altra
+  tela cambia il modo di `Layout`, quindi cambia variante, e allora **si perdono il contenuto
+  degli slot e gli override booleani**. Per comporre una pagina nuova si clona il frame della
+  stessa tela di un'altra pagina: header, intro e footer arrivano già giusti.
+- **`section/section-spacer` non è il ritmo di pagina**: vale 48 (xs/sm) e 64 (da md), mentre
+  fra due `section` il kit mette 32 e 48. Legarlo ha allungato due pagine di 16 per tela. Il
+  ritmo sta in `page/section-gap` (32 · 32 · 48 · 48 · 48 · 48).
+- **Il header è già responsive in `HUG`**: `comp-header-main` è 52 sotto md e 64 da md, quindi
+  l'istanza fa da sé i 96 e i 108 del `padding-top` del body. Bloccarlo a `FIXED` è l'errore:
+  a sm restava 108.
+- **La matrice a 7 combinazioni su 20 di `.atom-intro-photo-element` rispecchia il kit**, non
+  è incompleta: fino a sm il kit impila testo e poi foto (due fasce), da md la foto passa a
+  fondo con l'overlay sopra. Sotto md `overlay` non ha senso, e per questo esiste solo
+  `overlay=none`. Un'istanza si porta con `breakpoint`+`overlay` per tela: xs/none · sm/none ·
+  md/dark · lg/dark.
+- **Su `.atom-intro-boxed-element` `has-img` e `bg-color` sono intrecciati**: `has-img=false`
+  esiste solo con `bg-color=alt`, `true` solo con `default`. Si passano **insieme**, altrimenti
+  `setProperties` risponde `Unable to find a variant with those property values` e lo script
+  si annulla tutto.
+- **`targetAspectRatio` è in sola lettura** (`read-only property on FRAME node`): si cambia
+  solo ridimensionando a larghezza `FIXED` e poi `lockAspectRatio()`. Ma su un nodo **dentro
+  un'istanza** il rapporto torna quello del componente: la foto dell'intro boxed non si
+  riproporziona per pagina (v. CODA 4.57).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

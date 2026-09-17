@@ -1075,3 +1075,54 @@ variante*; e *impilare in una `WRAP` si governa col `minWidth`*.
 `sub-investitori` sta a **−7,42 / +1,59 / +2,60 / +2,38 / −5,62 / −5,62** alle sei tele, con
 le fasce 3 e 4 ancora segnaposto (alte quanto il kit) e gli scarti rimasti tutti nominati.
 Prossimo passo: le altre nove pagine, cominciando dal portare dentro il testo del kit (4.46).
+
+## 17/09 — le altre nove pagine: 60 frame
+
+Le dieci pagine del kit stanno ora sulla page «Pagine del kit» a tutte e sei le tele.
+Otto pagine su dieci chiudono **entro ±1** a ogni tela; `foglia-comunicati` e
+`foglia-educazione-finanziaria` hanno tele a **zero esatto**.
+
+**Cosa è vero e cosa no.** Header, intro e footer sono istanze dei moduli e misurano. Le
+fasce centrali di nove pagine su dieci sono segnaposto grigi alti esattamente quanto il kit,
+col nome della `section` che ci va: lo scheletro è fedele, il contenuto è da comporre.
+`sub-investitori` è l'unica con moduli veri in ogni fascia, ed è per questo l'unica con
+scarti sopra l'unità.
+
+**La lezione che è costata di più**: si clona un frame **della stessa tela**. Clonando
+`foglia-manager @1024` verso 744 e 834 il modo di `Layout` cambia, quindi cambia variante, e
+allora si perdono il contenuto degli slot (le due badge del footer tornano a una) e gli
+override booleani (il CTA dell'intro minimale tornava acceso). Tre giri di correzioni prima
+di capirlo, e poi tutte le pagine nuove sono nate da un frame della tela giusta.
+
+**Due trappole nuove.** La sonda si ferma a **6 elementi per selettore**: `index` sembrava
+avere sei fasce e ne ha nove, e il divario finiva in un finto gap di 2328 prima del footer.
+E il header è già responsive in `HUG` (`comp-header-main` 52 sotto md, 64 da md): bloccarlo a
+`FIXED` lo teneva a 108 anche a sm.
+
+**Tre correzioni di modulo hanno sbloccato le pagine:**
+
+1. `mod-footer/has-info` e `comp-footer-bottom/has-partner-badges` — chiudono CODA 4.37. La
+   seconda è la «Slim structure» che l'include del kit documenta a commento. Insieme danno il
+   footer solo-extra di `foglia-educazione-finanziaria` e il «Footer slim» di `footer.shtml`,
+   al centesimo.
+2. `comp-footer/slim-breakpoint` — il footer extra slim va in riga a md, quello pieno a lg.
+   Due soglie, due variabili.
+3. `page/section-gap` (32/32/48/48/48/48) — lo stacco fra due `section`. Avevo provato a
+   riusare `section/section-spacer`, che vale 48/64: allungava due pagine di 16 per tela.
+   **Leggere il valore di un token prima di riusarlo per il nome.**
+
+**CODA 4.42 si chiude senza lavoro, perché la diagnosi era sbagliata.** Dicevo che
+`.atom-intro-photo-element` avesse 7 combinazioni su 20 e che ne mancassero due. Non
+mancano: fino a sm il kit impila testo e poi foto, da md la foto passa a fondo con
+l'overlay sopra. Sotto md `overlay` non ha senso. Mancavano invece due 32 nelle varianti xs
+e sm (i 32 della section e il `pb-5` sotto il testo): aggiunti.
+
+**Quello che resta, nominato**: `foglia-customerexp` a sm e md è −32 perché usa
+`module-intro-boxed-02`, la cui foto è 32 più alta, e il rapporto è bloccato dentro l'atomo
+(`targetAspectRatio` è in sola lettura e su un nodo dentro un'istanza torna quello del
+componente). E l'intro «solo titolo» di `foglia-comunicati` prende un fondo che il kit non
+ha, perché `has-img=false` esiste solo con `bg-color=alt`.
+
+Prossimo passo: comporre le fasce centrali **per famiglia**, non per pagina — i caroselli
+sono 14 fasce su nove pagine, `section-context` e `section-visual` tornano in tre pagine
+ciascuna.
