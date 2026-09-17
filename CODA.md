@@ -30,7 +30,7 @@ radice della famiglia, e in quante pagine compaiono.
 | # | Famiglia | Blocchi | Pagine | Radice contata | Stato |
 |---|---|---|---|---|---|
 | 1.1 | **caroselli / swiper** | **14** | **6** | `swiper-container` | ✅ chiusa il 17/09 |
-| 1.2 | **contextual** | **6** | 3 | `contextual-object` | **in corso.** Menu chiuso: `mod-nav-v` misura **578 contro 578** a 1024, con `.atom-contextual-menu-item` nuovo. Chiusi anche `.atom-contextual-share` (**127 contro 127**). Restano il blocco di testo e la colonna `.contextual-wrap` |
+| 1.2 | **contextual** | **6** | 3 | `contextual-object` | ✅ **chiusa il 17/09.** Colonna a 360 **206 contro 206**, a 1024 **633 contro 633**. `mod-contextual` (due varianti legate a `mod-contextual/breakpoint`, tre booleane), `.atom-contextual-menu-item`, `.atom-contextual-share`, `.atom-contextual-object` |
 | 1.3 | **form** | 5 | 1 | `form-control` · `form-select` · `form-check` | da fare |
 | 1.4 | **timeline** | 3 | 1 | `timeline` | da fare |
 | 1.5 | **tabelle** | 2 | 2 | `<table` | da fare |
@@ -90,5 +90,5 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 
 Fondamenta · pulizia del file · bottoni · pill-button · rail · card (due passate) · tema
 scuro (modello) · header e footer · **intro** (boxed, fotografica, moduli, forma piana) ·
-briciole · titoli · **caroselli** (assi `slides` e `pi-position`) · **visual**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
+briciole · titoli · **caroselli** (assi `slides` e `pi-position`) · **visual** · **contextual**. Più tre correzioni di strumento: i segnaposto per `picsum`, il rifiuto
 sulle immagini a 0×0, e l'appuntamento del modo `Layout` sulle varianti di breakpoint.

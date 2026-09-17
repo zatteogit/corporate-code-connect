@@ -86,6 +86,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   uno pseudo-elemento posizionato sulla `.swiper` (`top: 2.5rem; height: calc(100% - 5rem)`),
   quindi *più corta* delle card, non più alta. Si modella con un frame assoluto a `(-24,-24)`
   grande `contenuto + 48` e padding `40/0/40/0`, con `constraints` `STRETCH/STRETCH`.
+- **Un `lineHeight` scritto su un TEXT che ha uno stile non attacca**: lo stile vince, in
+  silenzio, e la rilettura sull'atomo può ingannare perché lì il valore sembra preso.
+  Si cambia lo stile (o si sgancia), non il valore. Misurato il 17/09 sul toggle del menu
+  contestuale: restava 26 invece di 30.
+- **`isExposedInstance` vale solo sulle istanze primarie** (`Can only expose primary
+  instances`): per arrivare a una nested la si espone **sul componente che la contiene**,
+  non dall'istanza in cui la si vede. E dopo aver corretto un atomo l'istanza può restare
+  indietro per un override vecchio: `resetOverrides()`, poi si rimettono le proprietà.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

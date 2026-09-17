@@ -828,3 +828,33 @@ sono lo spazio bianco fra due `inline-block` nel markup, non una scelta di diseg
 
 Della famiglia restano il blocco di testo e la colonna `.contextual-wrap` (gap 8/24, ordine
 invertito da lg).
+
+## 17/09 — contextual chiusa: 206 contro 206, 633 contro 633
+
+Costruiti gli ultimi due pezzi.
+
+**`.atom-contextual-object`**, il blocco di testo. La struttura è tutta in due numeri: fra un
+`.content` e l'altro ci sono **24**, che non è un gap solo — è il `gap-3` (16) del wrapper
+più il `margin-bottom: .5rem` che il kit mette su ogni `.content` tranne l'ultimo; e dentro
+un `.content` ogni `p` ha **20 sopra**, quindi padding-top 20 e gap 20.
+
+**`mod-contextual`**, la colonna. `.contextual-wrap` è
+`d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4`: due utility sullo stesso `div`
+che a lg cambiano **due cose insieme**, il gap (8 → 24) e **l'ordine**. Due varianti legate a
+`mod-contextual/breakpoint`, e tre booleane perché nel kit la colonna porta uno, due o tre
+oggetti.
+
+A xs il menu è il collapse chiuso: **71**, cioè il bottone da 46 col bordo sotto e il `mb-4`.
+L'elemento è ora esposto su `mod-nav-v`, quindi lo stato si sceglie dal pannello.
+
+**Il conto**, sulle due combinazioni che il kit usa davvero: colonna a 360 con menu chiuso e
+condivisione **206 contro 206**; colonna a 1024 con condivisione e menu aperto a 9 voci
+**633 contro 633**. Più il menu (578 contro 578) e la condivisione (127 contro 127).
+
+**Due trappole nuove**, finite in `CLAUDE.md`: un `lineHeight` scritto su un TEXT che ha uno
+stile **non attacca** — lo stile vince in silenzio, e il toggle restava a 26 invece di 30
+finché non gli ho dato lo stile giusto invece di forzare il numero; e `isExposedInstance`
+vale **solo sulle istanze primarie**, quindi una nested si espone sul componente che la
+contiene, non da dove la si vede.
+
+**Prossima famiglia**: form (5 blocchi in 1 pagina).

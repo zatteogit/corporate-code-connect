@@ -158,11 +158,63 @@ Residui: i bottoni misurano 102 e 71 contro 101.28 e 70.73 (arrotondamento del t
 distano 16 contro i **20.5** del kit — quei 4.5 sono lo spazio bianco fra due `inline-block`
 nel markup, non una scelta di disegno.
 
-## 10. Da costruire per chiudere la famiglia
+## 10. `.atom-contextual-object`: il blocco di testo
 
-- `.atom-contextual-object` (testo: caption + paragrafi)
-- `mod-contextual` — la colonna `.contextual-wrap`: gap 8/24 e **ordine invertito da lg**
+Misurato sul provino `uicontextual0003`, e la struttura è tutta in due numeri:
 
-E due pulizie: la booleana che inserisce la condivisione dentro `.atom-nav-v-element` si
+- fra un `.content` e l'altro **24** — non è un `gap` solo: è il `gap-3` (16) del wrapper
+  **più** il `margin-bottom: .5rem` che il kit mette su ogni `.content` tranne l'ultimo;
+- dentro un `.content`, ogni `p` ha **20 sopra**: in Figma è `paddingTop 20` sul blocco e
+  `gap 20` fra i paragrafi.
+
+Il paragrafo è `body/body-small` (16/24) a `base-text/default`; la caption è `label/caption`
+a `#5d5e61`, dentro una riga da **25.2** — che è il `line-height` del `.content` (18 × 1.4),
+non quello della caption. Figma arrotonda la scatola del TEXT a intero: 26 contro 25.19.
+
+Le altezze totali dipendono da dove va a capo il testo: il provino rende a 936, la colonna
+vera è 280 a 1024.
+
+## 11. `mod-contextual`: la colonna, e l'inversione
+
+`.contextual-wrap` è `d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4`. Due utility
+sullo stesso `div` che cambiano **due cose insieme** a lg: il gap (8 → 24) e **l'ordine**.
+
+| `breakpoint` | tela | gap | ordine |
+|---|---|---|---|
+| `xs` | 336 | **8** | menu · testo · condivisione (l'ordine del markup) |
+| `lg` | 280 | **24** | condivisione · testo · menu (**invertito**) |
+
+Legato a `mod-contextual/breakpoint` (xs·xs·xs·lg·lg·lg), come i controlli del carosello e la
+slide-griglia. Tre booleane — `has-menu`, `has-text`, `has-share` — perché nel kit la colonna
+ne porta uno, due o tre.
+
+A xs il menu è il **collapse chiuso**: 71, cioè il bottone da 46 (20/30 più 2 di bordi) col
+bordo sotto da 1 e il `mb-4` da 24. L'istanza dell'elemento è ora **esposta** su `mod-nav-v`,
+quindi lo stato si sceglie dal pannello.
+
+## 12. Il conto finale
+
+Contro le due combinazioni che il kit usa davvero:
+
+| | Figma | kit | Δ |
+|---|---|---|---|
+| colonna a **360**, menu chiuso + condivisione | **206** | 206 | **0** |
+| colonna a **1024**, condivisione + menu aperto (9 voci) | **633** | 633 | **0** |
+| menu aperto a 1024, 11 voci | 578 | 578 | **0** |
+| condivisione | 127 | 127 | **0** |
+
+## 13. Due trappole nuove
+
+1. **Un `lineHeight` scritto su un TEXT che ha uno stile non attacca**: lo stile vince, in
+   silenzio. Il toggle del collapse restava a 26 invece di 30 finché non gli ho messo lo
+   stile giusto (`label/button-default`, 20/150%) invece di forzare il valore.
+2. **`isExposedInstance` funziona solo sulle istanze primarie**: per arrivare a una nested
+   bisogna esporla sul componente che la contiene, non dall'istanza in cui la si vede.
+   E dopo aver corretto un atomo, l'istanza può restare indietro per un override vecchio:
+   `resetOverrides()` sull'istanza, poi si rimettono le proprietà che servono.
+
+## 14. Resta in coda
+
+Due pulizie: la booleana che inserisce la condivisione dentro `.atom-nav-v-element` si
 chiama ancora `has-attachments` (è spenta, ma il nome mente), e `.atom-contextual-share` sta
 nel frame `nav` della page Componenti invece che con gli altri atomi della sua famiglia.
