@@ -249,3 +249,35 @@ il modo `dark` in Figma: fascia invertita o tema di pagina.
 3. **Pagine**: una page Figma nuova con le 10 pagine del kit ricomposte da istanze, alle
    sette larghezze, come cancello finale al pixel.
 4. I mockup editoriali di «Pagine di esempio» **non si toccano**: non sono misura di fedeltà.
+
+### Intro: il titolo ritrova il 32, e la fascia neutra ha un token suo (17/09)
+
+Prima famiglia di moduli dopo bottoni/card/header/footer, e la più diffusa: l'intro sta
+in 9 pagine su 10. Rapporto: `scratchpad/famiglie/intro.md`; misure:
+`scratchpad/famiglie/intro-kit.tsv`.
+
+Il kit ha **quattro** forme di intro (piana, boxed, boxed minimal, fotografica), e il
+fondo lo dipingono tre regole diverse: la piana #f5f5f7 a ogni larghezza, il boxed
+#f5f5f7 **solo da lg**, la fotografica niente (dipinge la foto). Il titolo è
+`h1.heading.h2`: **28 fino a 744, 32 da 834** — lo scatto è a md, non a lg.
+
+Scritto: lo stile `heading/intro-title` (legato a `mod-intro/heading-2/font-size`) sui 14
+titoli; il token nuovo `Theme/body/background/neutral` = #f5f5f7 nei due modi, perché la
+fascia dell'intro **non** è #f3f3f3 (quella è la fascia bassa del footer, le `th` delle
+tabelle e i livelli del drilldown: ancora misurata, descrizione del token riscritta); i
+dieci bianchi letterali fra atomo e moduli legati ai token; la variante mancante
+`has-img=false, bg-color=alt`; la variante `mode=minimal` del modulo boxed; e le due
+proprietà automatiche «Property»/«Property 1» rinominate negli assi veri del kit
+(`mode`, `overlay`).
+
+⚠ Trappola nuova, da ricordare: **appendere una variante a un COMPONENT_SET in
+auto-layout orizzontale a larghezza fissa schiaccia le varianti** (1325 → 663, perché i
+figli erano `FILL`). Set a HUG e varianti riportate a `FIXED`; poi l'ordine della tavola,
+perché il set più largo sbordava dalla sua section (`sez-intro` a 2874, `sez-extra`
+spostata, zero sovrapposizioni).
+
+Restano aperte quattro cose, in ordine di peso: la **geometria** dei moduli (1325×542
+contro i 454 misurati, e 1325 non è una tela del kit); la **forma piana**, che in Figma
+non esiste affatto; l'asse della fotografica, che nel kit è `data-pi-overlay` con cinque
+casi (gradiente, light, dark, primary-accent) e non il tema; le larghezze incoerenti
+dell'atomo boxed (1325 con immagine, 1045 senza).
