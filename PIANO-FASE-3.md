@@ -626,3 +626,56 @@ Era +419.96 · +326.09 · +342.10 · +2.38 · −93.62 · −60.62. Quello che r
    è il testo d'esempio, non la geometria;
 5. **la timeline a sm** (+39.59) a 516 di larghezza;
 6. il ±1 / ±4.41 di conversione rem→px, costante a ogni tela.
+
+---
+
+## La tela xs diventa 414, e gli slot dichiarano cosa accettano (17/09)
+
+**Decisione dell'utente**: la tela da **360 si toglie**. Era servita in fase di sviluppo del
+kit per vedere quanto reggesse alle larghezze minime, non è una tela di progetto. Le tele di
+pagina diventano **sei, una per modo**: 414 · 744 · 834 · 1024 · 1368 · 1728.
+
+Conseguenze sulle variabili, rilette a 414:
+
+| variabile | prima (xs a 360) | ora (xs a 414) |
+|---|---|---|
+| `mod-cardset/carousel/slide-width` | 336 | **390** |
+| `mod-v-steps/max-width` | 336 | **390** |
+| `BS/container/inset-x` | 12 | 12 *(invariato: (414−390)/2 = 12)* |
+
+E una cosa che si è vista solo cambiando tela: **le varianti `breakpoint=xs` della library
+sono disegnate su 360**. Dove l'altezza di un figlio dipende dalla larghezza, la variante
+resta alta come a 360: l'immagine del boxed era 360×193.45 **senza rapporto bloccato**, e a
+414 restava 193.45 invece di 209.6. Nel kit sotto md l'immagine è proporzionale
+(`width × 309/575`), quindi il rapporto va **bloccato** — `lockAspectRatio()` — sulle
+varianti xs, mentre da lg va sbloccato perché lì l'altezza è dichiarata (390). Fatto, e
+l'intro a 414 passa da −55.80 a **−26.78**, che è lo stesso residuo di contenuto già noto a
+360: non era la tela.
+
+### Gli slot dichiarano cosa accettano e quanti
+
+`editComponentProperty` accetta `preferredValues` e `slotSettings` su una proprietà SLOT.
+Dichiarati i tre slot che la fase 3 usa:
+
+| slot | accetta | impostazioni |
+|---|---|---|
+| `mod-cardset-carousel` / `cards` | `comp-card-icon`, `comp-card-simple-text`, `comp-card-simple-reactive`, `comp-card-portrait`, `.atom-swiper-slide-grid` | min 2, solo questi, **niente stretch** (le slide hanno larghezza propria e sbordano) |
+| `mod-v-steps` / `steps` | `.atom-v-steps` | min 2, solo questo, **stretch** (i passi sono `FILL`) |
+| `mod-tabella` / `rows` | `.atom-table-row` | min 1, solo questo, **stretch** |
+
+Il censimento delle slide del kit, che ora sta nella descrizione dello slot:
+**15 · 8 · 6 · 6 · 6 · 6 · 3 · 3 · 2 · 2** (caroselli 00 · 06 · 01 · 02 · 03a · 03b · 05a ·
+05b · 04a · 04b). Avevo messo **6** slide nel `05a`, che ne ha **3**: corretto su tutti i
+frame. Non cambia l'altezza della fascia — le slide stanno in fila — ma il conteggio ora è
+quello del kit.
+
+### Stato: `sub-investitori` alle sei tele canoniche
+
+| tela | pagina | kit | scarto |
+|---|---|---|---|
+| **414** (xs) | 4903.50 | 4889.02 | **+14.48** |
+| 744 (sm) | 4919.98 | 4870.89 | +49.09 |
+| 834 (md) | 5231.29 | 5180.19 | +51.10 |
+| **1024** (lg) | 4770.79 | 4768.41 | **+2.38** |
+| 1368 (xl) | 4878.79 | 4884.41 | **−5.62** |
+| 1728 (xxl) | 4678.79 | 4684.41 | **−5.62** |

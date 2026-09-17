@@ -164,9 +164,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 
 - **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
   La collection Figma **`Layout`** ha i sei modi `xs sm md lg xl xxl` (118 variabili).
-- **Larghezze dei frame di pagina in Figma** (e quindi delle misure del kit):
-  **360 · 414** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1368** (xl) · **1728** (xxl).
-  Alcuni frame xs includono `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
+- **Le tele di pagina sono sei, una per modo** (decisione dell'utente, 17/09):
+  **414** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1368** (xl) · **1728** (xxl).
+  La tela da **360 è stata tolta**: era servita in fase di sviluppo del kit per provare la
+  tenuta alle larghezze minime, non è una tela di progetto. Si può ancora *misurare* a 360
+  (la sonda lo fa), ma non si compone. Alcuni frame xs includono
+  `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
+  ⚠ Le varianti `breakpoint=xs` della library sono disegnate su **360**: dove l'altezza di un
+  figlio dipende dalla larghezza va bloccato il rapporto (`lockAspectRatio()`), altrimenti a
+  414 la variante resta alta come a 360 — succedeva all'immagine del boxed.
 - **Le altezze dei campi del form non vengono dal padding: sono dichiarate.**
   `.form-control:not(textarea) { height: 2.5rem }` → **40**, e
   `.form-control-lg.input-search { min-height: calc(1.5em + 1rem + …) }` → **50** a fs 20.

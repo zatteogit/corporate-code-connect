@@ -105,6 +105,8 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.41 | **Il footer ha cinque altezze e due varianti**: il kit rende 744.72 · 695.59 · **658.80** · 450.80 · **426.80** · 426.80 alle sei tele, `comp-footer-main` ha `xs` e `md`. Servono uno stato per **md** e uno per **xl**. (Assorbe la vecchia voce «footer a xs».) | famiglia footer, misurato |
 | 4.42 | **`.atom-intro-photo-element`: 7 combinazioni su 20.** `xs` e `sm` hanno solo `overlay=none`, `md` solo `dark`. Le tre pagine col fotografico vogliono `dark` a ogni larghezza: finché mancano `xs, dark` e `sm, dark`, legare il breakpoint a una variabile fa ricadere in silenzio sul default | serve per comunicati, index, foglia-educazione-finanziaria |
 | 4.43 | **`BS/container/min-content-width` a sm vale 246**, cioè due slide in 516, mentre il kit a sm ne mostra **una** (516). È lo stesso errore corretto su `show-2nd-col`, ma è un token `BS/*` con consumatori sconosciuti: non toccato | da decidere |
+| 4.44 | **Le varianti `breakpoint=xs` sono disegnate su 360**, ma la tela xs ora è **414**. Conta solo dove l'altezza di un figlio dipende dalla larghezza: lì va bloccato il rapporto. Fatto sull'immagine del boxed; da ricontrollare su `.atom-intro-photo-element`, `.atom-PST-card`, `.atom-visual-accent-element` | verifica |
+| 4.45 | **Gli altri slot non dichiarano niente**: `mod-cardset-rows/rows`, `mod-cardset-columns` (2ª, 3ª, 4ª colonna), `mod-lancio/cards`, `mod-masonry-gallery/imgs 1-3` hanno `preferredValues` vuoto e nessun `slotSettings`. Da dichiarare quando si compongono quelle famiglie | pulizia |
 | 4.16 | ~~**Padding verticale dei moduli**~~ | vedi 4.33 |
 
 ---
