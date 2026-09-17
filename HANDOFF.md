@@ -517,3 +517,28 @@ Le due fasce già fatte cadono entro mezzo pixel.
 
 ⚠ `targetAspectRatio` è sola lettura su un RECTANGLE: i badge non tengono il rapporto da
 soli, quindi a xs sono fissati ai valori resi dal kit.
+
+### Il footer chiude quasi, e la pila delle fasce trova il suo ritmo (17/09)
+
+La colonna legale del footer aveva due difetti sovrapposti. Nel kit è una **lista di cinque
+voci** (24 ciascuna, la terza va a capo e ne vale 48, 8 di stacco) sotto il titolo
+«Informazioni societarie»: **204.80**. In Figma era un **blocco unico da 120**, col titolo
+sbagliato. Ricomposta voce per voce nelle due varianti.
+
+Poi la colonna dava 229 invece di 204.80, perché andava a capo la riga sbagliata: lo stile
+`body/body-small` porta **0.3% di letter-spacing**, che a 16px fa .048px — cioè esattamente
+la `.fs-base` del kit. Ma la `ul.footer-column` non è `.fs-base`: il DOM dà `normal`.
+Azzerato sui nodi, senza toccare lo stile condiviso. Da ricordare: **il tracking degli stili
+Figma non è inventato** — `body/*` a 0.3% e `label/caption` a 1% sono le `.fs-*` del kit; il
+punto è *quali elementi* lo indossano.
+
+Terzo: il modulo continuava a mostrare il vecchio testo, perché l'istanza di
+`comp-footer-main` dentro `mod-footer` aveva le **sovrascritture di testo**, che sopravvivono
+alle modifiche del componente. `resetOverrides()` su quella sola istanza.
+
+E il totale non tornava di 96 nemmeno con le fasce giuste: nel kit `main .section` ha un
+margine che rende **48** fra una fascia e l'altra e prima del footer. I frame di pagina hanno
+ora un contenitore `main` con gap 48 e 48 sotto — è una regola della fase 3.
+
+**Pilota a 1024: 1624.31 contro 1631.89, cioè −7.58**, e tutto il residuo è nella fascia info
+del footer (−7.80: il gutter della `.row.g-4`). A 360 restano +52 sul footer, da rimisurare.

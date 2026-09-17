@@ -64,3 +64,58 @@ spaziate come nel kit.
 
 Header e intro cadono entro mezzo pixel. Il footer resta l'unica fascia aperta, e il suo
 residuo è tutto nella colonna del testo legale.
+
+
+---
+
+## Chiusura della colonna legale (17/09, secondo giro)
+
+Il residuo di −63.80 aveva due cause, tutte e due misurate.
+
+**1. La lista, non il paragrafo.** Nel kit la colonna è
+`h3.h6.d-block` + `ul.footer-column.list-unstyled` con **cinque voci**: *Poste Italiane
+S.p.A. · Capitale Sociale: 1.306.110.000 euro i.v. · Codice Fiscale e Registro Imprese Roma
+97103880585 · N. Iscrizione al REA 842633 · Partita IVA 01114601006*, ognuna alta 24 (la
+terza va a capo e ne vale 48), a 8 l'una dall'altra, col titolo a 8 sopra: **204.80**. In
+Figma era **un blocco unico da 120** col titolo sbagliato («Poste Italiane SPA» invece di
+«Informazioni societarie»). Ricomposta voce per voce, in tutte e due le varianti di
+breakpoint; stessa cosa per «Sede legale» (due voci).
+
+**2. Il tracking che fa andare a capo la riga sbagliata.** Dopo la ricomposizione la colonna
+dava 229 invece di 204.80: andava a capo *«Capitale Sociale: 1.306.110.000 euro i.v.»*
+invece della riga del Codice Fiscale. Causa: `body/body-small` porta **0.3% di
+letter-spacing**, che a 16px fa .048px — cioè esattamente la `.fs-base` del kit
+(`_typography.scss:43`). Ma la `ul.footer-column` **non è `.fs-base`**: il DOM dà
+`letter-spacing: normal`. Azzerato sui nodi della lista, **senza toccare lo stile
+condiviso**: la colonna cade a **205.00 contro 204.80**, e va a capo la riga giusta.
+
+> Il tracking degli stili Figma **non è inventato**: `body/*` a 0.3% e `label/caption` a 1%
+> sono le `.fs-*` del kit (.048 · .054 · .042 · .036 px) e i suoi 0.16px. Il rilievo non è
+> sullo stile: è su *quali elementi* lo indossano.
+
+**3. Un'istanza che non si aggiornava.** Il modulo continuava a mostrare il vecchio blocco
+unico: l'istanza di `comp-footer-main` dentro `mod-footer` aveva le **sovrascritture di
+testo**, che sopravvivono alle modifiche del componente. `resetOverrides()` su quella sola
+istanza (non sulla fascia bassa, dove il secondo badge è contenuto vero) e il modulo passa
+da 387 a **443.00**.
+
+## E la pila delle fasce ha un ritmo: 48
+
+Il totale non tornava di 96 nemmeno con le fasce giuste, e il motivo non era nelle fasce:
+nel kit `main .section` ha `margin-bottom` che qui rende **48**, fra una fascia e l'altra
+**e** prima del footer. Aggiunto ai frame di pagina un contenitore `main` con gap 48 e 48 di
+padding sotto. È una regola della fase 3, non del footer.
+
+## Dove siamo, sul pilota
+
+| fascia | @1024 Figma / kit | @360 Figma / kit |
+|---|---|---|
+| header | **108.00 / 108** | **96.00 / 96** |
+| intro | **204.00 / 203.78** | **335.45 / 336.05** |
+| section (segnaposto) | 773.31 / 773.31 | 1332.19 / 1332.19 |
+| footer | 443.00 / 450.80 | 797.13 / 744.72 |
+| **pagina** | **1624.31 / 1631.89 → −7.58** | 2656.77 / 2572.95 → +83.82 |
+
+**A 1024 la pagina è a −7.58**, e tutto il residuo sta nella fascia info del footer (−7.80):
+è il gutter della `.row.g-4`, da modellare. A 360 restano +52 sul footer: le due varianti xs
+sono state ricomposte ma non ancora rimisurate voce per voce.
