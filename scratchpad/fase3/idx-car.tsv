@@ -1,0 +1,91 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	423.9375	0	1290.2813	
+index	375	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	375.9375	12	1314.2813	
+index	375	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-next	351	375.9375	387	1314.2813	
+index	375	light	0	#swiper001 .swiper-slide	2	swiper-slide	351	375.9375	762	1314.2813	
+index	375	light	0	#swiper002 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	574.5	0	2736.2813	
+index	375	light	0	#swiper002 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	526.5	12	2760.2813	
+index	375	light	0	#swiper002 .swiper-slide	1	swiper-slide swiper-slide-next	351	526.5	387	2760.2813	
+index	375	light	0	#swiper002 .swiper-slide	2	swiper-slide	351	526.5	762	2760.2813	
+index	375	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	272	0	4403.5938	
+index	375	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	224	12	4427.5938	
+index	375	light	0	#swiper003 .swiper-slide	1	swiper-slide swiper-slide-next	351	224	387	4427.5938	
+index	375	light	0	#swiper003 .swiper-slide	2	swiper-slide	351	224	762	4427.5938	
+index	375	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	375	708	0	4899.5938	
+index	375	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	660	12	4923.5938	
+index	375	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	351	660	387	4923.5938	
+index	744	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	516.8125	90	1213.4688	
+index	744	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	468.8125	114	1237.4688	
+index	744	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-next	516	468.8125	654	1237.4688	
+index	744	light	0	#swiper001 .swiper-slide	2	swiper-slide	516	468.8125	1194	1237.4688	
+index	744	light	0	#swiper002 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	582	90	2684.8438	
+index	744	light	0	#swiper002 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	534	114	2708.8438	
+index	744	light	0	#swiper002 .swiper-slide	1	swiper-slide swiper-slide-next	516	534	654	2708.8438	
+index	744	light	0	#swiper002 .swiper-slide	2	swiper-slide	516	534	1194	2708.8438	
+index	744	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	246	90	4355.6563	
+index	744	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	198	114	4379.6563	
+index	744	light	0	#swiper003 .swiper-slide	1	swiper-slide swiper-slide-next	516	198	654	4379.6563	
+index	744	light	0	#swiper003 .swiper-slide	2	swiper-slide	516	198	1194	4379.6563	
+index	744	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	564	630	90	4821.6563	
+index	744	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	582	114	4845.6563	
+index	744	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	516	582	654	4845.6563	
+index	834	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	466.6875	45	1260.7813	
+index	834	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	418.6875	69	1284.7813	
+index	834	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	418.6875	429	1284.7813	
+index	834	light	0	#swiper001 .swiper-slide	2	swiper-slide	336	418.6875	789	1284.7813	
+index	834	light	0	#swiper002 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	552	45	2751.4375	
+index	834	light	0	#swiper002 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	504	69	2775.4375	
+index	834	light	0	#swiper002 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	504	429	2775.4375	
+index	834	light	0	#swiper002 .swiper-slide	2	swiper-slide	336	504	789	2775.4375	
+index	834	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	272	45	3925.8438	
+index	834	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	224	69	3949.8438	
+index	834	light	0	#swiper003 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	224	429	3949.8438	
+index	834	light	0	#swiper003 .swiper-slide	2	swiper-slide	336	224	789	3949.8438	
+index	834	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	744	708	45	4393.8438	
+index	834	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	660	69	4417.8438	
+index	834	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	660	429	4417.8438	
+index	1024	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	444.1719	20	1224.375	
+index	1024	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	396.1719	44	1248.375	
+index	1024	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	396.1719	364	1248.375	
+index	1024	light	0	#swiper001 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	396.1719	684	1248.375	
+index	1024	light	0	#swiper002 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	492	20	2360.8906	
+index	1024	light	0	#swiper002 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	444	44	2384.8906	
+index	1024	light	0	#swiper002 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	444	364	2384.8906	
+index	1024	light	0	#swiper002 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	444	684	2384.8906	
+index	1024	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	272	20	3475.2969	
+index	1024	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	224	44	3499.2969	
+index	1024	light	0	#swiper003 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	224	364	3499.2969	
+index	1024	light	0	#swiper003 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	224	684	3499.2969	
+index	1024	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	984	630	20	3943.2969	
+index	1024	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	456	582	44	3967.2969	
+index	1024	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	456	582	524	3967.2969	
+index	1280	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	426.75	58	1316.375	
+index	1280	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	356	378.75	82	1340.375	
+index	1280	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	356	378.75	462	1340.375	
+index	1280	light	0	#swiper001 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	356	378.75	842	1340.375	
+index	1280	light	0	#swiper002 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	582	58	2417.875	
+index	1280	light	0	#swiper002 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	356	534	82	2441.875	
+index	1280	light	0	#swiper002 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	356	534	462	2441.875	
+index	1280	light	0	#swiper002 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	356	534	842	2441.875	
+index	1280	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	272	58	3666.2813	
+index	1280	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	356	224	82	3690.2813	
+index	1280	light	0	#swiper003 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	356	224	462	3690.2813	
+index	1280	light	0	#swiper003 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	356	224	842	3690.2813	
+index	1280	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1164	630	58	4154.2813	
+index	1280	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	546	582	82	4178.2813	
+index	1280	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	546	582	652	4178.2813	
+index	1920	light	0	#swiper001 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	460.5313	288	1316.375	
+index	1920	light	0	#swiper001 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	416	412.5313	312	1340.375	
+index	1920	light	0	#swiper001 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	416	412.5313	752	1340.375	
+index	1920	light	0	#swiper001 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	416	412.5313	1192	1340.375	
+index	1920	light	0	#swiper002 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	507	288	2466.4375	
+index	1920	light	0	#swiper002 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	306	459	312	2490.4375	
+index	1920	light	0	#swiper002 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	306	459	642	2490.4375	
+index	1920	light	0	#swiper002 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	306	459	972	2490.4375	
+index	1920	light	0	#swiper003 .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	272	288	3639.8438	
+index	1920	light	0	#swiper003 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	306	224	312	3663.8438	
+index	1920	light	0	#swiper003 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	306	224	642	3663.8438	
+index	1920	light	0	#swiper003 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	306	224	972	3663.8438	
+index	1920	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1344	454	288	4127.8438	
+index	1920	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	636	406	312	4151.8438	
+index	1920	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	636	406	972	4151.8438	
