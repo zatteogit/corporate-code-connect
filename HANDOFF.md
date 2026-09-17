@@ -542,3 +542,22 @@ ora un contenitore `main` con gap 48 e 48 sotto — è una regola della fase 3.
 
 **Pilota a 1024: 1624.31 contro 1631.89, cioè −7.58**, e tutto il residuo è nella fascia info
 del footer (−7.80: il gutter della `.row.g-4`). A 360 restano +52 sul footer, da rimisurare.
+
+### Il pilota chiude a +0.42, e comunicati a +0.20 (17/09)
+
+Gli ultimi 7.80 del footer erano il `margin-bottom` dell'**ultimo `li`**, che esce dalla `ul`
+e resta dentro la colonna: la colonna del kit è 212.80 dove titolo + stacco + lista fanno
+204.80. Aggiunti come padding inferiore. A 1024: colonna 213.00/212.80, fascia info
+293.00/292.80, footer 451.00/450.80, **pagina 1632.31 contro 1631.89**.
+
+Composta la seconda pagina, **`comunicati @1024`**: header 108 · intro fotografica **470,
+esatta** · tre segnaposto · footer. Totale **2342.75 contro 2342.55, +0.20** — cioè il solo
+residuo noto del footer.
+
+⚠ Da ricordare per la fase 3: fra le fasce di `comunicati` c'è un **`.collapse.show`** che
+non è una `section`. Un censimento su `main > section` lo perde e il conto non torna di 163:
+si guarda **`main > *`**. E i margini del kit fra le fasce qui non sono uniformi (48 · 16 ·
+48 · 48), quindi vanno messi come **spaziatori espliciti**: in auto-layout non esiste un
+margine per singolo elemento.
+
+Resta aperto il footer a **xs** (+68 sul pilota a 360).

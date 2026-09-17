@@ -84,3 +84,50 @@ composizione delle pagine passa direttamente dagli atomi, lasciando i moduli com
 2. Decidere il punto 4.10 (breakpoint sui moduli o composizione da atomi).
 3. Comporre **comunicati** con un segnaposto per il contenuto in linea.
 4. Poi la famiglia **swiper**, che sblocca le altre sette pagine.
+
+
+---
+
+## Il pilota è chiuso a 1024, e la seconda pagina pure (17/09)
+
+| `foglia-manager @1024` | Figma | kit | scarto |
+|---|---|---|---|
+| header | 108.00 | 108 | **0.00** |
+| intro (minimal) | 204.00 | 203.78 | +0.22 |
+| section in linea | 773.31 | 773.31 | segnaposto |
+| footer | 451.00 | 450.80 | +0.20 |
+| **pagina** | **1632.31** | **1631.89** | **+0.42** |
+
+Per arrivarci sono serviti, in ordine: il **modo `Layout` appuntato sul frame**, le misure
+del footer (padding 40 e 24, i due badge affiancati, le colonne a `FILL`), la **lista** al
+posto del blocco di testo, il **tracking** azzerato sulle voci, il `resetOverrides()` sulla
+istanza che non si aggiornava, gli **8 dell'ultimo `li`**, e il contenitore `main` col
+**ritmo di 48** fra le fasce.
+
+### `comunicati @1024` — seconda pagina
+
+Pila misurata dal DOM: header 108 · intro fotografica **470** (+48) · `section.mb-3` 136
+(+16) · `.collapse.show` **115** (+48) · section 902.75 (+48) · footer 450.80.
+
+⚠ Il `.collapse.show` non è una `section`: un censimento fatto su `main > section` lo perde,
+e il conto non torna di 163. Si guarda **`main > *`**.
+
+Composta con `mod-header` + `mod-intro-background` (overlay=dark) + tre segnaposto + i
+**margini come spaziatori espliciti** (48 · 16 · 48 · 48), perché in auto-layout non esiste
+un margine per singolo elemento e i margini del kit qui non sono uniformi.
+
+Risultato: **2342.75 contro 2342.55 → +0.20**, cioè il solo residuo noto del footer. Le due
+fasce vere — header e intro fotografica — cadono **esatte**.
+
+## Dove siamo
+
+| pagina | @1024 | stato |
+|---|---|---|
+| foglia-manager | **+0.42** | due fasce vere, una a segnaposto |
+| comunicati | **+0.20** | due fasce vere, tre a segnaposto |
+| menu | — | manca il drilldown |
+| le altre sette | — | aspettano i caroselli |
+
+Il metro funziona: quando una fascia è vera, cade entro mezzo pixel; quando è un segnaposto,
+il totale resta confrontabile. **Il prossimo lavoro utile non è comporre altre pagine: è la
+famiglia swiper**, che trasforma i segnaposto in fasce vere su sette pagine.

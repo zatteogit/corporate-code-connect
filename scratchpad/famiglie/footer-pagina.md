@@ -119,3 +119,17 @@ padding sotto. È una regola della fase 3, non del footer.
 **A 1024 la pagina è a −7.58**, e tutto il residuo sta nella fascia info del footer (−7.80):
 è il gutter della `.row.g-4`, da modellare. A 360 restano +52 sul footer: le due varianti xs
 sono state ricomposte ma non ancora rimisurate voce per voce.
+
+
+## Gli ultimi 7.80: l'ultimo `li` porta il suo margine fuori dalla lista
+
+Misurato: la colonna del kit è **212.80**, ma titolo (20.80) + stacco (8) + lista (176) fa
+**204.80**. Gli 8 mancanti sono il `margin-bottom` dell'**ultimo** `li`, che esce dalla `ul`
+(alta 176 = 144 di voci + quattro stacchi) e resta dentro la colonna. Aggiunti come padding
+inferiore alle due colonne di testo, nelle due varianti.
+
+Con questo, a 1024: colonna **213.00 / 212.80**, fascia info **293.00 / 292.80**, footer
+**451.00 / 450.80**, e il pilota `foglia-manager` chiude a **+0.42 su 1631.89**.
+
+Resta aperto il **footer a xs** (+68 sul pilota a 360): le varianti `breakpoint=xs` sono
+state ricomposte ma non ancora rimisurate voce per voce contro il kit.
