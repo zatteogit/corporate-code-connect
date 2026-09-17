@@ -239,3 +239,74 @@ capo: 166.8 (xs) · 140.6 (sm) · 145.8 (md) · 110.0 (lg). È `.atom-main-headi
 testo segnaposto, non l'intro: si chiude nella famiglia dei titoli. Le altezze dell'intro
 in Figma sono quindi giuste nella **struttura** (padding, stacchi, immagine, container) e
 lunghe di quel tanto nel **contenuto**.
+
+
+## 9. La forma fotografica (17/09)
+
+Misure dal DOM su `index` (che usa `data-pi-overlay="dark"`) e sul provino
+`uimoduleintro0005`: `scratchpad/famiglie/intro-kit-photo.tsv`.
+
+### Due impaginazioni diverse, non una responsive
+
+| larghezza | come rende |
+|---|---|
+| 360 · 414 · 744 | testo in alto, **foto sotto** come fascia dentro il container: 336 · 390 · 516 di larghezza, **220** di altezza (sorgente `768×220`). Sezione 461 · 424.6 · 424.6 |
+| 834 · 1024 · 1368 · 1728 | foto **in `position: absolute` a tutta sezione** (`991×470`, poi `2000×470`, `object-fit: cover`), testo sopra. Sezione **470 dichiarata** (`height: 29.375rem`), `.module-wrap` **406** (`25.375rem`), padding 32/32 |
+
+Da md in su la colonna del testo è `col-md-5` (400 nel container 960) e diventa `col-xxl-4`
+solo da 1400. Il `.rack-module` (la striscia di loghi partner) è `position: absolute` a
+`bottom: .5rem`, largo `calc(100% - 1rem)`.
+
+### L'asse vero è `data-pi-overlay`, non il tema
+
+Cinque casi nel kit, contati sulle occorrenze: **dark 16 · "" 10 · light 4 ·
+primary-accent 4 · gradient 2**. Le regole (tutte dentro `@media (min-width: 768px)`):
+
+| valore | che cosa dipinge |
+|---|---|
+| `""` e `gradient` | velo sul `.section-wrap`: `linear-gradient(270deg, transparent 0%, rgba(0,0,0,.75) 70%)` |
+| `light` | `::before` dietro al testo: **#fff al 70%** |
+| `dark` | `::before`: **#000 al 70%** |
+| `primary-accent` | `::before`: **#eedc00 pieno** |
+
+Il `::before` ha `top:-2rem; left:-1.5rem; width:calc(100% + 3rem); height:calc(100% + 4rem);
+min-height:25rem` — cioè, a lg, **424×470 a 20px dal bordo sinistro della sezione**. E il
+tema **segue** l'overlay: `dark` e `gradient` portano `data-bs-theme="dark"` (testo bianco),
+`light` e `primary-accent` no.
+
+### Scritto
+
+- `breakpoint=xs` → tela **360**, container fluido (tolto il `minWidth: 960`), foto
+  **336×220** dentro il container, e spento il fondo `#f3f3f3` che la sezione non ha.
+- `breakpoint=lg` → tela **1024**, container 960 (tolto il `minWidth`), colonna del testo
+  **400** con padding 32/12/32/12 (il `py-md-5` del kit rende 32, non 48). Era 320 nella
+  variante chiara e **936** nella scura: due larghezze diverse per lo stesso breakpoint.
+- Proprietà **`theme` → `overlay`**, coi valori del kit: `none` a xs (sotto md non c'è
+  overlay), `light` · `dark` · `gradient` · `primary-accent` a lg.
+- `gradient` e `primary-accent` **create**; `gradient` è clonata dalla scura perché nel kit
+  porta sempre il tema scuro.
+- Il pannello: **non l'ho creato, esisteva già** — si chiama `bg`, sta dentro la colonna,
+  è 424×470 a `x=-24` e portava `#fafcfe` all'88%. Ora prende il valore del kit per ogni
+  overlay (#fff 70% · #000 70% · #eedc00 pieno) e sparisce nel caso `gradient`, dove
+  invece si accende il velo sul frame.
+
+⚠ **Errore mio, e come si è visto**: avevo aggiunto quattro rettangoli `overlay` dentro
+`intro` senza accorgermi del `bg` che c'era già dentro la colonna — stavano *sotto* di lui
+e non si vedevano. Tre scatti di fila sono usciti «bianchi» e li avevo letti come un
+problema di rendering; era un duplicato coperto. I rettangoli sono stati rimossi. La
+lezione è la solita, al contrario: **quando lo scatto contraddice i numeri, il torto è dei
+numeri che non hanno guardato abbastanza in profondità** — l'albero letto a profondità 3
+non mostrava il `bg`, che sta a profondità 4.
+
+### Aperto, per questa forma
+
+1. Mancano `sm` (744, impilata) e `md` (834, foto a tutta sezione): la forma fotografica ha
+   due impaginazioni, e in Figma esistono solo i due estremi.
+2. Il `.rack-module` del kit (la striscia di loghi in basso) non c'è in Figma; in compenso
+   c'è un `.atom-card-overlay` che nel kit, dentro l'intro, non esiste — `card-overlay` nel
+   kit è roba della card-portrait. Le due booleane `is-carousel` e `has-card-overlay` hanno
+   **default `true`**: nel kit il caso normale è senza carosello e senza card.
+3. La foto usata come riempimento ha una **sfumatura bianca incorporata** a sinistra: con
+   il modello del kit la foto è piena e il velo lo mette l'overlay. È contenuto, non
+   struttura, ma va cambiata quando si fa la passata sugli asset.
+4. `col-xxl-4` da 1400: la colonna del testo passa da 5/12 a 4/12. Nessuna variante xxl.

@@ -328,3 +328,26 @@ il conto si tiene perché è la parte del metodo che funziona.
 
 `SEGNALAZIONI-KIT.md` §8: gli SVG inline usano `#646568`, che non è nella palette (il
 testo delle briciole è `#5d5e61`), e il chevron ha un viewBox 7×12 dentro una scatola 14×14.
+
+### Intro fotografica: l'asse è l'overlay, non il tema (17/09)
+
+Misurata la seconda forma dell'intro. Nel kit sono **due impaginazioni**: sotto md il testo
+sta sopra e la foto è una fascia di **220** dentro il container; da md la foto è
+`position: absolute` a tutta sezione e il testo ci sta sopra, con la sezione a **470**
+dichiarati e il `.module-wrap` a 406.
+
+L'asse vero è `data-pi-overlay` con cinque casi (dark 16 usi · "" 10 · light 4 ·
+primary-accent 4 · gradient 2): `""`/`gradient` dipingono un velo sul `.section-wrap`, gli
+altri tre un pannello dietro al testo (`::before`, a lg **424×470 a 20 dal bordo**). Il tema
+**segue** l'overlay: dark e gradient portano `data-bs-theme="dark"`.
+
+In Figma: tele 360 e 1024 (erano 1070), container liberati dal `minWidth: 960`, colonna del
+testo 400 (era 320 nella chiara e 936 nella scura), proprietà `theme` → **`overlay`** coi
+valori del kit, e create le varianti `gradient` e `primary-accent`.
+
+⚠ Il pannello dell'overlay **esisteva già**: si chiama `bg`, sta dentro la colonna, 424×470
+a x=-24, e portava #fafcfe all'88%. Non l'avevo visto perché l'albero letto a profondità 3
+si ferma un livello sopra. Avevo aggiunto quattro rettangoli doppioni, che stavano sotto di
+lui: tre scatti «bianchi» di fila che avevo preso per un problema di rendering. Rimossi.
+Quando lo scatto contraddice i numeri, di solito i numeri non hanno guardato abbastanza in
+profondità.

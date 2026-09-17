@@ -1,0 +1,57 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	background-color	background-image	padding-top	padding-bottom	min-height	errore
+index	360	light	0	.module-intro.concept-photo	0	section section-module module-intro concept-photo module-overlay	360	461	0	96	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	360	light	0	.module-intro .section-wrap	0	section-wrap	360	461	0	96	rgba(0, 0, 0, 0)	none	32px	0px	0px	
+index	360	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	336	209	12	128	rgba(0, 0, 0, 0)	none	0px	32px	0px	
+index	360	light	0	.module-intro .container	0	container	360	429	0	128	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	360	light	0	.module-intro .row > div	0	col-md-5 col-xxl-4	360	209	0	128	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	360	light	0	.module-intro .row > div	1	col-12	360	177	0	128	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	360	light	0	.module-intro .module-heading	0	module-heading	336	115	12	128	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	360	light	0	.module-intro .btn	0	btn btn-icon btn-sm btn-secondary	164.9219	38	12	267	rgba(0, 0, 0, 0)	none	6px	6px	auto	
+index	414	light	0	.module-intro.concept-photo	0	section section-module module-intro concept-photo module-overlay	414	424.5938	0	96	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	414	light	0	.module-intro .section-wrap	0	section-wrap	414	424.5938	0	96	rgba(0, 0, 0, 0)	none	32px	0px	0px	
+index	414	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	390	172.5938	12	128	rgba(0, 0, 0, 0)	none	0px	32px	0px	
+index	414	light	0	.module-intro .container	0	container	414	392.5938	0	128	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	414	light	0	.module-intro .row > div	0	col-md-5 col-xxl-4	414	172.5938	0	128	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	414	light	0	.module-intro .row > div	1	col-12	414	140.5938	0	128	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	414	light	0	.module-intro .module-heading	0	module-heading	390	78.5938	12	128	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	414	light	0	.module-intro .btn	0	btn btn-icon btn-sm btn-secondary	164.9219	38	12	230.5938	rgba(0, 0, 0, 0)	none	6px	6px	auto	
+index	744	light	0	.module-intro.concept-photo	0	section section-module module-intro concept-photo module-overlay	744	424.5938	0	96	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	744	light	0	.module-intro .section-wrap	0	section-wrap	744	424.5938	0	96	rgba(0, 0, 0, 0)	none	32px	0px	0px	
+index	744	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	516	172.5938	114	128	rgba(0, 0, 0, 0)	none	0px	32px	0px	
+index	744	light	0	.module-intro .container	0	container	540	392.5938	102	128	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	744	light	0	.module-intro .row > div	0	col-md-5 col-xxl-4	540	172.5938	102	128	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	744	light	0	.module-intro .row > div	1	col-12	540	140.5938	102	128	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	744	light	0	.module-intro .module-heading	0	module-heading	516	78.5938	114	128	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	744	light	0	.module-intro .btn	0	btn btn-icon btn-sm btn-secondary	164.9219	38	114	230.5938	rgba(0, 0, 0, 0)	none	6px	6px	auto	
+index	834	light	0	.module-intro.concept-photo	0	section section-module module-intro concept-photo module-overlay	834	470	0	108	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	834	light	0	.module-intro .section-wrap	0	section-wrap	834	470	0	108	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	834	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	276	406	69	140	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	834	light	0	.module-intro .container	0	container	720	406	57	140	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	834	light	0	.module-intro .row > div	0	col-md-5 col-xxl-4	300	406	57	140	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	834	light	0	.module-intro .row > div	1	col-12	300	187.375	57	172	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	834	light	0	.module-intro .module-heading	0	module-heading	276	125.375	69	172	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	834	light	0	.module-intro .btn	0	btn btn-icon btn-sm btn-secondary	164.9219	38	69	321.375	rgba(0, 0, 0, 0)	none	6px	6px	auto	
+index	1024	light	0	.module-intro.concept-photo	0	section section-module module-intro concept-photo module-overlay	1024	470	0	108	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1024	light	0	.module-intro .section-wrap	0	section-wrap	1024	470	0	108	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	1024	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	376	406	44	140	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	1024	light	0	.module-intro .container	0	container	960	406	32	140	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1024	light	0	.module-intro .row > div	0	col-md-5 col-xxl-4	400	406	32	140	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	1024	light	0	.module-intro .row > div	1	col-12	400	187.375	32	172	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	1024	light	0	.module-intro .module-heading	0	module-heading	376	125.375	44	172	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1024	light	0	.module-intro .btn	0	btn btn-icon btn-sm btn-secondary	164.9219	38	44	321.375	rgba(0, 0, 0, 0)	none	6px	6px	auto	
+index	1368	light	0	.module-intro.concept-photo	0	section section-module module-intro concept-photo module-overlay	1368	470	0	108	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1368	light	0	.module-intro .section-wrap	0	section-wrap	1368	470	0	108	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	1368	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	451	406	126	140	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	1368	light	0	.module-intro .container	0	container	1140	406	114	140	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1368	light	0	.module-intro .row > div	0	col-md-5 col-xxl-4	475	406	114	140	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	1368	light	0	.module-intro .row > div	1	col-12	475	145.7813	114	172	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	1368	light	0	.module-intro .module-heading	0	module-heading	451	83.7813	126	172	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1368	light	0	.module-intro .btn	0	btn btn-icon btn-sm btn-secondary	164.9219	38	126	279.7813	rgba(0, 0, 0, 0)	none	6px	6px	auto	
+index	1728	light	0	.module-intro.concept-photo	0	section section-module module-intro concept-photo module-overlay	1728	470	0	108	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1728	light	0	.module-intro .section-wrap	0	section-wrap	1728	470	0	108	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	1728	light	0	.module-intro .module-wrap	0	module-wrap pb-5 py-md-5	416	406	216	140	rgba(0, 0, 0, 0)	none	32px	32px	0px	
+index	1728	light	0	.module-intro .container	0	container	1320	406	204	140	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1728	light	0	.module-intro .row > div	0	col-md-5 col-xxl-4	440	406	204	140	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	1728	light	0	.module-intro .row > div	1	col-12	440	145.7813	204	172	rgba(0, 0, 0, 0)	none	0px	0px	auto	
+index	1728	light	0	.module-intro .module-heading	0	module-heading	416	83.7813	216	172	rgba(0, 0, 0, 0)	none	0px	0px	0px	
+index	1728	light	0	.module-intro .btn	0	btn btn-icon btn-sm btn-secondary	164.9219	38	216	279.7813	rgba(0, 0, 0, 0)	none	6px	6px	auto	
