@@ -1,0 +1,49 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+footer	375	light	0	footer > *	0	section my-6	375	60.4063	0	48	
+footer	375	light	0	footer > *	1	section section-footer section-footer-info	375	473.5938	0	156.4063	
+footer	375	light	0	footer > *	2	section section-footer section-footer-extra	375	275.5938	0	630	
+footer	375	light	0	footer > *	3	section my-6 pt-6	375	108.4063	0	953.5938	
+footer	375	light	0	footer > *	4	section section-footer section-footer-extra	375	152	0	1110	
+footer	375	light	0	footer > *	5		0	0	0	0	
+footer	375	light	0	.section-footer-extra .container	0	container	375	275.5938	0	630	
+footer	375	light	0	.section-footer-extra .container	1	container	375	152	0	1110	
+footer	744	light	0	footer > *	0	section my-6	744	60.4063	0	48	
+footer	744	light	0	footer > *	1	section section-footer section-footer-info	744	449.5938	0	156.4063	
+footer	744	light	0	footer > *	2	section section-footer section-footer-extra	744	246	0	606	
+footer	744	light	0	footer > *	3	section my-6 pt-6	744	108.4063	0	900	
+footer	744	light	0	footer > *	4	section section-footer section-footer-extra	744	112	0	1056.4063	
+footer	744	light	0	footer > *	5		0	0	0	0	
+footer	744	light	0	.section-footer-extra .container	0	container	540	246	102	606	
+footer	744	light	0	.section-footer-extra .container	1	container	540	112	102	1056.4063	
+footer	834	light	0	footer > *	0	section my-6	834	60.4063	0	48	
+footer	834	light	0	footer > *	1	section section-footer section-footer-info	834	412.7969	0	156.4063	
+footer	834	light	0	footer > *	2	section section-footer section-footer-extra	834	246	0	569.2031	
+footer	834	light	0	footer > *	3	section my-6 pt-6	834	108.4063	0	863.2031	
+footer	834	light	0	footer > *	4	section section-footer section-footer-extra	834	72	0	1019.6094	
+footer	834	light	0	footer > *	5		0	0	0	0	
+footer	834	light	0	.section-footer-extra .container	0	container	720	246	57	569.2031	
+footer	834	light	0	.section-footer-extra .container	1	container	720	72	57	1019.6094	
+footer	1024	light	0	footer > *	0	section my-6	1024	60.4063	0	48	
+footer	1024	light	0	footer > *	1	section section-footer section-footer-info	1024	292.7969	0	156.4063	
+footer	1024	light	0	footer > *	2	section section-footer section-footer-extra	1024	158	0	449.2031	
+footer	1024	light	0	footer > *	3	section my-6 pt-6	1024	108.4063	0	655.2031	
+footer	1024	light	0	footer > *	4	section section-footer section-footer-extra	1024	72	0	811.6094	
+footer	1024	light	0	footer > *	5		0	0	0	0	
+footer	1024	light	0	.section-footer-extra .container	0	container	960	158	32	449.2031	
+footer	1024	light	0	.section-footer-extra .container	1	container	960	72	32	811.6094	
+footer	1280	light	0	footer > *	0	section my-6	1280	60.4063	0	48	
+footer	1280	light	0	footer > *	1	section section-footer section-footer-info	1280	268.7969	0	156.4063	
+footer	1280	light	0	footer > *	2	section section-footer section-footer-extra	1280	158	0	425.2031	
+footer	1280	light	0	footer > *	3	section my-6 pt-6	1280	108.4063	0	631.2031	
+footer	1280	light	0	footer > *	4	section section-footer section-footer-extra	1280	72	0	787.6094	
+footer	1280	light	0	footer > *	5		0	0	0	0	
+footer	1280	light	0	.section-footer-extra .container	0	container	1140	158	70	425.2031	
+footer	1280	light	0	.section-footer-extra .container	1	container	1140	72	70	787.6094	
+footer	1920	light	0	footer > *	0	section my-6	1920	60.4063	0	48	
+footer	1920	light	0	footer > *	1	section section-footer section-footer-info	1920	268.7969	0	156.4063	
+footer	1920	light	0	footer > *	2	section section-footer section-footer-extra	1920	158	0	425.2031	
+footer	1920	light	0	footer > *	3	section my-6 pt-6	1920	108.4063	0	631.2031	
+footer	1920	light	0	footer > *	4	section section-footer section-footer-extra	1920	72	0	787.6094	
+footer	1920	light	0	footer > *	5		0	0	0	0	
+footer	1920	light	0	.section-footer-extra .container	0	container	1320	158	300	425.2031	
+footer	1920	light	0	.section-footer-extra .container	1	container	1320	72	300	787.6094	
