@@ -767,3 +767,34 @@ di testo a lg misura 536 contro 517.33, perché a 1024 il padding del body strin
 container a 928 e Figma non ha percentuali.
 
 **Prossima**: contextual (6 blocchi in 3 pagine).
+
+## 17/09 — contextual: il ritmo del menu, e un atomo conteso da 785 istanze
+
+**Che cos'è**: la colonna di spalla delle pagine foglia (`col-lg-4` in una `.row.gx-lg-6`),
+con dentro un `.contextual-wrap` che impila gli oggetti, **inverte l'ordine da lg**
+(`flex-lg-column-reverse`) e cambia il gap da 8 a 24. Tre tipi di oggetto: testo, menu di
+sezione, condivisione.
+
+**In Figma c'è solo il menu** (`mod-nav-v`, «Navigazione verticale §4.5.7.1»). Il blocco di
+testo, la condivisione e la colonna che li impila **non esistono**: sono da costruire.
+
+**Corretto sul menu**, tutto misurato a 1024: intestazione 26 invece di 42 (nel kit è l'`h2`
+senza padding, in Figma `item-wrap` aveva 8/8), 24 fra intestazione e lista (il `.mb-4` che
+mancava), passo fra le voci 24 invece di 8, e la lista senza padding sopra con 24 sotto —
+che è il margin dell'ultimo `li`, non un padding. Il gap 8 era un **override sull'istanza**
+dentro il modulo: l'atomo diceva 16, l'istanza 8, il kit vuole 24.
+
+**Il nodo che resta.** `.atom-nav-v-li` è alto 34 per via di un `minHeight` su `item-wrap`.
+Ma nel kit la voce del menu contestuale è alta **24** e quella del drilldown **32**: 34 non
+va bene per nessuna delle due. E l'atomo ha **785 istanze sulla page «Menu»**, cioè tutto il
+drilldown.
+
+Dopo le correzioni, tutto il residuo è concentrato lì: `mod-nav-v` con 11 voci misura 848
+dove il kit ne farebbe 738 — **+110, cioè 10 per voce**. Non l'ho toccato: con 785 istanze
+dall'altra parte è una decisione, non un'esecuzione. Le tre strade stanno in
+`scratchpad/famiglie/contextual.md`, §6.
+
+**Altri due rilievi**: `.atom-widget-allegati` (il blocco «Allegati» dentro `mod-nav-v`) non
+ha àncora nel kit — cercati `allegat`, `download`, `attach` in tutto `dist/`, zero — ed è
+acceso di default; e c'è un `atom-nav-v-li` **senza il punto davanti** con 39 istanze,
+doppione di nome accanto alle 785 del `.atom-nav-v-li`.

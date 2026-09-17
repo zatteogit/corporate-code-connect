@@ -30,7 +30,7 @@ radice della famiglia, e in quante pagine compaiono.
 | # | Famiglia | Blocchi | Pagine | Radice contata | Stato |
 |---|---|---|---|---|---|
 | 1.1 | **caroselli / swiper** | **14** | **6** | `swiper-container` | ✅ chiusa il 17/09 |
-| 1.2 | **contextual** | **6** | 3 | `contextual-object` | da fare |
+| 1.2 | **contextual** | **6** | 3 | `contextual-object` | **in corso.** Ritmo del menu corretto al kit. Restano da **costruire** il blocco di testo, la condivisione e la colonna `.contextual-wrap` (gap 8/24, ordine invertito da lg). Bloccata su 4.17 |
 | 1.3 | **form** | 5 | 1 | `form-control` · `form-select` · `form-check` | da fare |
 | 1.4 | **timeline** | 3 | 1 | `timeline` | da fare |
 | 1.5 | **tabelle** | 2 | 2 | `<table` | da fare |
@@ -78,6 +78,9 @@ famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `c
 | 4.13 | **`justify-content-xxl-center` del carosello 00**: unica occorrenza del kit, centra la CTA da 1400. Booleano sull'atomo o scarto nominato? | da decidere quando si compone `index` |
 | 4.14 | **`mod-visual-accent` non ha àncora nel kit** (nessun badge su un visual esiste in `dist/` né in `docs/`), ma ha 5 istanze vive: 1 su «RFA 2025», 4 su «Backup» | da decidere: è roba di progetto, non del kit |
 | 4.15 | **`overlay = light`** (bianco 60%) esiste nel kit, usato una volta in vetrina: farne un asse o no | famiglia visual |
+| 4.17 | **`.atom-nav-v-li` serve due elementi con misure diverse**: voce del menu contestuale 24, voce del drilldown 32, l'atomo 34 — e ha **785 istanze** sulla page «Menu». Tre strade in `scratchpad/famiglie/contextual.md` §6 | **da decidere**: blocca la chiusura di 1.2 |
+| 4.18 | **`.atom-widget-allegati`** non ha àncora nel kit (zero occorrenze di `allegat`/`download`/`attach` in `dist/`) ed è acceso di default dentro `mod-nav-v` | da decidere |
+| 4.19 | **`atom-nav-v-li` senza il punto**: 39 istanze accanto alle 785 di `.atom-nav-v-li`. Doppione di nome | pulizia |
 | 4.16 | **Padding verticale dei moduli**: la page «Moduli» usa 64 (48 a xs), la `.section` del kit ne ha 24 sopra e 0 sotto | decisione di libreria, vale per tutti i `mod-*` |
 
 ---

@@ -1,0 +1,115 @@
+# Famiglia contextual — kit ⇄ Figma, 17/09
+
+Misure: `scratchpad/famiglie/contextual-kit.tsv`. Pagine: `foglia-educazione-finanziaria`,
+`foglia-manager`, `menu`. Vetrina: `docs/ui-contextual.shtml`, tre provini.
+
+## 1. Che cos'è
+
+La colonna di spalla delle pagine foglia: `col col-12 col-lg-4` dentro una
+`.row.gx-lg-6`, con dentro un `.contextual-wrap` e uno o più `.contextual-object`.
+
+```html
+<div class="contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4">
+  <div class="contextual-object …">…</div>
+</div>
+```
+
+Il wrapper fa tre cose che contano:
+- **colonna**, sempre;
+- **ordine invertito da lg** (`flex-lg-column-reverse`): sotto lg la condivisione sta in
+  cima, da lg va in fondo;
+- **gap 8 sotto lg, 24 da lg** (`gap-2` / `gap-lg-4`).
+
+Verificato sul DOM: a 360 e 834 il primo oggetto è alto 71 e il secondo 127; a 1024 il
+primo è 482 e il secondo 127 — invertiti, e il menu si è aperto.
+
+## 2. Tre tipi, e il quarto che non c'è
+
+| classe | che cos'è | dove |
+|---|---|---|
+| `.contextual-object` | blocco di testo: caption + paragrafi | vetrina, `foglia-manager` |
+| `.contextual-object.contextual-menu-items` | menu di sezione | `foglia-educazione-finanziaria`, `menu` |
+| `.contextual-object.contextual-share` | due bottoni link con bordo sotto | tutte e tre |
+
+Il CSS della famiglia è **solo colore**: `.contextual-object` a `#46474a`, la sua
+`.caption` a `#5d5e61`, i link del menu a `#46474a` e la voce attiva a `#0047bb` (bordo
+sinistro e testo). Tutto il resto è utility Bootstrap.
+
+## 3. Il menu di sezione, misurato a 1024
+
+| pezzo | valore |
+|---|---|
+| colonna (`col-lg-4` in `gx-lg-6`) | **280** a 1024, **400** a 1728 |
+| intestazione `h2.h4` | 20/26, peso 500, alta **26**, con **24** sotto (`.mb-4`) |
+| voce `li` | 16/24, peso 400, alta **24** |
+| passo fra le voci | **48** (margin 24 sopra e sotto, che collassano) |
+| `padding-left` della voce | **16** |
+| bordo sinistro | **2px** (non 3, malgrado `border-3`) |
+| voce attiva | bordo e testo `#0047bb` |
+| oggetto intero, 9 voci | **482** = 26 + 24 + 408 + 24 |
+
+Sotto lg il menu è un `collapse` chiuso: l'oggetto misura **71**, cioè il solo bottone.
+
+## 4. Che cosa ha Figma
+
+**Solo il menu.** `mod-nav-v` («Navigazione verticale, §4.5.7.1») è il
+`.contextual-menu-items` del kit, con `.atom-nav-v-element` → `.atom-nav-v-heading` +
+uno slot di `.atom-nav-v-li`.
+
+**Non esistono** né il `.contextual-object` di testo né il `.contextual-share`, né il
+`.contextual-wrap` che li impila e li inverte. Sono da costruire.
+
+## 5. Corretto adesso
+
+| | kit | Figma prima |
+|---|---|---|
+| intestazione a lg | 26 (l'`h2`, senza padding) | 42 (`item-wrap` con padding 8/8) |
+| intestazione → lista | 24 (`.mb-4`) | 0 |
+| passo fra le voci | 24 | 8 (e 16 sull'atomo) |
+| padding della lista | 0 sopra, 24 sotto (il margin dell'ultimo `li`) | 32/32 e 48/48 |
+
+Fatte tutte e quattro. Il gap 8 era un **override sull'istanza** dentro `mod-nav-v`, non
+sull'atomo: l'atomo diceva 16, l'istanza 8, il kit vuole 24.
+
+## 6. Il nodo: `.atom-nav-v-li` serve due cose diverse, e non va bene per nessuna
+
+L'atomo è alto **34**. Ma nel kit:
+
+| | altezza voce | passo |
+|---|---|---|
+| menu contestuale (`.contextual-menu-items li`) | **24** | 48 |
+| menu drilldown (`.drilldown-menu li`) | **32** (link con padding 4/4) | ~42 |
+
+E l'atomo ha **785 istanze sulla page «Menu»**, cioè il drilldown. I 34 vengono da un
+`minHeight: 34` su `item-wrap` — un pavimento senza àncora nel kit, che non è né 24 né 32.
+
+Dopo le correzioni del punto 5, **tutto il residuo del menu contestuale è concentrato lì**:
+`mod-nav-v` con 11 voci misura 848 dove il kit ne farebbe 738 — **+110, cioè 10 per voce**,
+esattamente la differenza fra 34 e 24.
+
+Non l'ho toccato: con 785 istanze dall'altra parte è una decisione, non un'esecuzione.
+Tre strade, in ordine di costo:
+
+1. **`minHeight` a 32** sull'atomo: il drilldown diventa esatto, il menu contestuale resta
+   a +8 per voce. Una riga, nessuna istanza rotta.
+2. **Un asse in più** sull'atomo (`density = comfortable | compact`, 18 → 36 varianti):
+   entrambi esatti, ma raddoppia il set.
+3. **Un atomo nuovo** `.atom-contextual-menu-item` per questa famiglia, e `.atom-nav-v-li`
+   lasciato al drilldown con `minHeight 32`: entrambi esatti, i due elementi restano
+   distinti come nel kit — ma `mod-nav-v` va ricomposto.
+
+## 7. Altri rilievi
+
+1. **`.atom-widget-allegati`** (il blocco «Allegati / Scarica in PDF» dentro `mod-nav-v`)
+   **non ha àncora nel kit**: cercati `allegat`, `download`, `attach` in tutto `dist/`,
+   zero occorrenze. È dietro la booleana `has-attachments`, ma è accesa di default.
+2. **`atom-nav-v-li` senza il punto davanti**: 39 istanze sulla page «Menu», accanto alle
+   785 di `.atom-nav-v-li`. Doppione di nome, come fu per `.comp-pill-button`.
+3. Il bordo sinistro del kit è **2px** malgrado la classe sia `border-3`: il kit
+   ridefinisce `--bs-border-width`. In Figma è già 2 ✓.
+
+## 8. Da costruire per chiudere la famiglia
+
+- `.atom-contextual-object` (testo: caption + paragrafi)
+- `.atom-contextual-share` (due bottoni link, bordo sotto)
+- `mod-contextual` — la colonna `.contextual-wrap`: gap 8/24 e **ordine invertito da lg**
