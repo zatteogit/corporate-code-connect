@@ -1669,3 +1669,35 @@ una figcaption); nessun addendo sbagliato.
 **Restano tre pagine e nove fasce**: `sub-investitori` 1 (il grafico) · `sub-sostenibilita` 2
 (la 4 solo da lg) · `foglia-customerexp` 6 (fasce 3, 4, 6, 7, 8, 9). Più la barra a pillole di
 `index`, che resta segnaposto su tutte e sei le tele finché non c'è una decisione (CODA 4.29).
+
+---
+
+## 18/09 — `sub-sostenibilita` chiusa
+
+Due fasce: la terza (citazione centrata) su sei tele, la quarta (carosello 06 in modo griglia)
+da lg in su.
+
+**Fascia 3** — `col-12 col-lg-8 offset-lg-2`: intestazione centrata con separatore, `.content.lead`
+a 20/140 % e la `figure` col blockquote, già fatta per `foglia-manager` e clonata da lì. La
+colonna usa `page/body-column/lg-8-offset-2`, che esisteva già (351 · 516 · 696 · 616 · 736 · 856).
+Lead e citazione chiudono **esatti** a tutte e sei le tele; lo scarto è solo l'intestazione
+(84 contro 84,4063): **−0,41**, e −0,81 a 375 dove il titolo va su due righe.
+
+**Fascia 4** — da 992 il carosello 06 diventa una **griglia 3 × 3** (`slidesPerView: 3`,
+`grid.rows: 3`, otto card: 3 + 3 + 2, l'ultima riga centrata). Non serviva un modulo nuovo: la
+griglia sta **dentro lo slot `cards`** di `mod-cardset-carousel`, un frame verticale con tre righe
+orizzontali e le card `FIXED` legate a `mod-cardset/carousel/slide-width/track-inset/1-2-3-3`
+(296 · 292,66 · 342,66 da lg). Il modulo tiene la sua geometria di traccia e il suo +44 da xl.
+Il clone fra tele non ha perso il contenuto dello slot, perché la variante `slides` qui non è
+guidata da una variabile — la trappola vale per il cambio di variante *guidato*, non per il clone.
+Tutte e tre le tele a **−1,62** (intestazione −0,41 più tre righe di card a −0,41).
+
+**Un difetto di contenuto trovato rileggendo, non misurando.** Il titolo della fascia 4 era
+«1,1 mld» — il numero della card — invece di «I numeri di Poste Italiane», su tutte e tre le tele
+già composte. Due frasi da una riga: stessa altezza, collaudo invariato. Corretto su tutte e
+quattro. Prima di chiudere una fascia vanno rilette le `componentProperties`, non solo i numeri.
+
+**Collaudo**: pagina da **−1,69** a **−3,34** sulle sei tele, zero segnaposto.
+
+**Restano due pagine e sette fasce**: `foglia-customerexp` 6 (fasce 3, 4, 6, 7, 8, 9) e la barra
+a pillole di `index`, ferma sulla decisione della CODA 4.29.

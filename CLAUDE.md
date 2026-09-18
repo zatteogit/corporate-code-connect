@@ -483,6 +483,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **`order-md-*` e un cambio d'ordine, e Figma non lo fa per modo**: si riordinano i figli nei frame
   xs e sm. Un clone da lg porta l'ordine di lg e l'errore non si vede sull'altezza dei figli, solo
   sul totale dell'intestazione (−41,63 a 375 sull'intestazione del comunicato).
+- **Un difetto di contenuto non lo trova il collaudo delle altezze.** Il titolo della fascia 4 di
+  `sub-sostenibilita` era «1,1 mld» (il numero della card) invece di «I numeri di Poste Italiane»
+  su tre tele: due frasi da una riga, stessa altezza, scarto invariato. Prima di chiudere una
+  fascia si rileggono le `componentProperties` delle istanze, non solo i numeri.
+- **Una griglia di slide si fa dentro lo slot del modulo, non con un modulo nuovo.** Il carosello
+  06 da lg e `slidesPerView: 3` con `grid.rows: 3` (otto card, 3 + 3 + 2, ultima riga centrata):
+  nello slot `cards` va un frame verticale con tre righe orizzontali e le card `FIXED` legate al
+  token di larghezza di slide. Il modulo tiene la sua geometria di traccia e il suo +44 da xl.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

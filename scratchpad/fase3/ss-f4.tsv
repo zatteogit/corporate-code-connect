@@ -1,0 +1,76 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+sub-sostenibilita	1024	light	0	#swiper006	0	section swiper-container position-relative	1024	979.625	0	1573.4688	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper	0	swiper bg-track card-set swiper-grid swiper-initialized swiper-horizontal swiper	984	829.2188	20	1681.875	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-wrapper	0	swiper-wrapper justify-content-lg-center	960	781.2188	44	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	244.4063	44	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	244.4063	364	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	684	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	44	1974.2813	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	364	1974.2813	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	684	1974.2813	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	204	2242.6875	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	524	2242.6875	
+sub-sostenibilita	1024	light	0	#swiper006 .card	0	card card-icon m-auto w-100	296	244.4063	44	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .card	1	card card-icon m-auto w-100	296	244.4063	364	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .card	2	card card-icon m-auto w-100	296	244.4063	684	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .card	3	card card-icon m-auto w-100	296	244.4063	44	1974.2813	
+sub-sostenibilita	1024	light	0	#swiper006 .card	4	card card-icon m-auto w-100	296	244.4063	364	1974.2813	
+sub-sostenibilita	1024	light	0	#swiper006 .card	5	card card-icon m-auto w-100	296	244.4063	684	1974.2813	
+sub-sostenibilita	1024	light	0	#swiper006 .card	6	card card-icon m-auto w-100	296	244.4063	204	2242.6875	
+sub-sostenibilita	1024	light	0	#swiper006 .card	7	card card-icon m-auto w-100	296	244.4063	524	2242.6875	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	0	0	0	0	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	429.5313	2515.0938	
+sub-sostenibilita	1024	light	0	#swiper006 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	0	38	594.4531	2515.0938	
+sub-sostenibilita	1024	light	0	#swiper006 .content-heading.separator	0	content-heading separator text-center	936	84.4063	44	1597.4688	
+sub-sostenibilita	1024	light	0	#swiper006 .col-xl-10	0	col-12 offset-xl-1 col-xl-10	960	847.2188	32	1705.875	
+sub-sostenibilita	1024	light	0	#swiper006 .d-flex.flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	936	38	44	2515.0938	
+sub-sostenibilita	1280	light	0	#swiper006	0	section swiper-container position-relative	1280	1023.625	0	1587.4688	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper	0	swiper bg-track card-set swiper-grid swiper-initialized swiper-horizontal swiper	974	829.2188	153	1719.875	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-wrapper	0	swiper-wrapper justify-content-lg-center	950	781.2188	177	1743.875	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	244.4063	177.0156	1743.875	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	244.4063	493.6719	1743.875	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	810.3281	1743.875	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	177.0156	2012.2813	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	493.6719	2012.2813	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	810.3281	2012.2813	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	335.3438	2280.6875	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	652	2280.6875	
+sub-sostenibilita	1280	light	0	#swiper006 .card	0	card card-icon m-auto w-100	292.6563	244.4063	177.0156	1743.875	
+sub-sostenibilita	1280	light	0	#swiper006 .card	1	card card-icon m-auto w-100	292.6563	244.4063	493.6719	1743.875	
+sub-sostenibilita	1280	light	0	#swiper006 .card	2	card card-icon m-auto w-100	292.6563	244.4063	810.3281	1743.875	
+sub-sostenibilita	1280	light	0	#swiper006 .card	3	card card-icon m-auto w-100	292.6563	244.4063	177.0156	2012.2813	
+sub-sostenibilita	1280	light	0	#swiper006 .card	4	card card-icon m-auto w-100	292.6563	244.4063	493.6719	2012.2813	
+sub-sostenibilita	1280	light	0	#swiper006 .card	5	card card-icon m-auto w-100	292.6563	244.4063	810.3281	2012.2813	
+sub-sostenibilita	1280	light	0	#swiper006 .card	6	card card-icon m-auto w-100	292.6563	244.4063	335.3438	2280.6875	
+sub-sostenibilita	1280	light	0	#swiper006 .card	7	card card-icon m-auto w-100	292.6563	244.4063	652	2280.6875	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	0	0	0	0	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	557.5313	2573.0938	
+sub-sostenibilita	1280	light	0	#swiper006 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	0	38	722.4531	2573.0938	
+sub-sostenibilita	1280	light	0	#swiper006 .content-heading.separator	0	content-heading separator text-center	1116	84.4063	82	1611.4688	
+sub-sostenibilita	1280	light	0	#swiper006 .col-xl-10	0	col-12 offset-xl-1 col-xl-10	950	891.2188	165	1719.875	
+sub-sostenibilita	1280	light	0	#swiper006 .d-flex.flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	926	38	177	2573.0938	
+sub-sostenibilita	1920	light	0	#swiper006	0	section swiper-container position-relative	1920	1023.625	0	1504.2813	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper	0	swiper bg-track card-set swiper-grid swiper-initialized swiper-horizontal swiper	1124	829.2188	398	1636.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-wrapper	0	swiper-wrapper justify-content-lg-center	1100	781.2188	422	1660.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	342.6563	244.4063	422.0156	1660.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	342.6563	244.4063	788.6719	1660.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	1155.3281	1660.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	422.0156	1929.0938	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	788.6719	1929.0938	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	1155.3281	1929.0938	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	605.3438	2197.5	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	972	2197.5	
+sub-sostenibilita	1920	light	0	#swiper006 .card	0	card card-icon m-auto w-100	342.6563	244.4063	422.0156	1660.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .card	1	card card-icon m-auto w-100	342.6563	244.4063	788.6719	1660.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .card	2	card card-icon m-auto w-100	342.6563	244.4063	1155.3281	1660.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .card	3	card card-icon m-auto w-100	342.6563	244.4063	422.0156	1929.0938	
+sub-sostenibilita	1920	light	0	#swiper006 .card	4	card card-icon m-auto w-100	342.6563	244.4063	788.6719	1929.0938	
+sub-sostenibilita	1920	light	0	#swiper006 .card	5	card card-icon m-auto w-100	342.6563	244.4063	1155.3281	1929.0938	
+sub-sostenibilita	1920	light	0	#swiper006 .card	6	card card-icon m-auto w-100	342.6563	244.4063	605.3438	2197.5	
+sub-sostenibilita	1920	light	0	#swiper006 .card	7	card card-icon m-auto w-100	342.6563	244.4063	972	2197.5	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-pagination	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	0	0	0	0	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	877.5313	2489.9063	
+sub-sostenibilita	1920	light	0	#swiper006 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	0	38	1042.4531	2489.9063	
+sub-sostenibilita	1920	light	0	#swiper006 .content-heading.separator	0	content-heading separator text-center	1296	84.4063	312	1528.2813	
+sub-sostenibilita	1920	light	0	#swiper006 .col-xl-10	0	col-12 offset-xl-1 col-xl-10	1100	891.2188	410	1636.6875	
+sub-sostenibilita	1920	light	0	#swiper006 .d-flex.flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	1076	38	422	2489.9063	

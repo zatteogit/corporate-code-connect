@@ -1,0 +1,109 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+sub-sostenibilita	375	light	0	main > section.section:not(.section-module):not(.section-bg):not(.swiper-container)	0	section	375	637.0625	0	1035.9219	
+sub-sostenibilita	375	light	0	.col-lg-8.offset-lg-2	0	col-12 col-lg-8 offset-lg-2	375	637.0625	0	1035.9219	
+sub-sostenibilita	375	light	0	.content-heading.separator.text-center	0	content-heading separator text-center	351	84.4063	12	560.2969	
+sub-sostenibilita	375	light	0	.content-heading.separator.text-center	1	content-heading separator text-center	351	120.8125	12	1035.9219	
+sub-sostenibilita	375	light	0	.content-heading.separator.text-center	2	content-heading separator text-center	351	84.4063	12	1736.9844	
+sub-sostenibilita	375	light	0	.content-heading.separator .caption	0	caption	351	20	12	584.2969	
+sub-sostenibilita	375	light	0	.content-heading.separator .caption	1	caption	351	20	12	1059.9219	
+sub-sostenibilita	375	light	0	.content-heading.separator .caption	2	caption	351	20	12	1760.9844	
+sub-sostenibilita	375	light	0	.content-heading.separator .caption	3	caption	351	20	12	2309.7969	
+sub-sostenibilita	375	light	0	.content-heading.separator h2	0	heading fw-medium	351	36.4063	12	608.2969	
+sub-sostenibilita	375	light	0	.content-heading.separator h2	1	heading fw-medium	351	72.8125	12	1083.9219	
+sub-sostenibilita	375	light	0	.content-heading.separator h2	2	heading fw-medium	351	36.4063	12	1784.9844	
+sub-sostenibilita	375	light	0	.content-heading.separator h2	3	heading fw-medium	351	36.4063	12	2333.7969	
+sub-sostenibilita	375	light	0	.content.lead	0	content lead	351	140	12	1180.7344	
+sub-sostenibilita	375	light	0	.content.lead > p	0		351	140	12	1180.7344	
+sub-sostenibilita	375	light	0	.col-lg-8 figure.text-start	0	text-start	351	312.25	12	1344.7344	
+sub-sostenibilita	375	light	0	.col-lg-8 .blockquote	0	blockquote	303	270	60	1344.7344	
+sub-sostenibilita	375	light	0	.col-lg-8 .blockquote-footer	0	blockquote-footer	303	26.25	60	1630.7344	
+sub-sostenibilita	744	light	0	main > section.section:not(.section-module):not(.section-bg):not(.swiper-container)	0	section	744	482.6563	0	1094.4063	
+sub-sostenibilita	744	light	0	.col-lg-8.offset-lg-2	0	col-12 col-lg-8 offset-lg-2	540	482.6563	102	1094.4063	
+sub-sostenibilita	744	light	0	.content-heading.separator.text-center	0	content-heading separator text-center	516	84.4063	114	622.7813	
+sub-sostenibilita	744	light	0	.content-heading.separator.text-center	1	content-heading separator text-center	516	84.4063	114	1094.4063	
+sub-sostenibilita	744	light	0	.content-heading.separator.text-center	2	content-heading separator text-center	516	84.4063	114	1641.0625	
+sub-sostenibilita	744	light	0	.content-heading.separator .caption	0	caption	516	20	114	646.7813	
+sub-sostenibilita	744	light	0	.content-heading.separator .caption	1	caption	516	20	114	1118.4063	
+sub-sostenibilita	744	light	0	.content-heading.separator .caption	2	caption	516	20	114	1665.0625	
+sub-sostenibilita	744	light	0	.content-heading.separator .caption	3	caption	516	20	114	2185.875	
+sub-sostenibilita	744	light	0	.content-heading.separator h2	0	heading fw-medium	516	36.4063	114	670.7813	
+sub-sostenibilita	744	light	0	.content-heading.separator h2	1	heading fw-medium	516	36.4063	114	1142.4063	
+sub-sostenibilita	744	light	0	.content-heading.separator h2	2	heading fw-medium	516	36.4063	114	1689.0625	
+sub-sostenibilita	744	light	0	.content-heading.separator h2	3	heading fw-medium	516	36.4063	114	2209.875	
+sub-sostenibilita	744	light	0	.content.lead	0	content lead	516	112	114	1202.8125	
+sub-sostenibilita	744	light	0	.content.lead > p	0		516	112	114	1202.8125	
+sub-sostenibilita	744	light	0	.col-lg-8 figure.text-start	0	text-start	516	222.25	114	1338.8125	
+sub-sostenibilita	744	light	0	.col-lg-8 .blockquote	0	blockquote	468	180	162	1338.8125	
+sub-sostenibilita	744	light	0	.col-lg-8 .blockquote-footer	0	blockquote-footer	468	26.25	162	1534.8125	
+sub-sostenibilita	834	light	0	main > section.section:not(.section-module):not(.section-bg):not(.swiper-container)	0	section	834	394.6563	0	1141.5938	
+sub-sostenibilita	834	light	0	.col-lg-8.offset-lg-2	0	col-12 col-lg-8 offset-lg-2	720	394.6563	57	1141.5938	
+sub-sostenibilita	834	light	0	.content-heading.separator.text-center	0	content-heading separator text-center	696	84.4063	69	674.7813	
+sub-sostenibilita	834	light	0	.content-heading.separator.text-center	1	content-heading separator text-center	696	84.4063	69	1141.5938	
+sub-sostenibilita	834	light	0	.content-heading.separator.text-center	2	content-heading separator text-center	696	84.4063	69	1632.25	
+sub-sostenibilita	834	light	0	.content-heading.separator .caption	0	caption	696	20	69	698.7813	
+sub-sostenibilita	834	light	0	.content-heading.separator .caption	1	caption	696	20	69	1165.5938	
+sub-sostenibilita	834	light	0	.content-heading.separator .caption	2	caption	696	20	69	1656.25	
+sub-sostenibilita	834	light	0	.content-heading.separator .caption	3	caption	336	20	69	2171.0625	
+sub-sostenibilita	834	light	0	.content-heading.separator h2	0	heading fw-medium	696	36.4063	69	722.7813	
+sub-sostenibilita	834	light	0	.content-heading.separator h2	1	heading fw-medium	696	36.4063	69	1189.5938	
+sub-sostenibilita	834	light	0	.content-heading.separator h2	2	heading fw-medium	696	36.4063	69	1680.25	
+sub-sostenibilita	834	light	0	.content-heading.separator h2	3	heading fw-medium	336	36.4063	69	2195.0625	
+sub-sostenibilita	834	light	0	.content.lead	0	content lead	696	84	69	1250	
+sub-sostenibilita	834	light	0	.content.lead > p	0		696	84	69	1250	
+sub-sostenibilita	834	light	0	.col-lg-8 figure.text-start	0	text-start	696	162.25	69	1358	
+sub-sostenibilita	834	light	0	.col-lg-8 .blockquote	0	blockquote	648	120	117	1358	
+sub-sostenibilita	834	light	0	.col-lg-8 .blockquote-footer	0	blockquote-footer	648	26.25	117	1494	
+sub-sostenibilita	1024	light	0	main > section.section:not(.section-module):not(.section-bg):not(.swiper-container)	0	section	1024	424.6563	0	1076.8125	
+sub-sostenibilita	1024	light	0	.col-lg-8.offset-lg-2	0	col-12 col-lg-8 offset-lg-2	639.9844	424.6563	191.9844	1076.8125	
+sub-sostenibilita	1024	light	0	.content-heading.separator.text-center	0	content-heading separator text-center	936	84.4063	44	610	
+sub-sostenibilita	1024	light	0	.content-heading.separator.text-center	1	content-heading separator text-center	615.9844	84.4063	203.9844	1076.8125	
+sub-sostenibilita	1024	light	0	.content-heading.separator.text-center	2	content-heading separator text-center	936	84.4063	44	1597.4688	
+sub-sostenibilita	1024	light	0	.content-heading.separator .caption	0	caption	936	20	44	634	
+sub-sostenibilita	1024	light	0	.content-heading.separator .caption	1	caption	615.9844	20	203.9844	1100.8125	
+sub-sostenibilita	1024	light	0	.content-heading.separator .caption	2	caption	936	20	44	1621.4688	
+sub-sostenibilita	1024	light	0	.content-heading.separator .caption	3	caption	456	20	44	2673.0938	
+sub-sostenibilita	1024	light	0	.content-heading.separator h2	0	heading fw-medium	936	36.4063	44	658	
+sub-sostenibilita	1024	light	0	.content-heading.separator h2	1	heading fw-medium	615.9844	36.4063	203.9844	1124.8125	
+sub-sostenibilita	1024	light	0	.content-heading.separator h2	2	heading fw-medium	936	36.4063	44	1645.4688	
+sub-sostenibilita	1024	light	0	.content-heading.separator h2	3	heading fw-medium	456	36.4063	44	2697.0938	
+sub-sostenibilita	1024	light	0	.content.lead	0	content lead	615.9844	84	203.9844	1185.2188	
+sub-sostenibilita	1024	light	0	.content.lead > p	0		615.9844	84	203.9844	1185.2188	
+sub-sostenibilita	1024	light	0	.col-lg-8 figure.text-start	0	text-start	615.9844	192.25	203.9844	1293.2188	
+sub-sostenibilita	1024	light	0	.col-lg-8 .blockquote	0	blockquote	567.9844	150	251.9844	1293.2188	
+sub-sostenibilita	1024	light	0	.col-lg-8 .blockquote-footer	0	blockquote-footer	567.9844	26.25	251.9844	1459.2188	
+sub-sostenibilita	1280	light	0	main > section.section:not(.section-module):not(.section-bg):not(.swiper-container)	0	section	1280	394.6563	0	1120.8125	
+sub-sostenibilita	1280	light	0	.col-lg-8.offset-lg-2	0	col-12 col-lg-8 offset-lg-2	760	394.6563	260	1120.8125	
+sub-sostenibilita	1280	light	0	.content-heading.separator.text-center	0	content-heading separator text-center	1116	84.4063	82	610	
+sub-sostenibilita	1280	light	0	.content-heading.separator.text-center	1	content-heading separator text-center	736	84.4063	272	1120.8125	
+sub-sostenibilita	1280	light	0	.content-heading.separator.text-center	2	content-heading separator text-center	1116	84.4063	82	1611.4688	
+sub-sostenibilita	1280	light	0	.content-heading.separator .caption	0	caption	1116	20	82	634	
+sub-sostenibilita	1280	light	0	.content-heading.separator .caption	1	caption	736	20	272	1144.8125	
+sub-sostenibilita	1280	light	0	.content-heading.separator .caption	2	caption	1116	20	82	1635.4688	
+sub-sostenibilita	1280	light	0	.content-heading.separator .caption	3	caption	546	20	82	2731.0938	
+sub-sostenibilita	1280	light	0	.content-heading.separator h2	0	heading fw-medium	1116	36.4063	82	658	
+sub-sostenibilita	1280	light	0	.content-heading.separator h2	1	heading fw-medium	736	36.4063	272	1168.8125	
+sub-sostenibilita	1280	light	0	.content-heading.separator h2	2	heading fw-medium	1116	36.4063	82	1659.4688	
+sub-sostenibilita	1280	light	0	.content-heading.separator h2	3	heading fw-medium	546	36.4063	82	2755.0938	
+sub-sostenibilita	1280	light	0	.content.lead	0	content lead	736	84	272	1229.2188	
+sub-sostenibilita	1280	light	0	.content.lead > p	0		736	84	272	1229.2188	
+sub-sostenibilita	1280	light	0	.col-lg-8 figure.text-start	0	text-start	736	162.25	272	1337.2188	
+sub-sostenibilita	1280	light	0	.col-lg-8 .blockquote	0	blockquote	688	120	320	1337.2188	
+sub-sostenibilita	1280	light	0	.col-lg-8 .blockquote-footer	0	blockquote-footer	688	26.25	320	1473.2188	
+sub-sostenibilita	1920	light	0	main > section.section:not(.section-module):not(.section-bg):not(.swiper-container)	0	section	1920	336.6563	0	1095.625	
+sub-sostenibilita	1920	light	0	.col-lg-8.offset-lg-2	0	col-12 col-lg-8 offset-lg-2	880	336.6563	520	1095.625	
+sub-sostenibilita	1920	light	0	.content-heading.separator.text-center	0	content-heading separator text-center	1296	84.4063	312	610	
+sub-sostenibilita	1920	light	0	.content-heading.separator.text-center	1	content-heading separator text-center	856	84.4063	532	1095.625	
+sub-sostenibilita	1920	light	0	.content-heading.separator.text-center	2	content-heading separator text-center	1296	84.4063	312	1528.2813	
+sub-sostenibilita	1920	light	0	.content-heading.separator .caption	0	caption	1296	20	312	634	
+sub-sostenibilita	1920	light	0	.content-heading.separator .caption	1	caption	856	20	532	1119.625	
+sub-sostenibilita	1920	light	0	.content-heading.separator .caption	2	caption	1296	20	312	1552.2813	
+sub-sostenibilita	1920	light	0	.content-heading.separator .caption	3	caption	636	20	312	2647.9063	
+sub-sostenibilita	1920	light	0	.content-heading.separator h2	0	heading fw-medium	1296	36.4063	312	658	
+sub-sostenibilita	1920	light	0	.content-heading.separator h2	1	heading fw-medium	856	36.4063	532	1143.625	
+sub-sostenibilita	1920	light	0	.content-heading.separator h2	2	heading fw-medium	1296	36.4063	312	1576.2813	
+sub-sostenibilita	1920	light	0	.content-heading.separator h2	3	heading fw-medium	636	36.4063	312	2671.9063	
+sub-sostenibilita	1920	light	0	.content.lead	0	content lead	856	56	532	1204.0313	
+sub-sostenibilita	1920	light	0	.content.lead > p	0		856	56	532	1204.0313	
+sub-sostenibilita	1920	light	0	.col-lg-8 figure.text-start	0	text-start	856	132.25	532	1284.0313	
+sub-sostenibilita	1920	light	0	.col-lg-8 .blockquote	0	blockquote	808	90	580	1284.0313	
+sub-sostenibilita	1920	light	0	.col-lg-8 .blockquote-footer	0	blockquote-footer	808	26.25	580	1390.0313	
