@@ -756,6 +756,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   il totale, il confronto fascia per fascia vede le fasce spostate, ma quel che si compensa
   *dentro* una fascia lo trova solo il diff mascherato più l'occhio. I tre livelli sono
   complementari, non alternativi.
+- **Un'illustrazione scritta dentro l'HTML del kit diventa un componente, e per entrare in una
+  card serve un `INSTANCE_SWAP`.** `card-icon-03.shtml` porta l'illustrazione inline (non e nel
+  `sprite.svg` e non e un file `.svg`): si ricrea con `createNodeFromSvg` + `createComponentFromNode`
+  e si mette nella card con una proprieta INSTANCE_SWAP, il cui valore di default e **l'id** del
+  segnaposto. Dentro un'istanza non si sostituisce un figlio: si sceglie.
+- **La prima chiamata `use_figma` che tocca un frame non ancora caricato puo tornare a mani vuote.**
+  `findAllWithCriteria` su un frame raggiunto con `getNodeByIdAsync` ha dato **zero** istanze al
+  primo giro e la lista giusta al secondo, su quattro telai su sei (18/09). Non e un filtro
+  sbagliato: si ripete la chiamata e si confronta il conto, e uno script che scrive va scritto
+  perche **ripeterlo sia innocuo** (cerca cio che non e ancora a posto, non cio che c'e).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
