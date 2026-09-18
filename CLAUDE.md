@@ -735,6 +735,27 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Prima di dire che un fill è sbagliato, guardare `visible`**: sul pallino del tag avevo
   segnato come difetto un fondo grigio che era già `visible: false`. Un `fills[0].color` letto
   senza il flag non dice niente.
+- **Da xl la `.swiper` perde il margine negativo e i 24 del suo padding si vedono.** Fino a lg
+  `margin-top: -1.5rem` annulla il `padding: 1.5rem` e le card stanno al bordo della traccia;
+  da xl il margine è 0 e le card scendono di 24. Quindi `gap-heading` è 24·24·24·24·**48**·**48**
+  e `gap-controls` 32·28·28·28·**48**·**48** (padding sotto 24 + margine sotto 8/4/24). Metterli
+  entrambi nel gap verso i controlli fa tornare la fascia e lascia le card 24 troppo in alto.
+- **Il ritmo fra le fasce non è costante e non lo può portare un solo `itemSpacing`**: ogni
+  `section` dichiara `margin-bottom` 48 (32 a xs), ma quando la section *successiva* è un
+  carosello con la traccia il `margin-top: -1.5rem` della `.swiper` collassa attraverso il
+  bordo e ne mangia 24. Su `index` a 1024 gli stacchi sono 0 · 24 · 48 · 24 · 48 · 24 · 96.
+- **Il diff a blocchi va mascherato sulle foto, altrimenti non misura niente**: `eager.mjs`
+  mette un PNG piatto `#DDDDDD` dove il kit ha una `picsum`, e un diff normale accende il 36-47 %
+  dei blocchi. Si cercano le **macchie** di blocchi piatti nel kit (non il singolo blocco: una
+  foto ha zone lisce che contro il grigio resterebbero accese), si maschera la macchia intera
+  quando Figma lì ha del testurato, e si dilata di 2 blocchi per il testo sopra la foto
+  (`tools/gate/blocchi_foto.py`).
+- **Prima di guardare uno scatto di Figma, riesportarlo**: quelli già in `scratchpad/figma-render/`
+  possono essere di una sessione precedente e inventano difetti che non ci sono più.
+- **Una fascia giusta nel totale può essere sbagliata dentro.** Il collaudo delle altezze vede
+  il totale, il confronto fascia per fascia vede le fasce spostate, ma quel che si compensa
+  *dentro* una fascia lo trova solo il diff mascherato più l'occhio. I tre livelli sono
+  complementari, non alternativi.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

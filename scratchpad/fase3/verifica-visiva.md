@@ -349,3 +349,94 @@ gli unici blocchi che scorrono in orizzontale.
 entro ±5, massimo 230,57 = la decisione nota su `mod-infografica`). Scatto della fascia 4
 di `sub-sostenibilita` a 1024: le otto card della griglia hanno l'ombra intera, comprese
 quelle al bordo della traccia.
+
+## 27 — Verifica visiva accurata, pagina per pagina e a tutte le tele (18/09)
+
+**Richiesta dell'utente**: verifica visiva ACCURATA, pagina per pagina, sezione per sezione,
+su tutti i breakpoint. E: usare il gap per distanziare le fasce, non dei frame.
+
+### Due strumenti nuovi
+
+`tools/gate/blocchi_foto.py` — diff a blocchi che **maschera i segnaposto di foto**.
+`eager.mjs` sostituisce ogni `picsum` con un PNG piatto `#DDDDDD` (l'overlay dell'intro lo
+scurisce, quindi la tinta varia): un diff normale accendeva dal 36 % al 47 % dei blocchi di
+`index`, quasi tutti foto. La regola: si cercano le **macchie** di blocchi piatti nel kit (≥36
+blocchi, grigio non bianco), e se dentro la macchia Figma ha almeno un blocco testurato si
+maschera **tutta la macchia** — perché una foto ha anche zone lisce (un cielo, un fondo
+sfocato) che contro il grigio del kit resterebbero accese. Più una dilatazione di 2 blocchi,
+per il testo che sta sopra la foto. Risultato su `index @1024`: 33 % mascherato, 12 % acceso,
+e le bande in cima alla lista sono difetti veri.
+
+`tools/gate/affianca.py` — montaggio kit|figma di una banda, per guardarla.
+
+### Il metodo, a tre livelli
+
+1. **altezza di pagina** (il collaudo di sempre): vede solo il totale;
+2. **fascia per fascia**: `main > section` del kit (y e h) contro i figli di `main` in Figma.
+   Questo trova le fasce spostate;
+3. **diff mascherato + occhio** sulle bande accese. Questo trova ciò che *dentro* una fascia
+   si compensa.
+
+⚠ **Gli scatti di Figma in `scratchpad/figma-render/` erano vecchi**: i nove a 1024 venivano
+da una sessione precedente e mostravano le due barre di `index` assenti e il header nella
+forma compatta. Tre falsi difetti. Prima di guardare, si riesporta.
+
+### Sei difetti trovati e corretti
+
+1. **La card del rack dell'intro fotografica, a xs e sm, stava 45 troppo in alto**: le varianti
+   `breakpoint=xs` e `sm` la mettevano a **52** dal fondo della foto, il kit la mette a **8**
+   (a 375: foto 337..557, card 465..549). Corretto sulle due varianti.
+2. **Da xl la `.swiper` perde il margine negativo in cima e il suo padding di 24 si vede.**
+   Fino a lg `margin-top: -1.5rem` annulla il `padding: 1.5rem`, quindi le card stanno al
+   bordo della traccia; da xl il margine è 0 e le card scendono di 24. In Figma quei 24 erano
+   finiti *tutti* nello stacco verso i controlli (72 invece di 48): la fascia tornava esatta e
+   le card stavano 24 troppo in alto. **Due errori che si compensano, su ogni carosello a
+   xl e xxl.** Corretti i due token: `gap-heading` 24·24·24·24·**48**·**48**,
+   `gap-controls` 32·28·28·28·**48**·**48**.
+3. **`index` fascia 2**: l'intestazione e la barra a pillole stanno **fuori** dal modulo,
+   quindi il suo `paddingTop` è lo stacco verso la traccia: legato allo stesso token
+   (24 fino a lg, 48 da xl). Prima era 24 fisso.
+4. **`index` fascia 8**: il modulo non ha intestazione dentro (sopra c'è la barra a tab) e
+   aveva `paddingTop 0` con gap 72; il kit dà 24 e 48. Corretto a mano sulle due tele.
+5. **Il piede del footer**: copyright e link stavano **sulla stessa riga**, larghi 642 in una
+   scatola da 468, quindi i link finivano sopra le badge. Il kit li impila con 16 di stacco
+   fino a xxl (`flex-column flex-xxl-row`). `left` della variante `breakpoint=md` portata a
+   VERTICAL, gap 16, allineata a sinistra. L'altezza della riga non cambia: la detta la
+   colonna delle badge (110).
+6. **Il marchio del footer** (logo + social) era allineato a sinistra a xs e sm; il kit lo
+   **centra** sotto md (logo a 123,5 su 375 e a 308 su 744, cioè centrato; a 834 e oltre a
+   sinistra). `counterAxisAlignItems` della colonna portata a CENTER sulla variante xs.
+
+Le 54 altezze di pagina non si sono mosse: 11 entro ±1, 41 entro ±5, massimo 230,57.
+
+### Trovati e nominati, non ancora corretti
+
+- **Il footer cambia variante a lg, il kit cambia allineamento a md**: le due varianti di
+  `comp-footer-main` e `comp-footer-bottom` sono `xs` e `md`, e i telai 375/744/834 usano `xs`.
+  Dopo la correzione 6, a **834** marchio e link sono centrati dove il kit li mette a
+  sinistra. Serve un terzo breakpoint.
+- **`foglia-customerexp`**: la fascia 3 (prosa lunga) è **+9/+10,4** a tutte e sei le tele, la
+  fascia 7 **+5,2/+7,3**, la fascia 10 **−4,1**. Da decomporre.
+- **`foglia-comunicati`**: la fascia 2 è **+3,7/+4,7** a tutte e sei le tele.
+- **`comunicati`**: il kit ha **3** section, Figma **4** fasce. Da riconciliare.
+- Le bande ancora accese su `index` a 375 (2232..2455, 3200..3287, 2600..2727) e a 744
+  (3152..3239, 2304..2439) non sono state aperte.
+
+### Il gap fra le fasce: misurato, e non si può fare con uno solo
+
+Il ritmo del kit **non è costante**. A 1024 su `index` gli stacchi fra le section sono
+**0 · 24 · 48 · 24 · 48 · 24 · 96**; a 375 sono **0 · 8 · 32 · 8 · 32 · 8 · 64**. Il motivo è
+misurato: ogni `section` dichiara `margin-bottom: 48` (32 a xs), ma quando la section
+**successiva** è un carosello con la traccia, il `margin-top: -1.5rem` della `.swiper`
+collassa attraverso il bordo e ne mangia 24. Più un caso a 96 (l'ultima section prima della
+fascia a tab).
+
+Un solo `itemSpacing` su `main` dovrebbe quindi valere **0** (il minimo, intro → prima
+section) e ogni altro stacco resterebbe un'eccezione: non si guadagna niente. E spostare la
+compensazione dentro le fasce romperebbe la corrispondenza «fascia Figma = section del kit»,
+che è l'unità su cui si collauda.
+
+Quello che invece si può fare, e va fatto: **legare i 192 spaziatori a token**. Oggi sono
+numeri liberi (solo 18 su 210 sono legati a una variabile). Due token bastano:
+`page/section-gap` (32·32·48·48·48·48) e `page/section-gap-before-track`
+(8·8·24·24·24·24), più i casi dichiarati a parte.
