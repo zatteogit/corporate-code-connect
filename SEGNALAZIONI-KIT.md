@@ -299,3 +299,54 @@ nascosto dicono **«Agomenti correlati»** invece di «Argomenti correlati»:
 
 Il titolo è `visually-hidden` ma resta il testo accessibile letto dagli screen reader, e la
 caption è visibile. In Figma ho modellato la forma corretta.
+
+## 20 — `module-intro-boxed-02`: la stessa intro rende 32px più alta su una pagina che sull'altra
+
+`module-intro-boxed-02.html` è incluso in **due** pagine, con la stessa riga di markup e la
+stessa `section`:
+
+```html
+<section class="section section-module module-intro concept-boxed">
+    <!--#include virtual="/dist/includes/object/module-intro-boxed-02.html" -->
+</section>
+```
+
+- `dist/pages/sub-sostenibilita.shtml` (`<body id="sub-home">`)
+- `dist/pages/foglia-customerexp.shtml` (`<body id="foglia">`)
+
+**La `section` misura 32px in più su `foglia-customerexp`, a 744 e a 834 e solo lì:**
+
+| | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| `sub-sostenibilita` | 432,2969 | 494,7813 | 518,7813 | 454 | 454 | 454 |
+| `foglia-customerexp` | 432,2969 | **526,7813** | **550,7813** | 454 | 454 | 454 |
+
+I 32 stanno tutti nel `.picture-wrap`, e **non nell'immagine**:
+
+| | 744 | 834 |
+|---|---|---|
+| `img` (identica sulle due pagine) | 290,1875 | 309 |
+| `.picture-wrap` su `sub-sostenibilita` | 290,1875 | 309 |
+| `.picture-wrap` su `foglia-customerexp` | **322,1875** | **341** |
+
+Il `<picture>` è una scatola inline e l'`img` ha `vertical-align: middle`: sulla pagina più
+lunga la baseline del `.picture-wrap` cade 16px più in basso e la line box cresce di 32. Tutto
+il resto combacia: l'HTML risolto dei due blocchi è identico byte per byte, `<head>` compreso
+(a meno del `meta description`), e i valori calcolati di `.picture-wrap`, `<picture>` e `img`
+sono gli stessi sulle due pagine (`font-size: 16px`, `line-height: 24px`,
+`vertical-align: middle`, `display: block`). Nessuna regola CSS è agganciata all'id del `body`
+(`grep -rn "foglia\|sub-home" dist/assets/**/*.css` non trova niente) e nessuna funzione di
+`utilita.js` o `poste-it.js` tocca `.picture-wrap` dell'intro.
+
+**Perché lo segnalo.** Lo scarto è riproducibile a ogni giro, ma dipende dalla pagina e non
+dal blocco: una intro dichiarata identica non può essere alta 32px in più perché sotto c'è
+altro contenuto. Sospetto una line box che il browser calcola prima dello swap del `<source>`,
+quindi un artefatto di rendering e non un'intenzione di progetto — ma non ho una prova, e
+serve la parola di chi ha scritto il kit.
+
+**Nel frattempo, in Figma l'intro segue la resa di `sub-sostenibilita`** (che è quella coerente
+con la geometria dichiarata: `.picture-wrap` = l'immagine). La foto in Figma combacia al
+centesimo con quella del kit su entrambe le pagine — 540 × 290,1875 a 744 e 720 × 309 a 834 —
+e per questo `foglia-customerexp` resta a **−32,59** a sm e **−31,78** a md.
+
+Rilevato il 18/09 misurando le due pagine alle sei tele, separatamente e insieme.

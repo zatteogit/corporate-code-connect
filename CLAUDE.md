@@ -504,6 +504,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Nascondere un figlio di istanza lo toglie dalla lista dei figli**: `ist.children[0].visible =
   false` fa diventare `undefined` `ist.children[2]` nella stessa riga di codice. Si spengono
   dall'ultimo al primo, oppure si prendono gli id prima.
+- **L'interlettera del kit ha quattro regimi, non uno.** La **prosa** di `.content` (senza classe
+  di dimensione) rende `letter-spacing: normal`, cioe **zero**; le utility `.fs-base`/`.fs-default`/
+  `.fs-small`/`.fs-extrasmall` dichiarano **0,3 %** (0,048 · 0,054 · 0,042 · 0,036 px), che e quello
+  che hanno gli stili `body/*` della library; `.figure-description` e `.figure-extra` dichiarano
+  **0,14px** (0,78 % a 18); la `.caption` **0,16px** a 16 (1 %). Sui blocchi di prosa composti a
+  mano va zero: un paragrafo al limite va a capo in piu e costa una riga intera (126 invece di
+  100,75 su `foglia-customerexp`). E attenzione: **l'interlettera sopravvive allo stacco dello
+  stile**, quindi un TEXT che ha ricevuto `body/body-default` e poi un `fontSize`/`lineHeight` crudo
+  se la porta dietro anche senza stile.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

@@ -1753,3 +1753,56 @@ barra a pillole di `index`, ferma sulla decisione della CODA 4.29.
 **Restano aperti due scarti pre-esistenti su `foglia-customerexp`**: la fascia 1 a sm e md
 (−32,59 e −31,78, il rapporto della foto della CODA 4.57) e la fascia 5 a sm (+26,23). Nessuno
 dei due nasce dalle fasce composte adesso.
+
+---
+
+## 18/09 — le due fasce aperte di `foglia-customerexp`
+
+**Fascia 5 (+26,23 a sm) era interlettera, e la lezione vale per tutto il progetto.**
+Il kit ha **quattro** regimi di `letter-spacing`, non uno:
+
+| dove | kit | library |
+|---|---|---|
+| prosa di `.content` (nessuna classe di dimensione) | `normal` → **0** | `body/*` = 0,3 % ✗ |
+| `.fs-base` · `.fs-default` · `.fs-small` · `.fs-extrasmall` | 0,048 · 0,054 · 0,042 · 0,036 px = **0,3 %** | 0,3 % ✓ |
+| `.figure-description` · `.figure-extra` | **0,14px** (0,78 % a 18) | — |
+| `.caption` | 0,16px a 16 = **1 %** | `label/caption` = 1 % ✓ |
+
+Gli stili `body/*` della library non sono sbagliati: sono la codifica fedele delle utility
+`.fs-*`. Sono applicati al posto sbagliato quando il blocco è prosa semplice. E l'interlettera
+**sopravvive allo stacco dello stile**: i TEXT composti nelle sessioni precedenti avevano
+ricevuto `body/body-default` e poi un `fontSize`/`lineHeight` crudo, che stacca lo stile ma
+lascia lo 0,3 %.
+
+Portati a zero i **42** TEXT di prosa a 18 composti a mano e a 0,14px i **12** delle didascalie
+di figura. Un paragrafo al limite tornava: 126 invece di 100,75. **Fascia 5 da +26,23 a +1,23**,
+e nessun'altra fascia si è mossa in peggio.
+
+**Fascia 1 (−32,59 a sm, −31,78 a md): la diagnosi della CODA 4.57 era sbagliata.**
+Non è il rapporto della foto. La foto di Figma combacia al centesimo con quella del kit su
+**entrambe** le pagine che usano `module-intro-boxed-02` (540 × 290,1875 a 744 · 720 × 309 a
+834). I 32 stanno nel `.picture-wrap`, che su `foglia-customerexp` è alto 322,1875 e 341 mentre
+su `sub-sostenibilita` è **esattamente l'immagine** — con la stessa riga di include, lo stesso
+CSS, lo stesso `<head>` e gli stessi valori calcolati su `.picture-wrap`, `<picture>` e `img`.
+È la line box di un `<picture>` inline con `vertical-align: middle`, e dipende dalla **pagina**,
+non dal blocco.
+
+Non c'è niente da riprodurre in library: un componente non può essere 32 più alto perché sotto
+c'è altro contenuto. Segnalato al kit (`SEGNALAZIONI-KIT.md` §20) e CODA 4.57 chiusa con la
+diagnosi corretta. Lo scarto resta, e ora è **attribuito**.
+
+**Censimento dopo il giro** (contro i valori veri del kit, riletti alle sei tele):
+
+| pagina | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| index | −5,25 | −4,13 | −3,28 | −2,23 | −2,47 | −2,14 |
+| sub-sostenibilita | −2,52 | −2,54 | −1,69 | −3,34 | −3,16 | −2,97 |
+| foglia-customerexp | +12,32 | −19,61 | −18,22 | +12,55 | +13,53 | +13,98 |
+| foglia-manager | +0,24 | +0,38 | +0,73 | +1,36 | +0,73 | +0,42 |
+| foglia-educazione-finanziaria | −3,53 | −1,16 | −2,39 | −3,28 | −1,64 | −0,98 |
+| foglia-comunicati | +6,48 | +5,88 | +7,23 | +7,91 | +7,91 | +7,78 |
+| comunicati | −3,47 | −2,31 | −1,73 | −1,55 | −1,36 | −1,17 |
+| menu | +0,24 | +0,38 | +0,73 | +1,36 | +0,73 | +0,42 |
+
+A sm e md `foglia-customerexp` porta i −32 della §20; togliendoli chiuderebbe a +12,98 e +13,56,
+in linea con le altre tele.
