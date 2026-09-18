@@ -661,6 +661,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Correggendo un token, scrivere solo il modo che ha un ancora nel kit.** Il kit non ha
   regole `[data-bs-theme=dark]` per il form: scrivere anche il modo scuro schiaccia una
   scelta di libreria che nessuna misura contraddice.
+- **Il blu dei controlli di selezione non e il blu dell interfaccia**: checkbox e radio usano
+  **#0047BB** (`colors/primary/33`), i bottoni #03338F (`colors/primary/30`).
+- **Il radio selezionato del kit e un cerchio bianco con un pallino colorato da 12**, non un
+  cerchio pieno con un pallino bianco. La checkbox invece si riempie davvero.
+- **Il disabilitato dei controlli di selezione e un `opacity: .5`**, e sta su due nodi —
+  l input e l etichetta — non su un colore.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

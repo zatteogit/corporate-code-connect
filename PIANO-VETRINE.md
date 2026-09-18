@@ -209,7 +209,53 @@ arancio `#DF7400`). Nel kit non esiste: **zero** occorrenze in CSS, markup e Jav
 Figma è modellato a metà — il bordo cambia, etichetta e messaggio restano quelli di default.
 Dieci varianti su tre set. Non l'ho tolto: è la stessa classe di decisione della CODA 4.23.
 
+### Seconda passata: checkbox e radio
+
+Il provino degli stati porta **14** `.form-check`: radio e checkbox, ognuno in
+default · checked · `is-valid` · `is-invalid` · disabled · disabled+checked.
+
+**La tavola del kit.** La casella è **18×18** con bordo **1px** e fondo bianco, margine
+`4px 0 0 -24px` (il `.form-check` ha 24 di rientro). Il radio ha `border-radius: 50%`, la
+checkbox **4**.
+
+| stato | bordo | fondo se selezionato |
+|---|---|---|
+| default | **`#0047BB`** | radio **bianco** + pallino `#0047BB` da **12**; checkbox **piena** `#0047BB` |
+| `is-invalid` | `#BA1B1B` | radio bianco + pallino rosso; checkbox piena rossa |
+| `is-valid` | `#006D36` | radio bianco + pallino verde; checkbox piena verde |
+| `:disabled` | come default, con **`opacity: 0.5`** — sull'input **e** sull'etichetta |
+
+E l'etichetta segue lo stato: `.is-invalid ~ .form-check-label { color: #ba1b1b }`.
+
+⚠ **Il blu dei controlli non è il blu dell'interfaccia.** Il kit usa **`#0047BB`**
+(`colors/primary/33`) su checkbox e radio, dove bottoni e link usano `#03338F`
+(`colors/primary/30`). Un gradino di distanza, e deliberato: la regola lo scrive per esteso.
+
+**Cosa era già giusto in Figma**: la geometria (18×18, raggio 9 e 4, bordo 1), gli assi
+(`selected` × `status`), la checkbox selezionata (fondo pieno del colore di stato con la
+spunta bianca) e il colore dell'etichetta negli stati.
+
+**Tre correzioni:**
+
+1. **`atom-selection-element/default`** valeva `#03338F`. Portato a **`#0047BB`**
+   (`colors/primary/33`). 41 consumatori, tutti nella famiglia selezione; descrizione
+   generica, nessuna intenzione dichiarata. Scritto **solo il modo chiaro**.
+2. **Il radio selezionato era rovesciato**: Figma disegnava un cerchio **pieno** del colore di
+   stato con un pallino **bianco da 6**; il kit tiene il cerchio **bianco** e mette dentro un
+   pallino **del colore di stato da 12** (`background-size: .75rem`). Rifatte tutte e cinque le
+   varianti `type=radio, selected=true`.
+3. **Il disabilitato aveva l'opacità sbagliata e sul nodo sbagliato**: `0,15` (non
+   selezionato) e `0,20` (selezionato) sulla sola casella, con l'etichetta piena. Il kit mette
+   **`0,5`** sull'input **e** `0,5` sull'etichetta, due regole distinte. Allineate su tutte e
+   quattro le varianti disabilitate dei due atomi.
+
 ### Cosa resta da fare sul form
 
-Lo `switch` (`uiform0004`), la forma `inline` (`uiform0002`), lo stato `read-only`, i
-`.form-check` (radio e checkbox, con i loro stati valid/invalid) e `comp-text-area`.
+- **`comp-text-area`**: nel kit la textarea ha il bordo **intero** (1px `#909194` su quattro
+  lati, misurato h 86), non solo inferiore come l'input. In Figma il campo bordato sta più in
+  fondo nell'albero e non l'ho ancora isolato.
+- **`uiform0004` non è uno switch**: è `btn-check`, i bottoni a interruttore di Bootstrap
+  (checkbox e radio nascosti con l'etichetta vestita da bottone) in checked · unchecked ·
+  disabled. È lo stesso meccanismo della barra a pillole di `index`.
+- **`uiform0002`** (forma inline) e lo stato **`read-only`**, che la sonda non ha misurato
+  perché il selettore con attributo non ha trovato nodi.
