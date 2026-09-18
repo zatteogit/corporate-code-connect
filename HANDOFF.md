@@ -2041,3 +2041,35 @@ nominato, non chiuso. Rastrello su 3901 TEXT, zero frame mossi.
 stanno 11 entro ±1 e 41 entro ±5; il massimo scarto (230,57) è la fascia 3 di `sub-investitori`,
 fuori scala per la decisione dell'utente su `mod-infografica` (CODA 4.139). Restano dichiarate e
 volute le tre divergenze verso il kit di `SEGNALAZIONI-KIT.md` (§21, §22, §23).
+
+## 18/09, seguito — quattro decisioni e il documento per il team del kit
+
+Chiuso il giro visivo, l'utente ha deciso il seguito.
+
+1. **Prossimo blocco: le vetrine.** Le 17 `docs/ui-*.shtml` e i 47 provini: ogni famiglia di
+   componenti misurata contro il suo provino invece che di riflesso attraverso le pagine. È il
+   passo che l'ordine di lavoro del 17/09 prevedeva («fondamenta → famiglie contro le vetrine →
+   pagine») e che abbiamo scavalcato andando dritti alle pagine.
+2. **Code Connect: il markup del kit.** Quando ci arriveremo, l'esempio dei 53 file
+   `code-connect/*.figma.ts` deve essere l'HTML con le classi Bootstrap vere, non il JSX di un
+   `corporate-ui` inventato. ⚠ Quei file sono fermi al 16/09: puntano ai node-id del **main**,
+   non del branch, e da allora componenti, assi e proprietà sono cambiati. Vanno rifatti, non
+   ritoccati.
+3. **Segnalazioni: un documento solo.** Fatto: `SEGNALAZIONI-KIT-CONSEGNA.md`, 24 rilievi
+   riordinati per gravità in sei gruppi, ognuno col file e la riga, cosa rende e cosa dovrebbe
+   rendere. `SEGNALAZIONI-KIT.md` resta il diario di bordo; il nuovo file è quello che si manda.
+4. **Debito minuto: chiudo in autonomia.** Correggo tutto ciò che ha una risposta univoca nel
+   kit e riporto l'elenco; mi fermo a chiedere solo dove il kit non decide.
+
+**Il debito che resta da chiudere in autonomia** (CODA): il bordo delle voci del menu
+contestuale, 2 invece di 3 (4.110) · i due scarti diagnosticati come «metrica del font» prima
+che scoprissi il rastrello, da rimisurare (4.75, 4.98) · il rapporto bloccato a 375 su
+`.atom-intro-photo-element`, `.atom-PST-card`, `.atom-visual-accent-element` (4.44) · le
+pulizie di nome e di slot (4.19, 4.20, 4.35, 4.45) · e la 4.64, che chiede di modellare la
+griglia del carosello 06 quando la griglia c'è già: è solo da chiudere.
+
+**Le ~12 voci che restano tue** sono elencate in CODA: `.comp-pill-button` ritirato ma non
+cancellato (4.7), le righe alternate della tabella (4.26), gli assi senza àncora di
+`.atom-v-steps-indicator` (4.23), il ritmo della gallery (4.30), `mod-visual-accent` (4.14), il
+campo data (4.21), `figure:has(.blockquote)` (4.109), i rapporti 21:9 e 21:5 (4.5), la forma
+solo-icona del bottone (4.11).
