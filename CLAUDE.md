@@ -567,6 +567,18 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   vedevano due. Le frecce del carosello sono `001a`/`001b`, non i chevron `008a`/`008b`.
 - **Per un INSTANCE_SWAP serve l'id, e la key non basta**: `search_design_system` dà la key,
   `importComponentByKeyAsync` dà l'id — e serve quando l'icona non è istanziata nel file.
+- **Un override su `visible` in un antenato vince su binding e proprietà messe sotto.** Il
+  frame `extended` del header non compariva a md e lg benché la variabile risolvesse `true`:
+  l'override era dentro `mod-header`. Si legge con `instance.overrides`, non ispezionando il
+  componente, e si toglie solo con `resetOverrides()` — dopo aver inventariato cosa si perde.
+- **Scrivere `visible` cancella il binding di variabile**, senza dirlo: prima il valore
+  statico, *poi* `setBoundVariable('visible', v)`. E il binding conta solo se il valore
+  statico è `true`.
+- **Una booleana di componente si lega a una variabile BOOLEAN** con
+  `setProperties({'has-x#id': {type:'VARIABLE_ALIAS', id}})`: così una sola variante serve
+  tutte e sei le tele. Figma non nega una booleana, quindi due forme alternate a una soglia
+  chiedono **due** variabili complementari (`BS/is-md-up` e `BS/is-below-md`; `BS/is-lg-up`
+  per ciò che il kit marca `d-none d-lg-flex`).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

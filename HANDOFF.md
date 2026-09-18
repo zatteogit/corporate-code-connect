@@ -1860,3 +1860,31 @@ riassegnare `textAutoResize` — e poi ri-censire.
    doppio spazio di «© Poste Italiane 2026», il fill del `.card-body` di `card-portrait`
    (0,8 bianco nel kit contro 0,88 di un neutro legato in Figma), e il refuso del kit
    «COMUMNICATI STAMPA» nella caption della fascia 3 di `foglia-comunicati`.
+
+### 18/09, seguito — barra federata del header chiusa
+
+Restava il difetto più visibile: la barra federata mostrava sempre «I nostri siti ⌄» invece
+delle cinque voci che il kit dà da md (`Privati` attivo · Business · Premium · Chi siamo ·
+logo TG Poste), e il PST diceva `17,89€ +0,12%` invece di `9,12€ +1,46`.
+
+Il frame `extended` c'era, con le voci giuste dentro, ma era spento da **due** cose: il
+`visible = false` sul componente e — quella che ha richiesto mezza giornata di diagnosi — un
+**override su `visible` dentro `mod-header`**, che vince su qualunque binding o proprietà messa
+sul componente sotto. Si legge con `instance.overrides`; nessuna ispezione del componente lo
+mostra. È la CODA 4.164.
+
+Chiusa con due booleane sul set (`has-fedbar-extended`, `has-fedbar-collapsed`) puntate ai due
+frame, `resetOverrides()` sulle due istanze dentro `mod-header`, e sulle 54 istanze di pagina le
+booleane legate come **alias di variabile** a `BS/is-md-up` / `BS/is-below-md` — tre booleane
+nuove nella collection `Responsive`, con `BS/is-lg-up` per il PST. Una sola variante serve tutte
+e sei le tele; l'altezza del header non si muove (96 · 96 · 108 · 108 · 108 · 108) e nessuna
+pagina cambia altezza.
+
+Due trappole pagate qui e messe in CLAUDE.md: **scrivere `visible` cancella il binding di
+variabile** (prima il valore statico, poi il legame), e il binding conta solo se il valore
+statico è `true`.
+
+**Aperto adesso** (in `verifica-visiva.md`): la barra a pillole e la barra a tab di `index`
+(manca il componente; la prima è la CODA 4.29), il CTA della fascia 4 di `index`, il doppio
+spazio di «© Poste Italiane 2026», il fill del `.card-body` di `card-portrait`, e due divergenze
+dichiarate verso il kit — il refuso «COMUMNICATI STAMPA» (§21) e l'icona del cambio lingua (§22).

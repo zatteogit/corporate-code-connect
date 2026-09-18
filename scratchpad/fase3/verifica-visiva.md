@@ -145,17 +145,30 @@ fotografiche non si confrontano.
     pagine fino a **−325**, e dopo il rastrello tutte e 54 sono tornate al numero di prima.
     Senza il rastrello si sarebbero rincorsi difetti che non esistono.
 
+18. **La barra federata del header, chiusa** — il kit mostra sotto md un solo bottone
+    («Privati», `d-md-none`) e da md cinque voci (`Privati` attivo · Business · Premium ·
+    Chi siamo · logo TG Poste, 495,39 di riga), col valore `PST` che compare **solo da lg**
+    (`d-none d-lg-flex`). In Figma il frame `extended` esisteva con dentro le voci giuste, ma
+    era nascosto, e con lui le quattro voci. La catena che lo teneva spento era **doppia**:
+    (a) il nodo era `visible = false` sul componente, (b) e soprattutto dentro
+    `mod-header` (page «Moduli») l'istanza della barra portava un **override su `visible`**
+    del nodo `extended`, che vince su qualunque binding o proprietà messa sul componente
+    sotto. Lo ha detto `instance.overrides`, non un'ispezione a occhio.
+    Chiuso così: due booleane sul set (`has-fedbar-extended`, `has-fedbar-collapsed`)
+    puntate ai due frame; `resetOverrides()` sulle due istanze dentro `mod-header` per
+    togliere l'override che le bloccava; e sulle **54** istanze di pagina le due booleane
+    legate come **alias di variabile** a `BS/is-md-up` e `BS/is-below-md` (booleane nuove
+    nella collection `Responsive`, più `BS/is-lg-up` per il PST). Una sola variante serve
+    tutte e sei le tele, senza toccare l'altezza del header (96 · 96 · 108 · 108 · 108 · 108).
+    Reso: `collapsed` a 375 e 744, `extended` da 834, PST da 1024. E il PST ora dice
+    «PST 9,12€ +1,46» come il kit, su componente e su 52 nodi di istanza.
+    ⚠ Due trappole pagate qui: **scrivere `visible` cancella il binding di variabile** (si
+    mette prima il valore statico, *poi* si lega), e **un binding su `visible` non basta se
+    un antenato ha un override sullo stesso campo** — che è il motivo per cui `extended`
+    compariva a xl e xxl e non a md e lg.
+
 ## Trovati, da chiudere
 
-- **Barra federata del header** — da md il kit mostra `Privati (attivo) · Business · Premium ·
-  Chi siamo · [logo TG Poste]`; sotto md un solo bottone «Privati». In Figma il frame
-  `extended` di `comp-header-barra-federata` **esiste ma e' nascosto** (4 `.atom-top-menu-item`
-  nascosti + `menu-item-wrap` visibile) e si vede sempre `collapsed`, che dice «I nostri siti ⌄».
-  Vale per tutti e 54 i frame. Serve un modo per scegliere fra le due forme alla soglia md:
-  la ricetta del progetto e' una variabile di `Layout` legata a un asse di variante, oppure
-  due booleane.
-- **PST della barra federata** — il kit scrive `PST 9,12€` + pillola `+1,46`; Figma
-  `PST 17,89€` + `+0,12%`. E' testo fisso nel markup, non dato dinamico.
 - **Barre a pillole e barra a tab di `index`** — due `.nav-tabs`: quella della fascia 2
   (`list-toggle list-toggle-evidence`, 936x63,36 a 1024, e' la CODA 4.29, segnaposto in Figma)
   e quella sopra la fascia 8 (942x61 a 1024, «Calendario finanziario | Bilancio e relazioni
@@ -168,3 +181,8 @@ fotografiche non si confrontano.
 - **Fill del `.card-body` di `card-portrait`** — il kit dichiara `rgba(255,255,255,0.8)`,
   Figma un neutro chiarissimo legato a variabile con opacita' 0,88. Da decidere se toccare un
   colore legato della library.
+- **Icona del link «English»** — il kit usa `042a-panorama-m` (lo stesso glifo della pillola
+  «Filtri»), che con un cambio di lingua non ha nessuna relazione; Figma usa il globo
+  `083-language`. Divergenza **tenuta di proposito** e segnalata al kit (§22): sulla pillola
+  «Filtri» il glifo del kit è neutro e l'abbiamo rispecchiato, qui rispecchiarlo sarebbe una
+  regressione visibile su tutti e 54 i frame.

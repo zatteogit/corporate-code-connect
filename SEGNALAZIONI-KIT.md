@@ -357,3 +357,17 @@ Rilevato il 18/09 misurando le due pagine alle sei tele, separatamente e insieme
 `<span class="caption">Comumnicati stampa</span>`: **Comumnicati** invece di *Comunicati*.
 Si vede in chiaro sullo scatto, perché la `.caption` è resa in maiuscolo.
 In Figma la caption è scritta giusta: la fedeltà qui si ferma, di proposito.
+
+## §22 — `042a-panorama-m` usata come icona di due azioni che non c'entrano
+
+Il kit mette lo stesso glifo «panorama» su due comandi che non hanno relazione con
+un'immagine:
+
+- il link di cambio lingua della barra federata (`<a lang="en" class="fedbar-object">`, in
+  tutte e dieci le pagine);
+- la pillola «Filtri» di `comunicati` (`label.btn.btn-icon.btn-secondary.btn-sm`).
+
+Sulla pillola il glifo e' neutro e in Figma lo abbiamo rispecchiato. Sul cambio lingua no:
+la library usa `083-language` (il globo), e rispecchiare il kit sarebbe una regressione
+visibile su tutti e 54 i frame di pagina. Divergenza dichiarata, in attesa di una decisione.
+
