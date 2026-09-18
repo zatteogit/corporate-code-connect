@@ -1995,3 +1995,22 @@ nodo, riscritte una per una.
 `rgba(255,255,255,0.8)`, Figma un neutro legato con opacità 0,88 — da decidere se toccare un
 colore legato della library) e il `textCase` dei titoli `.content.fs-base` (il kit li rende
 maiuscoli). Più le due divergenze dichiarate verso il kit (§21, §22) e la nuova §23.
+
+## 18/09, seguito — i titoli maiuscoli di `foglia-comunicati`
+
+Ultima voce del giro visivo che si poteva chiudere senza una decisione. Il kit marca cinque
+intestazioni `h5.text-uppercase` dentro blocchi `.content.fs-base` (le uniche maiuscole di tutto
+il kit) e le rende 16 · Semi Bold · 20,7969 per riga (130 %) · interlettera 0,048 px · MAIUSCOLO.
+In Figma i 30 nodi (cinque per sei tele) erano `textCase: ORIGINAL`.
+
+Provato prima con `heading/heading-5` più `textCase` come override, e la prova ha allargato una
+trappola nota: **qualunque** scrittura di livello range dopo `setTextStyleIdAsync` stacca lo
+stile — non solo `fontSize` e `lineHeight` (CODA 4.155) ma anche `letterSpacing` e `textCase`.
+Quando la combinazione che il kit rende non sta nella scala pubblicata, il portatore deve essere
+uno **stile**: creato `heading/heading-5-uppercase` con i quattro valori insieme e applicato da
+solo. Legame verificato in una chiamata separata, altezza invariata alle sei tele.
+Gli stili di testo della library passano a 58 (39 pubblici).
+
+**Resta aperto, e chiede una decisione**: il fill del `.card-body` di `card-portrait` — il kit
+dichiara `rgba(255,255,255,0.8)`, Figma un neutro chiarissimo legato a variabile con opacità
+0,88. Toccarlo vuol dire cambiare un colore **legato** della library, che serve anche altrove.

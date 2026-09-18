@@ -623,6 +623,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un testo corretto sul componente non arriva alle istanze che portano un override**: unito
   il copyright del footer in un TEXT solo, tutte e 54 le istanze continuavano a leggere il
   vecchio testo. Un difetto di **testo** dentro un'istanza si chiude sull'istanza.
+- **Qualunque scrittura di livello range dopo `setTextStyleIdAsync` stacca lo stile**: non
+  solo `fontSize` e `lineHeight`, anche `letterSpacing` e **`textCase`**. Quando la
+  combinazione che il kit rende non sta nella scala pubblicata, il portatore deve essere uno
+  **stile** (così è nato `heading/heading-5-uppercase`), non un override.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -679,7 +683,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   «WIP 🚧» sono state rimosse (inventario in
   `scratchpad/figma/inventario-pagine-rimosse.md`).
 - **Variabili locali del branch**: 415 (Primitive 114 · Semantic 47 · Theme 131 ·
-  Layout 118 · Data 5) + 57 stili di testo (38 pubblici — i quattro `utility/fs-*` sono del 18/09 —, 19 `.utility/.doc/*`),
+  Layout 118 · Data 5) + 58 stili di testo (39 pubblici — i quattro `utility/fs-*` e `heading/heading-5-uppercase` sono del 18/09 —, 19 `.utility/.doc/*`),
   1 effetto, 1 fill, 2 griglie. Kit e Figma **non condividono un solo nome di token**:
   ogni confronto è per valore (v. `scratchpad/fondamenta/rapporto.md`).
 - **Il kit ha il tema scuro**: 39 regole `[data-bs-theme=dark]` in `core.css`, usate in

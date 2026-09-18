@@ -262,12 +262,23 @@ fotografiche non si confrontano.
     a sé, era invece sparito col componente). Riscritte una per una. È la cugina della regola
     sul contenuto degli slot: un difetto di testo dentro un'istanza si chiude sull'istanza.
 
+24. **I titoli `h5.text-uppercase` dentro `.content.fs-base`** — il kit li rende
+    **MAIUSCOLI**, in Figma erano `textCase: ORIGINAL`. Sono **30** nodi (cinque intestazioni di
+    `foglia-comunicati` per sei tele) e sono le uniche maiuscole di tutto il kit.
+    Valori resi dal kit: 16 · Semi Bold (600) · **20,7969** per riga (130 %) · interlettera
+    **0,048 px** (lo 0,3 % che `.content.fs-base` passa per eredità) · `text-transform:
+    uppercase`.
+    ⚠ Provato prima a mettere `heading/heading-5` + `textCase` come override, e il risultato ha
+    allargato una trappola già nota: **qualunque** scrittura di livello range dopo
+    `setTextStyleIdAsync` stacca lo stile — non solo `fontSize` e `lineHeight` (CODA 4.155),
+    anche `letterSpacing` e `textCase`. I 30 nodi restavano senza legame allo stile e senza
+    l'interlettera. Quando la combinazione del kit non sta nella scala, il portatore deve essere
+    uno **stile**, non un override: creato `heading/heading-5-uppercase` (i quattro valori
+    insieme, con la descrizione che dice da dove vengono) e applicato da solo. Legame verificato
+    in una chiamata separata, altezza invariata su tutte e sei le tele.
+
 ## Trovati, da chiudere
 
 - **Fill del `.card-body` di `card-portrait`** — il kit dichiara `rgba(255,255,255,0.8)`,
   Figma un neutro chiarissimo legato a variabile con opacita' 0,88. Da decidere se toccare un
   colore legato della library.
-- **`textCase` dei titoli dentro `.content.fs-base`** — il kit li marca
-  `h3.h5.text-uppercase`, quindi rende **MAIUSCOLO**; in Figma i 36 TEXT sono
-  `textCase: ORIGINAL`. Non cambia l'altezza (stesso numero di righe alle sei tele, misurato
-  dopo il rastrello del giro 19), ma è una divergenza visibile.
