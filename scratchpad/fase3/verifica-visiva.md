@@ -440,3 +440,55 @@ Quello che invece si può fare, e va fatto: **legare i 192 spaziatori a token**.
 numeri liberi (solo 18 su 210 sono legati a una variabile). Due token bastano:
 `page/section-gap` (32·32·48·48·48·48) e `page/section-gap-before-track`
 (8·8·24·24·24·24), più i casi dichiarati a parte.
+
+## 28 — Le altre nove pagine (18/09)
+
+Livello 2 (fascia per fascia) su tutte e sei le tele di tutte e dieci le pagine; livello 3
+(diff mascherato + occhio) a 1024 su tutte, e a tutte e sei le tele su `index`, `comunicati`
+e `foglia-comunicati`.
+
+### Il difetto grosso: la pagina `menu` non è composta
+
+`menu.shtml` ha una `<section class="section section-drilldown-menu">` **dentro l'header**, che
+apre tre colonne di navigazione sopra il corpo della pagina più una card promozionale. In Figma
+i sei telai di `menu` sono **una copia di `foglia-manager`**: mostrano la biografia di Matteo
+del Fante e il drilldown non c'è.
+
+Non si vedeva perché il drilldown è in overlay e **non aggiunge altezza**: le altezze di `menu`
+e `foglia-manager` nel kit sono identiche a tutte le tele tranne 1920 (1513,58 contro 1461,58,
+i 52 del nome+ruolo commentato). Il collaudo tornava per costruzione.
+
+Gli atomi ci sono già (`.atom-nav-v-element`, `.atom-nav-v-li`, `.atom-nav-v-heading`,
+`.atom-nav-menu-heading`, `.atom-main-menu-item`); manca la composizione.
+
+### Il footer: terzo breakpoint, fatto
+
+Il kit ha **due soglie**: a **md** (834) marchio, link e badge passano da centrati ad allineati
+a sinistra; a **lg** (1024) le colonne si ridispongono. Figma ne aveva una sola (a lg), quindi a
+834 tutto restava centrato — su tutte e dieci le pagine.
+
+Fatto: rinominata `breakpoint=md` in `breakpoint=lg` su `comp-footer-main` e
+`comp-footer-bottom`, clonata `xs` in una `md` allineata a sinistra, e la variabile
+`comp-footer/breakpoint` portata a **xs · xs · md · lg · lg · lg**
+(`slim-breakpoint` a xs · xs · lg · lg · lg · lg, per non far cadere `variant=mini` su una
+combinazione inesistente). Le 54 altezze non si sono mosse.
+
+### Tre rilievi del livello 2 che si chiudono
+
+- **`comunicati`, «3 section nel kit e 4 fasce in Figma»**: era il mio selettore. Il quarto
+  figlio di `main` nel kit è la **barra filtri** (115 alta), che non è una `section`. Figma la
+  modella giusta: 778 + 115 + 48 = 941, dove comincia la terza section. Nessun difetto.
+- **`foglia-customerexp` fascia 3 (+9,4) e fascia 7 (+5,9)**: decomposte blocco per blocco a
+  1024. Lo scarto si accumula **+0,3/0,6 per paragrafo** — Figma arrotonda a intero la scatola
+  di un TEXT, e un paragrafo di 3 righe a 25,1875 fa 75,5625 → 76 — e **+2,8 per elenco**
+  (un TEXT per voce, come vuole la regola). Dopo dodici paragrafi e due elenchi: +9,48 contro
+  i +9,42 misurati. È il residuo nominato, non un errore di modello.
+- **`foglia-comunicati` fascia 2 (+4,7)**: stessa natura. A 1024 lo scostamento è già +3 a
+  y 938 e cresce a +4 entro y 1144.
+
+### Rimasti aperti
+
+- **`foglia-customerexp` fascia 10 (−4,1** a tutte e sei le tele): il carosello 05c. Negativo,
+  quindi non è arrotondamento: da decomporre.
+- La barra federata del header **sottolinea «Privati»** nel kit e in Figma no.
+- `sub-investitori` resta dominata dallo scarto di `mod-infografica` (la decisione nota).
