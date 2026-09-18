@@ -434,6 +434,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   Si lega la larghezza delle celle a una variabile per modo che sotto md vale **tutta** la
   colonna (`page/body-column/lg-8-inner-half` = 351 · 516 · 336 · 292 · 352 · 412): così le
   celle si impilano da sé, senza pavimento arbitrario.
+- **In una `WRAP` un figlio a `layoutSizingVertical = 'FILL'` prende una riga tutta sua, a
+  larghezza piena.** Non e un errore: e come Figma interpreta il `FILL` sull'asse contrario di
+  un wrap. Quindi l'equalizzazione delle altezze (il `same-height` del kit) **non si puo fare
+  dentro una `WRAP`**: servono righe orizzontali esplicite, con una card a `HUG` che detta
+  l'altezza e le altre a `FILL`. E dopo aver spostato una card fra contenitori il legame di
+  larghezza va **riscritto nell'ordine** verticale → `FIXED` orizzontale → `setBoundVariable`,
+  altrimenti resta legato ma inerte (largo quanto la colonna).
+- **Lo stacco fra l'intestazione di una section e la griglia di card sotto non e costante**:
+  e **24 · 32 · 32 · 48 · 48 · 48** (`page/card-set/heading-gap-extra`, che vale 0 · 8 · 8 ·
+  24 · 24 · 24 sopra i 24 di base). Lo stacco griglia → CTA invece e 24 a ogni tela.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

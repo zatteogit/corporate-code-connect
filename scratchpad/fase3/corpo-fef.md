@@ -61,7 +61,47 @@ In Figma: due righe orizzontali, la card `-01` a `HUG` in altezza e la `-02` a `
 E lo stacco intestazione → card è **48**, non 24: sono due gutter (quello della colonna
 `.card-set` più quello della riga interna).
 
-## Collaudo a lg (18/09)
+## `mod-gallery`, corretta il 18/09
+
+Il modulo dava intestazione propria + slide + controlli. Ora ha, come il kit:
+
+- la **scatola `.swiper.swiper-preview`**, modellata come solo padding verticale (nel kit è
+  larga `riga + 48` e sborda di 24 per lato, ma non ha sfondo, quindi l'overflow non si vede):
+  sopra **24 · 24 · 8 · 8 · 24 · 24** (`mod-gallery/preview-padding-top`; il kit dichiara
+  1.5rem, passa a .5rem da 768 e torna a 1.5rem da 1200, `swiper-corporate.css:158` e `:182`),
+  sotto **24** (il `margin-bottom` della swiper);
+- la **striscia dei provini** (`has-thumbs`, spenta sotto md come nel kit): sei provini a
+  `FILL` con `spaceBetween` **20** e padding 24 sopra e sotto. Il provino è
+  `(contenuto − 100) / 6`, il `.ratio` è provino − 8 (padding 4) e l'altezza è `ratio × 9/16`;
+- i **controlli con le frecce**: bastava accendere `has-carousel-controls` sull'atomo, che ha
+  già la variante `breakpoint=xs` da **100** legata a variabile — 38 da md, 100 sotto.
+
+I gap del modulo sono passati da 32 a **24**, che è quello che il kit rende fra intestazione,
+swiper, provini e controlli.
+
+## Lo stacco intestazione → griglia non è costante
+
+Misurato sulla section 3 alle sei tele: **24 · 32 · 32 · 48 · 48 · 48**. Sta in
+`page/card-set/heading-gap-extra` (0 · 8 · 8 · 24 · 24 · 24) sopra i 24 di base. Lo stacco
+griglia → CTA invece è 24 ovunque.
+
+## Collaudo (18/09), sei tele
+
+| | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| **fascia** | −1,22 | +0,41 | −1,30 | −2,20 | −0,73 | **−0,05** |
+| section 1 | +2,38 | +3,88 | +2,59 | +1,84 | +2,59 | +3,34 |
+| section 2 | **0** | **0** | **0** | **0** | **0** | **0** |
+| section 3 | −1,66 | −1,91 | −1,78 | −1,75 | −1,41 | −1,47 |
+| section 4 | −1,53 | −1,16 | −1,72 | −1,91 | −1,53 | −1,53 |
+| section 5 | −0,41 | −0,41 | −0,39 | −0,39 | −0,39 | −0,39 |
+| **pagina** | −3,53 | −1,16 | −2,39 | −3,28 | −1,64 | −0,98 |
+
+La section 1 è l'unica che sborda in più: è l'elenco (un arrotondamento per eccesso per voce)
+più i tre paragrafi. Le altre perdono per l'interlinea in percentuale dentro i componenti.
+
+## Vecchio collaudo a lg, prima della gallery
+
 
 | section | Figma | kit | scarto | da cosa |
 |---|---|---|---|---|

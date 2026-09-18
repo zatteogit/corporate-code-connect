@@ -1535,3 +1535,41 @@ come 8. L'elenco si fa con un TEXT per voce e `itemSpacing`.
 
 **Prossimo passo:** `mod-gallery` (provini + scatola della swiper + controlli a due righe),
 poi la section 5 e la propagazione della fascia alle sei tele di `fef`.
+
+## 18/09 — `mod-gallery` corretta, e `foglia-educazione-finanziaria` chiusa
+
+**Il modulo.** `mod-gallery` dava intestazione + slide + controlli e basta. Ora ha:
+
+- la **scatola `.swiper.swiper-preview`**, modellata come solo padding verticale — nel kit è
+  larga `riga + 48` e sborda di 24 per lato, ma non ha sfondo, quindi l'overflow non si vede.
+  Sopra è **24 · 24 · 8 · 8 · 24 · 24** (`mod-gallery/preview-padding-top`): il kit dichiara
+  1.5rem, passa a .5rem da 768 e torna a 1.5rem da 1200 (`swiper-corporate.css:158` e `:182`).
+  Sotto 24, il `margin-bottom` della swiper;
+- la **striscia dei provini**, con la booleana `has-thumbs` perché nel kit compare solo da md:
+  sei provini a `FILL` con `spaceBetween` 20 e padding 24 sopra e sotto. Il provino è
+  `(contenuto − 100)/6`, il `.ratio` è provino − 8, l'altezza `ratio × 9/16`. A lg fa 99,125
+  contro i 99,1094 del kit;
+- le **frecce nei controlli**: bastava accendere `has-carousel-controls` sull'atomo, che ha già
+  la variante `breakpoint=xs` da **100** legata a variabile. Quindi 38 da md e 100 sotto, da sé.
+
+I gap del modulo sono passati da 32 a 24. La section 5 chiude a **−0,39** a ogni tela.
+
+**La pagina.** `foglia-educazione-finanziaria` è composta alle sei tele, zero segnaposto:
+
+| | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| fascia 2 | −1,22 | +0,41 | −1,30 | −2,20 | −0,73 | **−0,05** |
+| pagina | −3,53 | −1,16 | −2,39 | −3,28 | −1,64 | −0,98 |
+
+**Due trappole nuove.**
+
+1. In una `WRAP` un figlio a `layoutSizingVertical = 'FILL'` prende **una riga tutta sua, a
+   larghezza piena**. Quindi l'equalizzazione `same-height` del kit non si fa dentro un wrap:
+   servono righe orizzontali esplicite, con una card a `HUG` che detta l'altezza e le altre a
+   `FILL`. E dopo aver spostato una card fra contenitori il legame di larghezza resta scritto
+   ma inerte: va riapplicato nell'ordine verticale → `FIXED` orizzontale → `setBoundVariable`.
+2. Lo stacco fra l'intestazione di una section e la griglia di card sotto **non è costante**:
+   24 · 32 · 32 · 48 · 48 · 48 (`page/card-set/heading-gap-extra`). Quello griglia → CTA sì.
+
+**Restano cinque pagine e dodici fasce**: `comunicati` 3 · `sub-investitori` 1 (il grafico) ·
+`sub-sostenibilita` 2 (una solo da lg) · `foglia-comunicati` 1 · `foglia-customerexp` 6.
