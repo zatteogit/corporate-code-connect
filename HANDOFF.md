@@ -1622,3 +1622,50 @@ salto da una a tre serve una variabile per modo che sotto la soglia valga tutta 
 `sub-sostenibilita` 2 (una solo da lg) · `foglia-comunicati` 1 · `foglia-customerexp` 6.
 La prossima naturale è `foglia-comunicati`, che è una fascia sola e riusa le card appena
 sistemate.
+
+---
+
+## 18/09 — `foglia-comunicati` chiusa (la fascia della tabella)
+
+Una fascia sola, ma la più lunga del kit: **quattro colonne impilate** senza stacco, ognuna una
+`section` interna col proprio margine sotto (32 a xs/sm, 48 da md — è `page/section-gap`, non
+serviva un token nuovo). Anatomia completa in
+`scratchpad/fase3/corpo-foglia-comunicati.md`.
+
+**La tabella.** Le colonne del kit non sono uguali (`table-layout: auto`) e in Figma quattro
+figli a `FILL` si dividono lo spazio in parti uguali. Ho provato a forzarle:
+`setBoundVariable('width')` e `resize()` su una cella **dentro l'istanza** passano senza errore
+e non cambiano niente. Su indicazione dell'utente sono andato a leggere Poste.it
+(`DIARIO.md:16162`), dove la stessa cosa era già stata chiusa: *l'unico carrier è una variabile
+per modo legata alla `width` della cella su una main dedicata*. Due main nuove su
+«Componenti ⚙️» — `.atom-table-heading` e `.atom-table-row — foglia-comunicati (colonne non
+uguali)` — con le quattro celle `FIXED` legate a `page/figure-table/col-1..4`. Le sei righe da
+53 con `itemSpacing: -1` chiudono a **529 · 502 · 394 · 313 · 313 · 313**: esatte a tutte e sei
+le tele, thead compreso. A 375 la tabella è 445,19 dentro una colonna di 351 e sborda, come il
+kit (`table-responsive`).
+
+Un giro perso: la prima main della riga l'avevo clonata da `has-separator=false`, che è alta
+**51** e non 53 — la differenza non è un padding, è il bordo condiviso. Si clona dalla variante
+col separatore e si rilegge l'altezza della *main*.
+
+**Tre trappole nuove.**
+
+- **Il pallino dell'elenco di Figma sta dentro il TEXT.** Con `paddingLeft: 24` sulla `ul` (il
+  `padding-left` del kit) al testo ne mancano altri 24 e una voce del calendario va a capo in
+  più: 320 invece di 296. Si lascia `paddingLeft: 0`.
+- **`.content + .content h3` porta `padding-top: 1rem`.** È per questo che il primo titolo della
+  pila di note è 20,7969 e tutti gli altri 36,7969.
+- **`order-md-*` è un cambio d'ordine, e Figma non lo fa per modo.** L'intestazione del
+  comunicato è caption · h1 · share sotto md e caption · share · h1 da md, con margini diversi
+  (`mt-3` contro `mt-md-n5`, che fa valere la share 54 invece di 6). Il clone da lg portava
+  l'ordine di lg: −41,63 a 375. Si riordinano i figli nei due frame xs e sm.
+
+**Cinque variabili nuove**: `page/figure-table/width` e `page/figure-table/col-1..4`.
+
+**Collaudo**: fascia da **+6,69** a **+7,70**, pagina da **+5,88** a **+7,91**. Tutto lo scarto è
+l'arrotondamento per eccesso della scatola dei TEXT (dieci capoversi di prosa, cinque titoli h5,
+una figcaption); nessun addendo sbagliato.
+
+**Restano tre pagine e nove fasce**: `sub-investitori` 1 (il grafico) · `sub-sostenibilita` 2
+(la 4 solo da lg) · `foglia-customerexp` 6 (fasce 3, 4, 6, 7, 8, 9). Più la barra a pillole di
+`index`, che resta segnaposto su tutte e sei le tele finché non c'è una decisione (CODA 4.29).

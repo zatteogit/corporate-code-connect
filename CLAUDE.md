@@ -462,6 +462,27 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **La mezza interlinea sopra una label `inline-block` sta sulla colonna, non sul campo.** Il
   `col-md-4` del filtro è 67 e il campo 65: i 2 di differenza sono il mezzo leading della label
   dentro un blocco con `line-height: 24`. Si modellano come `paddingTop` del wrapper di colonna.
+- **Una tabella a colonne non uguali chiede la propria coppia di main.** `width`, `minWidth`,
+  `maxWidth` e `layoutMode` non si scrivono su un figlio di istanza, e per la larghezza **non
+  sollevano nemmeno un errore**: `setBoundVariable('width')` e `resize()` su una cella dentro
+  `.atom-table-row` passano e non cambiano niente. L'unico carrier e una variabile per modo legata
+  alla `width` della cella **su una main dedicata**, una per tabella (lezione di Poste.it,
+  `DIARIO.md:16162`, ri-misurata qui). E la main della riga si clona dalla variante
+  `has-separator=true`: senza separatore la riga e **51** invece di 53 e la tabella chiude a 303
+  invece di 313.
+- **Il pallino dell'elenco di Figma sta dentro il TEXT, non nel padding della scatola.** Una `ul`
+  del kit ha `padding-left: 24` e il `li` largo `colonna − 24`; se si mette quel 24 come
+  `paddingLeft` del frame, al testo ne mancano altri 24 e una voce va a capo in piu (320 invece di
+  296 a 926). Si lascia `paddingLeft: 0` e si affida il rientro al list-item.
+- **`.content + .content h3` porta `padding-top: 1rem`**: il primo titolo di una pila di `.content`
+  e alto 20,7969 e tutti gli altri 36,7969. Non e un titolo su due righe, e un blocco con 16 sopra.
+- **`main .section { margin-bottom }` e lo stesso 32/48 di `page/section-gap`**: le colonne che sono
+  `section` interne prendono quel token, non uno nuovo. Dove si somma un secondo margine (i 16 del
+  `margin-bottom` della `figure`) si aggiunge un **frame**, non un token che porta la somma: gli
+  addendi devono restare leggibili (v. i due errori che si compensano).
+- **`order-md-*` e un cambio d'ordine, e Figma non lo fa per modo**: si riordinano i figli nei frame
+  xs e sm. Un clone da lg porta l'ordine di lg e l'errore non si vede sull'altezza dei figli, solo
+  sul totale dell'intestazione (−41,63 a 375 sull'intestazione del comunicato).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

@@ -1,0 +1,67 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-comunicati	375	light	0	.figure-table table	0	table table-hover table-bordered	445.1875	529	12	2775.375	
+foglia-comunicati	375	light	0	.figure-table th[scope=col]	0		123.8906	106	12.5	2775.875	
+foglia-comunicati	375	light	0	.figure-table th[scope=col]	1		106.7656	106	136.3906	2775.875	
+foglia-comunicati	375	light	0	.figure-table th[scope=col]	2		106.7656	106	243.1563	2775.875	
+foglia-comunicati	375	light	0	.figure-table th[scope=col]	3		106.7656	106	349.9219	2775.875	
+foglia-comunicati	375	light	0	.figure-table tbody tr	0		444.1875	52	12.5	2881.875	
+foglia-comunicati	375	light	0	.figure-table tbody tr	1		444.1875	133	12.5	2933.875	
+foglia-comunicati	375	light	0	.figure-table tbody tr	2		444.1875	52	12.5	3066.875	
+foglia-comunicati	375	light	0	.figure-table tbody tr	3		444.1875	106	12.5	3118.875	
+foglia-comunicati	375	light	0	.figure-table tbody tr	4		444.1875	79	12.5	3224.875	
+foglia-comunicati	375	light	0	.table-wrap	0	table-wrap table-responsive table-overflow-end	351	529	12	2775.375	
+foglia-comunicati	744	light	0	.figure-table table	0	table table-hover table-bordered	516	502	114	2213.8438	
+foglia-comunicati	744	light	0	.figure-table th[scope=col]	0		160.8281	106	114.5	2214.3438	
+foglia-comunicati	744	light	0	.figure-table th[scope=col]	1		114.2813	106	275.3281	2214.3438	
+foglia-comunicati	744	light	0	.figure-table th[scope=col]	2		114.875	106	389.6094	2214.3438	
+foglia-comunicati	744	light	0	.figure-table th[scope=col]	3		125.0156	106	504.4844	2214.3438	
+foglia-comunicati	744	light	0	.figure-table tbody tr	0		515	52	114.5	2320.3438	
+foglia-comunicati	744	light	0	.figure-table tbody tr	1		515	133	114.5	2372.3438	
+foglia-comunicati	744	light	0	.figure-table tbody tr	2		515	52	114.5	2505.3438	
+foglia-comunicati	744	light	0	.figure-table tbody tr	3		515	79	114.5	2557.3438	
+foglia-comunicati	744	light	0	.figure-table tbody tr	4		515	79	114.5	2636.3438	
+foglia-comunicati	744	light	0	.table-wrap	0	table-wrap table-responsive	516	502	114	2213.8438	
+foglia-comunicati	834	light	0	.figure-table table	0	table table-hover table-bordered	696	394	69	1886.1719	
+foglia-comunicati	834	light	0	.figure-table th[scope=col]	0		254.75	79	69.5	1886.6719	
+foglia-comunicati	834	light	0	.figure-table th[scope=col]	1		133.4063	79	324.25	1886.6719	
+foglia-comunicati	834	light	0	.figure-table th[scope=col]	2		135.4844	79	457.6563	1886.6719	
+foglia-comunicati	834	light	0	.figure-table th[scope=col]	3		171.3594	79	593.1406	1886.6719	
+foglia-comunicati	834	light	0	.figure-table tbody tr	0		695	52	69.5	1965.6719	
+foglia-comunicati	834	light	0	.figure-table tbody tr	1		695	79	69.5	2017.6719	
+foglia-comunicati	834	light	0	.figure-table tbody tr	2		695	52	69.5	2096.6719	
+foglia-comunicati	834	light	0	.figure-table tbody tr	3		695	79	69.5	2148.6719	
+foglia-comunicati	834	light	0	.figure-table tbody tr	4		695	52	69.5	2227.6719	
+foglia-comunicati	834	light	0	.table-wrap	0	table-wrap table-responsive	696	394	69	1886.1719	
+foglia-comunicati	1024	light	0	.figure-table table	0	table table-hover table-bordered	936	313	44	1657.6719	
+foglia-comunicati	1024	light	0	.figure-table th[scope=col]	0		375.4063	52	44.5	1658.1719	
+foglia-comunicati	1024	light	0	.figure-table th[scope=col]	1		161.4531	52	419.9063	1658.1719	
+foglia-comunicati	1024	light	0	.figure-table th[scope=col]	2		165.3594	52	581.3594	1658.1719	
+foglia-comunicati	1024	light	0	.figure-table th[scope=col]	3		232.7813	52	746.7188	1658.1719	
+foglia-comunicati	1024	light	0	.figure-table tbody tr	0		935	52	44.5	1710.1719	
+foglia-comunicati	1024	light	0	.figure-table tbody tr	1		935	52	44.5	1762.1719	
+foglia-comunicati	1024	light	0	.figure-table tbody tr	2		935	52	44.5	1814.1719	
+foglia-comunicati	1024	light	0	.figure-table tbody tr	3		935	52	44.5	1866.1719	
+foglia-comunicati	1024	light	0	.figure-table tbody tr	4		935	52	44.5	1918.1719	
+foglia-comunicati	1024	light	0	.table-wrap	0	table-wrap table-responsive	936	313	44	1657.6719	
+foglia-comunicati	1280	light	0	.figure-table table	0	table table-hover table-bordered	1116	313	82	1657.6719	
+foglia-comunicati	1280	light	0	.figure-table th[scope=col]	0		447.6719	52	82.5	1658.1719	
+foglia-comunicati	1280	light	0	.figure-table th[scope=col]	1		192.5313	52	530.1719	1658.1719	
+foglia-comunicati	1280	light	0	.figure-table th[scope=col]	2		197.1875	52	722.7031	1658.1719	
+foglia-comunicati	1280	light	0	.figure-table th[scope=col]	3		277.6094	52	919.8906	1658.1719	
+foglia-comunicati	1280	light	0	.figure-table tbody tr	0		1115	52	82.5	1710.1719	
+foglia-comunicati	1280	light	0	.figure-table tbody tr	1		1115	52	82.5	1762.1719	
+foglia-comunicati	1280	light	0	.figure-table tbody tr	2		1115	52	82.5	1814.1719	
+foglia-comunicati	1280	light	0	.figure-table tbody tr	3		1115	52	82.5	1866.1719	
+foglia-comunicati	1280	light	0	.figure-table tbody tr	4		1115	52	82.5	1918.1719	
+foglia-comunicati	1280	light	0	.table-wrap	0	table-wrap table-responsive	1116	313	82	1657.6719	
+foglia-comunicati	1920	light	0	.figure-table table	0	table table-hover table-bordered	1296	313	312	1632.4844	
+foglia-comunicati	1920	light	0	.figure-table th[scope=col]	0		519.9531	52	312.5	1632.9844	
+foglia-comunicati	1920	light	0	.figure-table th[scope=col]	1		223.6094	52	832.4531	1632.9844	
+foglia-comunicati	1920	light	0	.figure-table th[scope=col]	2		229.0313	52	1056.0625	1632.9844	
+foglia-comunicati	1920	light	0	.figure-table th[scope=col]	3		322.4063	52	1285.0938	1632.9844	
+foglia-comunicati	1920	light	0	.figure-table tbody tr	0		1295	52	312.5	1684.9844	
+foglia-comunicati	1920	light	0	.figure-table tbody tr	1		1295	52	312.5	1736.9844	
+foglia-comunicati	1920	light	0	.figure-table tbody tr	2		1295	52	312.5	1788.9844	
+foglia-comunicati	1920	light	0	.figure-table tbody tr	3		1295	52	312.5	1840.9844	
+foglia-comunicati	1920	light	0	.figure-table tbody tr	4		1295	52	312.5	1892.9844	
+foglia-comunicati	1920	light	0	.table-wrap	0	table-wrap table-responsive	1296	313	312	1632.4844	
