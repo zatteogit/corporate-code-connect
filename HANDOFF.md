@@ -1283,3 +1283,63 @@ la 4.25 ancora aperta sulle larghezze di colonna. Va fatta come tale, non infila
 
 Prossimo passo, in ordine di resa: la famiglia **tabelle** (sblocca la fascia 4), i corpi di
 pagina in prosa (ora che l'interlinea è giusta), e le tre fasce `section-spit`.
+
+## 18/09 — section-spit, e la tela sbagliata dentro i token
+
+Avevo proposto «prima le tabelle». Ho censito prima di eseguire, come dice la regola, e
+l'ordine era sbagliato: restano **19 segnaposto**, la tabella è **una** fascia e
+`section-spit` sono **tre**. Partito dallo spit.
+
+### La cosa più utile del giro non era la fascia
+
+Cercando la larghezza della colonna sono arrivato a `BS/viewport/default-width`, che valeva
+**414 · 744 · 834 · 1024 · 1368 · 1728** — il set di tele *precedente*. A xs quel valore fa
+anche da container, e da lì scendevano i 24 `BS/col/*` e `BS/col-inner/*`: `col/12` = 390,
+`col-inner/12` = 366, contro i 375 e 351 misurati sul DOM.
+
+Ritarato, e i 24 token ricalcolati. **Sui 60 frame non si è mosso niente**, e il perché vale
+più della correzione: quei token li consumano quasi tutti come `maxWidth`, e **un cap più
+largo del contenitore è inerte**. Un errore di +15 a xs può stare lì per settimane senza che
+nessuna fascia lo mostri — si vede solo dove quel massimo morde davvero. Il corollario è che
+dopo aver corretto un cap si ri-censisce tutto, e un censimento che non si muove non è un
+fallimento: è la prova che era inerte.
+
+(Il +1 per tela comparso su `index` e `foglia-educazione-finanziaria` non viene da qui ma
+dall'interlinea in pixel del giro precedente: il `carosello 01` passa da −1,08 a −0,08 a lg.)
+
+### Due fasce senza modulo, una card scambiata
+
+`content-evidence-dark-01` (heading + testo + CTA a sinistra, foto a destra da lg) **non ha un
+modulo in Figma**: `mod-lancio` è l'altro include e `mod-widget-foto` è la card persona. Le
+ho composte da atomi nel frame di pagina e ho aperto la voce per l'asse
+`right-content = cards | image` su `mod-lancio`.
+
+Le due fasce (index 4 e foglia-customerexp 2 — stesso include, stesse altezze al centesimo)
+chiudono a **−0,30 / −0,34 / −0,16 / +0,06 / −0,34 / +0,01**.
+
+Sulla terza (`sub-sostenibilita` 5, con due card download a destra) avevo dato la card per
+`comp-card-simple-text`: sarebbe venuta **158** invece di 112, perché il suo `bottom` impila i
+dettagli sotto il CTA mentre il kit li mette in fila. Provando a girarlo in orizzontale è
+uscita una trappola nuova: **`layoutMode` non si può sovrascrivere su un figlio di istanza, e
+non solleva errori** — la scrittura passa e il valore riletto è ancora quello del componente.
+`padding*`, gli allineamenti, `itemSpacing` e `visible` invece attaccano.
+
+Il componente giusto era **`comp-card-link`**, che ha già il `bottom` in
+`HORIZONTAL SPACE_BETWEEN` con due colonne-slot — cioè esattamente il `.card-footer` del kit.
+Con due booleane spente e le due colonne accese la card fa **112** esatti, e **138** a md dove
+il titolo va a due righe. La fascia chiude a **+0,47 / −0,16 / +0,28 / −0,34 / −0,16 / −0,16**.
+
+Morale, la seconda del giro: **prima di costruire una card, cercare il componente che ha già
+la geometria del footer**, non quello che ha il nome più simile.
+
+### Dove siamo
+
+Otto pagine su dieci entro ±4,5 a ogni tela. I tre scarti nominati restano gli stessi:
+`+24,06` su `sub-sostenibilita` a xxl (metrica del font, 4.75), `−33,50` su
+`foglia-customerexp` a md (foto del boxed-02, 4.57, più il −4,1 del 05c, 4.74), `−6,03` su
+`sub-investitori` da xl (timeline, 4.24).
+
+**Restano 16 segnaposto**: 11 corpi di pagina in prosa, la tabella di `foglia-customerexp`, il
+carosello 06 in modo griglia da lg (4.64), il module-display, l'immagine segnaposto del kit e
+la barra a pillole (4.29/4.63). I corpi di pagina sono il grosso, e ora che l'interlinea è in
+pixel sono anche la cosa più conveniente da fare.

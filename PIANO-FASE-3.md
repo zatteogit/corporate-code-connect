@@ -1114,3 +1114,99 @@ La fascia 4 è una `figure-table figure-table-bordered`: figcaption + descrizion
 106) perché dipendono da quante righe fa la cella più lunga, e sotto md la tabella scorre in
 orizzontale (604,53 dentro un box di 351). Non è lavoro da «contextual»: è la famiglia
 **tabelle**, con la 4.25 ancora aperta sulle larghezze di colonna. Va fatta come tale.
+
+## section-spit: tre fasce, e la radice dei token a xs (18/09)
+
+### Il censimento ha cambiato l'ordine
+
+Prima di partire con le tabelle ho censito quello che resta: **19 segnaposto**. E la tabella
+è **una** fascia, mentre `section-spit` sono **tre**. L'ordine che avevo proposto («prima le
+tabelle») era sbagliato: rifatto il conto, si parte dallo spit.
+
+| gruppo | fasce | note |
+|---|---|---|
+| `section-spit` | **3** | due include: `content-evidence-dark-01` (index 4, customerexp 2) e `content-evidence-01` (sub-sostenibilita 5) |
+| corpi di pagina (`section` semplici) | 11 | `foglia-manager` e `menu` hanno lo stesso contenuto |
+| una volta ciascuna | 5 | tabella, carosello 06 a griglia, module-display, immagine segnaposto |
+
+### La radice dei token a xs
+
+Cercando la larghezza della colonna sono risalito a `BS/viewport/default-width`: valeva
+**414 · 744 · 834 · 1024 · 1368 · 1728**, cioè il set di tele *precedente*. A xs quel valore
+fa anche da container (Bootstrap non dà max-width a xs), e da lì scendono i 24 `BS/col/*` e
+`BS/col-inner/*`: `col/12` = 414 − 24 = 390, `col-inner/12` = 366.
+
+Ritarato sulle sei tele di progetto e ricalcolati i 24 token (`col/12` → 375,
+`col-inner/12` → 351). **Sui 60 frame non si è mosso niente**, e il motivo è istruttivo:
+quei token li consumano quasi tutti come `maxWidth`, e un cap più larzo del contenitore è
+inerte. Uno scarto di +15 a xs poteva starci dentro per settimane senza farsi vedere.
+
+Il +1 per tela comparso su `index` e `foglia-educazione-finanziaria` non viene da qui ma
+dall'interlinea in pixel del giro precedente: il `carosello 01` passa da −1,08 a **−0,08** a
+lg. Il ritaraggio ha invece permesso di togliere i due letterali che avevo messo a xs nei
+token di colonna di corpo, che ora sono alias puri.
+
+### `content-evidence-dark-01` — due fasce, nessun modulo
+
+In Figma non c'è: `mod-lancio` è l'*altro* include (card a destra) e `mod-widget-foto` è la
+card persona. Le due fasce sono composte da atomi nel frame di pagina.
+
+Anatomia, misurata:
+
+```
+section-bg/padding-y (32 · 32 · 48 · 48 · 48 · 48)          ← il .row g-4 ne mangia 24 in cima,
+  riga = page/row-content-width (351 · 516 · 696 · 936 · 1116 · 1296)    ma il totale non cambia
+    colonna testo = page/body-column/lg-6 (351 · 516 · 696 · 456 · 546 · 636), gap 24
+      comp-intestazione-fascia (caption + h2)      120,81 · 84,41
+      img (solo sotto lg, rapporto 696:358)        180,53 · 265,41 · 358
+      .content.content-evidence (bordo 2 a sinistra, padding 8/16)
+      .btn-container (btn-primary-accent sm)       38
+    colonna immagine (solo da lg), centrata in verticale
+section-bg/padding-y
+```
+
+Sotto lg il kit ha **due** copie dell'immagine (`d-lg-none` in linea, `d-none d-lg-flex` a
+destra): in Figma sono due nodi e la visibilità si decide per frame.
+
+| tela | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| index 4 e customerexp 2 | −0,30 | −0,34 | −0,16 | +0,06 | −0,34 | +0,01 |
+
+### `content-evidence-01` — la card download era un altro componente
+
+La terza fascia (`sub-sostenibilita` 5) ha due `card-download-01` a destra invece della foto,
+e va a due colonne da **md** (`col-md-6`), non da lg: nuovo token `page/body-column/md-6`
+(351 · 516 · **336** · 456 · 546 · 636).
+
+La card l'avevo data per `comp-card-simple-text`, e sarebbe venuta **158** invece di 112,
+perché il suo `bottom` impila i dettagli sotto il CTA mentre il kit li mette in fila. Provando
+a girare quel `bottom` in orizzontale è uscita una trappola nuova: **`layoutMode` non si può
+sovrascrivere su un figlio di istanza, e non solleva errori** — il valore riletto è ancora
+quello del componente.
+
+Il componente giusto è **`comp-card-link`**, che ha già il `bottom` in
+`HORIZONTAL SPACE_BETWEEN` con due colonne-slot. Con `has-top=false`, `has-abstract=false`,
+`column-1` = un `btn-link sm` e `column-2` = il peso, la card fa **112** esatti — e **138** a
+md, dove il titolo va a due righe, come il kit.
+
+| tela | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| sub-sostenibilita 5 | +0,47 | −0,16 | +0,28 | −0,34 | −0,16 | −0,16 |
+
+### Censimento dopo lo spit
+
+| pagina | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| index | −4,25 | −3,13 | −2,28 | −1,23 | −1,47 | −1,14 |
+| sub-investitori | +0,16 | +1,18 | +2,19 | +1,97 | −6,03 | −6,03 |
+| sub-sostenibilita | −1,71 | −2,14 | −1,28 | −1,31 | −1,13 | **+24,06** |
+| foglia-educazione-finanziaria | −1,31 | −0,57 | −0,10 | −0,08 | +0,09 | +0,06 |
+| foglia-comunicati | −0,81 | −0,81 | +0,20 | +0,21 | +0,21 | +0,20 |
+| foglia-customerexp | −3,26 | −10,48 | **−33,50** | −2,05 | −1,88 | −2,37 |
+| footer | −0,41 | −0,41 | −0,61 | −0,61 | −0,61 | −0,61 |
+| foglia-manager | −0,19 | −0,18 | +0,42 | +0,42 | +0,42 | +0,42 |
+| comunicati | −0,59 | −0,18 | +0,21 | +0,20 | +0,20 | +0,21 |
+| menu | −0,19 | −0,18 | +0,42 | +0,42 | +0,42 | +0,42 |
+
+**16 segnaposto** restano: 11 corpi di pagina, la tabella, il carosello 06 a griglia, il
+module-display, l'immagine segnaposto e la barra a pillole dentro la fascia 2 di `index`.

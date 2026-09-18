@@ -318,10 +318,28 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   140 % rende **25** invece di 25,2, e un corpo di 28 righe perde 5,6. Scritta in **pixel**
   (25,1875, il valore *usato* dal browser) resta solo l'arrotondamento a intero della scatola
   del TEXT, che è **per paragrafo**. Sulla prosa la differenza è fra −5,6 e ~+1.
-- **`BS/col/*` e `BS/col-inner/*` a xs sono tarati su una tela di 390** (`col/12` = 390,
-  `col-inner/12` = 366) mentre la tela xs di progetto è **375**, cioè 351 di contenuto di
-  riga. Ogni consumatore a xs è **+15**: prima di legare una larghezza di colonna a xs, si
-  confronta il token con la misura (v. CODA 4.86).
+- **`BS/viewport/default-width` *è* il set di tele**: cambiare le tele di progetto vuol dire
+  ritararlo, perché a xs quel valore fa anche da container e da lì scendono i 24 `BS/col/*` e
+  `BS/col-inner/*`. Valeva 414 · 744 · 834 · 1024 · 1368 · 1728 (il set precedente); ora
+  375 · 744 · 834 · 1024 · 1280 · 1920, con `col/12` = 375 e `col-inner/12` = 351 a xs.
+- **Un token di colonna usato come `maxWidth` è inerte quando il contenitore è più stretto**:
+  è per questo che i 24 token tarati su 390 potevano essere **+15** a xs senza che nessuna
+  fascia lo mostrasse. Un errore su un `max-*` si vede solo dove quel massimo morde davvero
+  (v. CODA 4.91). Il corollario: dopo aver corretto un token di cap, ri-censire tutto — se
+  non si muove niente non è un fallimento, è la prova che era inerte.
+- **`layoutMode` non si può sovrascrivere su un figlio di istanza, e non lo dice**: la
+  scrittura passa senza errori e il valore riletto in una chiamata separata è ancora quello
+  del componente. `padding*`, `primaryAxisAlignItems`, `counterAxisAlignItems`, `itemSpacing`
+  e `visible` invece attaccano. Quando serve un'altra direzione di flusso, serve un cambio al
+  componente.
+- **Il `.row g-4` si mangia 24 del padding della section**: il margine negativo in cima al
+  gutter riduce il `padding-top` reso di `.section-bg` da 32/48 a **8/24**. Ma il totale non
+  cambia: modellare la fascia con il padding **pieno** (`section-bg/padding-y`) e senza il
+  gutter di testa dà lo stesso numero, e si legge meglio.
+- **`card-download-01` è `comp-card-link`**, non `comp-card-simple-text`: il suo `bottom` è
+  già `HORIZONTAL SPACE_BETWEEN` con due colonne-slot, cioè il `.card-footer` del kit (link a
+  sinistra, peso a destra). Con `comp-card-simple-text` la card verrebbe 158 invece di 112,
+  perché il suo `bottom` impila i dettagli sotto il CTA.
 - **Un asset di pagina che la library non ha si può caricare dal kit**: `upload_assets` con
   `count` e `nodeIds` mette il JPG come fill sui nodi indicati (`scaleMode: 'FILL'` = il
   `background-size: cover` del CSS). Vale per fondi e pattern; icone e illustrazioni restano
