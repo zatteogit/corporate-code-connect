@@ -1,0 +1,7 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	margin-top	margin-bottom	font-size	line-height	padding-top	errore
+foglia-customerexp	1920	light	0	.content.fs-base > p	0		856	72	532	4734.2969	20px	0px	16px	24px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base > p	1		856	72	532	5679.7969	20px	0px	16px	24px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base > p	2		856	120	532	5775.7969	20px	0px	16px	24px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base	0	content fs-base	856	188	532	4734.2969	0px	24px	16px	24px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base	1	content fs-base	856	72	532	5679.7969	0px	24px	16px	24px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base	2	content fs-base	856	120	532	5775.7969	0px	0px	16px	24px	0px	
