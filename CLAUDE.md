@@ -595,6 +595,28 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   del link «English» non era il default di `comp-header-main` (che porta
   `dettaglio/000a-placeholder-c`) ma un `INSTANCE_SWAP` sovrascritto su ogni istanza. Si corregge
   sul componente **e** su ogni nodo di istanza, e si verifica contandoli.
+- **Prima di credere a un `gap`, leggere il `display`.** `.nav-tabs.list-toggle` dichiara
+  `gap: 8` e non lo rende: la `ul` è `display: block` con i `li` `inline-block`, quindi il gap
+  del flexbox è inerte e lo stacco vero è la larghezza del **glifo spazio** alla dimensione
+  della `ul` (6,7656 a 24px, 7,8906 a 28px). Dalla stessa riga viene il centraggio: non da
+  `justify-content` (vale `normal`) ma da `text-align: center`. E un `.nav-item` alto 38,4531
+  invece di 38 è la firma dell'`inline-block`, non un padding.
+- **Un margine negativo orizzontale si riproduce con un padding asimmetrico.** La `ul` della
+  barra a pillole è larga quanto la riga ma spostata di −3, quindi il suo box di contenuto è
+  `riga − 8` e comincia a `riga + 1`: l'asse di centraggio cade 3px a sinistra del centro
+  della riga (padding 1 e 1 sbagliava di +2,39 per tela; 1 e 7 lo azzera). Verticalmente lo
+  stesso margine non è riproducibile e si ripiega dentro `paddingTop`.
+- **La cablatura di una booleana può essere parziale fra le varianti dello stesso set**:
+  su `.atom-intestazione-tab-item` il `dropdown` portava il riferimento a `has-dropdown` su 3
+  varianti su 8, e sulle altre cinque il chevron si vedeva sempre. Guardare **una** variante
+  non dimostra niente: si censiscono tutte.
+- **Un segnaposto con l'altezza giusta può nascondere due errori che si compensano**: la
+  fascia 8 di `index` aveva 34 di `paddingTop` al posto della barra a tab (52/58) e un
+  carosello 24 più alto del `.tab-content`. La fascia misurava esatta. Quando un blocco è un
+  segnaposto, verificare lo **spacchettamento**, non il totale.
+- **Il valore di un `INSTANCE_SWAP` può essere un componente locale**: gli SVG scritti dentro
+  l'HTML del kit (che nel `sprite.svg` non ci sono) si ricreano con `createNodeFromSvg` +
+  `createComponentFromNode` e si passano per **id** allo swap.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

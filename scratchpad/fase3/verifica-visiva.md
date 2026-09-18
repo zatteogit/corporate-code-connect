@@ -199,13 +199,46 @@ fotografiche non si confrontano.
     uno **scambio per istanza**: corretto il percorso sul componente più i **54** nodi di
     pagina con `swapComponent`. Verificato 54 su 54, zero variazione di altezza.
 
+21. **Le due barre di `index`** (decisione dell'utente, 18/09: «entrambe adesso»). Dopo
+    queste due, sulla page «Pagine del kit» non resta **nessun** frame «DA COMPORRE»: le dieci
+    pagine sono composte per intero da istanze.
+
+    **Barra a tab (sopra la fascia 8).** Il componente c'era già: `.atom-nav-tabs`, con gap 48
+    fino a md e 60 da lg e altezza etichetta + 16 (52 · 52 · 58 · 58 · 58 · 58). Messa in un
+    involucro con i rientri legati a `BS/container/inset-x`, `clipsContent` (nel kit la barra
+    sborda e scorre: 773 di contenuto in 351 a xs), tre voci col testo del kit e la quarta
+    spenta. In Figma la fascia 8 portava **34 di `paddingTop`** come segnaposto e un carosello
+    **24 più alto** del `.tab-content` del kit: due errori che si compensavano, quindi il totale
+    di fascia era giusto e il collaudo non vedeva niente. Togliendo il padding, mettendo la
+    barra vera e levando 24 al `paddingTop` del modulo, il totale non si muove di un centesimo
+    e lo **spacchettamento** diventa quello del kit: barra 52/58 e `.tab-content`
+    816 · 734 · 750 · 672 · 692 · 516, esatti a tutte e sei le tele.
+
+    ⚠ **Difetto trovato per strada su `.atom-intestazione-tab-item`**: la booleana
+    `has-dropdown` era puntata al nodo `dropdown` su **3 varianti su 8**. Sulle altre cinque il
+    chevron era `visible: true` senza riferimento, quindi si vedeva sempre e la voce era 179
+    invece di 151 (157 invece di 129 a xs). Il kit non ha dropdown nelle nav-tabs. Chiuso
+    puntando il riferimento e spegnendo il valore statico su tutte e cinque.
+
+    **Barra a pillole (fascia 2).** Costruito `.atom-list-toggle` con quattro
+    `comp-standard-button` a `size=sm` (la prima `primary` con l'icona, le altre tre
+    `secondary` senza), altezza **56,4531** fino a sm e **60,3594** da md, portata da
+    `atom-list-toggle/padding-bottom`. Il CSS di questa barra dichiara **due cose che non
+    rende**: il `gap: 8`, inerte perché la `ul` è `display: block` (lo stacco vero è il glifo
+    spazio: 6,7656 a 24px, 7,8906 a 28px, legato in `atom-list-toggle/item-gap`), e il
+    centraggio, che non viene da `justify-content` (vale `normal`) ma da `text-align: center`
+    su una `ul` larga quanto la riga. La prima pillola cade a **13 · 115 · 119,66 · 214,66 ·
+    342,66 · 662,66** contro i **13 · 115 · 120,27 · 215,27 · 343,27 · 663,27** del kit: esatta
+    sotto md, −0,61 da md, che è la larghezza in più dei bottoni della library.
+    Sotto md la fila sborda e il browser la incolla a sinistra: le istanze xs e sm vanno a
+    `primaryAxisAlignItems: MIN`, le altre restano centrate.
+    L'icona della pillola attiva è un **SVG scritto dentro l'HTML**: nello `sprite.svg` del kit
+    (100 simboli) non c'è un grafico. Ricreata come componente locale
+    `icon-inline/000-bar-chart-m` dal path del kit, come per `icon-blockquote.svg`, e usata
+    come valore dell'`INSTANCE_SWAP` del bottone (segnalata al kit, §23).
+
 ## Trovati, da chiudere
 
-- **Barre a pillole e barra a tab di `index`** — due `.nav-tabs`: quella della fascia 2
-  (`list-toggle list-toggle-evidence`, 936x63,36 a 1024, e' la CODA 4.29, segnaposto in Figma)
-  e quella sopra la fascia 8 (942x61 a 1024, «Calendario finanziario | Bilancio e relazioni
-  | Bilancio e relazioni»), che in Figma **non c'e' affatto** benche' lo spazio sia contato
-  nel totale. Stessa famiglia: manca il componente.
 - **CTA della fascia 4 di `index`** (`content-evidence-dark`) — il kit rende un link con la
   freccia **prima** del testo; Figma una pastiglia bianca con la freccia dopo.
 - **«© Poste Italiane 2026»** — nel kit e' un solo `span.text-nowrap`; in Figma sono due TEXT

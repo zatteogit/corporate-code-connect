@@ -371,3 +371,26 @@ Sulla pillola il glifo e' neutro e in Figma lo abbiamo rispecchiato. Sul cambio 
 la library usa `083-language` (il globo), e rispecchiare il kit sarebbe una regressione
 visibile su tutti e 54 i frame di pagina. Divergenza dichiarata, in attesa di una decisione.
 
+
+## 23. `.nav-tabs.list-toggle`: un `gap` inerte e quattro icone fuori dal set (index, fascia 2)
+
+**Dove**: `dist/pages/index.shtml`, `ul.nav.nav-tabs.list-toggle.list-toggle-evidence.gap-2.p-1.pb-3.mb-0`.
+
+Due cose, entrambe innocue per la resa ma fuorvianti per chi legge il markup.
+
+1. **`gap-2` non fa niente.** Quella `ul` rende `display: block` (con i `li` `inline-block`),
+   quindi il `gap: 8` del flexbox è inerte: lo stacco reso fra le pillole è la larghezza del
+   glifo spazio alla dimensione della `ul` — 6,7656 con `font-size: 24` e 7,8906 con 28. Chi
+   cambia `gap-2` non vede cambiare niente, e chi cambia la dimensione del testo sposta le
+   pillole senza sapere perché. Se lo stacco voluto è 8, la `ul` va messa in `display: flex`
+   (e allora torna utile anche `justify-content: center` al posto di `text-align: center`).
+
+2. **Le quattro icone sono SVG scritti dentro l'HTML**, non simboli dello `sprite.svg`:
+   il set del kit ha 100 simboli e nessun grafico a barre, nessuna foglia, nessun gruppo di
+   persone, nessun edificio istituzionale. Sono le uniche icone di tutto il kit fuori dal set:
+   restano fuori dal controllo di versione dell'iconografia e non seguono i colori del tema.
+   Proposta: aggiungerle allo sprite (sono già Material Symbols come le altre) e usare
+   `<svg class="icon"><use xlink:href="#…"></use></svg>` come in ogni altro bottone.
+
+In Figma la prima è stata ricreata dal path come componente locale
+(`icon-inline/000-bar-chart-m`), nominata per quello che è.
