@@ -141,3 +141,75 @@ quindi non sono errori da chiudere in autonomia.
   in scuro **non ridefinisce l'hover** — resterebbe su `#4270E4`. Non è una svista: è la stessa
   scelta applicata a tre token, e su fondo scuro `#C5CEE1` si legge dove `#4270E4` no.
   Se la scelta è voluta va scritta nelle descrizioni; se non lo è, si allinea al kit.
+
+---
+
+## 2. Form — fatta il 18/09 (prima passata: campo, select, stati)
+
+Quattro provini: `uiform0001` (generica), `uiform0002` (inline), `uiform0003` (**stati**, 116
+elementi con classe), `uiform0004` (switch).
+
+### La tavola di verità del kit, misurata sul DOM
+
+**Il campo ha solo il bordo inferiore.** `.form-control` è alta **40** (dichiarata, come i
+bottoni), padding `6px 8px`, testo 16/400/24 `#1A1C1E`, fondo trasparente, raggio 0.
+
+| stato | bordo inferiore | fondo | testo |
+|---|---|---|---|
+| default | 1px solid **`#909194`** | trasparente | `#1A1C1E` |
+| `is-valid` | 1px solid **`#198754`** | trasparente | `#1A1C1E` |
+| `is-invalid` | 1px solid **`#DC3545`** | trasparente | `#1A1C1E` |
+| `:disabled` | **2px dashed `#C6C6C9`** | **`#FFFFFF`** | **`#909194`** |
+
+Gli stati aggiungono `padding-right: 12` invece di 8. La `.form-label` è 21 alta, 14/400/21,
+**`#5D5E61`**; con `is-valid` diventa `#006D36` e con `is-invalid` `#BA1B1B`, entrambe con
+`padding-left: 24` (il posto dell'icona). I messaggi `.valid-feedback` / `.invalid-feedback`
+sono 18 alti, 12/400/18.
+
+### ⚠ Il kit mescola due sistemi di colore sul form
+
+L'**etichetta** usa i colori del DLS — `#006D36` e `#BA1B1B` — mentre il **bordo del campo** e
+il **testo del messaggio** usano quelli di serie di Bootstrap: `#198754` e `#DC3545`. Due verdi
+e due rossi diversi nello stesso stato, a un gradino di distanza.
+
+In Figma il DLS è applicato ovunque, quindi su questo punto **la library è più coerente del
+kit**. Non l'ho allineata al kit: importerebbe l'incoerenza. Segnalato al kit, e la divergenza
+resta dichiarata.
+
+### Tre correzioni
+
+1. **`comp-input/label/default`** valeva `#1A1C1E` — il colore del testo *dentro* il campo, non
+   dell'etichetta sopra. Portato a **`#5D5E61`** (`colors/neutral/40`), che è quello che il kit
+   rende su tutte e 14 le occorrenze. 36 consumatori, tutti nella famiglia form.
+2. **`comp-input/field-border/default`** valeva `#5D5E61` — il colore dell'etichetta. Portato a
+   **`#909194`** (`colors/neutral/60`). 12 consumatori, tutti nella famiglia form.
+   ⚠ Sbagliato al primo colpo: avevo scritto **entrambi** i modi, schiacciando i valori scuri
+   che la library aveva disegnato. Il kit non ha regole di tema per il form, quindi lì non c'è
+   un'ancora da rispettare: modo scuro ripristinato (`#FFFFFF` e `#E2E2E6`) e la cosa è scritta
+   nelle descrizioni.
+3. **Lo stato `disabled` non era modellato**: le tre varianti erano identiche a `default`.
+   Aggiunti `comp-input/field-surface/disabled` (`#FFFFFF`), `comp-input/field-border/disabled`
+   (`#C6C6C9`) e `comp-input/value/disabled` (`#909194`), e applicati alle tre varianti con
+   bordo **solo inferiore da 2** e tratteggio. Il tratteggio di Figma (`dashPattern [4,4]`) è
+   un'approssimazione del `dashed` del browser, che non espone il passo: nominato.
+
+### Un difetto strutturale: `comp-select` era schiacciato
+
+Dieci varianti su quattordici erano larghe **40,4** invece di 131, e alte **141** invece di 93
+perché il testo di supporto andava a tre righe in quarant'anta pixel. È la trappola nota — un
+`COMPONENT_SET` orizzontale in `WRAP` con le varianti a `FILL` — e non si vedeva dalle pagine,
+dove le istanze fanno `FILL` e si rimettono a posto da sole. Si vedeva solo trascinando il
+componente dal pannello. Tutte e quattordici portate a `FIXED` **131×93**, con il campo a 40
+come il kit.
+
+### Un asse senza àncora: `warning`
+
+`comp-input-field`, `comp-select` e `comp-text-area` hanno uno stato **`warning`** (bordo
+arancio `#DF7400`). Nel kit non esiste: **zero** occorrenze in CSS, markup e JavaScript. E in
+Figma è modellato a metà — il bordo cambia, etichetta e messaggio restano quelli di default.
+Dieci varianti su tre set. Non l'ho tolto: è la stessa classe di decisione della CODA 4.23.
+
+### Cosa resta da fare sul form
+
+Lo `switch` (`uiform0004`), la forma `inline` (`uiform0002`), lo stato `read-only`, i
+`.form-check` (radio e checkbox, con i loro stati valid/invalid) e `comp-text-area`.

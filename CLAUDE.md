@@ -648,6 +648,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   altezze di pagina esercita **una** combinazione per componente: stati, temi e tipi restano
   fuori. Il bottone tornava da 855 istanze e contro i suoi cinque provini ha dato quattro
   difetti. Il blocco è in `PIANO-VETRINE.md`.
+- **Il campo del form ha solo il bordo inferiore**, ed e alto **40** per dichiarazione.
+  A riposo 1px `#909194`, `is-valid` 1px `#198754`, `is-invalid` 1px `#DC3545`, disabilitato
+  **2px tratteggiato `#C6C6C9` su fondo bianco** con il testo a `#909194`. L etichetta e
+  `#5D5E61` (14/400/21) e negli stati prende `padding-left: 24` per l icona.
+- **Il kit mescola due sistemi di colore sul form**: DLS sull etichetta (`#006D36`,
+  `#BA1B1B`), Bootstrap di serie sul bordo del campo e sul messaggio (`#198754`, `#DC3545`).
+  La library usa il DLS ovunque ed e piu coerente: non si allinea al kit su questo punto.
+- **Un token puo portare il colore di un altro**: `comp-input/label/default` valeva il colore
+  del testo dentro il campo e `comp-input/field-border/default` quello dell etichetta. Il
+  nome non garantisce il valore.
+- **Correggendo un token, scrivere solo il modo che ha un ancora nel kit.** Il kit non ha
+  regole `[data-bs-theme=dark]` per il form: scrivere anche il modo scuro schiaccia una
+  scelta di libreria che nessuna misura contraddice.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
