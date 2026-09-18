@@ -1343,3 +1343,38 @@ Otto pagine su dieci entro ±4,5 a ogni tela. I tre scarti nominati restano gli 
 carosello 06 in modo griglia da lg (4.64), il module-display, l'immagine segnaposto del kit e
 la barra a pillole (4.29/4.63). I corpi di pagina sono il grosso, e ora che l'interlinea è in
 pixel sono anche la cosa più conveniente da fare.
+
+## 18/09 — l'interlinea torna in percentuale, e un TEXT che non ricalcola
+
+Quattro decisioni prese dall'utente (18/09):
+
+1. **Prossimo passo: i corpi di pagina** (11 dei 16 segnaposto).
+2. **Gli assi di library si aggiungono**: `title-level` su `comp-intestazione-fascia` e su
+   `comp-card-link`, `right-content = cards | image` su `mod-lancio`.
+3. **`body/body-default` torna in percentuale**: lo stile pubblicato resta come lo conoscono i
+   colleghi, e l'interlinea in pixel si scrive come override sui blocchi di prosa composti a
+   mano.
+4. **Le segnalazioni al team del kit restano in coda.**
+
+Il punto 3 l'ho eseguito subito, e ha scoperto la trappola del giro: **un TEXT dentro
+un'istanza non ricalcola quando cambia lo stile condiviso.** Dopo aver rimesso lo stile in
+percentuale la tavola non si era mossa di un pixel — sospetto, perché in percentuale Figma
+arrotonda la riga a 25 invece dei 25,1875 del browser. Prova pulita su TEXT nuovi: 3 righe
+danno **75** in percentuale e **76** in pixel (il kit fa 75,5625); 8 righe danno **200**
+contro **202** (il kit 201,5). Quindi lo stile era tornato giusto e le **istanze erano
+rimaste indietro**: la tavola mostrava i numeri della versione in pixel.
+
+L'invalidatore che funziona è **riassegnare `textAutoResize` al proprio valore**: nessun
+override, nessun font da caricare. Non funzionano né ri-applicare lo stile né ridimensionare
+il frame di pagina. Rastrello su **2673 TEXT** nei 60 frame, poi ri-censimento.
+
+**Il prezzo**, misurato: −1 per tela su `index` e su `foglia-educazione-finanziaria`, dove il
+corpo delle card sta dentro i componenti e l'override non ci può andare senza toccarli.
+
+**E una sorpresa che mi corregge**: il **+24,06** di `sub-sostenibilita` a xxl era un layout
+vecchio, non la metrica del font. Dopo il rastrello la card del 05b torna a due righe come il
+browser e la pagina chiude a **−0,94**. La CODA 4.75 l'avevo chiusa come «scarto di metrica»
+su un'altezza non ricalcolata: va ri-verificata. Regola nuova: **prima di chiamare “metrica
+del font” uno scarto di una riga, forzare il ricalcolo.**
+
+Prossimo passo: i tre assi di library del punto 2, poi i corpi di pagina.

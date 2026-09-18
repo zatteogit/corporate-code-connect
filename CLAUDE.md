@@ -314,10 +314,23 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `data-pi-overlay=dark` è `#000` a 0,4 e porta `data-bs-theme=dark`; `light` è `#fff` a 0,6.
   Si modella con una variabile COLOR di `Theme` (`mod-visual/overlay`) e si sceglie
   appuntando il modo sulla colonna. Tre bianchi ad hoc (40 · 75 · 80 %) erano tre errori.
-- **Un'interlinea in percentuale costa 0,2 per riga.** Figma arrotonda la riga a intero: 18 a
-  140 % rende **25** invece di 25,2, e un corpo di 28 righe perde 5,6. Scritta in **pixel**
-  (25,1875, il valore *usato* dal browser) resta solo l'arrotondamento a intero della scatola
-  del TEXT, che è **per paragrafo**. Sulla prosa la differenza è fra −5,6 e ~+1.
+- **Un'interlinea in percentuale costa 0,19 per riga.** Figma arrotonda la riga a intero: 18
+  a 140 % rende **25** invece dei **25,1875** che usa il browser. Misurato su TEXT nuovi: 3
+  righe danno 75 in percentuale e 76 in pixel, contro i 75,5625 del kit; 8 righe 200 contro
+  202 e 201,5. **Decisione dell'utente (18/09): lo stile pubblicato resta in percentuale** e
+  l'interlinea in pixel si scrive come override sui blocchi di prosa composti a mano
+  (`lineHeight = {unit: 'PIXELS', value: 25.1875}`). Dentro i componenti resta la percentuale,
+  e il residuo è nominato.
+- **Un TEXT dentro un'istanza non ricalcola quando cambia lo stile condiviso.** L'altezza
+  resta latched e la tavola mostra numeri vecchi: dopo aver rimesso `body/body-default` in
+  percentuale, un TEXT nuovo dava 75 e lo stesso testo dentro l'istanza restava 76.
+  L'invalidatore che funziona è **riassegnare `textAutoResize` al proprio valore** (non crea
+  override e non chiede di caricare il font); **non** funzionano ri-applicare lo stile né
+  ridimensionare il frame di pagina. Dopo ogni cambio di stile condiviso si passa il
+  rastrello su tutti i TEXT dei frame e **poi** si ri-censisce: i numeri di prima sono falsi.
+- **Prima di chiamare «metrica del font» uno scarto di una riga, forzare il ricalcolo.** Il
+  +24,06 di `sub-sostenibilita` a xxl era un layout vecchio: dopo il rastrello la card torna a
+  due righe come il browser e la pagina chiude a −0,94 (v. CODA 4.98).
 - **`BS/viewport/default-width` *è* il set di tele**: cambiare le tele di progetto vuol dire
   ritararlo, perché a xs quel valore fa anche da container e da lì scendono i 24 `BS/col/*` e
   `BS/col-inner/*`. Valeva 414 · 744 · 834 · 1024 · 1368 · 1728 (il set precedente); ora
