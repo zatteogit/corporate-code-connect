@@ -473,7 +473,7 @@ Come `card-bg`, non compaiono in nessuna delle dieci pagine:
 
 | forma | occorrenze nel kit | stato |
 |---|---|---|
-| `.card.card-picture` | 1 (il suo provino) | **manca il componente** |
+| `.card.card-picture` | 1 (il suo provino) | **creato** (v. sotto) |
 | `.card-category` (+ icona a `space-between`) | 1 (comunicato case-01) | non modellabile: il `meta` è data + slot tag |
 | `.card.shadow-none .picture-wrap` | **0** | CSS inerte (raggio 16 su 4 lati, `margin: 0 1rem`) |
 
@@ -493,3 +493,29 @@ Dopo il lotto: 17 frame di pagina «mossi» fino a +131 — tutti **latch**. Pas
 (3901 TEXT su 3961), le 54 altezze sono tornate esatte: 11 entro ±1, 41 entro ±5, massimo
 230,57. Zero frame mossi davvero: le correzioni sono tutte di vetrina, come prevede la regola
 della matrice e della cella.
+
+
+### `comp-card-picture`, creato
+
+Clonata la variante `16:9/bottom` della reattiva e staccata dal set; rifatta la scatola foto:
+**315 fissi**, `clipsContent`, raggio `16 16 0 0`, e dentro un rettangolo **636×315** in
+`ABSOLUTE` con `constraints CENTER/MIN`. È il comportamento del kit a ogni larghezza, misurato:
+
+| tela | card | scatola | foto | x della foto |
+|---|---|---|---|---|
+| 375 | 319 | 319×315 | 636×315 | −130,5 (sborda per lato) |
+| 744 | 516 | 516×315 | 636×315 | −60 |
+| 1024 | 936 | 936×315 | 636×315 | +150 (due bande bianche) |
+| 1920 | 1296 | 1296×315 | 636×315 | +330 |
+
+Tolto il blocco `top` (la card-picture non ha meta), ripuliti i riferimenti ereditati — il
+`clone()` li aveva già persi tutti — e dichiarata una `has-abstract` propria. Il piede torna al
+kit: 8 + 38 + 16 = **62**.
+
+### Cosa resta delle card
+
+Nulla di misurabile: le nove famiglie di provino sono state aperte tutte. Restano **decisioni**,
+non lavoro: la meta «categoria + icona» del comunicato case-01 (1 occorrenza in tutto il kit),
+il `.card.shadow-none .picture-wrap` (CSS inerte), `img-ratio=4:3, content=default` sul ritratto
+(nessun àncora), i tre token di card senza consumatori (CODA 4.204) e le due divergenze
+DLS/Bootstrap (CODA 4.203, 4.215).
