@@ -259,3 +259,75 @@ spunta bianca) e il colore dell'etichetta negli stati.
   disabled. È lo stesso meccanismo della barra a pillole di `index`.
 - **`uiform0002`** (forma inline) e lo stato **`read-only`**, che la sonda non ha misurato
   perché il selettore con attributo non ha trovato nodi.
+
+### Terza passata: textarea, `btn-check`, `read-only` — il form è chiuso
+
+- **`comp-text-area` era già giusta.** La textarea del kit ha il bordo **intero** (1px
+  `#909194` su quattro lati) e **raggio 4**, dove l'input ha solo il bordo inferiore e raggio 0,
+  con padding `6px 8px` e `min-height: 38`. Figma dichiara esattamente questo. L'unico
+  scostamento è l'altezza del riquadro di testo (88 contro 86), che dipende da quante righe di
+  esempio mostra la variante, non dal modello.
+- **`uiform0004` non è uno switch.** È `btn-check`: checkbox e radio nascosti con l'etichetta
+  vestita da `.btn.btn-secondary.btn-sm`, dentro una `ul.list-toggle.gap-2.p-1.pb-3` — cioè
+  **la stessa barra a pillole** che avevamo già costruito per `index`. I due componenti che
+  servono (`comp-standard-button` e `.atom-list-toggle`) sono entrambi verificati. Resta
+  nominato che `.atom-list-toggle` ha quattro pillole fisse (una attiva e tre no) invece di un
+  asse `selected`: va bene per `index`, non è un componente generale.
+- **`read-only` non ha àncora**: `grep readonly core.css` non trova **una sola regola**. È il
+  secondo valore d'asse senza appiglio dopo `warning`, sugli stessi tre set.
+
+---
+
+## 3. Card — fatta il 18/09 (prima passata)
+
+Nove provini e tredici casi. Le card sono la famiglia più esercitata dalle pagine, quindi qui
+il provino serve a controllare la **matrice**, non la geometria di base.
+
+### Quello che il kit dice, misurato
+
+`.card`: raggio **16**, fondo bianco, ombra `rgba(0,0,0,.12) 0 3px 24px`, bordo trasparente.
+`.card-title.h4.fw-medium` **20 / 26 / 500**; `.card-text` **18 / 25,2 / 400** senza
+interlettera. Il `.card-body` è `16px 16px 8px` sulla card semplice e **16 su quattro lati**
+sulla card-icon.
+
+**La card-icon ha due forme nel kit**, e non sono due dimensioni a caso:
+
+| caso | icona | titolo | corpo |
+|---|---|---|---|
+| `card-icon-case-01` | `icon-xl` | `h2.card-title.fw-semibold` → **28 / 600 / `#03338F`** | `span.caption` — **maiuscolo**, 16 Semi Bold |
+| `card-icon-case-02` | `icon-l` | `h3.card-title.fw-semibold` → **24 / 600 / `#03338F`** | `span.fst-italic` — **corsivo**, 16 |
+
+Figma le mappa bene: `size=large` sul primo, `size=medium` sul secondo.
+
+### Cosa era già giusto
+
+Raggio, ombra, fondo. Gli stili di testo: `heading/heading-4` (20 / 130 % / Medium) sul titolo
+della card semplice — che è esattamente il `20/26/500` del kit — e `body/body-default`
+(18 / 140 % = 25,2) sul corpo. I titoli della card-icon: **28 e 24, Semi Bold, `#03338F`** su
+tutte e sei le varianti. Il corpo corsivo della `size=medium`.
+
+### Una correzione
+
+**Il corpo della `size=large` aveva i valori giusti e lo stile staccato.** Portava 16 / Semi
+Bold / UPPER / ls 0,16px / 150 % — cioè esattamente `asset-specific/card/caption` — ma
+`textStyleId` era vuoto su entrambe le varianti `size=large`. È la trappola della CODA 4.177
+(qualunque scrittura di livello range dopo `setTextStyleIdAsync` stacca lo stile), trovata
+preesistente. Riapplicato lo stile **e basta**: stessi valori, stessa altezza (24), legame che
+regge.
+
+### Un rilievo che non è (ancora) un difetto
+
+Il `.card-body` del kit è `16px 16px 8px`; in Figma la card porta **16 su quattro lati**. Ma
+la card resa **combacia al pixel**: 224 nel kit e 224 in Figma su `foglia-comunicati @1024`.
+Gli 8 di differenza sono quindi compensati da qualcos'altro dentro la scatola, e correggere il
+solo padding romperebbe un totale che oggi torna. Va decomposto prima di toccarlo — è la
+regola dei due errori che si compensano, applicata al contrario: qui il totale è giusto e sono
+gli addendi da verificare.
+
+### Cosa resta da fare sulle card
+
+Le nove famiglie di provino che non ho ancora aperto una per una — `card-simple-comunicato`
+(due casi), `card-simple-news`, `card-simple-eventi` (due casi **colorati**, `bg-primary` e
+`bg-primary-accent`, che nelle pagine non compaiono mai), `card-simple-download`,
+`card-simple-reactive` (due casi), `card-picture`, e i **sei casi** di `card-portrait` con i
+cinque rapporti.

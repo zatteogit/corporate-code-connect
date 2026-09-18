@@ -667,6 +667,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   cerchio pieno con un pallino bianco. La checkbox invece si riempie davvero.
 - **Il disabilitato dei controlli di selezione e un `opacity: .5`**, e sta su due nodi —
   l input e l etichetta — non su un colore.
+- **La textarea del kit ha il bordo intero e raggio 4**; l input ha solo il bordo inferiore e
+  raggio 0. Sono due geometrie diverse, non una svista.
+- **La card-icon ha due forme**: `icon-xl` + titolo h2 (28/600/#03338F) + corpo `.caption`
+  **maiuscolo**, e `icon-l` + titolo h3 (24/600) + corpo `.fst-italic`. In Figma sono
+  `size=large` e `size=medium`.
+- **Uno stile staccato coi valori giusti non si vede finche non lo cerchi**: il corpo della
+  card-icon `size=large` portava i quattro valori di `asset-specific/card/caption` con
+  `textStyleId` vuoto. Si riapplica lo stile **e basta**, e si rilegge a parte.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
