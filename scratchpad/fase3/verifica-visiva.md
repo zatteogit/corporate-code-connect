@@ -492,3 +492,24 @@ combinazione inesistente). Le 54 altezze non si sono mosse.
   quindi non è arrotondamento: da decomporre.
 - La barra federata del header **sottolinea «Privati»** nel kit e in Figma no.
 - `sub-investitori` resta dominata dallo scarto di `mod-infografica` (la decisione nota).
+
+## 29 — Chiusure (18/09)
+
+**`foglia-customerexp` fascia 10, −4,1 a tutte e sei le tele: trovati i 4.** L'intestazione è
+`content-heading separator text-center` con un `h2.visually-hidden`: l'unico figlio in flusso è
+la `span.caption`, che ha `margin-bottom: .25rem`, e **quel margine collassa fuori** dalla
+scatola. Perciò fra intestazione e traccia il kit mette 28 invece di 24 (52 invece di 48 da xl).
+Messo come `paddingBottom: 4` sulla riga d'intestazione delle sei istanze: la fascia chiude a
+−0,10 … −0,19.
+
+⚠ Il totale di pagina si **allontana** su quattro tele (da +12,3 a +16,3 a 375, da +12,6 a
++16,6 a 1024) e si avvicina sulle altre due. È giusto così: il totale beneficiava di due errori
+che si annullavano. Gli addendi corretti valgono più di un totale fortunato.
+
+**La sottolineatura della voce attiva: correzione di un mio rilievo.** Avevo scritto che
+mancava. Non manca: `.atom-top-menu-item` ha `active=true` con l'`active-indicator`, e
+l'istanza lo usa. Ma il kit la disegna come `::after` **della `span`**, non del link
+(`bottom: -.175rem`, `width: 100%`, `height: .188rem`, `#0047BB`): larga quanto il testo
+(49,22 per «Privati») e a y 34,8. In Figma è larga quanto la voce (72) e sta a y 41, in fondo
+alla scatola. Resta da fare: una colonna verticale attorno al `label-wrap` perché la barretta
+segua il testo.
