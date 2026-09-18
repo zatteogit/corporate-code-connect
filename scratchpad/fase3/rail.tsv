@@ -1,0 +1,33 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	font-weight	border-bottom-width	margin-bottom	errore
+foglia-manager	375	light	0	.contextual-share	0	contextual-object contextual-share	351	39	12	472.1094	16px	24px	400	0px	0px	
+foglia-manager	375	light	0	.contextual-share p	0	mb-md-4 border-bottom	351	39	12	472.1094	16px	24px	400	1px	0px	
+foglia-manager	375	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	12	472.1094	16px	24px	600	0px	0px	
+foglia-manager	375	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	133.7813	472.1094	16px	24px	600	0px	0px	
+foglia-manager	375	light	0	.contextual-object.d-none	0	contextual-object d-none d-lg-block	0	0	0	0	16px	24px	400	0px	0px	
+foglia-manager	375	light	0	.contextual-object.d-none img	0	img-fluid rounded-3 mb-3	0	0	0	0	16px	24px	400	0px	16px	
+foglia-manager	375	light	0	.contextual-object.d-none .caption												nessun elemento
+foglia-manager	375	light	0	.contextual-object.d-none .d-flex												nessun elemento
+foglia-manager	834	light	0	.contextual-share	0	contextual-object contextual-share	696	63	69	668.7813	16px	24px	400	0px	0px	
+foglia-manager	834	light	0	.contextual-share p	0	mb-md-4 border-bottom	696	39	69	668.7813	16px	24px	400	1px	24px	
+foglia-manager	834	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	69	668.7813	16px	24px	600	0px	0px	
+foglia-manager	834	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	190.7813	668.7813	16px	24px	600	0px	0px	
+foglia-manager	834	light	0	.contextual-object.d-none	0	contextual-object d-none d-lg-block	0	0	0	0	16px	24px	400	0px	0px	
+foglia-manager	834	light	0	.contextual-object.d-none img	0	img-fluid rounded-3 mb-3	0	0	0	0	16px	24px	400	0px	16px	
+foglia-manager	834	light	0	.contextual-object.d-none .caption												nessun elemento
+foglia-manager	834	light	0	.contextual-object.d-none .d-flex												nessun elemento
+foglia-manager	1024	light	0	.contextual-share	0	contextual-object contextual-share	280	63	700	749.7813	16px	24px	400	0px	0px	
+foglia-manager	1024	light	0	.contextual-share p	0	mb-md-4 border-bottom	280	39	700	749.7813	16px	24px	400	1px	24px	
+foglia-manager	1024	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	700	749.7813	16px	24px	600	0px	0px	
+foglia-manager	1024	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	821.7813	749.7813	16px	24px	600	0px	0px	
+foglia-manager	1024	light	0	.contextual-object.d-none	0	contextual-object d-none d-lg-block	280	366	700	359.7813	16px	24px	400	0px	0px	
+foglia-manager	1024	light	0	.contextual-object.d-none img	0	img-fluid rounded-3 mb-3	280	350	700	359.7813	16px	24px	400	0px	16px	
+foglia-manager	1024	light	0	.contextual-object.d-none .caption												nessun elemento
+foglia-manager	1024	light	0	.contextual-object.d-none .d-flex												nessun elemento
+foglia-manager	1920	light	0	.contextual-share	0	contextual-object contextual-share	400	63	1208	899.7813	16px	24px	400	0px	0px	
+foglia-manager	1920	light	0	.contextual-share p	0	mb-md-4 border-bottom	400	39	1208	899.7813	16px	24px	400	1px	24px	
+foglia-manager	1920	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	1208	899.7813	16px	24px	600	0px	0px	
+foglia-manager	1920	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	1329.7813	899.7813	16px	24px	600	0px	0px	
+foglia-manager	1920	light	0	.contextual-object.d-none	0	contextual-object d-none d-lg-block	400	516	1208	359.7813	16px	24px	400	0px	0px	
+foglia-manager	1920	light	0	.contextual-object.d-none img	0	img-fluid rounded-3 mb-3	400	500	1208	359.7813	16px	24px	400	0px	16px	
+foglia-manager	1920	light	0	.contextual-object.d-none .caption												nessun elemento
+foglia-manager	1920	light	0	.contextual-object.d-none .d-flex												nessun elemento

@@ -1,0 +1,19 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-educazione-finanziaria	375	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	351	206	12	589	
+foglia-educazione-finanziaria	375	light	0	.contextual-object	0	contextual-object contextual-menu-items	351	71	12	589	
+foglia-educazione-finanziaria	375	light	0	.contextual-object	1	contextual-object contextual-share	351	127	12	668	
+foglia-educazione-finanziaria	375	light	0	.contextual-share	0	contextual-object contextual-share	351	127	12	668	
+foglia-educazione-finanziaria	375	light	0	.contextual-share p	0	my-4 border-bottom	351	39	12	732	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items	0	contextual-object contextual-menu-items	351	71	12	589	
+foglia-educazione-finanziaria	1024	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	280	633	44	626	
+foglia-educazione-finanziaria	1024	light	0	.contextual-object	0	contextual-object contextual-menu-items	280	482	44	777	
+foglia-educazione-finanziaria	1024	light	0	.contextual-object	1	contextual-object contextual-share	280	127	44	626	
+foglia-educazione-finanziaria	1024	light	0	.contextual-share	0	contextual-object contextual-share	280	127	44	626	
+foglia-educazione-finanziaria	1024	light	0	.contextual-share p	0	my-4 border-bottom	280	39	44	690	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items	0	contextual-object contextual-menu-items	280	482	44	777	
+foglia-educazione-finanziaria	1920	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	400	633	312	626	
+foglia-educazione-finanziaria	1920	light	0	.contextual-object	0	contextual-object contextual-menu-items	400	482	312	777	
+foglia-educazione-finanziaria	1920	light	0	.contextual-object	1	contextual-object contextual-share	400	127	312	626	
+foglia-educazione-finanziaria	1920	light	0	.contextual-share	0	contextual-object contextual-share	400	127	312	626	
+foglia-educazione-finanziaria	1920	light	0	.contextual-share p	0	my-4 border-bottom	400	39	312	690	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items	0	contextual-object contextual-menu-items	400	482	312	777	

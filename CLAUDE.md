@@ -382,6 +382,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   modo**: a md (696) fanno 336 + 24 + 336, a lg 456, a xl 546, a xxl 636, e sotto md si
   impilano. Il token è `BS/two-columns/stack-floor` (360 a xs, 384 da sm). È meglio di
   fissare la larghezza con un token per modo: la derivi invece di dichiararla.
+- **Lo stesso nome di classe nel kit può avere due forme diverse**: `contextual-share` è una
+  **riga** di due bottoni-icona con un bordo sotto (**39**) in `foglia-manager` e `menu`, e una
+  **colonna** con le etichette (**127**) in `foglia-educazione-finanziaria`. Prima di dare una
+  classe per modellata, misurarla in **ogni** pagina che la usa.
+- **Il gutter non è sempre 24**: `gx-lg-6` porta il gutter a **48** da lg, e allora le colonne
+  di contenuto cambiano di 8 rispetto al caso `g-4` (a 8/12: 608 invece di 616). Il gutter va
+  letto dalla classe della riga, non assunto.
+- **Un blocco commentato nell'HTML del kit non è un blocco che esiste.** `foglia-manager` e
+  `menu` hanno lo stesso corpo tranne il nome + ruolo sotto la foto del rail, che in manager è
+  dentro un commento: sono i 52 di differenza a xxl. In Figma è una booleana, non due
+  composizioni.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
