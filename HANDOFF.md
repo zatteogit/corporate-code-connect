@@ -1806,3 +1806,57 @@ diagnosi corretta. Lo scarto resta, e ora è **attribuito**.
 
 A sm e md `foglia-customerexp` porta i −32 della §20; togliendoli chiuderebbe a +12,98 e +13,56,
 in linea con le altre tele.
+
+## 18/09 — Verifica visiva contro il kit (primo giro completo)
+
+Il collaudo delle altezze era in ordine, la verifica **visiva** no. Metodo: scatti del kit a
+scala 1 (`scatta_pagine.mjs --larghezze=375,744,834,1024,1280,1920`, in
+`scratchpad/kit-render/`) contro export dei frame Figma alla stessa scala (`get_screenshot`
+con `maxDimension` = altezza del frame, in `scratchpad/figma-render/`), affiancati per fascia.
+Diario completo in **`scratchpad/fase3/verifica-visiva.md`**; le lezioni in CODA 4.148–4.163.
+
+**Chiuso (17 voci).** In sintesi:
+
+- **`comp-card-portrait`**: il link col nome del kit («Elisabetta Rossi →») era nascosto e in
+  cima alla card c'era un bottone-icona che il kit non ha lì. Padding 32 → 16, `minHeight: 113`
+  rimosso (la banda rendeva 113 invece di 102 **senza che l'altezza di pagina lo mostrasse**,
+  perché la card è a rapporto bloccato), `has-top-cta` per tenere il bottone come opzione.
+- **`.atom-intro-photo-element`**: i controlli del carosello erano sempre visibili con
+  `is-carousel` dichiarata e non puntata; il secondo CTA era acceso dove il kit ne ha uno; il
+  rack (logo Top Employers + testo + freccia) era spento, e la booleana non era puntata su 4
+  varianti su 7. Rack ora legato a `comp-intro/card-overlay/width` e ancorato a 24 dal bordo
+  destro del container: 20,5 · 207 · 433 · 648 · 866 · 1276, come il kit.
+- **Il modo `Layout` appuntato a lg** su sei istanze dell'intro teneva il `container` a 960
+  invece di 1140 e 1320 a xl e xxl. Trovate con un censimento di *tutti* i nodi che appuntano
+  un modo diverso da quello della pagina: gli altri 48 frame sono puliti.
+- **60 titoli di fascia** portati da `heading/heading-2` (Bold 700) a `heading/heading-2-medium`
+  (500), che è quello che il kit rende. **69 `p` di card** portati a interlettera zero
+  (`.card-text` rende `letter-spacing: normal`). Insieme valevano una riga in più su quattro
+  fasce.
+- **29 slot di carosello** riportati al numero di slide che il kit mostra: a `index` fascia 7
+  la fila era centrata e la prima card partiva a −436 dal bordo dello slot.
+- **156 icone di CTA** corrette dopo un censimento etichetta → icona estratto dal kit, e le
+  frecce dei caroselli riportate da chevron a frecce.
+- **63 scatole immagine** vuote riempite col segnaposto 16:9 della library; **fondo dei 54
+  frame** legato a `colors/neutral/99` (#FDFDFD, come il `body`); **footer**: badge webranking
+  caricato dal kit, YouTube rimesso prima di Instagram, pastiglia YouTube della variante md
+  sostituita.
+
+**Altezze: nessuna regressione.** Tutti e 54 i frame tornano allo scarto di prima del giro, e
+`comunicati @375` migliora da −3,47 a −1,47. I nomi dei frame sono riallineati ai numeri letti
+dal vivo. ⚠ Due volte durante il giro i numeri sono sembrati peggiorare di 50–325: erano
+**altezze latch**. La lezione operativa (CODA 4.163) è che dopo ogni lotto di mutazioni su
+istanze va passato il rastrello forte — riscrivere `characters` sui TEXT a segmento unico, non
+riassegnare `textAutoResize` — e poi ri-censire.
+
+**Resta aperto** (elenco in `verifica-visiva.md`):
+1. **Barra federata del header**: da md il kit mostra cinque voci (Privati · Business · Premium ·
+   Chi siamo · TG Poste); in Figma il frame `extended` esiste ma è nascosto e si vede sempre
+   «I nostri siti ⌄». Vale su tutti e 54 i frame, e chiede di scegliere fra le due forme alla
+   soglia md.
+2. **PST** della barra federata: il kit scrive `PST 9,12€ +1,46`, Figma `17,89€ +0,12%`.
+3. **Barra a pillole e barra a tab di `index`**: manca il componente (la prima è la CODA 4.29).
+4. Minori: il CTA della fascia 4 di `index` (link con freccia davanti, non pastiglia), il
+   doppio spazio di «© Poste Italiane 2026», il fill del `.card-body` di `card-portrait`
+   (0,8 bianco nel kit contro 0,88 di un neutro legato in Figma), e il refuso del kit
+   «COMUMNICATI STAMPA» nella caption della fascia 3 di `foglia-comunicati`.

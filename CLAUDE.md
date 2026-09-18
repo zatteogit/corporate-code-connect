@@ -557,6 +557,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **In uno slot di carosello vanno le slide che il kit mostra**, non tutte: col numero giusto
   la fila riempie lo slot e `CENTER` coincide con `MIN`. Uno sbordo **positivo** invece è
   giusto — è il rientro della traccia o il `m-auto` di una card più stretta della slide.
+- **Dopo ogni lotto di mutazioni su istanze si passa il rastrello e si ri-censisce.** Anche
+  una mutazione che non tocca una misura (156 scambi di icona) lascia altezze latch: quindici
+  pagine si sono mosse, una di −325, e dopo il rastrello sono tornate tutte al numero di
+  prima. Un censimento fatto prima del rastrello non è un censimento.
+- **Le icone dei CTA si censiscono contro il kit per etichetta.** La mappa etichetta → icona
+  si estrae dagli `xlink:href` dentro ogni `.btn` delle pagine risolte e si confronta con le
+  `componentProperties`: 156 icone sbagliate su dieci pagine, che guardando gli scatti se ne
+  vedevano due. Le frecce del carosello sono `001a`/`001b`, non i chevron `008a`/`008b`.
+- **Per un INSTANCE_SWAP serve l'id, e la key non basta**: `search_design_system` dà la key,
+  `importComponentByKeyAsync` dà l'id — e serve quando l'icona non è istanziata nel file.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

@@ -350,3 +350,10 @@ centesimo con quella del kit su entrambe le pagine — 540 × 290,1875 a 744 e 7
 e per questo `foglia-customerexp` resta a **−32,59** a sm e **−31,78** a md.
 
 Rilevato il 18/09 misurando le due pagine alle sei tele, separatamente e insieme.
+
+## §21 — Refuso nella caption della fascia «comunicazioni ufficiali»
+
+`dist/pages/foglia-comunicati.shtml` (e l'include della fascia) scrive
+`<span class="caption">Comumnicati stampa</span>`: **Comumnicati** invece di *Comunicati*.
+Si vede in chiaro sullo scatto, perché la `.caption` è resa in maiuscolo.
+In Figma la caption è scritta giusta: la fedeltà qui si ferma, di proposito.

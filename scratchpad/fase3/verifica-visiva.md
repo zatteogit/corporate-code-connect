@@ -121,6 +121,30 @@ fotografiche non si confrontano.
     tornate esattamente quelle di prima del giro, con `comunicati @375` migliorata da
     −3,47 a −1,47. **I numeri letti prima del rastrello non valevano niente.**
 
+15. **Le icone dei CTA, censite contro il kit** — dal kit si estrae la mappa
+    etichetta → icona leggendo gli `xlink:href` dentro ogni `.btn` delle dieci pagine
+    risolte (14 etichette, dal «Approfondisci» con `001b-arrow-forward-m` al «Salva in
+    agenda» con `013a-today-m`), e la si confronta con le `componentProperties` dei bottoni
+    dei 54 frame. Sbagliate: **96** «Salva in agenda» (freccia invece del calendario),
+    **42** «Scarica» su 84 (freccia invece di `017a-file-download-m`), 12 «Scarica il
+    documento», 6 «Condividi» (che vuole `077a-share-m`), più la lente del bottone di
+    ricerca e la freccia della pillola «Filtri» di `comunicati`. Tutte corrette; il
+    censimento ora torna pulito su 14 etichette.
+16. **Le frecce dei caroselli** — il kit usa `001a-arrow-back-m` / `001b-arrow-forward-m`
+    (34 occorrenze di `001a`, tutte su `.swiper-btn`), Figma i chevron
+    `008b-navigate-before-m` / `008a-navigate-next-m`. Nel kit i chevron ci sono, ma **solo**
+    nel drilldown del menu (4 volte), quindi non sono l'icona del carosello. Corrette sulle
+    sei varianti di `.atom-card-carousel-controls` — non su `.atoms-rail-controls`, che serve
+    anche il rail: 76 + 76 istanze di pagina hanno seguito. `001a-arrow-back-m` non era
+    istanziata da nessuna parte nel file e si e' importata con
+    `importComponentByKeyAsync` (la sua **key** viene da `search_design_system`, ma il
+    valore di un INSTANCE_SWAP e' l'**id**, che si ha solo dopo l'import).
+17. **Il protocollo che questo giro ha imposto**: dopo **ogni** lotto di mutazioni su istanze
+    si passa il rastrello forte (riscrittura di `characters` sui TEXT a segmento unico) e si
+    **ri-censiscono** le altezze. Provato tre volte: lo scambio di 156 icone ha mosso 15
+    pagine fino a **−325**, e dopo il rastrello tutte e 54 sono tornate al numero di prima.
+    Senza il rastrello si sarebbero rincorsi difetti che non esistono.
+
 ## Trovati, da chiudere
 
 - **Barra federata del header** — da md il kit mostra `Privati (attivo) · Business · Premium ·
@@ -139,8 +163,6 @@ fotografiche non si confrontano.
   nel totale. Stessa famiglia: manca il componente.
 - **CTA della fascia 4 di `index`** (`content-evidence-dark`) — il kit rende un link con la
   freccia **prima** del testo; Figma una pastiglia bianca con la freccia dopo.
-- **Icona di «Salva in agenda»** (`index`, fascia 8) — il kit usa un'icona calendario, Figma
-  una freccia.
 - **«© Poste Italiane 2026»** — nel kit e' un solo `span.text-nowrap`; in Figma sono due TEXT
   in fila con un vuoto piu' largo di uno spazio. Cosmetico, ~4px.
 - **Fill del `.card-body` di `card-portrait`** — il kit dichiara `rgba(255,255,255,0.8)`,
