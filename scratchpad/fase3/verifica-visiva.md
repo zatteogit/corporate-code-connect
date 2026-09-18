@@ -237,12 +237,33 @@ fotografiche non si confrontano.
     `icon-inline/000-bar-chart-m` dal path del kit, come per `icon-blockquote.svg`, e usata
     come valore dell'`INSTANCE_SWAP` del bottone (segnalata al kit, §23).
 
+22. **Lato dell'icona nei CTA: censito, non guardato.** Il difetto notato sulla fascia 4 di
+    `index` (nel kit la freccia sta **prima** del testo, in Figma dopo) non era un caso isolato,
+    e nemmeno una regola per etichetta: nel kit «Approfondisci» è 19 volte *trailing* e 5
+    *leading*, «Scopri di più» 41 *leading* e 3 *trailing*, quindi la posizione dipende
+    dall'occorrenza. Un censimento per etichetta decide **solo dove il kit è unanime**, e lì
+    decide: estratta dalle dieci pagine risolte la posizione di ogni `.btn` che porta un
+    `span.icon` (20 etichette) e confrontata con le `componentProperties` degli 855 bottoni dei
+    54 frame. Concordi: `Scarica` (84), `Salva in agenda` (96), `Condividi` (24), `Leggi` (18),
+    `Maggiori dettagli` (18), `Scarica il documento` (12), `Scarica in PDF` (6),
+    `Elisabetta Rossi` (14, *trailing* anche nel kit), `Performance finanziarie` (6).
+    **Sbagliati 36**: 18 `Contratti trasparenti` e 18 `Lorem ipsum`, tutti con la freccia dopo
+    dove il kit la mette prima — corretti su `index`, `sub-sostenibilita`,
+    `foglia-customerexp` e `foglia-educazione-finanziaria`, larghezza invariata.
+    ⚠ La fascia 4 non era «una pastiglia bianca»: il tipo era già `primary-accent`, cioè il
+    giallo `#EEDC00` del kit. Sbagliato era solo il lato. E i 182 bottoni che leggono ancora
+    «Button label» **non** sono un difetto di contenuto: hanno `show-label = false`, sono le
+    frecce dei caroselli e del rail.
+23. **«© Poste Italiane 2026»** — nel kit è un solo `span.text-nowrap` largo **164,875**; in
+    Figma erano due TEXT in fila con `itemSpacing 8` invece di uno spazio (169, +4,13).
+    Uniti in un TEXT solo sulle due varianti di `comp-footer-bottom`: 165, +0,125.
+    ⚠ Sul componente non bastava: tutte e **54** le istanze di pagina portavano un **override di
+    testo** su quel nodo e continuavano a leggere «© Poste Italiane» (il «2026», che era un nodo
+    a sé, era invece sparito col componente). Riscritte una per una. È la cugina della regola
+    sul contenuto degli slot: un difetto di testo dentro un'istanza si chiude sull'istanza.
+
 ## Trovati, da chiudere
 
-- **CTA della fascia 4 di `index`** (`content-evidence-dark`) — il kit rende un link con la
-  freccia **prima** del testo; Figma una pastiglia bianca con la freccia dopo.
-- **«© Poste Italiane 2026»** — nel kit e' un solo `span.text-nowrap`; in Figma sono due TEXT
-  in fila con un vuoto piu' largo di uno spazio. Cosmetico, ~4px.
 - **Fill del `.card-body` di `card-portrait`** — il kit dichiara `rgba(255,255,255,0.8)`,
   Figma un neutro chiarissimo legato a variabile con opacita' 0,88. Da decidere se toccare un
   colore legato della library.

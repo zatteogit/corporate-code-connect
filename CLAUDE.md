@@ -617,6 +617,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il valore di un `INSTANCE_SWAP` può essere un componente locale**: gli SVG scritti dentro
   l'HTML del kit (che nel `sprite.svg` non ci sono) si ricreano con `createNodeFromSvg` +
   `createComponentFromNode` e si passano per **id** allo swap.
+- **Il lato dell'icona di un CTA non è una funzione dell'etichetta**: nel kit «Approfondisci» è
+  19 volte *trailing* e 5 *leading*. Un censimento per etichetta decide **solo dove il kit è
+  unanime**; lì ha trovato 36 bottoni col lato sbagliato su 855.
+- **Un testo corretto sul componente non arriva alle istanze che portano un override**: unito
+  il copyright del footer in un TEXT solo, tutte e 54 le istanze continuavano a leggere il
+  vecchio testo. Un difetto di **testo** dentro un'istanza si chiude sull'istanza.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

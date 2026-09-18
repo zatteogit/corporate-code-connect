@@ -1970,3 +1970,28 @@ sta **prima** del testo, in Figma è una pastiglia bianca con la freccia dopo), 
 «© Poste Italiane 2026», il fill del `.card-body` di `card-portrait`, il `textCase` dei titoli
 `.content.fs-base` (il kit li rende maiuscoli), e le due divergenze dichiarate verso il kit
 (§21 il refuso «COMUMNICATI STAMPA», §22 il glifo del cambio lingua, ora rispecchiato).
+
+## 18/09, seguito — lato delle icone dei CTA e copyright del footer
+
+Le due voci che restavano dal giro visivo, chiuse senza muovere un'altezza.
+
+**Lato dell'icona.** Il difetto notato sulla fascia 4 di `index` non era isolato — e non è una
+regola per etichetta: nel kit «Approfondisci» è 19 volte *trailing* e 5 *leading*, «Scopri di
+più» 41 *leading* e 3 *trailing*. Un censimento per etichetta decide **solo dove il kit è
+unanime**, e lì decide: confrontate le 20 etichette delle dieci pagine risolte con gli **855**
+bottoni dei 54 frame, 9 concordi e **36 sbagliate** (18 `Contratti trasparenti`, 18
+`Lorem ipsum`) — corrette su `index`, `sub-sostenibilita`, `foglia-customerexp` e
+`foglia-educazione-finanziaria`, larghezza invariata. Correzione a un mio appunto: la fascia 4
+non era «una pastiglia bianca», il tipo era già `primary-accent` (il giallo `#EEDC00`); sbagliato
+era solo il lato. E i 182 bottoni che leggono «Button label» hanno `show-label = false`: sono le
+frecce dei caroselli e del rail, non un difetto di contenuto.
+
+**Copyright.** Nel kit è un solo `span.text-nowrap` largo 164,875; in Figma erano due TEXT con
+`itemSpacing 8` invece di uno spazio (169). Uniti sulle due varianti di `comp-footer-bottom` →
+165. Sul componente non bastava: tutte e 54 le istanze portavano un **override di testo** su quel
+nodo, riscritte una per una.
+
+**Resta aperto**: il fill del `.card-body` di `card-portrait` (il kit dichiara
+`rgba(255,255,255,0.8)`, Figma un neutro legato con opacità 0,88 — da decidere se toccare un
+colore legato della library) e il `textCase` dei titoli `.content.fs-base` (il kit li rende
+maiuscoli). Più le due divergenze dichiarate verso il kit (§21, §22) e la nuova §23.
