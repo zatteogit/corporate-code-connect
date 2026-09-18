@@ -303,3 +303,49 @@ Niente: tutte le voci di questo giro sono chiuse. Restano, dichiarate e volute, 
 divergenze verso il kit di `SEGNALAZIONI-KIT.md` (§21 il refuso «COMUMNICATI STAMPA», §22 il
 glifo del cambio lingua, §23 il `gap` inerte e le quattro icone inline) e la fascia 3 di
 `sub-investitori`, fuori scala per la decisione dell'utente su `mod-infografica` (CODA 4.139).
+
+## 26 — Ombre mozzate dal `clipsContent` (18/09)
+
+**Origine**: richiesta dell'utente («guarda bene i clip content: sono importanti per rendere
+correttamente le ombre»).
+
+**Ancora misurata sul DOM** (`index` e `foglia-educazione-finanziaria` a 1024):
+
+| selettore | overflow |
+|---|---|
+| `body` | `auto` (il viewport) |
+| `main`, `.section`, `.container`, `.row`, `.col-*`, `.card-wrap`, `.card-overlay`, `.box-rack`, `.row.masonry` | `visible` |
+| `.swiper-wrapper`, `.swiper-slide`, `.card` | `visible` |
+| `.swiper` (= `.card-set` quando è carosello) | **`hidden`**, con `padding: 24` (12 a xs) |
+| `.concept-photo`, `.module-overlay`, `.visual-object` | **`hidden`** |
+| `.nav-tabs` con `.scroll-content-x`, `.table-responsive` | **`hidden`** (scorrono) |
+
+L'ombra della card è `rgba(0,0,0,.12) 0 3px 24px 0` → esce **21** sopra, **27** sotto,
+**24** ai lati.
+
+**Censimento prima**: 355 nodi con ombra sulla page «Pagine del kit», **157** antenati che
+ne tagliavano una, fino a **27** di taglio (i frame `riga di slide` e `swiper-wrapper` della
+griglia 3×3, le `col-*`, le `row`, le fasce, `main`).
+
+**Fatto**:
+- 129 frame che tagliavano → clip spento;
+- 47 `main` → clip spento (il kit li ha `visible`);
+- 12 frame dentro lo slot `cards` del carosello a griglia → clip spento (la scrittura
+  attacca anche su una catena d'istanza);
+- passata generale «spegni dove è inerte»: **1120** frame sulle pagine, **267** su
+  Componenti ⚙️, **27** su Moduli;
+- rimessi i 54 telai di pagina (sono il viewport) e i 6 `.box-rack` (cerchio con raggio).
+
+**Residui, tutti con ancora**: i telai a **375** tagliano 12 (il kit taglia al bordo del
+viewport allo stesso modo, perché a xs il container è a filo con 12 di gutter);
+`.atom-intro-photo-element` e `module-display.concept-photo.module-overlay` tagliano 11
+(il kit ha `overflow: hidden` lì).
+
+**Tenuti perché il clip lavora davvero**: `barra tab (.nav-tabs)` (sbordo 410 e 121),
+`.table-wrap.table-responsive` (94,19), `row.mb-2 .scroll-content-x` (115) — nel kit sono
+gli unici blocchi che scorrono in orizzontale.
+
+**Verifica**: le 54 altezze di pagina non si sono mosse di un centesimo (11 entro ±1, 41
+entro ±5, massimo 230,57 = la decisione nota su `mod-infografica`). Scatto della fascia 4
+di `sub-sostenibilita` a 1024: le otto card della griglia hanno l'ombra intera, comprese
+quelle al bordo della traccia.

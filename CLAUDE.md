@@ -675,6 +675,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Uno stile staccato coi valori giusti non si vede finche non lo cerchi**: il corpo della
   card-icon `size=large` portava i quattro valori di `asset-specific/card/caption` con
   `textStyleId` vuoto. Si riapplica lo stile **e basta**, e si rilegge a parte.
+- **Figma accende il clip su ogni frame nuovo, il kit lo tiene spento quasi ovunque.** Un
+  `clipsContent` a filo mozza l'ombra della card (`0 3px 24px`: 21 sopra, 27 sotto, 24 ai
+  lati) e non si vede nel collaudo delle altezze, perché il clip non cambia il layout. Nel
+  kit clippano **solo** `.swiper` (con 24 di padding, 12 a xs), le scatole foto
+  (`.concept-photo`, `.module-overlay`, `.visual-object`), le barre che scorrono davvero
+  (`.nav-tabs.scroll-content-x`, `.table-responsive`) e il `body` (il viewport, cioè il
+  telaio di pagina). Tutto il resto — `main`, `.section`, `.container`, `.row`, `.col-*`,
+  `.card-set` non-carosello, `.swiper-wrapper`, `.swiper-slide`, `.card-wrap` — è `visible`.
+  La regola per ripulire: **spegnere il clip dove è inerte** (nessun figlio sborda) e tenerlo
+  dove un figlio sborda davvero o dove il frame ha un raggio e un figlio tocca l'angolo.
+- **Un frame dentro uno SLOT accetta `clipsContent`** anche se il suo id è una catena
+  d'istanza (`I…;…;…`): la scrittura attacca e si rilegge. È il contrario di `width`,
+  `minWidth`, `layoutMode` e `x`, che su un figlio di istanza non attaccano.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
