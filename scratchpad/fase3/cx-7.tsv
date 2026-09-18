@@ -1,0 +1,55 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	padding-left	padding-top	padding-bottom	margin-bottom	background-size	width	height	errore
+foglia-customerexp	375	light	0	.list-file	0	list-file	351	125.1563	12	6948.6406	18px	25.2px	28px	0px	0px	0px	auto	351px	125.156px	
+foglia-customerexp	375	light	0	.list-file-pdf	0	list-file-pdf	323	49.9844	40	6948.6406	18px	25.2px	0px	4px	4px	0px	auto	323px	49.9844px	
+foglia-customerexp	375	light	0	.list-file-pdf	1	list-file-pdf	323	75.1719	40	6998.625	18px	25.2px	0px	4px	4px	0px	auto	323px	75.1719px	
+foglia-customerexp	375	light	0	.list-file-pdf a	0		208.0313	41.9844	40	6952.6406	18px	25.2px	0px	0px	0px	0px	auto	208.031px	41.9844px	
+foglia-customerexp	375	light	0	.list-file-pdf a	1		323	67.1719	40	7002.625	18px	25.2px	0px	0px	0px	0px	auto	323px	67.1719px	
+foglia-customerexp	375	light	0	.list-file-pdf span.d-block	0	d-block fs-extrasmall	208.0313	16.7969	40	6977.8281	12px	16.8px	0px	0px	0px	0px	auto	208.031px	16.7969px	
+foglia-customerexp	375	light	0	.list-file-pdf span.d-block	1	d-block fs-extrasmall	323	16.7969	40	7053	12px	16.8px	0px	0px	0px	0px	auto	323px	16.7969px	
+foglia-customerexp	375	light	0	.list-file-pdf::before	0	list-file-pdf	24	24	8	6952.6406	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	375	light	0	.list-file-pdf::before	1	list-file-pdf	24	24	8	7002.625	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	744	light	0	.list-file	0	list-file	516	99.9688	114	5904.9375	18px	25.2px	28px	0px	0px	0px	auto	516px	99.9688px	
+foglia-customerexp	744	light	0	.list-file-pdf	0	list-file-pdf	488	49.9844	142	5904.9375	18px	25.2px	0px	4px	4px	0px	auto	488px	49.9844px	
+foglia-customerexp	744	light	0	.list-file-pdf	1	list-file-pdf	488	49.9844	142	5954.9219	18px	25.2px	0px	4px	4px	0px	auto	488px	49.9844px	
+foglia-customerexp	744	light	0	.list-file-pdf a	0		208.0313	41.9844	142	5908.9375	18px	25.2px	0px	0px	0px	0px	auto	208.031px	41.9844px	
+foglia-customerexp	744	light	0	.list-file-pdf a	1		455.4063	41.9844	142	5958.9219	18px	25.2px	0px	0px	0px	0px	auto	455.406px	41.9844px	
+foglia-customerexp	744	light	0	.list-file-pdf span.d-block	0	d-block fs-extrasmall	208.0313	16.7969	142	5934.125	12px	16.8px	0px	0px	0px	0px	auto	208.031px	16.7969px	
+foglia-customerexp	744	light	0	.list-file-pdf span.d-block	1	d-block fs-extrasmall	455.4063	16.7969	142	5984.1094	12px	16.8px	0px	0px	0px	0px	auto	455.406px	16.7969px	
+foglia-customerexp	744	light	0	.list-file-pdf::before	0	list-file-pdf	24	24	110	5908.9375	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	744	light	0	.list-file-pdf::before	1	list-file-pdf	24	24	110	5958.9219	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	834	light	0	.list-file	0	list-file	696	99.9688	69	5287.4219	18px	25.2px	28px	0px	0px	0px	auto	696px	99.9688px	
+foglia-customerexp	834	light	0	.list-file-pdf	0	list-file-pdf	668	49.9844	97	5287.4219	18px	25.2px	0px	4px	4px	0px	auto	668px	49.9844px	
+foglia-customerexp	834	light	0	.list-file-pdf	1	list-file-pdf	668	49.9844	97	5337.4063	18px	25.2px	0px	4px	4px	0px	auto	668px	49.9844px	
+foglia-customerexp	834	light	0	.list-file-pdf a	0		208.0313	41.9844	97	5291.4219	18px	25.2px	0px	0px	0px	0px	auto	208.031px	41.9844px	
+foglia-customerexp	834	light	0	.list-file-pdf a	1		455.4063	41.9844	97	5341.4063	18px	25.2px	0px	0px	0px	0px	auto	455.406px	41.9844px	
+foglia-customerexp	834	light	0	.list-file-pdf span.d-block	0	d-block fs-extrasmall	208.0313	16.7969	97	5316.6094	12px	16.8px	0px	0px	0px	0px	auto	208.031px	16.7969px	
+foglia-customerexp	834	light	0	.list-file-pdf span.d-block	1	d-block fs-extrasmall	455.4063	16.7969	97	5366.5938	12px	16.8px	0px	0px	0px	0px	auto	455.406px	16.7969px	
+foglia-customerexp	834	light	0	.list-file-pdf::before	0	list-file-pdf	24	24	65	5291.4219	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	834	light	0	.list-file-pdf::before	1	list-file-pdf	24	24	65	5341.4063	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	1024	light	0	.list-file	0	list-file	615.9844	99.9688	203.9844	5118.5781	18px	25.2px	28px	0px	0px	0px	auto	615.984px	99.9688px	
+foglia-customerexp	1024	light	0	.list-file-pdf	0	list-file-pdf	587.9844	49.9844	231.9844	5118.5781	18px	25.2px	0px	4px	4px	0px	auto	587.984px	49.9844px	
+foglia-customerexp	1024	light	0	.list-file-pdf	1	list-file-pdf	587.9844	49.9844	231.9844	5168.5625	18px	25.2px	0px	4px	4px	0px	auto	587.984px	49.9844px	
+foglia-customerexp	1024	light	0	.list-file-pdf a	0		208.0313	41.9844	231.9844	5122.5781	18px	25.2px	0px	0px	0px	0px	auto	208.031px	41.9844px	
+foglia-customerexp	1024	light	0	.list-file-pdf a	1		455.4063	41.9844	231.9844	5172.5625	18px	25.2px	0px	0px	0px	0px	auto	455.406px	41.9844px	
+foglia-customerexp	1024	light	0	.list-file-pdf span.d-block	0	d-block fs-extrasmall	208.0313	16.7969	231.9844	5147.7656	12px	16.8px	0px	0px	0px	0px	auto	208.031px	16.7969px	
+foglia-customerexp	1024	light	0	.list-file-pdf span.d-block	1	d-block fs-extrasmall	455.4063	16.7969	231.9844	5197.75	12px	16.8px	0px	0px	0px	0px	auto	455.406px	16.7969px	
+foglia-customerexp	1024	light	0	.list-file-pdf::before	0	list-file-pdf	24	24	199.9844	5122.5781	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	1024	light	0	.list-file-pdf::before	1	list-file-pdf	24	24	199.9844	5172.5625	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	1280	light	0	.list-file	0	list-file	736	99.9688	272	4573.2656	18px	25.2px	28px	0px	0px	0px	auto	736px	99.9688px	
+foglia-customerexp	1280	light	0	.list-file-pdf	0	list-file-pdf	708	49.9844	300	4573.2656	18px	25.2px	0px	4px	4px	0px	auto	708px	49.9844px	
+foglia-customerexp	1280	light	0	.list-file-pdf	1	list-file-pdf	708	49.9844	300	4623.25	18px	25.2px	0px	4px	4px	0px	auto	708px	49.9844px	
+foglia-customerexp	1280	light	0	.list-file-pdf a	0		208.0313	41.9844	300	4577.2656	18px	25.2px	0px	0px	0px	0px	auto	208.031px	41.9844px	
+foglia-customerexp	1280	light	0	.list-file-pdf a	1		455.4063	41.9844	300	4627.25	18px	25.2px	0px	0px	0px	0px	auto	455.406px	41.9844px	
+foglia-customerexp	1280	light	0	.list-file-pdf span.d-block	0	d-block fs-extrasmall	208.0313	16.7969	300	4602.4531	12px	16.8px	0px	0px	0px	0px	auto	208.031px	16.7969px	
+foglia-customerexp	1280	light	0	.list-file-pdf span.d-block	1	d-block fs-extrasmall	455.4063	16.7969	300	4652.4375	12px	16.8px	0px	0px	0px	0px	auto	455.406px	16.7969px	
+foglia-customerexp	1280	light	0	.list-file-pdf::before	0	list-file-pdf	24	24	268	4577.2656	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	1280	light	0	.list-file-pdf::before	1	list-file-pdf	24	24	268	4627.25	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	1920	light	0	.list-file	0	list-file	856	99.9688	532	4410.0156	18px	25.2px	28px	0px	0px	0px	auto	856px	99.9688px	
+foglia-customerexp	1920	light	0	.list-file-pdf	0	list-file-pdf	828	49.9844	560	4410.0156	18px	25.2px	0px	4px	4px	0px	auto	828px	49.9844px	
+foglia-customerexp	1920	light	0	.list-file-pdf	1	list-file-pdf	828	49.9844	560	4460	18px	25.2px	0px	4px	4px	0px	auto	828px	49.9844px	
+foglia-customerexp	1920	light	0	.list-file-pdf a	0		208.0313	41.9844	560	4414.0156	18px	25.2px	0px	0px	0px	0px	auto	208.031px	41.9844px	
+foglia-customerexp	1920	light	0	.list-file-pdf a	1		455.4063	41.9844	560	4464	18px	25.2px	0px	0px	0px	0px	auto	455.406px	41.9844px	
+foglia-customerexp	1920	light	0	.list-file-pdf span.d-block	0	d-block fs-extrasmall	208.0313	16.7969	560	4439.2031	12px	16.8px	0px	0px	0px	0px	auto	208.031px	16.7969px	
+foglia-customerexp	1920	light	0	.list-file-pdf span.d-block	1	d-block fs-extrasmall	455.4063	16.7969	560	4489.1875	12px	16.8px	0px	0px	0px	0px	auto	455.406px	16.7969px	
+foglia-customerexp	1920	light	0	.list-file-pdf::before	0	list-file-pdf	24	24	528	4414.0156	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	
+foglia-customerexp	1920	light	0	.list-file-pdf::before	1	list-file-pdf	24	24	528	4464	18px	25.2px	0px	0px	0px	0px	auto	24px	24px	

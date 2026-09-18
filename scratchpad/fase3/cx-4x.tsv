@@ -1,0 +1,49 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	padding-top	padding-bottom	margin-top	border-top-width	errore
+foglia-customerexp	375	light	0	.figure-extra-bordered	0	figure-extra figure-extra-bordered	351	110	12	4804	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	375	light	0	.figure-extra-bordered p	0		321	81	27	4818	18px	27px	0px	0px	0px	0px	
+foglia-customerexp	375	light	0	.section-context .figure-extra	0	figure-extra figure-extra-bordered	351	110	12	4804	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	375	light	0	.section-context .figure-extra	1	figure-extra	351	144.7813	12	4914	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	375	light	0	.section-context .figure-extra li	0		351	33.5938	12	4928	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	375	light	0	.section-context .figure-extra li	1		351	33.5938	12	4961.5938	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	375	light	0	.section-context .figure-extra li	2		351	33.5938	12	4995.1875	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	375	light	0	.section-context .figure-extra ul	0	fs-extrasmall list-unstyled	351	100.7813	12	4928	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	744	light	0	.figure-extra-bordered	0	figure-extra figure-extra-bordered	516	83	114	4156.7188	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	744	light	0	.figure-extra-bordered p	0		486	54	129	4170.7188	18px	27px	0px	0px	0px	0px	
+foglia-customerexp	744	light	0	.section-context .figure-extra	0	figure-extra figure-extra-bordered	516	83	114	4156.7188	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	744	light	0	.section-context .figure-extra	1	figure-extra	516	127.9844	114	4239.7188	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	744	light	0	.section-context .figure-extra li	0		516	33.5938	114	4253.7188	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	744	light	0	.section-context .figure-extra li	1		516	16.7969	114	4287.3125	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	744	light	0	.section-context .figure-extra li	2		516	33.5938	114	4304.1094	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	744	light	0	.section-context .figure-extra ul	0	fs-extrasmall list-unstyled	516	83.9844	114	4253.7188	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	834	light	0	.figure-extra-bordered	0	figure-extra figure-extra-bordered	696	83	69	3910.6875	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	834	light	0	.figure-extra-bordered p	0		666	54	84	3924.6875	18px	27px	0px	0px	0px	0px	
+foglia-customerexp	834	light	0	.section-context .figure-extra	0	figure-extra figure-extra-bordered	696	83	69	3910.6875	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	834	light	0	.section-context .figure-extra	1	figure-extra	696	94.3906	69	3993.6875	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	834	light	0	.section-context .figure-extra li	0		696	16.7969	69	4007.6875	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	834	light	0	.section-context .figure-extra li	1		696	16.7969	69	4024.4844	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	834	light	0	.section-context .figure-extra li	2		696	16.7969	69	4041.2813	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	834	light	0	.section-context .figure-extra ul	0	fs-extrasmall list-unstyled	696	50.3906	69	4007.6875	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1024	light	0	.figure-extra-bordered	0	figure-extra figure-extra-bordered	936	56	44	3668.0938	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1024	light	0	.figure-extra-bordered p	0		906	27	59	3682.0938	18px	27px	0px	0px	0px	0px	
+foglia-customerexp	1024	light	0	.section-context .figure-extra	0	figure-extra figure-extra-bordered	936	56	44	3668.0938	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1024	light	0	.section-context .figure-extra	1	figure-extra	936	94.3906	44	3724.0938	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1024	light	0	.section-context .figure-extra li	0		936	16.7969	44	3738.0938	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1024	light	0	.section-context .figure-extra li	1		936	16.7969	44	3754.8906	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1024	light	0	.section-context .figure-extra li	2		936	16.7969	44	3771.6875	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1024	light	0	.section-context .figure-extra ul	0	fs-extrasmall list-unstyled	936	50.3906	44	3738.0938	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1280	light	0	.figure-extra-bordered	0	figure-extra figure-extra-bordered	1116	56	82	3248.7188	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1280	light	0	.figure-extra-bordered p	0		1086	27	97	3262.7188	18px	27px	0px	0px	0px	0px	
+foglia-customerexp	1280	light	0	.section-context .figure-extra	0	figure-extra figure-extra-bordered	1116	56	82	3248.7188	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1280	light	0	.section-context .figure-extra	1	figure-extra	1116	94.3906	82	3304.7188	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1280	light	0	.section-context .figure-extra li	0		1116	16.7969	82	3318.7188	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1280	light	0	.section-context .figure-extra li	1		1116	16.7969	82	3335.5156	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1280	light	0	.section-context .figure-extra li	2		1116	16.7969	82	3352.3125	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1280	light	0	.section-context .figure-extra ul	0	fs-extrasmall list-unstyled	1116	50.3906	82	3318.7188	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1920	light	0	.figure-extra-bordered	0	figure-extra figure-extra-bordered	1296	56	312	3110.6563	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1920	light	0	.figure-extra-bordered p	0		1266	27	327	3124.6563	18px	27px	0px	0px	0px	0px	
+foglia-customerexp	1920	light	0	.section-context .figure-extra	0	figure-extra figure-extra-bordered	1296	56	312	3110.6563	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1920	light	0	.section-context .figure-extra	1	figure-extra	1296	94.3906	312	3166.6563	18px	27px	14px	14px	0px	0px	
+foglia-customerexp	1920	light	0	.section-context .figure-extra li	0		1296	16.7969	312	3180.6563	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1920	light	0	.section-context .figure-extra li	1		1296	16.7969	312	3197.4531	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1920	light	0	.section-context .figure-extra li	2		1296	16.7969	312	3214.25	12px	16.8px	0px	0px	0px	0px	
+foglia-customerexp	1920	light	0	.section-context .figure-extra ul	0	fs-extrasmall list-unstyled	1296	50.3906	312	3180.6563	12px	16.8px	0px	0px	0px	0px	

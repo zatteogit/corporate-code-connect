@@ -491,6 +491,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   06 da lg e `slidesPerView: 3` con `grid.rows: 3` (otto card, 3 + 3 + 2, ultima riga centrata):
   nello slot `cards` va un frame verticale con tre righe orizzontali e le card `FIXED` legate al
   token di larghezza di slide. Il modulo tiene la sua geometria di traccia e il suo +44 da xl.
+- **La cella di tabella in Figma si addebita due bordi dove il `border-collapse` del browser ne
+  condivide uno.** Su una colonna stretta il testo ha 2 in meno di quanto il browser gli lascia e
+  va a capo: l'intestazione della tabella del CdA faceva 80 invece di 53 a xs e sm (+27 sulla
+  fascia). Si compensa sulla **cella** — padding orizzontale a 10 invece di 12 sulle colonne
+  strette — non sul token di larghezza. `strokesIncludedInLayout` non si tocca: e quello a dare
+  i 53 di altezza.
+- **Dentro un'istanza non si aggiungono ne si tolgono figli**: se una cella deve poter mostrare
+  due icone diverse riga per riga, l'icona va messa **sulla main** con una proprieta
+  `INSTANCE_SWAP`, e l'istanza sceglie quale. Il valore di default di un `INSTANCE_SWAP` e l'**id**
+  del componente, non la sua key (`Property value is incompatible with component property type`).
+- **Nascondere un figlio di istanza lo toglie dalla lista dei figli**: `ist.children[0].visible =
+  false` fa diventare `undefined` `ist.children[2]` nella stessa riga di codice. Si spengono
+  dall'ultimo al primo, oppure si prendono gli id prima.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
