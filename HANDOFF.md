@@ -2014,3 +2014,30 @@ Gli stili di testo della library passano a 58 (39 pubblici).
 **Resta aperto, e chiede una decisione**: il fill del `.card-body` di `card-portrait` — il kit
 dichiara `rgba(255,255,255,0.8)`, Figma un neutro chiarissimo legato a variabile con opacità
 0,88. Toccarlo vuol dire cambiare un colore **legato** della library, che serve anche altrove.
+
+## 18/09, seguito — la fascia chiara di `card-portrait`, e il giro visivo è chiuso
+
+Era l'ultima voce aperta, e l'avevo lasciata aperta per il motivo sbagliato: temevo di toccare un
+colore condiviso della library. Il censimento dei consumatori dice il contrario.
+
+Il kit dichiara `.card.card-portrait .card-overlay .card-body { background-color:
+rgba(255,255,255,0.8) }` (core.css:17772), letterale e **senza override `[data-bs-theme=dark]`**,
+perché la fascia sta sopra una fotografia. In Figma il frame era legato a
+`comp-card/surface/background-transparent` (collection `Theme`), che valeva **#FAFCFE a 0,88** in
+light e **#0D1D3D a 0,88** in dark: nessuno dei due ha un'ancora nel kit. I consumatori di quel
+token sono **sei**, tutti il frame `row` di `comp-card-portrait`, malgrado nome e descrizione
+generici («Transparent card background for ghost cards»). Con un consumatore solo il valore
+sbagliato sta nel token: portato a bianco 0,8 in entrambi i modi, con la descrizione che spiega
+perché i due modi coincidono e dove andrebbe una regola di dark se il kit la aggiungesse. Il nome
+storico resta: rinominare un token pubblicato è un rischio che non compra niente.
+
+Verificato in una chiamata separata: sei varianti e tutte le istanze di pagina rendono
+`255,255,255 / 0,8` col legame intatto, fascia a **102** come il kit, nessun override di fill per
+istanza. Lo stato hover del kit (`rgba(255,255,255,0.9019607843)` = `colors/white/100-alpha-90`,
+che la library ha già) non è modellato perché `comp-card-portrait` non ha un asse di stato:
+nominato, non chiuso. Rastrello su 3901 TEXT, zero frame mossi.
+
+**Il giro di verifica visiva è chiuso**: nessuna voce resta in `verifica-visiva.md`. Le 54 tavole
+stanno 11 entro ±1 e 41 entro ±5; il massimo scarto (230,57) è la fascia 3 di `sub-investitori`,
+fuori scala per la decisione dell'utente su `mod-infografica` (CODA 4.139). Restano dichiarate e
+volute le tre divergenze verso il kit di `SEGNALAZIONI-KIT.md` (§21, §22, §23).

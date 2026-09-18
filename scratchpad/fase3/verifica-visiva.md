@@ -277,8 +277,29 @@ fotografiche non si confrontano.
     insieme, con la descrizione che dice da dove vengono) e applicato da solo. Legame verificato
     in una chiamata separata, altezza invariata su tutte e sei le tele.
 
+25. **Fill della fascia chiara di `card-portrait`.** Il kit dichiara
+    `.card.card-portrait .card-overlay .card-body { background-color: rgba(255,255,255,0.8) }`
+    (core.css:17772) — letterale, **senza alcun override `[data-bs-theme=dark]`**, perché la
+    fascia sta sopra una fotografia. In Figma il frame era legato a
+    `comp-card/surface/background-transparent` della collection `Theme`, che valeva **#FAFCFE a
+    0,88** in light e **#0D1D3D a 0,88** in dark: nessuno dei due valori ha un'ancora nel kit.
+    Avevo lasciato la voce aperta temendo di toccare un colore condiviso della library; il
+    censimento dei consumatori dice il contrario: sono **sei**, tutti il frame `row` di
+    `comp-card-portrait`, nonostante il nome e la descrizione generici («Transparent card
+    background for ghost cards»). Con un consumatore solo il valore sbagliato sta nel **token**,
+    non nel nodo: portato a bianco 0,8 in **entrambi** i modi, con la descrizione che dice
+    perché i due modi coincidono (il kit non ha un asse di tema qui) e dove andrebbe messa una
+    regola di dark se il kit la aggiungesse. Nome storico lasciato com'è: rinominare un token
+    pubblicato è un rischio che non paga niente.
+    Verificato in una chiamata separata: sei varianti e **tutte** le istanze di pagina rendono
+    `255,255,255 / 0,8` col legame intatto e la fascia a **102** come il kit (nessun override di
+    fill per istanza, al contrario del copyright del giro 23). Lo stato hover del kit
+    (`rgba(255,255,255,0.9019607843)` = `colors/white/100-alpha-90`, che la library ha già) non
+    è modellato perché `comp-card-portrait` non ha un asse di stato: nominato, non chiuso.
+
 ## Trovati, da chiudere
 
-- **Fill del `.card-body` di `card-portrait`** — il kit dichiara `rgba(255,255,255,0.8)`,
-  Figma un neutro chiarissimo legato a variabile con opacita' 0,88. Da decidere se toccare un
-  colore legato della library.
+Niente: tutte le voci di questo giro sono chiuse. Restano, dichiarate e volute, le tre
+divergenze verso il kit di `SEGNALAZIONI-KIT.md` (§21 il refuso «COMUMNICATI STAMPA», §22 il
+glifo del cambio lingua, §23 il `gap` inerte e le quattro icone inline) e la fascia 3 di
+`sub-investitori`, fuori scala per la decisione dell'utente su `mod-infografica` (CODA 4.139).

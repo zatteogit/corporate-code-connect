@@ -627,6 +627,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   solo `fontSize` e `lineHeight`, anche `letterSpacing` e **`textCase`**. Quando la
   combinazione che il kit rende non sta nella scala pubblicata, il portatore deve essere uno
   **stile** (così è nato `heading/heading-5-uppercase`), non un override.
+- **Un token dal nome generico può avere un consumatore solo**: prima di scegliere fra
+  correggere il nodo e correggere il token, si **contano i consumatori**.
+  `comp-card/surface/background-transparent` si diceva «for ghost cards» e valeva #FAFCFE a
+  0,88 (light) e #0D1D3D a 0,88 (dark), due valori senza ancora nel kit: i consumatori erano
+  sei, tutti la fascia di `comp-card-portrait`. Non era un colore condiviso da non toccare,
+  era un token mal valorizzato.
+- **Un valore che il CSS dichiara letteralmente non ha asse di tema**: la fascia chiara di
+  `card-portrait` sta sopra una foto e il kit non le dà override di dark, quindi il token di
+  `Theme` porta lo stesso valore nei due modi. Due modi identici sembrano un errore: la
+  descrizione deve dire che coincidono per costruzione.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
