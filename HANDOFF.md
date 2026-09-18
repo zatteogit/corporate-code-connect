@@ -1926,3 +1926,47 @@ fascia 4 di `index`, il doppio spazio di «© Poste Italiane 2026», il fill del
 `card-portrait`, il `textCase` dei titoli `.content.fs-base` (il kit li rende maiuscoli), e due
 divergenze dichiarate verso il kit — il refuso «COMUMNICATI STAMPA» (§21) e il glifo del cambio
 lingua (§22, ora rispecchiato).
+
+## 18/09, seguito — le due barre di `index`
+
+Decisione dell'utente: **entrambe adesso**. Fatte, e con loro sulla page «Pagine del kit» non
+resta **nessun** frame «DA COMPORRE»: le dieci pagine sono composte per intero da istanze.
+
+**Barra a tab (sopra la fascia 8).** Il componente c'era già — `.atom-nav-tabs`, gap 48 fino a
+md e 60 da lg, altezza etichetta + 16 (52 · 52 · 58 · 58 · 58 · 58). Messa in un involucro coi
+rientri legati a `BS/container/inset-x` e `clipsContent` (nel kit la barra sborda e scorre: 773
+di contenuto in 351 a xs), tre voci col testo del kit e la quarta spenta. In Figma la fascia 8
+portava **34 di `paddingTop`** come segnaposto e un carosello **24 più alto** del `.tab-content`:
+due errori che si compensavano, quindi la fascia misurava esatta e il collaudo non vedeva niente.
+Ora il totale non si muove di un centesimo e lo spacchettamento è quello del kit: barra 52/58 e
+`.tab-content` **816 · 734 · 750 · 672 · 692 · 516**.
+
+Difetto trovato per strada su `.atom-intestazione-tab-item`: `has-dropdown` era puntata al nodo
+`dropdown` su **3 varianti su 8** — sulle altre cinque il chevron era `visible: true` senza
+riferimento, quindi si vedeva sempre e la voce era 179 invece di 151. Cablata su tutte.
+
+**Barra a pillole (fascia 2).** Nuovo `.atom-list-toggle`: quattro `comp-standard-button` a
+`size=sm` (la prima `primary` con l'icona, le altre tre `secondary` senza), alto **56,4531** fino
+a sm e **60,3594** da md (`atom-list-toggle/padding-bottom`). Il CSS dichiara due cose che non
+rende: il `gap: 8` è inerte perché la `ul` è `display: block` (lo stacco vero è il glifo spazio,
+6,7656 a 24px e 7,8906 a 28px → `atom-list-toggle/item-gap`) e il centraggio viene da
+`text-align: center`, non da `justify-content` (che vale `normal`). La prima pillola cade a
+13 · 115 · 119,66 · 214,66 · 342,66 · 662,66 contro 13 · 115 · 120,27 · 215,27 · 343,27 · 663,27:
+esatta sotto md, −0,61 da md (la larghezza in più dei bottoni della library). Sotto md la fila
+sborda e il browser la incolla a sinistra: istanze xs e sm a `primaryAxisAlignItems: MIN`.
+L'icona attiva è un SVG scritto dentro l'HTML — nello `sprite.svg` (100 simboli) non c'è un
+grafico: ricreata come componente locale `icon-inline/000-bar-chart-m` dal path del kit e usata
+come valore dell'`INSTANCE_SWAP`. Segnalata al kit (§23).
+
+**Stato del collaudo dopo il giro** (rastrello su 3955 TEXT, zero frame mossi): `index`
+−5,25 · −4,13 · −3,28 · −2,23 · −2,47 · −2,14 · `sub-sostenibilita` −1,69 … −3,34 ·
+`foglia-comunicati` +2,88 … +4,91 (i nomi dei sei frame erano rimasti indietro di 3 dal giro
+dell'interlettera: riallineati) · `comunicati` −1,17 … −3,47 · `fef` −0,98 … −3,53 ·
+`foglia-manager` e `menu` ±0,42 … +1,36 · `foglia-customerexp` +12,32 … +13,98 ·
+`sub-investitori` fuori scala per la decisione su `mod-infografica` (CODA 4.139).
+
+**Aperto adesso** (in `verifica-visiva.md`): il CTA della fascia 4 di `index` (nel kit la freccia
+sta **prima** del testo, in Figma è una pastiglia bianca con la freccia dopo), il doppio spazio di
+«© Poste Italiane 2026», il fill del `.card-body` di `card-portrait`, il `textCase` dei titoli
+`.content.fs-base` (il kit li rende maiuscoli), e le due divergenze dichiarate verso il kit
+(§21 il refuso «COMUMNICATI STAMPA», §22 il glifo del cambio lingua, ora rispecchiato).
