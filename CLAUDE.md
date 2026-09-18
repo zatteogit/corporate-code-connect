@@ -393,6 +393,26 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `menu` hanno lo stesso corpo tranne il nome + ruolo sotto la foto del rail, che in manager è
   dentro un commento: sono i 52 di differenza a xxl. In Figma è una booleana, non due
   composizioni.
+- **Cambiare `layoutMode` non scambia i modi di dimensionamento.** Mettendo in `VERTICAL`
+  una riga che era `HORIZONTAL`, `primaryAxisSizingMode` resta `FIXED` (ora in verticale) e
+  `counterAxisSizingMode` resta `AUTO`: la riga legge `HUG/FIXED` e **l'altezza si congela**
+  al valore che aveva, senza sollevare errori (1207,25 invece di 1254,25 a xs; 997 invece di
+  780,25 a md). Dopo ogni cambio di `layoutMode` si riscrivono **entrambi** i
+  `layoutSizing*`, e si rilegge in una chiamata separata.
+- **Due forme della stessa classe possono essere una booleana, non due componenti.** La
+  `contextual-share` da 39 di `foglia-manager`/`menu` e quella da 127 di
+  `foglia-educazione-finanziaria` sono lo stesso blocco: `.atom-contextual-share`
+  conteneva gia la riga col bordo, mancava `has-caption`. Prima di dichiarare una forma
+  assente, guardare se quella presente la **contiene**.
+- **Una `.blockquote-footer` e una line box, non un testo**: alta 26,25 (17,5 x 150 %) con
+  l'unico glifo visibile nel `cite` a 14/700 tondo, perche dentro una `figure` il trattino
+  del `::before` e azzerato. Si modella con un frame a `paddingTop`/`paddingBottom` **2,625**
+  attorno al `cite` da 21 — 26,25 esatti, mentre uno stile a 17,5 renderebbe 26.
+- **Un `background-image` del kit che non e nel set di icone si ricrea dal file SVG**:
+  `figma.createNodeFromSvg()` piu `resize()` alla misura del `background-size` e
+  `layoutPositioning = 'ABSOLUTE'` a `(0,0)` con `constraints MIN/MIN`. Vale per
+  `icon-blockquote.svg` (28x23 reso a 17,6). Non viola la regola della library esterna:
+  quella riguarda icone e illustrazioni del set, non gli asset grafici di pagina.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

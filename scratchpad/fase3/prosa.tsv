@@ -1,0 +1,169 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	margin-top	margin-bottom	padding-top	padding-bottom	padding-left	errore
+menu	375	light	0	main > section.section:not(.section-module)	0	section	375	1253.8125	0	472.1094	16px	24px	0px	32px	0px	0px	0px	
+menu	375	light	0	.col-lg-8 > section.section	0	section	351	1158.8125	12	535.1094	16px	24px	0px	32px	0px	0px	0px	
+menu	375	light	0	.content.lead	0	content lead	351	304	12	535.1094	20px	28px	0px	24px	0px	0px	0px	
+menu	375	light	0	.content.lead p	0		351	56	12	535.1094	20px	28px	0px	0px	0px	0px	0px	
+menu	375	light	0	.content.lead p	1		351	196	12	643.1094	20px	28px	24px	0px	0px	0px	0px	
+menu	375	light	0	.content	0	content mt-3	351	26.1875	12	180.4063	18px	25.2px	16px	0px	0px	0px	0px	
+menu	375	light	0	.content	1	content lead	351	304	12	535.1094	20px	28px	0px	24px	0px	0px	0px	
+menu	375	light	0	.content	2	content	351	478.5625	12	863.1094	18px	25.2px	0px	24px	0px	0px	0px	
+menu	375	light	0	.content	3	content	351	312.25	12	1365.6719	18px	25.2px	0px	0px	0px	0px	0px	
+menu	375	light	0	.content > p	0		351	56	12	535.1094	20px	28px	0px	0px	0px	0px	0px	
+menu	375	light	0	.content > p	1		351	196	12	643.1094	20px	28px	24px	0px	0px	0px	0px	
+menu	375	light	0	.content > p	2		351	478.5625	12	863.1094	18px	25.2px	0px	0px	0px	0px	0px	
+menu	375	light	0	figure.text-start	0	text-start	351	312.25	12	1365.6719	20px	30px	0px	0px	0px	0px	48px	
+menu	375	light	0	blockquote.blockquote > p	0		303	270	60	1365.6719	20px	30px	24px	0px	0px	0px	0px	
+menu	744	light	0	main > section.section:not(.section-module)	0	section	744	928.6875	0	616.7813	16px	24px	0px	32px	0px	0px	0px	
+menu	744	light	0	.col-lg-8 > section.section	0	section	516	833.6875	114	679.7813	16px	24px	0px	32px	0px	0px	0px	
+menu	744	light	0	.content.lead	0	content lead	516	220	114	679.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	744	light	0	.content.lead p	0		516	28	114	679.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	744	light	0	.content.lead p	1		516	140	114	759.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	744	light	0	.content	0	content mt-3	516	26.1875	114	236.4063	18px	25.2px	16px	0px	0px	0px	0px	
+menu	744	light	0	.content	1	content lead	516	220	114	679.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	744	light	0	.content	2	content	516	327.4375	114	923.7813	18px	25.2px	0px	24px	0px	0px	0px	
+menu	744	light	0	.content	3	content	516	222.25	114	1275.2188	18px	25.2px	0px	0px	0px	0px	0px	
+menu	744	light	0	.content > p	0		516	28	114	679.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	744	light	0	.content > p	1		516	140	114	759.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	744	light	0	.content > p	2		516	327.4375	114	923.7813	18px	25.2px	0px	0px	0px	0px	0px	
+menu	744	light	0	figure.text-start	0	text-start	516	222.25	114	1275.2188	20px	30px	0px	0px	0px	0px	48px	
+menu	744	light	0	blockquote.blockquote > p	0		468	180	162	1275.2188	20px	30px	24px	0px	0px	0px	0px	
+menu	834	light	0	main > section.section:not(.section-module)	0	section	834	779.9375	0	668.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	834	light	0	.col-lg-8 > section.section	0	section	696	644.9375	69	755.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	834	light	0	.content.lead	0	content lead	696	192	69	755.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	834	light	0	.content.lead p	0		696	28	69	755.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	834	light	0	.content.lead p	1		696	112	69	835.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	834	light	0	.content	0	content mt-3	696	26.1875	69	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+menu	834	light	0	.content	1	content lead	696	192	69	755.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	834	light	0	.content	2	content	696	226.6875	69	971.7813	18px	25.2px	0px	24px	0px	0px	0px	
+menu	834	light	0	.content	3	content	696	162.25	69	1222.4688	18px	25.2px	0px	0px	0px	0px	0px	
+menu	834	light	0	.content > p	0		696	28	69	755.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	834	light	0	.content > p	1		696	112	69	835.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	834	light	0	.content > p	2		696	226.6875	69	971.7813	18px	25.2px	0px	0px	0px	0px	0px	
+menu	834	light	0	figure.text-start	0	text-start	696	162.25	69	1222.4688	20px	30px	0px	0px	0px	0px	48px	
+menu	834	light	0	blockquote.blockquote > p	0		648	120	117	1222.4688	20px	30px	24px	0px	0px	0px	0px	
+menu	1024	light	0	main > section.section:not(.section-module)	0	section	1024	773.3125	0	359.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	1024	light	0	.col-lg-8 > section.section	0	section	608	725.3125	44	359.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	1024	light	0	.content.lead	0	content lead	608	192	44	359.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	1024	light	0	.content.lead p	0		608	28	44	359.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	1024	light	0	.content.lead p	1		608	112	44	439.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	1024	light	0	.content	0	content mt-3	936	26.1875	44	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+menu	1024	light	0	.content	1	content lead	608	192	44	359.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	1024	light	0	.content	2	content	608	277.0625	44	575.7813	18px	25.2px	0px	24px	0px	0px	0px	
+menu	1024	light	0	.content	3	content	608	192.25	44	876.8438	18px	25.2px	0px	0px	0px	0px	0px	
+menu	1024	light	0	.content > p	0		608	28	44	359.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	1024	light	0	.content > p	1		608	112	44	439.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	1024	light	0	.content > p	2		608	277.0625	44	575.7813	18px	25.2px	0px	0px	0px	0px	0px	
+menu	1024	light	0	figure.text-start	0	text-start	608	192.25	44	876.8438	20px	30px	0px	0px	0px	0px	48px	
+menu	1024	light	0	blockquote.blockquote > p	0		560	150	92	876.8438	20px	30px	24px	0px	0px	0px	0px	
+menu	1280	light	0	main > section.section:not(.section-module)	0	section	1280	692.9375	0	359.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	1280	light	0	.col-lg-8 > section.section	0	section	728	644.9375	82	359.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	1280	light	0	.content.lead	0	content lead	728	192	82	359.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	1280	light	0	.content.lead p	0		728	28	82	359.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	1280	light	0	.content.lead p	1		728	112	82	439.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	1280	light	0	.content	0	content mt-3	1116	26.1875	82	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+menu	1280	light	0	.content	1	content lead	728	192	82	359.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	1280	light	0	.content	2	content	728	226.6875	82	575.7813	18px	25.2px	0px	24px	0px	0px	0px	
+menu	1280	light	0	.content	3	content	728	162.25	82	826.4688	18px	25.2px	0px	0px	0px	0px	0px	
+menu	1280	light	0	.content > p	0		728	28	82	359.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	1280	light	0	.content > p	1		728	112	82	439.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	1280	light	0	.content > p	2		728	226.6875	82	575.7813	18px	25.2px	0px	0px	0px	0px	0px	
+menu	1280	light	0	figure.text-start	0	text-start	728	162.25	82	826.4688	20px	30px	0px	0px	0px	0px	48px	
+menu	1280	light	0	blockquote.blockquote > p	0		680	120	130	826.4688	20px	30px	24px	0px	0px	0px	0px	
+menu	1920	light	0	main > section.section:not(.section-module)	0	section	1920	679	0	359.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	1920	light	0	.col-lg-8 > section.section	0	section	848	561.75	312	359.7813	16px	24px	0px	48px	0px	0px	0px	
+menu	1920	light	0	.content.lead	0	content lead	848	164	312	359.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	1920	light	0	.content.lead p	0		848	28	312	359.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	1920	light	0	.content.lead p	1		848	84	312	439.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	1920	light	0	.content	0	content mt-3	1296	26.1875	312	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+menu	1920	light	0	.content	1	content lead	848	164	312	359.7813	20px	28px	0px	24px	0px	0px	0px	
+menu	1920	light	0	.content	2	content	848	201.5	312	547.7813	18px	25.2px	0px	24px	0px	0px	0px	
+menu	1920	light	0	.content	3	content	848	132.25	312	773.2813	18px	25.2px	0px	0px	0px	0px	0px	
+menu	1920	light	0	.content > p	0		848	28	312	359.7813	20px	28px	0px	0px	0px	0px	0px	
+menu	1920	light	0	.content > p	1		848	84	312	439.7813	20px	28px	24px	0px	0px	0px	0px	
+menu	1920	light	0	.content > p	2		848	201.5	312	547.7813	18px	25.2px	0px	0px	0px	0px	0px	
+menu	1920	light	0	figure.text-start	0	text-start	848	132.25	312	773.2813	20px	30px	0px	0px	0px	0px	48px	
+menu	1920	light	0	blockquote.blockquote > p	0		800	90	360	773.2813	20px	30px	24px	0px	0px	0px	0px	
+foglia-manager	375	light	0	main > section.section:not(.section-module)	0	section	375	1253.8125	0	472.1094	16px	24px	0px	32px	0px	0px	0px	
+foglia-manager	375	light	0	.col-lg-8 > section.section	0	section	351	1158.8125	12	535.1094	16px	24px	0px	32px	0px	0px	0px	
+foglia-manager	375	light	0	.content.lead	0	content lead	351	304	12	535.1094	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	375	light	0	.content.lead p	0		351	56	12	535.1094	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	375	light	0	.content.lead p	1		351	196	12	643.1094	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	375	light	0	.content	0	content mt-3	351	26.1875	12	180.4063	18px	25.2px	16px	0px	0px	0px	0px	
+foglia-manager	375	light	0	.content	1	content lead	351	304	12	535.1094	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	375	light	0	.content	2	content	351	478.5625	12	863.1094	18px	25.2px	0px	24px	0px	0px	0px	
+foglia-manager	375	light	0	.content	3	content	351	312.25	12	1365.6719	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	375	light	0	.content > p	0		351	56	12	535.1094	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	375	light	0	.content > p	1		351	196	12	643.1094	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	375	light	0	.content > p	2		351	478.5625	12	863.1094	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	375	light	0	figure.text-start	0	text-start	351	312.25	12	1365.6719	20px	30px	0px	0px	0px	0px	48px	
+foglia-manager	375	light	0	blockquote.blockquote > p	0		303	270	60	1365.6719	20px	30px	24px	0px	0px	0px	0px	
+foglia-manager	744	light	0	main > section.section:not(.section-module)	0	section	744	928.6875	0	616.7813	16px	24px	0px	32px	0px	0px	0px	
+foglia-manager	744	light	0	.col-lg-8 > section.section	0	section	516	833.6875	114	679.7813	16px	24px	0px	32px	0px	0px	0px	
+foglia-manager	744	light	0	.content.lead	0	content lead	516	220	114	679.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	744	light	0	.content.lead p	0		516	28	114	679.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	744	light	0	.content.lead p	1		516	140	114	759.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	744	light	0	.content	0	content mt-3	516	26.1875	114	236.4063	18px	25.2px	16px	0px	0px	0px	0px	
+foglia-manager	744	light	0	.content	1	content lead	516	220	114	679.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	744	light	0	.content	2	content	516	327.4375	114	923.7813	18px	25.2px	0px	24px	0px	0px	0px	
+foglia-manager	744	light	0	.content	3	content	516	222.25	114	1275.2188	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	744	light	0	.content > p	0		516	28	114	679.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	744	light	0	.content > p	1		516	140	114	759.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	744	light	0	.content > p	2		516	327.4375	114	923.7813	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	744	light	0	figure.text-start	0	text-start	516	222.25	114	1275.2188	20px	30px	0px	0px	0px	0px	48px	
+foglia-manager	744	light	0	blockquote.blockquote > p	0		468	180	162	1275.2188	20px	30px	24px	0px	0px	0px	0px	
+foglia-manager	834	light	0	main > section.section:not(.section-module)	0	section	834	779.9375	0	668.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	834	light	0	.col-lg-8 > section.section	0	section	696	644.9375	69	755.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	834	light	0	.content.lead	0	content lead	696	192	69	755.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	834	light	0	.content.lead p	0		696	28	69	755.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	834	light	0	.content.lead p	1		696	112	69	835.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	834	light	0	.content	0	content mt-3	696	26.1875	69	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+foglia-manager	834	light	0	.content	1	content lead	696	192	69	755.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	834	light	0	.content	2	content	696	226.6875	69	971.7813	18px	25.2px	0px	24px	0px	0px	0px	
+foglia-manager	834	light	0	.content	3	content	696	162.25	69	1222.4688	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	834	light	0	.content > p	0		696	28	69	755.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	834	light	0	.content > p	1		696	112	69	835.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	834	light	0	.content > p	2		696	226.6875	69	971.7813	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	834	light	0	figure.text-start	0	text-start	696	162.25	69	1222.4688	20px	30px	0px	0px	0px	0px	48px	
+foglia-manager	834	light	0	blockquote.blockquote > p	0		648	120	117	1222.4688	20px	30px	24px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	main > section.section:not(.section-module)	0	section	1024	773.3125	0	359.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	1024	light	0	.col-lg-8 > section.section	0	section	608	725.3125	44	359.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	1024	light	0	.content.lead	0	content lead	608	192	44	359.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	1024	light	0	.content.lead p	0		608	28	44	359.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	.content.lead p	1		608	112	44	439.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	.content	0	content mt-3	936	26.1875	44	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	.content	1	content lead	608	192	44	359.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	1024	light	0	.content	2	content	608	277.0625	44	575.7813	18px	25.2px	0px	24px	0px	0px	0px	
+foglia-manager	1024	light	0	.content	3	content	608	192.25	44	876.8438	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	.content > p	0		608	28	44	359.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	.content > p	1		608	112	44	439.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	.content > p	2		608	277.0625	44	575.7813	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	1024	light	0	figure.text-start	0	text-start	608	192.25	44	876.8438	20px	30px	0px	0px	0px	0px	48px	
+foglia-manager	1024	light	0	blockquote.blockquote > p	0		560	150	92	876.8438	20px	30px	24px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	main > section.section:not(.section-module)	0	section	1280	692.9375	0	359.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	1280	light	0	.col-lg-8 > section.section	0	section	728	644.9375	82	359.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	1280	light	0	.content.lead	0	content lead	728	192	82	359.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	1280	light	0	.content.lead p	0		728	28	82	359.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	.content.lead p	1		728	112	82	439.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	.content	0	content mt-3	1116	26.1875	82	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	.content	1	content lead	728	192	82	359.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	1280	light	0	.content	2	content	728	226.6875	82	575.7813	18px	25.2px	0px	24px	0px	0px	0px	
+foglia-manager	1280	light	0	.content	3	content	728	162.25	82	826.4688	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	.content > p	0		728	28	82	359.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	.content > p	1		728	112	82	439.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	.content > p	2		728	226.6875	82	575.7813	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	1280	light	0	figure.text-start	0	text-start	728	162.25	82	826.4688	20px	30px	0px	0px	0px	0px	48px	
+foglia-manager	1280	light	0	blockquote.blockquote > p	0		680	120	130	826.4688	20px	30px	24px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	main > section.section:not(.section-module)	0	section	1920	627	0	359.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	1920	light	0	.col-lg-8 > section.section	0	section	848	561.75	312	359.7813	16px	24px	0px	48px	0px	0px	0px	
+foglia-manager	1920	light	0	.content.lead	0	content lead	848	164	312	359.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	1920	light	0	.content.lead p	0		848	28	312	359.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	.content.lead p	1		848	84	312	439.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	.content	0	content mt-3	1296	26.1875	312	253.5938	18px	25.2px	16px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	.content	1	content lead	848	164	312	359.7813	20px	28px	0px	24px	0px	0px	0px	
+foglia-manager	1920	light	0	.content	2	content	848	201.5	312	547.7813	18px	25.2px	0px	24px	0px	0px	0px	
+foglia-manager	1920	light	0	.content	3	content	848	132.25	312	773.2813	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	.content > p	0		848	28	312	359.7813	20px	28px	0px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	.content > p	1		848	84	312	439.7813	20px	28px	24px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	.content > p	2		848	201.5	312	547.7813	18px	25.2px	0px	0px	0px	0px	0px	
+foglia-manager	1920	light	0	figure.text-start	0	text-start	848	132.25	312	773.2813	20px	30px	0px	0px	0px	0px	48px	
+foglia-manager	1920	light	0	blockquote.blockquote > p	0		800	90	360	773.2813	20px	30px	24px	0px	0px	0px	0px	

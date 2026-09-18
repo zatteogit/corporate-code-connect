@@ -1290,3 +1290,46 @@ della fascia che avevo composto da atomi.
 Le tre fasce `section-spit` sono ancora **composte da atomi**, non istanze di `mod-lancio`.
 Ora il modulo esiste e misura giusto, quindi lo scambio è possibile e sarebbe più fedele allo
 scopo della fase 3 — ma è lavoro a parte, e le fasce già chiudono fra −0,34 e +0,47.
+
+## Il corpo di `foglia-manager` e `menu` (18/09)
+
+Dodici fasce — due pagine per sei tele — più i tre buchi di library che le bloccavano.
+
+### I tre buchi
+
+| buco | com'è finito |
+|---|---|
+| la `contextual-share` da 39 «non esiste in Figma» | esisteva: `.atom-contextual-share` conteneva già la riga col bordo. Mancava `has-caption`, puntata sul frame `caption-wrap` |
+| `mod-contextual`: blocco `menu` a 578 contro 482 | la lista aveva 11 voci segnaposto invece di 9. Portata a 9 → 482, e la variante lg con `has-text=false` fa 633 come il kit. Modi `Layout` slegati (nessuna altezza si è mossa) |
+| manca lo stile del blockquote a 20 | tre stili nuovi: `body/lead-quote` (20, riga 30 esatta), `body/lead-quote-footer` (17,5), `body/lead-quote-cite` (14 / Bold, riga 21 esatta) |
+
+### Le variabili nuove
+
+Il gutter di questa riga è **48** (`gx-lg-6`), non 24: la colonna a 8 è 608 a lg, non 616.
+
+- `page/body-column/lg-4-gutter-48` — 351 · 516 · 696 · **280 · 340 · 400**
+- `page/body-column/lg-8-gutter-48` — 351 · 516 · 696 · **608 · 728 · 848**
+
+### Come si compone una fascia con due colonne di larghezza diversa e ordine invertito
+
+Il kit è `row.flex-lg-row-reverse.gx-lg-6`: il rail è **sopra** sotto lg e **a destra** da lg.
+Nessuna singola configurazione di auto-layout fa entrambe le cose, e le due colonne non sono
+pari (4/8), quindi `FILL` non basta. La forma che regge è:
+
+- **da lg**: riga `HORIZONTAL`, gap 48, figli `FIXED` con la larghezza legata ai due token —
+  prosa prima, rail dopo, che è l'ordine reso dal `row-reverse`;
+- **sotto lg**: riga `VERTICAL`, gap 0, figli `FILL` con il binding **rimosso** — rail prima,
+  prosa dopo, che è l'ordine del DOM.
+
+Comporre per tela lo consente: sono dodici frame indipendenti, non un componente.
+E l'altezza della fascia cade da sé: sotto lg è la **somma** delle due colonne (senza gap),
+da lg è il **massimo**. A xxl vince il rail (627 su manager, 679 su menu) e non la prosa.
+
+### Il prezzo dell'interlinea in pixel, misurato
+
+Un solo blocco di prosa è a 18 (gli altri sono 20, dove il 140 % dà 28 esatti). Con
+l'interlinea in pixel la scatola del TEXT arrotonda **per eccesso**: 19 righe rendono 479
+contro 478,5625. È tutto lo scarto delle dodici fasce (da +0,31 a +0,94, zero a xxl).
+In percentuale sarebbe stato −0,19 per riga, cioè **−3,56 a xs**: dieci volte tanto. La
+decisione del 18/09 (stile pubblicato in percentuale, pixel come override sulla prosa
+composta a mano) qui si paga bene.

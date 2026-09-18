@@ -1426,3 +1426,63 @@ questo no: due casi che sembravano identici e non lo erano.
 Prossimo passo: gli **11 corpi di pagina**. Le tre fasce `section-spit` restano composte da
 atomi; ora che `mod-lancio` esiste e misura giusto si potrebbero scambiare con istanze, ma è
 lavoro a parte e le fasce già chiudono fra −0,34 e +0,47.
+
+## 18/09 — i tre buchi del corpo manager/menu, e le dodici fasce
+
+**I tre buchi, chiusi.**
+
+1. La `contextual-share` da 39 non era una forma mancante. `.atom-contextual-share` (280×127)
+   conteneva **già** la riga da 39 col bordo sotto: i 127 di `foglia-educazione-finanziaria`
+   sono caption (40) + 24 + riga (39) + 24. Mancava solo una booleana, `has-caption`, puntata
+   sul frame `caption-wrap` e non sul TEXT. Il margine sotto resta un override di istanza,
+   perché nel kit sono due classi diverse (`my-4` in fef, `mb-md-4` in manager e menu) e non
+   un token responsive. Lezione: prima di dichiarare una forma assente, guardare se quella
+   presente la contiene.
+2. `mod-contextual` faceva 578 sul blocco `menu` contro i 482 del kit perché la sua lista
+   aveva **11** voci segnaposto invece di 9 (578 = 26 + 24 + 11×24 + 10×24 + 24). Portata a 9:
+   il blocco fa 482 e la variante lg con `has-text=false` fa **633** esatti come il kit.
+   Slegati anche i due modi `Layout` appuntati — e le altezze non si sono mosse di un pixel,
+   quindi l'appuntamento era trappola pura: niente, dentro, consumava `Layout`. Resta aperto
+   il `FIXED` a 280 della variante, che servirà alla fascia di `fef` (CODA 4.104).
+3. Tre stili di testo nuovi per la citazione, tutti in percentuale al 150 %:
+   `body/lead-quote` (20 / Light Italic → riga **30** esatta), `body/lead-quote-footer`
+   (17,5) e `body/lead-quote-cite` (14 / **Bold** → riga **21** esatta). Il `cite` non è
+   `body/body-extrasmall-strong`, che è 600 e 155 %. L'icona di apertura non è nel set di
+   icone: è `dist/assets/core/images/generic/icon-blockquote.svg`, ricreata come vettore con
+   `createNodeFromSvg` e legata a `colors/primary/30`.
+
+**Le dodici fasce** (`foglia-manager` e `menu`, sei tele ciascuna) sono composte e collaudate.
+Struttura, variabili nuove e collaudo in `scratchpad/fase3/corpo-manager-menu.md`. In sintesi:
+
+| | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| fascia, manager | +0,44 | +0,56 | +0,31 | +0,94 | +0,31 | **0** |
+| fascia, menu | +0,44 | +0,56 | +0,31 | +0,94 | +0,31 | **0** |
+| pagina, manager | +0,24 | +0,38 | +0,73 | +1,36 | +0,73 | +0,42 |
+| pagina, menu | +0,24 | +0,38 | +0,73 | +1,36 | +0,73 | +0,42 |
+
+Lo scarto è **tutto e solo** l'arrotondamento per eccesso della scatola del TEXT a 18 con
+interlinea in pixel (19 righe: 479 contro 478,5625). In percentuale sarebbe stato −3,56 a xs.
+A xxl entrambe chiudono a zero, perché lì l'altezza la detta il rail — fatto di misure
+intere — e non la prosa.
+
+**Trappola nuova, e costosa.** Cambiare `layoutMode` **non** scambia
+`primaryAxisSizingMode` e `counterAxisSizingMode`. Clonando la fascia da lg a xs e mettendo
+la riga in `VERTICAL`, il `FIXED` dell'asse orizzontale è diventato il `FIXED` di quello
+verticale: la riga leggeva `HUG/FIXED` e l'altezza era congelata all'istante del cambio —
+1207,25 invece di 1254,25 a xs, 997 invece di 780,25 a md. Nessun errore, solo numeri
+sbagliati, e le ri-letture in chiamate separate confermavano il numero sbagliato (non era
+staleness). Dopo ogni cambio di `layoutMode` vanno riscritti **entrambi** i `layoutSizing*`.
+
+**Due variabili nuove di `Layout`**, perché il gutter di questa riga è 48 (`gx-lg-6`) e non 24:
+`page/body-column/lg-4-gutter-48` (351 · 516 · 696 · 280 · 340 · 400) e
+`page/body-column/lg-8-gutter-48` (351 · 516 · 696 · 608 · 728 · 848).
+
+**Segnaposto rimasti: 6 pagine, 14 fasce** (censiti sui 60 frame, non stimati).
+`comunicati` 3 (indici 2, 4, 6) · `sub-investitori` 1 (indice 4, il grafico) ·
+`sub-sostenibilita` 2 (4 a tutte le tele, 6 **solo da lg**) · `fef` 1 (2) ·
+`foglia-comunicati` 1 (2) · `foglia-customerexp` 6 (3, 5, 9, 11, 13, 15).
+`index`, `footer`, `foglia-manager` e `menu` non ne hanno più.
+Il prossimo blocco naturale è la fascia di `fef`, che riusa tutto quello che si è appena
+fatto (rail + prosa + blockquote) e chiede solo di legare la larghezza del rail di
+`mod-contextual`.

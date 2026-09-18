@@ -87,3 +87,79 @@ Verifica a 834: 192 + 24 + 226,6875 + 24 + 162,25 + 16 = **644,9375** ✓
 3. **Lo stile del blockquote a 20.** `body/body-quote` è **16**, e quello combacia col
    blockquote *dentro la card* (`class="blockquote card-text fs-base"`, due usi). Quello nella
    figure è **20**: serve uno stile in più.
+
+---
+
+## Composto (18/09) — dodici fasce
+
+### Cosa mancava, e com'è finita
+
+1. **La share da 39** non era una forma mancante: `.atom-contextual-share` conteneva già la
+   riga da 39 col bordo sotto. Mancava la booleana **`has-caption`** (puntata sul frame
+   `caption-wrap`, non sul TEXT). Il margine sotto è un override di istanza — nel kit è
+   `my-4` (24 sempre) in fef e `mb-md-4` (0 sotto md, 24 da md) in manager e menu: due classi
+   diverse, non un token responsive.
+2. **`mod-contextual`**: la lista del blocco `menu` era di **11** voci segnaposto contro le
+   **9** del kit. Portata a 9 → il blocco fa **482** e la variante lg con `has-text=false`
+   fa **633**, come il kit. I due modi `Layout` appuntati sono stati slegati e le altezze
+   non si sono mosse: niente dentro consumava `Layout`. Resta aperto il `FIXED` a 280 della
+   variante (v. CODA 4.104), che serve alla fascia di `fef`.
+3. **Gli stili della citazione**: `body/lead-quote` (20 / Light Italic / 150 % → riga **30**
+   esatta), `body/lead-quote-footer` (17,5 / 150 %) e `body/lead-quote-cite`
+   (14 / **Bold** / 150 % → riga **21** esatta). L'icona di apertura è
+   `generic/icon-blockquote.svg`, ricreata come vettore e legata a `colors/primary/30`.
+
+### Struttura in Figma
+
+```
+fascia (VERTICAL, FILL/HUG, centrata)
+  row  (FIXED = page/row-content-width)
+    │  da lg: HORIZONTAL, gap 48, prosa poi rail (il kit è flex-lg-row-reverse)
+    │  sotto lg: VERTICAL, gap 0, rail poi prosa
+    ├ col-12 col-lg-8   FIXED = page/body-column/lg-8-gutter-48 · pad-bottom 32 (xs/sm) | 48 (da md)
+    │   └ section > .section-wrap  (gap 24, pad-bottom 16)
+    │       ├ .content.lead        gap 52 (24 di margine + una riga vuota da 28 per il <br />)
+    │       ├ .content             un TEXT a 18, interlinea in PIXEL 25,1875
+    │       └ figure.text-start    pad-left 48, icona assoluta a (0,0) da 17,6
+    │           ├ blockquote       pad-bottom 16
+    │           └ figcaption       pad 2,625 sopra e sotto attorno al cite
+    └ col-12 col-lg-4   FIXED = page/body-column/lg-4-gutter-48 · pad-bottom 24 (mb-4)
+        └ .contextual-wrap  gap 24
+            ├ .contextual-object   spento sotto lg (d-none d-lg-block)
+            │   ├ img-wrap         pad-bottom 16, foto 4:5 con rapporto bloccato, raggio corner/smooth
+            │   └ .d-flex          gap 8 — nome + ruolo: acceso su menu, spento su foglia-manager
+            └ .atom-contextual-share   has-caption=false, pad-bottom 0 (xs/sm) | 24 (da md)
+```
+
+Due variabili nuove di `Layout`, perché il gutter qui è **48** (`gx-lg-6`) e non 24:
+`page/body-column/lg-4-gutter-48` (351 · 516 · 696 · 280 · 340 · 400) e
+`page/body-column/lg-8-gutter-48` (351 · 516 · 696 · 608 · 728 · 848).
+
+### Collaudo
+
+| | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| **foglia-manager** | +0,44 | +0,56 | +0,31 | +0,94 | +0,31 | **0** |
+| **menu** | +0,44 | +0,56 | +0,31 | +0,94 | +0,31 | **0** |
+| pagina, manager | +0,24 | +0,38 | +0,73 | +1,36 | +0,73 | +0,42 |
+| pagina, menu | +0,24 | +0,38 | +0,73 | +1,36 | +0,73 | +0,42 |
+
+Lo scarto è **solo** l'arrotondamento per eccesso della scatola del TEXT a 18 con interlinea
+in pixel: 19 righe rendono 479 contro 478,5625, 11 righe 278 contro 277,0625. In percentuale
+sarebbe stato −3,56 a xs (0,19 per riga x 19). A xxl entrambe chiudono a **zero**, perché lì
+vince il rail — che è fatto di misure intere — e non la prosa.
+
+### I numeri di `menu` (misurati, il rail ha 52 in più da lg)
+
+| | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| **fascia** | 1253,8125 | 928,6875 | 779,9375 | 773,3125 | 692,9375 | **679** |
+| rail (`.contextual-wrap`) | 39 | 39 | 63 | 505 | 580 | 655 |
+| rail, colonna (+ `mb-4`) | 63 | 63 | 87 | 529 | 604 | **679** |
+| nome + ruolo (`.d-flex.gap-2`) | — | — | — | 52 | 52 | 52 |
+
+Il blocco nome + ruolo è **52** a ogni tela: caption 20 (16/125 %, colore #5D5E61) + 8 di
+`gap-2` + span 24 (16/150 %). Da lg è il rail a dettare l'altezza della fascia su `menu` a
+xl e xxl? No: a lg e xl vince ancora la prosa (773,31 e 692,94 contro 529 e 604), a **xxl**
+vince il rail (679 contro 609,75). Su `foglia-manager`, senza quel blocco, a xxl il rail fa
+627 e vince comunque.
