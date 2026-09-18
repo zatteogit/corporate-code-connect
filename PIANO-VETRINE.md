@@ -1,0 +1,143 @@
+# Blocco vetrine — le famiglie contro i loro provini
+
+Decisione dell'utente del 18/09. È il passo che l'ordine di lavoro del 17/09 prevedeva
+(«fondamenta → famiglie contro le vetrine `docs/ui-*.shtml` → pagine») e che abbiamo
+scavalcato andando dritti alle pagine.
+
+## Perché serve, dopo che le pagine tornano
+
+Le dieci pagine esercitano **una combinazione per componente**: quella che il kit usa lì.
+Il collaudo delle altezze di pagina quindi non dice niente su tutto il resto della matrice —
+stati, temi, tipi, dimensioni. I provini della vetrina invece **sono** la matrice: il provino
+dei bottoni mostra 6 tipi × 4 blocchi, quello del form mostra gli stati, quello dei bottoni in
+tema scuro mostra un asse che nelle pagine non compare mai.
+
+Prima famiglia fatta, e la prova: il bottone è il componente più usato della library (855
+istanze nelle sole pagine) e dalle pagine risultava giusto. Contro i suoi cinque provini sono
+usciti quattro difetti, tutti in zone che nessuna pagina tocca.
+
+## Metodo
+
+1. **Misura del kit**: `misura_elementi.mjs --provini=<include-id>`, che risolve l'involucro
+   del provino da sé (il viewer del kit lo sceglie con un condizionale sulla QUERY_STRING che
+   `ssi_inline.mjs` non valuta). Con `--temi=light,dark` misura lo stesso provino nei due temi.
+2. **Lettura del componente**: tutte le varianti, con fill, stroke, padding e i **legami di
+   variabile**, non solo i valori.
+3. **Confronto per matrice**, non per campione: la tavola di verità del kit contro quella di
+   Figma, cella per cella.
+4. **Prima di correggere un token condiviso, si contano i consumatori** (CODA 4.178) e si legge
+   la descrizione: dove la library ha preso una decisione coerente che il kit non contraddice,
+   il rilievo resta un rilievo e non diventa una correzione.
+5. Rastrello e ri-censimento delle 54 tavole dopo ogni lotto.
+
+⚠ Gli stati `hover` non si misurano dal DOM: la sonda non può simulare il puntatore. Si leggono
+le regole CSS (`--bs-btn-hover-*`) e si confrontano con le varianti `state=hover`.
+
+## La mappa: 67 frammenti, 47 provini, 17 vetrine
+
+| vetrina | provini | componente Figma | stato |
+|---|---|---|---|
+| ui-button | 5 | `comp-standard-button` [36] | **fatta il 18/09** |
+| ui-cards | 9 (+ 13 casi) | `comp-card-simple-text`, `-reactive`, `comp-card-link`, `comp-card-portrait` [11], `comp-card-icon` [6], `comp-card-mini` | da fare |
+| ui-module | 8 | `mod-intro-boxed`, `mod-intro-background`, `.atom-intro-boxed-element` [9], `.atom-intro-photo-element` [7] | da fare |
+| ui-form | 4 | `comp-input-field` [36], `comp-select` [14], `comp-selection`, `comp-text-area` [12], `.atom-checkbox-item` [10], `.atom-radio-item` [10] | da fare — **gli stati non sono mai stati collaudati** |
+| ui-content | 4 | (prosa: non è un componente) + `mod-lancio` | da fare |
+| ui-carousel | 2 | `mod-cardset-carousel` [10], `mod-gallery` | da fare |
+| ui-contextual | 3 | `mod-contextual` [2], `.atom-contextual-*` | da fare |
+| ui-visual | 2 | `mod-visual-minimal` [3] | da fare |
+| ui-tabs | 2 | `.atom-nav-tabs` [3], `.atom-list-toggle` | **appena costruiti** (18/09) |
+| ui-paths | 2 | `.atom-breadcrumbs`, `comp-navigazione-pager` | da fare — **la paginazione non è mai stata collaudata** |
+| ui-masonry | 1 | `mod-masonry-gallery` | da fare — **mai collaudato, e nel kit è spento in tutte le pagine** |
+| ui-tabelle | 1 | `mod-tabella` [4] | da fare |
+| ui-timeline | 1 | `mod-v-steps`, `.atom-v-steps` [6] | da fare |
+| ui-accordion | 1 | `.atom-accordion-element` [2], `mod-accordion` | da fare — **mai collaudato** |
+| ui-box | 1 | — | **buco**: il rack del kit non è in Figma (CODA 4.4) |
+| ui-modal | 1 | — | **buco**: nessun componente modale |
+| (non citato) | 1 | — | **buco**: `uiscrollablebutton0001`, una variante di carosello che nessuna vetrina cita |
+
+Più due forme note come mancanti: il bottone **solo icona** (`btn-cta`, 46×46 e 38×38, oggi
+aggirato con un `FIXED 38` sulle istanze, CODA 4.11) e i rapporti **21:9** e **21:5** della card
+ritratto (CODA 4.5).
+
+## Ordine proposto
+
+1. ~~**bottoni**~~ — fatta. Il componente più usato: se sbaglia lui, sbaglia tutto.
+2. **form** — la matrice più grande mai verificata (36 varianti di campo, più select, textarea,
+   check e radio) e l'unico provino che mostra gli **stati**.
+3. **card** — nove provini e tredici casi, la famiglia più numerosa.
+4. **accordion, paginazione, masonry** — tre componenti che esistono e non sono mai stati
+   misurati contro niente.
+5. **moduli intro, contenuto, carosello, contestuale, visual, tabelle, timeline** — già
+   esercitati dalle pagine: qui si cerca la parte di matrice che le pagine non toccano.
+6. **i tre buchi** (rack, modale, scrollable button) e le due forme mancanti: costruire o
+   dichiarare fuori perimetro.
+
+---
+
+## 1. Bottoni — fatta il 18/09
+
+Cinque provini: `uibutton0001` (6 tipi × 4 blocchi: button/href × default/disabled),
+`uibutton0002` (solo icona), `uibutton0003` (sm), `uibutton0004` (con icona),
+`uibutton0005` (tema scuro).
+
+### La tavola di verità del kit, misurata sul DOM
+
+Geometria: **le altezze sono dichiarate**, non derivate dal padding — `.btn { height: 2.875rem }`
+= **46** e `.btn.btn-sm { height: 2.375rem }` = **38**, esattamente come per i campi del form.
+Padding 6/14 (default) e 6/12 (sm), più 2 di bordo: l'inserto è **8/16** e **8/14**, che è quello
+che Figma dichiara come padding con gli stroke esclusi dal layout. **Le due codifiche
+coincidono al pixel.** Raggio 32, testo 20/600/30 e 16/600/24.
+
+| tipo | fondo | testo | bordo |
+|---|---|---|---|
+| primary | `#03338F` | `#FFF` | `#03338F` |
+| primary-accent | `#EEDC00` | `#03338F` | `#EEDC00` |
+| primary-basic | `#C5CEE1` | `#03338F` | `#C5CEE1` |
+| secondary | trasparente | `#03338F` | `#03338F` |
+| tertiary | trasparente | `#03338F` | trasparente |
+| link | trasparente | `#03338F` | nessuno (`border-width: 0`, padding `6px 0`) |
+
+**Il disabilitato collassa tutti e sei i tipi** nello stesso fantasma: fondo trasparente, testo
+e icona `#C6C6C9`, bordo trasparente (`.btn[disabled]`, core.css:17440). Vale anche per l'`a`
+con la classe `.disabled`.
+
+**Tema scuro**: primary si inverte (fondo bianco, testo blu), secondary/tertiary/link passano a
+bianco, accent e basic **non cambiano**, il disabilitato **non cambia** — la regola del
+disabilitato non è dentro nessun selettore di tema.
+
+### Cosa è risultato giusto
+
+Tutte e 36 le varianti in **luce**: tipi, fondi, testi, bordi, stati. I colori **sono legati** a
+token di `Theme` (`atom-button/surface/*`, `atom-label/*`, `atom-button/icon/*`), quindi il tema
+scuro esiste davvero e non è dipinto a mano. Il disabilitato ricolora anche l'icona. Il gap
+dell'icona è 4 come il kit, l'icona è 24×24. La geometria 46/38 combacia.
+
+### Quattro correzioni
+
+1. **`atom-label/disabled`, modo scuro**: valeva `#AAABAE`. Il kit non tematizza il
+   disabilitato — `#C6C6C9` in luce e in scuro, misurato sul DOM di `uibutton0005` — e su fondo
+   scuro `#AAABAE` ha **meno** contrasto, non più. Portato a `#C6C6C9`.
+2. **`atom-button/icon/disabled`, modo scuro**: valeva `#909194`, stessa storia, stessa
+   correzione. (Consumatori dei due token: 19, di cui 12 su `comp-standard-button` e 7 su
+   `.comp-pill-button`, che è ritirato.)
+3. **`type=link, state=hover`**: mancava il sottolineato. Il kit ha
+   `.btn.btn-link:hover { text-decoration: underline }`. Messo su entrambe le dimensioni.
+4. **`type=primary-accent, size=sm, state=hover`**: portava **due fill identici** sovrapposti.
+   Ridotto a uno.
+
+Rastrello su 3901 TEXT e ri-censimento: **zero frame mossi**.
+
+### Due rilievi che non ho corretto, e perché
+
+Sono i casi in cui il kit dice una cosa e la library ne ha decisa un'altra **in modo coerente**,
+quindi non sono errori da chiudere in autonomia.
+
+- **`atom-button/border/default`, modo scuro** vale `#F2F8FF` (`colors/subtle/97`) dove il kit
+  mette `#fff` sul bordo del secondary in scuro. Ha **43 consumatori** (rail, elementi di intro,
+  controlli del carosello), e il kit ne ancora due: cambiarlo per quei due sposterebbe gli altri
+  quarantuno.
+- **L'hover in scuro di tutta la famiglia**: `atom-label/hover`, `atom-button/border/hover` e
+  `atom-button/icon/hover` valgono in scuro `colors/primary/60` = `#C5CEE1`, dove il kit — che
+  in scuro **non ridefinisce l'hover** — resterebbe su `#4270E4`. Non è una svista: è la stessa
+  scelta applicata a tre token, e su fondo scuro `#C5CEE1` si legge dove `#4270E4` no.
+  Se la scelta è voluta va scritta nelle descrizioni; se non lo è, si allinea al kit.

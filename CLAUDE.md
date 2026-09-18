@@ -637,6 +637,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `card-portrait` sta sopra una foto e il kit non le dà override di dark, quindi il token di
   `Theme` porta lo stesso valore nei due modi. Due modi identici sembrano un errore: la
   descrizione deve dire che coincidono per costruzione.
+- **Le altezze dei bottoni sono dichiarate**, come quelle dei campi del form:
+  `.btn { height: 2.875rem }` = 46 e `.btn.btn-sm { height: 2.375rem }` = 38. Vale anche per
+  `btn-link`, che con `border-width: 0` e padding `6px 0` sembrerebbe 42. E non si misura
+  un bottone dentro un `.btn-container`: è flex e stira i figli all'altezza del più alto.
+- **Il disabilitato del kit collassa tutti e sei i tipi di bottone** (fondo trasparente,
+  testo e icona `#C6C6C9`, bordo trasparente) e **non sta dentro nessun selettore di tema**:
+  identico in luce e in scuro.
+- **Il provino della vetrina è la matrice, la pagina è una cella.** Il collaudo delle
+  altezze di pagina esercita **una** combinazione per componente: stati, temi e tipi restano
+  fuori. Il bottone tornava da 855 istanze e contro i suoi cinque provini ha dato quattro
+  difetti. Il blocco è in `PIANO-VETRINE.md`.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
