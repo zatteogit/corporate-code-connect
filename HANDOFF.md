@@ -1701,3 +1701,55 @@ quattro. Prima di chiudere una fascia vanno rilette le `componentProperties`, no
 
 **Restano due pagine e sette fasce**: `foglia-customerexp` 6 (fasce 3, 4, 6, 7, 8, 9) e la barra
 a pillole di `index`, ferma sulla decisione della CODA 4.29.
+
+---
+
+## 18/09 — `foglia-customerexp` chiusa: le dieci pagine del kit sono composte
+
+Sei fasce in una volta, e sono le più varie del kit.
+
+- **Fascia 3** — prosa lunga con h2/h3/h4, paragrafi e due elenchi. La regola che la governa è
+  `.content h3:not(:first-child) { padding-top: 3rem }`, che diventa `1rem` quando il titolo apre
+  un `.content` che ne segue un altro: 48 dentro il blocco, 16 all'inizio del successivo.
+  +8,30 … +10,42, tutto arrotondamento per TEXT.
+- **Fascia 4** — la tabella del Consiglio di Amministrazione, **cinque** colonne non uguali.
+  Seconda tabella, seconda coppia di main dedicate, sei variabili nuove `page/figure-table-cda/*`.
+  Le due colonne con le icone check/close sono **INSTANCE_SWAP**: dentro un'istanza non si
+  aggiungono né si tolgono figli, quindi l'icona deve stare sulla main e l'istanza sceglie quale.
+  **+0,22 … +0,63** a tutte e sei le tele, con le righe della tabella esatte a ogni larghezza.
+- **Fascia 6** — due `card-icon` in `col-md-6` dentro `col-lg-8 offset-lg-2`. Il pavimento
+  `mod-lancio/col-min-width` è stato rinominato **`page/two-columns/stack-floor-in-column`**:
+  ora serve due contesti e il valore (280) sta nell'intersezione delle due finestre.
+- **Fascia 7** — prosa, un `ul.list-file` e due blocchi di note. Nel kit l'icona del file sta
+  **fuori** dalla scatola della voce: la `ul` rientra di 28, la `li` sta a +28 e il `::before` da 24
+  è a −32 dalla voce.
+- **Fascia 8** — `module-display.concept-photo`: **non esiste in library**, né fra i `mod-*` né fra
+  gli atomi. Composta a mano (foto a tutta larghezza, titolo in colonna, cerchio da 168 con
+  l'icona ricreata da SVG): **zero esatto** a tutte e sei le tele.
+- **Fascia 9** — due `.content.fs-base`: **zero esatto** a tutte e sei.
+
+**Una trappola nuova che vale la pena ricordare.** La cella di tabella in Figma si addebita
+**due** bordi dove il `border-collapse` del browser ne condivide uno. Su una colonna stretta
+(75,16) il testo aveva 49,16 invece di 51,16 e «Indip.» — che in Figma misura 50 — andava a capo:
+l'intestazione faceva 80 invece di 53 e la fascia era **+27** a xs e sm. Si compensa sulla cella
+(padding orizzontale a 10 sulle due colonne strette), non sul token: `strokesIncludedInLayout`
+non si tocca, perché è quello a dare i 53 di altezza.
+
+**Stato della fase 3**: dieci pagine su dieci, sessanta frame, un solo segnaposto rimasto — la
+barra a pillole di `index`, ferma sulla decisione della CODA 4.29.
+
+| pagina | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| index | −5,25 | −4,13 | −3,28 | −2,23 | −2,47 | −2,14 |
+| sub-investitori | v. 4.139 | | | | | |
+| sub-sostenibilita | −2,52 | −2,54 | −1,69 | −3,34 | −3,16 | −2,97 |
+| foglia-customerexp | +12,32 | +5,39 | −18,22 | +12,55 | +13,53 | +13,98 |
+| foglia-manager | −0,19 | −0,18 | +0,42 | +0,42 | +0,42 | +0,42 |
+| foglia-educazione-finanziaria | −3,53 | −1,16 | −2,39 | −3,28 | −1,64 | −0,98 |
+| foglia-comunicati | +6,48 | +5,88 | +7,23 | +7,91 | +7,91 | +7,78 |
+| comunicati | −3,47 | −2,31 | −1,73 | −1,55 | −1,36 | −1,17 |
+| menu | −0,19 | −0,18 | +0,42 | +0,42 | +0,42 | +0,42 |
+
+**Restano aperti due scarti pre-esistenti su `foglia-customerexp`**: la fascia 1 a sm e md
+(−32,59 e −31,78, il rapporto della foto della CODA 4.57) e la fascia 5 a sm (+26,23). Nessuno
+dei due nasce dalle fasce composte adesso.

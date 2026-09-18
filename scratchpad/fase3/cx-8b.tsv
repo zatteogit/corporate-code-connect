@@ -1,0 +1,43 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	background-color	color	font-size	line-height	font-weight	border-radius	box-shadow	gap	errore
+foglia-customerexp	375	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	375	481.2188	0	8306.1094	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	16px	24px	400	0px	none	normal	
+foglia-customerexp	375	light	0	.module-display .module-heading h2	0	heading fw-medium	319	109.2188	28	8338.1094	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	28px	36.4px	500	0px	none	normal	
+foglia-customerexp	375	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	103.5	8553.3281	rgb(255, 255, 255)	rgb(93, 94, 97)	16px	20.8px	600	50%	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	normal	
+foglia-customerexp	375	light	0	.module-display .box-rack span.h4	0	h4 m-0 text-center text_neutral_40	152	52	111.5	8624.9219	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	20px	26px	500	0px	none	normal	
+foglia-customerexp	375	light	0	.module-display .box-rack a	0	stretched-link	49.875	20.7969	162.5625	8680.9219	rgba(0, 0, 0, 0)	rgb(0, 71, 187)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	375	light	0	.module-display .box-rack img	0	img-fluid	48	48	163.5	8572.9219	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	375	light	0	.module-display::before	0														pseudo assente
+foglia-customerexp	744	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	744	444.8125	0	6952.5313	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	16px	24px	400	0px	none	normal	
+foglia-customerexp	744	light	0	.module-display .module-heading h2	0	heading fw-medium	484	72.8125	130	6984.5313	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	28px	36.4px	500	0px	none	normal	
+foglia-customerexp	744	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	288	7163.3438	rgb(255, 255, 255)	rgb(93, 94, 97)	16px	20.8px	600	50%	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	normal	
+foglia-customerexp	744	light	0	.module-display .box-rack span.h4	0	h4 m-0 text-center text_neutral_40	152	52	296	7234.9375	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	20px	26px	500	0px	none	normal	
+foglia-customerexp	744	light	0	.module-display .box-rack a	0	stretched-link	49.875	20.7969	347.0625	7290.9375	rgba(0, 0, 0, 0)	rgb(0, 71, 187)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	744	light	0	.module-display .box-rack img	0	img-fluid	48	48	348	7182.9375	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	744	light	0	.module-display::before	0														pseudo assente
+foglia-customerexp	834	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	834	400	0	6138.3906	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	16px	24px	400	0px	none	normal	
+foglia-customerexp	834	light	0	.module-display .module-heading h2	0	heading fw-medium	244	182.0313	85	6243.375	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	28px	36.4px	500	0px	none	normal	
+foglia-customerexp	834	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	509	6354.3906	rgb(255, 255, 255)	rgb(93, 94, 97)	16px	20.8px	600	50%	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	normal	
+foglia-customerexp	834	light	0	.module-display .box-rack span.h4	0	h4 m-0 text-center text_neutral_40	152	52	517	6425.9844	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	20px	26px	500	0px	none	normal	
+foglia-customerexp	834	light	0	.module-display .box-rack a	0	stretched-link	49.875	20.7969	568.0625	6481.9844	rgba(0, 0, 0, 0)	rgb(0, 71, 187)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	834	light	0	.module-display .box-rack img	0	img-fluid	48	48	569	6373.9844	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	834	light	0	.module-display::before	0														pseudo assente
+foglia-customerexp	1024	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	1024	400	0	6042.7344	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	16px	24px	400	0px	none	normal	
+foglia-customerexp	1024	light	0	.module-display .module-heading h2	0	heading fw-medium	344	109.2188	60	6184.125	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	28px	36.4px	500	0px	none	normal	
+foglia-customerexp	1024	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	724	6258.7344	rgb(255, 255, 255)	rgb(93, 94, 97)	16px	20.8px	600	50%	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	normal	
+foglia-customerexp	1024	light	0	.module-display .box-rack span.h4	0	h4 m-0 text-center text_neutral_40	152	52	732	6330.3281	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	20px	26px	500	0px	none	normal	
+foglia-customerexp	1024	light	0	.module-display .box-rack a	0	stretched-link	49.875	20.7969	783.0625	6386.3281	rgba(0, 0, 0, 0)	rgb(0, 71, 187)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	1024	light	0	.module-display .box-rack img	0	img-fluid	48	48	784	6278.3281	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	1024	light	0	.module-display::before	0														pseudo assente
+foglia-customerexp	1280	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	1280	400	0	5399.0469	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	16px	24px	400	0px	none	normal	
+foglia-customerexp	1280	light	0	.module-display .module-heading h2	0	heading fw-medium	419	109.2188	98	5540.4375	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	28px	36.4px	500	0px	none	normal	
+foglia-customerexp	1280	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	942	5615.0469	rgb(255, 255, 255)	rgb(93, 94, 97)	16px	20.8px	600	50%	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	normal	
+foglia-customerexp	1280	light	0	.module-display .box-rack span.h4	0	h4 m-0 text-center text_neutral_40	152	52	950	5686.6406	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	20px	26px	500	0px	none	normal	
+foglia-customerexp	1280	light	0	.module-display .box-rack a	0	stretched-link	49.875	20.7969	1001.0625	5742.6406	rgba(0, 0, 0, 0)	rgb(0, 71, 187)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	1280	light	0	.module-display .box-rack img	0	img-fluid	48	48	1002	5634.6406	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	1280	light	0	.module-display::before	0														pseudo assente
+foglia-customerexp	1920	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	1920	400	0	5211.7969	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	16px	24px	400	0px	none	normal	
+foglia-customerexp	1920	light	0	.module-display .module-heading h2	0	heading fw-medium	384	109.2188	328	5353.1875	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	28px	36.4px	500	0px	none	normal	
+foglia-customerexp	1920	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	1352	5427.7969	rgb(255, 255, 255)	rgb(93, 94, 97)	16px	20.8px	600	50%	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	normal	
+foglia-customerexp	1920	light	0	.module-display .box-rack span.h4	0	h4 m-0 text-center text_neutral_40	152	52	1360	5499.3906	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	20px	26px	500	0px	none	normal	
+foglia-customerexp	1920	light	0	.module-display .box-rack a	0	stretched-link	49.875	20.7969	1411.0625	5555.3906	rgba(0, 0, 0, 0)	rgb(0, 71, 187)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	1920	light	0	.module-display .box-rack img	0	img-fluid	48	48	1412	5447.3906	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	16px	20.8px	600	0px	none	normal	
+foglia-customerexp	1920	light	0	.module-display::before	0														pseudo assente

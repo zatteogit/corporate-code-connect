@@ -1,0 +1,5 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	background-color	background-image	opacity	mix-blend-mode	errore
+foglia-customerexp	1024	light	0	.module-display .img-module	0	img-module	536	300	444	6074.7344	rgba(0, 0, 0, 0)	none	1	normal	
+foglia-customerexp	1024	light	0	.module-display .img-module::after	0										pseudo assente
+foglia-customerexp	1024	light	0	.module-display .picture-wrap	0	picture-wrap	536	0	444	6074.7344	rgba(0, 0, 0, 0)	none	1	normal	
+foglia-customerexp	1024	light	0	.module-overlay::after	0										pseudo assente
