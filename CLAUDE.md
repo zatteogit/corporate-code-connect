@@ -513,6 +513,34 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   100,75 su `foglia-customerexp`). E attenzione: **l'interlettera sopravvive allo stacco dello
   stile**, quindi un TEXT che ha ricevuto `body/body-default` e poi un `fontSize`/`lineHeight` crudo
   se la porta dietro anche senza stile.
+- **Dentro una scatola a misura fissa l'altezza di pagina non collauda niente.** La banda
+  chiara di `comp-card-portrait` era 113 invece di 102 e il totale di `index` non si muoveva,
+  perché la card è a rapporto bloccato. Dove una scatola è `FIXED` o a rapporto, il contenuto
+  si verifica **guardandolo**, non sommandolo.
+- **`minHeight` è un pavimento che non si dichiara**: un frame può leggere
+  `layoutSizingVertical: 'HUG'`, avere figli e padding che fanno 102, e rispondere 113. Prima
+  di dare torto a un HUG si legge `minHeight`.
+- **Una booleana dichiarata sul set non fa niente se non è puntata a un nodo.**
+  `is-carousel` esisteva con default `false` e i controlli del carosello si vedevano su 5
+  varianti perché nessun nodo portava il riferimento. Per sapere se una proprietà governa
+  qualcosa si leggono i `componentPropertyReferences` sui nodi della **variante**, non il
+  valore sull'istanza.
+- **Su un figlio di istanza `resize()` passa senza fare niente e `x` solleva
+  `relative-transform`**: è l'estensione della regola su `width`/`minWidth`/`layoutMode`.
+  La geometria di un figlio di istanza si cambia **solo** sul componente.
+- **Il modo `Layout` appuntato si censisce, non si presume.** Un giro su tutti i nodi dei
+  frame di pagina che appuntano un modo diverso da quello della pagina costa una chiamata e
+  trova quello che le altezze non mostrano: la variante `breakpoint=lg` dell'intro fotografica
+  teneva il `container` a 960 invece di 1140 e 1320. Si pulisce **solo** la collection
+  `Layout`: il pin di `Theme` regge il tema scuro dell'overlay.
+- **Il fondo del `body` del kit è `#FDFDFD`** (`colors/neutral/99`, Semantic), non bianco:
+  vale per ogni frame di pagina.
+- **La verifica visiva è un passaggio a sé, non un contorno del collaudo.** Scatti del kit a
+  scala 1 (`scatta_pagine.mjs`) contro export dei frame (`get_screenshot` con `maxDimension`
+  = altezza del frame, che dà scala 1), affiancati per fascia. ⚠ La riduzione del montaggio
+  inganna: la fascia filtri di `comunicati` *sembrava* rientrata di 40 per lato ed era
+  identica. Ogni sospetto si misura prima di chiamarlo difetto. E le foto del kit sono
+  rettangoli grigi (`eager.mjs`): quelle aree non si confrontano.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
