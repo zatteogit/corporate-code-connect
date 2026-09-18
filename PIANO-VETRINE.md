@@ -421,3 +421,75 @@ Decomposto addendo per addendo sulla card eventi a 1024:
   Stessa classe della 4.185 — non allineato (CODA 4.203);
 - `comp-card/text/link`, `comp-card/text/inverted` e `comp-card/text/accent` non hanno né
   consumatori né àncora nel kit (CODA 4.204).
+
+## 3ter. Card — terza passata: reattiva, ritratto, tag, e i buchi (18/09)
+
+Provini aperti: `uicard0001` (simple), `uicard0003` (comunicato, 2 casi), `uicard0004` (news),
+`uicard0006` (download), `uicard0007` (reattiva, 2 casi), `uicard0008` (picture),
+`uicard0009` (ritratto, 6 casi).
+
+### Le costanti della famiglia, misurate a 1024
+
+`.card-body` `16 16 8` · `.card-footer` `8 16 16` · raggio 16 (angoli bassi del footer 16) ·
+`.card-title` 20/500/26 · `.card-text` **18**/25,2 · `.card-date` 16/400/22,4 in una line box
+da 24 · `.btn.btn-sm` 38 · il `btn-link` che fa da titolo 46 (20/600/30).
+
+⚠ Gli **8** del body esistono **solo se c'è il footer**: `.card .card-body:has(+ .card-footer)`.
+Senza footer il body è 16 su quattro lati.
+
+### Quattro correzioni sulla card reattiva
+
+1. **`CTA-position=title`, due errori che si compensavano.** Il kit alza il titolo-CTA di 6 e
+   lascia 8 sotto (`.card-title:has(> a.btn)`): il body parte a **10** dal bordo e lo stacco al
+   testo è **8**. In Figma era `paddingTop 16` + `itemSpacing 0` → 128 invece di 130,375.
+   Corretto sulle quattro varianti (→ 130).
+2. **La combinazione del provino non esisteva.** Il case-02 è un 636×358, cioè **16:9**, con la
+   CTA nel titolo, e `16:9` c'era solo con `CTA-position=bottom`. Creata la settima variante.
+   ⚠ L'inserimento ha rifatto scattare la trappola del set orizzontale `FIXED` con varianti a
+   `FILL`: da 334 a 281 tutte e sette. Rimesse a `FIXED` col set a `HUG`.
+3. **`has-abstract` non governava niente** sulle cinque varianti `title`: nessun nodo portava il
+   riferimento. Puntata al frame `text`.
+4. **Sei riquadri immagine su sette erano vuoti** (`fills` a zero): dal pannello la card usciva
+   come una scatola bianca. Applicato il `fill` IMAGE del 9:10.
+
+### Tre correzioni sulla card ritratto e sul tag
+
+5. **La CTA tonda era 56 invece di 46.** Il kit la **dichiara**: `.btn.btn-cta { width: 2.875rem }`
+   sopra il `height: 2.875rem` di `.btn`. Padding a 11 sulle undici varianti, e riposizionata:
+   `default` in alto a sinistra (il `.card-header`), `minimal` in basso a destra (il
+   `.card-footer`), 16/16 in entrambi i casi — misurato sul provino.
+6. **`has-top-cta` era cablata su 3 varianti su 7** del lato `default`: su `1:1` e `16:9` la CTA
+   si vedeva sempre. Cablate e spente per difetto.
+7. **Il pallino del tag**: il kit ha `.tag.tag-dot` trasparente, **#00297A**, pallino **8×8** in un
+   `padding-left: 14`; Figma aveva 6×6 e #03338F. Corretti pallino, colore ed `itemSpacing`
+   (8 → 6, perché il testo resti a 14).
+
+E lo stacco data → tag è **16,5**, non 8: `margin-left: 12` più il glifo spazio fra due `span`
+inline. Corretto sulle sei varianti di `comp-card-simple-text`.
+
+### Tre forme che il kit ha solo in vetrina
+
+Come `card-bg`, non compaiono in nessuna delle dieci pagine:
+
+| forma | occorrenze nel kit | stato |
+|---|---|---|
+| `.card.card-picture` | 1 (il suo provino) | **manca il componente** |
+| `.card-category` (+ icona a `space-between`) | 1 (comunicato case-01) | non modellabile: il `meta` è data + slot tag |
+| `.card.shadow-none .picture-wrap` | **0** | CSS inerte (raggio 16 su 4 lati, `margin: 0 1rem`) |
+
+La `card-picture` ha una geometria sua: scatola alta **315 fissi**, `picture` **assoluta a
+`left: 50%`**, quindi la foto resta a misura naturale (636×315) e sta **centrata** — non si
+stira come nella reattiva.
+
+### Una divergenza in più della stessa famiglia
+
+«1.2 MB - PDF» è `.text-secondary.fw-semibold` = **#6C757D**, il `$gray-600` di serie di
+Bootstrap, dove `atom-label/lighter` vale #5D5E61. Terza dopo la 4.185 (form) e la 4.203
+(testo di card in scuro).
+
+### Collaudo
+
+Dopo il lotto: 17 frame di pagina «mossi» fino a +131 — tutti **latch**. Passato il rastrello
+(3901 TEXT su 3961), le 54 altezze sono tornate esatte: 11 entro ±1, 41 entro ±5, massimo
+230,57. Zero frame mossi davvero: le correzioni sono tutte di vetrina, come prevede la regola
+della matrice e della cella.

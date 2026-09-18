@@ -706,6 +706,35 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   16**: in Figma è l'`itemSpacing` fra `body` e `bottom`, non due padding. E lo `span.card-date`
   misura 20 ma occupa una line box da **24**, perché la riga la detta il `.card-wrap` che lo
   contiene — la stessa cosa che succede alla `.caption`.
+- **Il `padding-bottom` del `.card-body` esiste solo se c'è il footer**: `.card .card-body:has(+
+  .card-footer) { padding-bottom: .5rem }`. Senza footer il body è **16 su quattro lati**. E dove
+  il titolo *è* la CTA, `.card .card-body > .card-wrap:first-child > .card-title:has(> a.btn)`
+  porta `margin-top: -.375rem` e `margin-bottom: .5rem`: il blocco parte a **10** dal bordo
+  (16 − 6) e lascia **8** fino al testo. In Figma sono `paddingTop` e `itemSpacing`, non due
+  padding.
+- **`.btn.btn-cta` è un tondo da 46×46 dichiarato**: `width: 2.875rem` sopra il
+  `height: 2.875rem` di `.btn`, con `padding: auto` e contenuto centrato. È la forma
+  «bottone di sola icona» che la library non ha (CODA 4.11): finché non c'è, l'istanza si porta
+  a misura con `paddingLeft`/`paddingRight` **11** (11 + 24 + 11).
+- **Sulla card ritratto la CTA tonda ha due posizioni, e sono un asse**: con l'overlay
+  (`content=default`, il `.card-header` del kit) sta **in alto a sinistra** a 16/16; senza
+  (`content=minimal`, il `.card-footer`) sta **in basso a destra** a 16/16.
+- **Fra due `span` inline dentro un blocco lo stacco include il glifo spazio**: fra
+  `.card-date` e `.tag.tag-dot` il CSS dichiara `margin-left: .75rem` e il DOM rende **16,5**
+  (12 + ~4,5). Vale anche fra due `.tag` in `list-inline` (8 + 4,5 = 12,5). Stessa lezione
+  della `.nav-tabs.list-toggle`: prima di credere a un gap, guardare il `display`.
+- **`.tag` e `.tag.tag-dot` sono due forme diverse**: la prima è una pillola piena, 32 alta,
+  fondo `#E2E2E6`, testo `#03338F`, padding `4px 6px`, raggio 4; la seconda è **trasparente**,
+  24 alta, testo **`#00297A`** (`colors/primary/25`), con un pallino da **8×8** dello stesso
+  colore dentro un `padding-left: 14`.
+- **`.picture-wrap` ha due comportamenti**: nella card reattiva l'immagine si stira
+  (`.card.card-reactive .picture-wrap picture img { max-width: 100% }`), nella `card-picture` la
+  scatola è alta **315 fissi** e la `picture` è **assoluta a `left: 50%`**, quindi la foto resta
+  alla misura naturale e sta **centrata**. In entrambe il wrap ha raggio `16 16 0 0` e
+  `overflow: hidden` — è uno dei tre clipper legittimi.
+- **Prima di dire che un fill è sbagliato, guardare `visible`**: sul pallino del tag avevo
+  segnato come difetto un fondo grigio che era già `visible: false`. Un `fills[0].color` letto
+  senza il flag non dice niente.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
