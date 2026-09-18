@@ -1486,3 +1486,52 @@ staleness). Dopo ogni cambio di `layoutMode` vanno riscritti **entrambi** i `lay
 Il prossimo blocco naturale è la fascia di `fef`, che riusa tutto quello che si è appena
 fatto (rail + prosa + blockquote) e chiede solo di legare la larghezza del rail di
 `mod-contextual`.
+
+## 18/09 — la fascia 2 di `foglia-educazione-finanziaria`: quattro section su cinque
+
+È la fascia più grossa del kit: un rail più **cinque** `section` dentro la colonna a 8
+(5362,84 a sm, 3711,83 a lg). Anatomia completa, con tutti i numeri alle sei tele, in
+`scratchpad/fase3/corpo-fef.md`.
+
+**Il rail era già fatto e non lo sapevo.** `mod-contextual` con `has-text=false` dà **206**
+(variante xs) e **633** (variante lg), esatti come il kit. Basta mettere l'istanza a `FILL`
+perché il `FIXED` a 280 della variante non morda: così si chiude anche la coda della CODA 4.104.
+
+**Composte quattro section su cinque, a lg:**
+
+| section | Figma | kit | scarto |
+|---|---|---|---|
+| 1 — prosa con elenco + CTA | 748 | 746,1563 | +1,84 |
+| 2 — quattro card comunicato | 472 | 472 | **0** |
+| 3 — intestazione + quattro card reattive + CTA | 1004,50 | 1006,25 | −1,75 |
+| 4 — content-evidence-02 (`mod-lancio`) | 410 | 411,9063 | −1,91 |
+| 5 — gallery | segnaposto | 715,5156 | — |
+| **fascia** | **3710,0159** | **3711,8281** | **−1,81** |
+
+**Tre difetti di componente trovati strada facendo, e corretti.**
+
+1. `comp-card-simple-text` aveva il pavimento `minWidth` legato a
+   `BS/container/min-content-width` — lo stesso errore della CODA 4.72 sulla card reattiva.
+   Teneva le card a 296 invece di 292 e nella griglia a due colonne ne faceva stare una per
+   riga. Rimosso: sugli altri 59 frame **non si è mosso niente**, era inerte.
+2. Mancava una booleana per la card **senza** la riga data + tag (`card-simple-01`, le due
+   card a destra di `content-evidence-02`): il frame `top` non era cablato. Aggiunta
+   `has-meta`, e la card fa 138 a 292 come il kit.
+3. Il pavimento delle colonne di `mod-lancio` era quello di pagina (384): dentro una colonna
+   a 8 (608 a lg) le due metà si impilavano. Nuovo `mod-lancio/col-min-width` = **280**,
+   dall'intersezione delle finestre valide dei due contesti in cui il modulo vive. Il token
+   condiviso non si abbassa, o il `triple` di `mod-visual-minimal` a lg va da 2 a 3 per riga.
+
+**Il blocco che resta è di componente, non di pagina: `mod-gallery` non combacia col kit**
+(CODA 4.115). Manca la striscia dei provini (che compare da md), manca la scatola della
+`.swiper` e i controlli non hanno la forma a due righe sotto md. Per questo la section 5 è
+rimasta un segnaposto con l'altezza del kit e il difetto scritto nel nome. Prima di propagare
+la fascia alle altre cinque tele conviene chiudere il modulo: propagare adesso vuol dire
+ricucire sei copie invece di una.
+
+**Trappola nuova:** dentro un elenco Figma **non** applica `paragraphSpacing`. Un TEXT con tre
+capoversi e `setRangeListOptions` rende 5 righe su 5 e ignora gli 8 di stacco, che però rilegge
+come 8. L'elenco si fa con un TEXT per voce e `itemSpacing`.
+
+**Prossimo passo:** `mod-gallery` (provini + scatola della swiper + controlli a due righe),
+poi la section 5 e la propagazione della fascia alle sei tele di `fef`.

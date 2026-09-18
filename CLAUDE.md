@@ -413,6 +413,27 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `layoutPositioning = 'ABSOLUTE'` a `(0,0)` con `constraints MIN/MIN`. Vale per
   `icon-blockquote.svg` (28x23 reso a 17,6). Non viola la regola della library esterna:
   quella riguarda icone e illustrazioni del set, non gli asset grafici di pagina.
+- **Dentro un elenco Figma non applica `paragraphSpacing`.** Un TEXT con tre capoversi e
+  `setRangeListOptions({type:'UNORDERED'})` rende 5 righe su 5, ignorando gli 8 di stacco
+  scritti (e letti indietro come 8). Un elenco con lo stacco fra le voci si fa con **un TEXT
+  per voce** e `itemSpacing` sul frame: il prezzo è un arrotondamento per eccesso per voce
+  invece di uno per blocco (+2,06 su tre voci a lg, contro +0,06).
+- **Un pavimento condiviso è giusto in un contesto e sbagliato nell'altro.**
+  `BS/two-columns/stack-floor` (384) impila le due `col-md-6` di `mod-lancio` quando il modulo
+  sta dentro una colonna a 8 (608 a lg: 2×384+24 = 792). E non si abbassa il token condiviso:
+  a 280 il `triple` di `mod-visual-minimal` a lg passerebbe da 2 a 3 per riga. Si dà al modulo
+  un pavimento **proprio** (`mod-lancio/col-min-width` = 280), calcolato sull'**intersezione**
+  delle finestre valide dei suoi contesti — qui (258, 292].
+- **Un `minWidth` legato a `BS/container/min-content-width` è il pavimento sbagliato due volte.**
+  Dopo `comp-card-simple-reactive` (CODA 4.72) è toccato a `comp-card-simple-text`: teneva le
+  card a 296 invece di 292 e ne faceva stare una per riga invece di due. Il token vale
+  336 · 246 · 336 · 296 · 356 · 306, cioè le larghezze di slide dei caroselli, e il kit non ha
+  `min-width` sulla `.card`. Togliendolo non si è mosso niente sugli altri 59 frame: era inerte,
+  come i cap della CODA 4.91.
+- **Una griglia a due colonne dentro una colonna di contenuto non usa il pavimento di pagina.**
+  Si lega la larghezza delle celle a una variabile per modo che sotto md vale **tutta** la
+  colonna (`page/body-column/lg-8-inner-half` = 351 · 516 · 336 · 292 · 352 · 412): così le
+  celle si impilano da sé, senza pavimento arbitrario.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
