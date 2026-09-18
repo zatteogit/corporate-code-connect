@@ -513,3 +513,26 @@ l'istanza lo usa. Ma il kit la disegna come `::after` **della `span`**, non del 
 (49,22 per «Privati») e a y 34,8. In Figma è larga quanto la voce (72) e sta a y 41, in fondo
 alla scatola. Resta da fare: una colonna verticale attorno al `label-wrap` perché la barretta
 segua il testo.
+
+## 30 — `foglia-manager`, e le ultime due soglie (18/09)
+
+`foglia-manager` a tutte e sei le tele: **3,07 % … 5,35 %** di blocchi accesi, il più pulito
+del giro. Le bande in cima alla lista erano tutte header e footer — e hanno dato due difetti,
+entrambi sistemici (su tutte e dieci le pagine):
+
+1. **A xxl il kit rimette copyright e link in riga.** Il footer ha **tre** soglie:
+   md (allineamento), lg (colonne), **xxl** (`flex-xxl-row`, gap 24, centrato verticalmente).
+   Dopo la correzione di ieri restavano impilati a 1920. Aggiunta la quarta variante
+   (`breakpoint=xxl` clonata da `lg`) sui due set e la variabile portata a
+   **xs · xs · md · lg · lg · xxl**. Verificato sullo scatto: a 1920 ora sono in riga.
+2. **Sotto md la barra federata dice «Privati», non «I nostri siti»**, e non ha chevron: è un
+   `button.fedbar-object` da 69,22 × 38 con dentro solo la parola. In Figma il frame
+   `collapsed` portava «I nostri siti» con il chevron (132 di larghezza). Corretto sul
+   componente **e** sulle 18 istanze che lo hanno nel sottoalbero — il testo sul componente
+   non arriva alle istanze che portano un override.
+
+⚠ E una correzione a me stesso: la sottolineatura della voce attiva **non manca**
+(v. 29). Il rilievo vero è che è larga quanto la voce invece che quanto il testo, e sta 6 più
+in basso.
+
+Le 54 altezze, dopo il rastrello: invariate.
