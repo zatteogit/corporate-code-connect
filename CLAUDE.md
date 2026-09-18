@@ -688,6 +688,24 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un frame dentro uno SLOT accetta `clipsContent`** anche se il suo id è una catena
   d'istanza (`I…;…;…`): la scrittura attacca e si rilegge. È il contrario di `width`,
   `minWidth`, `layoutMode` e `x`, che su un figlio di istanza non attaccano.
+- **Il fondo colorato di una card e il tema sono due assi indipendenti.** `.card-bg` non
+  dichiara nulla (nel CSS compare solo come negazione nella timeline): il colore lo dà una
+  utility globale — `.bg-primary` `#03338F`, `.bg-primary-accent` `#EEDC00`, entrambe
+  `!important` — mentre il tema lo porta un `data-bs-theme` su un **antenato**. Nella vetrina
+  `uicard0005` il blu sta in una colonna `dark` e il giallo in una colonna chiara, quindi il
+  giallo ha gli stessi colori di testo della card bianca. In Figma: fill dell'istanza sui token
+  `comp-card/surface/primary` · `…/accent`, e modo di `Theme` appuntato sul contenitore. Non è
+  un asse di variante: `card-bg` compare **due volte in tutto il kit**, entrambe in quella
+  vetrina.
+- **In tema scuro il kit rende bianca la card, non scura**: `[data-bs-theme=dark] .card {
+  --bs-card-bg: #fff }`. Sopra quel bianco la data e la categoria vanno a **`#E2E2E6`**
+  (neutral/90), come la `.caption`; il titolo va a `#FFFFFF` (regola sugli `h*`) e il
+  `.btn-link` a `#FFFFFF`. Il `.card-text` invece non ha regola e resta il `#DEE2E6` di serie
+  di Bootstrap: lì la library diverge per scelta (v. CODA 4.203).
+- **Il `.card-body` `16px 16px 8px` e il `.card-footer` `8px 16px 16px` fanno un solo gap da
+  16**: in Figma è l'`itemSpacing` fra `body` e `bottom`, non due padding. E lo `span.card-date`
+  misura 20 ma occupa una line box da **24**, perché la riga la detta il `.card-wrap` che lo
+  contiene — la stessa cosa che succede alla `.caption`.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

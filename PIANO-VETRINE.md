@@ -331,3 +331,93 @@ Le nove famiglie di provino che non ho ancora aperto una per una — `card-simpl
 `bg-primary-accent`, che nelle pagine non compaiono mai), `card-simple-download`,
 `card-simple-reactive` (due casi), `card-picture`, e i **sei casi** di `card-portrait` con i
 cinque rapporti.
+
+## 3bis. Card — seconda passata: le card colorate (18/09)
+
+### Il provino `uicard0005`, misurato sul DOM a 1024
+
+Tre card affiancate in un `row g-4` di `col-12 col-md-6`, tutte 456×178:
+
+| | fondo | `.card-date` | `.card-title` | `.btn-link` | testo ereditato |
+|---|---|---|---|---|---|
+| case-01 (nuda) | `#FFFFFF` | `#5D5E61` | `#1A1C1E` | `#03338F` | `#212529` |
+| case-02 `bg-primary` | `#03338F` | `#E2E2E6` | `#FFFFFF` | `#FFFFFF` | `#DEE2E6` |
+| case-03 `bg-primary-accent` | `#EEDC00` | `#5D5E61` | `#1A1C1E` | `#03338F` | `#212529` |
+
+Ombra identica su tutte e tre: `rgba(0,0,0,.12) 0 3px 24px 0`.
+
+### Due assi, non uno
+
+Il case-03 ha gli stessi colori di testo del case-01 perché **il colore del fondo e il tema
+sono indipendenti**:
+
+- il fondo lo dà una **utility globale** — `.bg-primary { background-color: #03338f
+  !important }`, `.bg-primary-accent { #eedc00 }`. La classe `.card-bg` che le accompagna
+  **non dichiara niente**: nel CSS compare solo come negazione in
+  `.timeline .tl-element .card:not(.card-bg)`;
+- il tema lo porta un `data-bs-theme="dark"` sulla **colonna** che avvolge il case-02
+  (`code-html-ui-card-simple-eventi.html`), non sulla card. La vetrina lo dice per esteso:
+  le due classi di fondo «possono essere combinate con l'attributo `data-bs-theme`, che
+  supporta i valori dark e light».
+
+`card-bg` compare **due volte in tutto il kit**, entrambe qui: **zero** occorrenze nelle
+dieci pagine.
+
+### La scelta di modellazione
+
+La library ha già i due token giusti e **inutilizzati**: `comp-card/surface/primary` =
+`#03338F` (`colors/primary/30`) e `comp-card/surface/accent` = `#EEDC00` (`colors/accent/87`),
+zero consumatori.
+
+**Non aggiungo un asse di variante** a `comp-card-simple-text`: sarebbero 6 → 18 varianti per
+una forma che il kit usa due volte in una vetrina, e nel kit il colore è una utility applicata
+alla card, non una proprietà della card. Si riproduce sovrascrivendo il `fill` dell'istanza
+con quei token e appuntando il modo di `Theme` sul contenitore. Se si vuole comunque l'asse,
+la ricetta è nota (CODA 4.161).
+
+### Una correzione: il grigio chiaro in tema scuro era di un gradino
+
+Il kit scrive **due** regole esplicite:
+
+```css
+[data-bs-theme=dark] .card .card-date, [data-bs-theme=dark] .card .card-category { color: #e2e2e6 }
+[data-bs-theme=dark] .caption { color: #e2e2e6 }
+```
+
+`#E2E2E6` è `colors/neutral/90`. In Figma valevano entrambi **neutral/95** (`#F3F3F3`):
+
+- `comp-card/text/lighter` — 33 consumatori, tutte le date e le categorie;
+- `atom-label/lighter` — 19 consumatori: nove `.caption` di card, dieci etichette di tab e la
+  caption dell'intestazione di fascia.
+
+Portati a neutral/90 **nel solo modo scuro** (il chiaro, `#5D5E61`, era giusto). Le etichette
+di tab non hanno regola di tema nel kit: seguono la caption.
+
+### Quello che era già giusto
+
+- `comp-card/surface/default` è **bianco in entrambi i modi**, con la descrizione che cita
+  `[data-bs-theme=dark] .card { --bs-card-bg: #fff }` — la card del kit in scuro resta bianca;
+- `comp-card/text/darker` (titolo) dark = `#FFFFFF` ✓ (regola sugli `h*`);
+- `atom-label/primary` (etichetta del `btn-link`) dark = `#FFFFFF` ✓;
+- `heading/heading-4` è Inter **Medium** 20/130 % = 26, cioè l'`h3.card-title.h4.fw-medium`
+  del kit: qui il tranello del `fw-medium` (CODA 4.166) **non** scatta.
+
+### Il rilievo della prima passata è chiuso
+
+Il `.card-body` `16px 16px 8px` non è un difetto: gli 8 in fondo al body incontrano gli 8 in
+cima al footer e fanno **16**, che è l'`itemSpacing` fra `body` e `bottom` in Figma.
+Decomposto addendo per addendo sulla card eventi a 1024:
+
+- kit: 16 + 24 + 16 + 52 + 8 + 8 + 38 + 16 = **178**
+- Figma: 16 + 24 + 16 + 52 + 16 + 38 + 16 = **178**
+
+(il 24 è la line box del `.mb-3`: lo `span.card-date` misura 20, ma la riga la detta il
+`.card-wrap` che lo contiene, come già visto sulla `.caption`).
+
+### Due divergenze nominate
+
+- `comp-card/text/default` dark vale `#FDFDFD` (neutral/99) dove il kit rende `#DEE2E6`: ma
+  quel valore il kit non lo scrive, lo eredita dal `--bs-body-color` di serie di Bootstrap.
+  Stessa classe della 4.185 — non allineato (CODA 4.203);
+- `comp-card/text/link`, `comp-card/text/inverted` e `comp-card/text/accent` non hanno né
+  consumatori né àncora nel kit (CODA 4.204).
