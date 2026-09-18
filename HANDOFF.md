@@ -1888,3 +1888,41 @@ statico è `true`.
 (manca il componente; la prima è la CODA 4.29), il CTA della fascia 4 di `index`, il doppio
 spazio di «© Poste Italiane 2026», il fill del `.card-body` di `card-portrait`, e due divergenze
 dichiarate verso il kit — il refuso «COMUMNICATI STAMPA» (§21) e l'icona del cambio lingua (§22).
+
+## 18/09, seguito — interlettera alla radice e icona del cambio lingua
+
+Due decisioni dell'utente eseguite.
+
+**Interlettera → `utility/fs-*`.** Il kit dichiara `letter-spacing: 0.3 %` solo sulle quattro
+utility `.fs-default` · `.fs-base` · `.fs-small` · `.fs-extrasmall`; tutto il resto rende
+`normal`. Gli stili pubblicati `body/*` invece la portavano addosso, e da lì venivano le quattro
+correzioni puntuali della CODA 4.147 e 4.158 — quattro sintomi di una causa sola. Chiusa alla
+radice: quattro stili nuovi **`utility/fs-default` · `utility/fs-base` · `utility/fs-small` ·
+`utility/fs-extrasmall`** (geometria clonata da `body/body-default` · `body-small` ·
+`body-extrasmall` · `body-note`, interlettera 0,3 %, con descrizione); interlettera **azzerata**
+sui 12 stili `body/*`, con una nota in coda a ciascuna descrizione; `utility/fs-*` applicato ai
+**200** TEXT che il markup del kit mette davvero dentro un elemento `.fs-*`.
+
+Un errore mio nello stesso giro, pagato e corretto: i 36 titoli dentro i blocchi
+`.content.fs-base` li avevo puntati a `utility/fs-base`, ma **una classe `.fs-*` dichiara solo
+dimensione e interlettera** — peso e interlinea restano dell'elemento. Il titolo passava da
+Semi Bold 130 % a Regular 150 % e `foglia-comunicati` peggiorava da ~+6 a ~+23 per tela. Rimesso
+`heading/heading-5` e scritto `letterSpacing` sul nodo. Dopo il rastrello la pagina chiude
+**meglio** di prima: +3,48 · +2,88 · +4,23 · +4,91 · +4,91 · +4,78 (era +6,48 … +7,91); le altre
+48 tavole invariate al centesimo.
+
+**Icona del link «English».** Il kit usa `042a-panorama-m`, non il globo `083-language` che
+c'era in Figma. Decisione: si rispecchia il kit — il criterio è la fedeltà di resa, e la
+stranezza del glifo resta una segnalazione (§22), non una licenza. L'icona sul componente è
+`dettaglio/000a-placeholder-c` e il globo era uno **scambio per istanza**: corretti il percorso
+sul componente e i 54 nodi di pagina con `swapComponent`. 54 su 54, zero variazione di altezza.
+
+**Altre due decisioni prese con l'utente**: le due barre di `index` si costruiscono **adesso**
+entrambe (tab della fascia 8 e pillole della fascia 2); il branch «1709» **non** si aggiorna dal
+main e non si prepara nessun merge.
+
+**Aperto adesso** (in `verifica-visiva.md`): le due barre di `index` (in corso), il CTA della
+fascia 4 di `index`, il doppio spazio di «© Poste Italiane 2026», il fill del `.card-body` di
+`card-portrait`, il `textCase` dei titoli `.content.fs-base` (il kit li rende maiuscoli), e due
+divergenze dichiarate verso il kit — il refuso «COMUMNICATI STAMPA» (§21) e il glifo del cambio
+lingua (§22, ora rispecchiato).

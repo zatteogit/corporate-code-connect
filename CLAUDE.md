@@ -506,8 +506,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   dall'ultimo al primo, oppure si prendono gli id prima.
 - **L'interlettera del kit ha quattro regimi, non uno.** La **prosa** di `.content` (senza classe
   di dimensione) rende `letter-spacing: normal`, cioe **zero**; le utility `.fs-base`/`.fs-default`/
-  `.fs-small`/`.fs-extrasmall` dichiarano **0,3 %** (0,048 · 0,054 · 0,042 · 0,036 px), che e quello
-  che hanno gli stili `body/*` della library; `.figure-description` e `.figure-extra` dichiarano
+  `.fs-small`/`.fs-extrasmall` dichiarano **0,3 %** (0,048 · 0,054 · 0,042 · 0,036 px), che dal
+  18/09 e quello che hanno gli stili **`utility/fs-*`** della library (i `body/*` sono a zero); `.figure-description` e `.figure-extra` dichiarano
   **0,14px** (0,78 % a 18); la `.caption` **0,16px** a 16 (1 %). Sui blocchi di prosa composti a
   mano va zero: un paragrafo al limite va a capo in piu e costa una riga intera (126 invece di
   100,75 su `foglia-customerexp`). E attenzione: **l'interlettera sopravvive allo stacco dello
@@ -579,6 +579,22 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   tutte e sei le tele. Figma non nega una booleana, quindi due forme alternate a una soglia
   chiedono **due** variabili complementari (`BS/is-md-up` e `BS/is-below-md`; `BS/is-lg-up`
   per ciò che il kit marca `d-none d-lg-flex`).
+- **L'interlettera del kit sta sulle utility, non sul corpo del testo.** Gli stili `body/*`
+  non ne portano (azzerata il 18/09): il 0,3 % vive nei quattro stili **`utility/fs-default` ·
+  `utility/fs-base` · `utility/fs-small` · `utility/fs-extrasmall`**, che modellano le classi
+  omonime del kit. Un TEXT prende `utility/fs-*` **solo** se il markup del kit lo mette dentro
+  un elemento con quella classe; tutto il resto (prosa di `.content`, `p` delle card,
+  `.card-date`, `.tag`, `cite`, `.card-title`, `.blockquote`, `.base-footer a`, `.list-file a`)
+  rende `normal`, cioè zero.
+- **Una classe `.fs-*` non è uno stile di testo**: dichiara dimensione e interlettera, e
+  lascia **peso e interlinea** all'elemento. Puntarci uno stile completo li cambia in silenzio
+  (i titoli di `.content.fs-base` sono passati da Semi Bold 130 % a Regular 150 %, +17 per tela
+  su `foglia-comunicati`). Dove serve solo l'interlettera, si scrive `letterSpacing` **sul
+  nodo** e si tiene lo stile che porta la geometria giusta.
+- **Un'icona che sembra sbagliata sul componente può essere uno scambio per istanza**: il globo
+  del link «English» non era il default di `comp-header-main` (che porta
+  `dettaglio/000a-placeholder-c`) ma un `INSTANCE_SWAP` sovrascritto su ogni istanza. Si corregge
+  sul componente **e** su ogni nodo di istanza, e si verifica contandoli.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -635,7 +651,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   «WIP 🚧» sono state rimosse (inventario in
   `scratchpad/figma/inventario-pagine-rimosse.md`).
 - **Variabili locali del branch**: 415 (Primitive 114 · Semantic 47 · Theme 131 ·
-  Layout 118 · Data 5) + 53 stili di testo (34 pubblici, 19 `.utility/.doc/*`),
+  Layout 118 · Data 5) + 57 stili di testo (38 pubblici — i quattro `utility/fs-*` sono del 18/09 —, 19 `.utility/.doc/*`),
   1 effetto, 1 fill, 2 griglie. Kit e Figma **non condividono un solo nome di token**:
   ogni confronto è per valore (v. `scratchpad/fondamenta/rapporto.md`).
 - **Il kit ha il tema scuro**: 39 regole `[data-bs-theme=dark]` in `core.css`, usate in

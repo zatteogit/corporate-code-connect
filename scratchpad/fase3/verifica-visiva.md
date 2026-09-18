@@ -167,6 +167,38 @@ fotografiche non si confrontano.
     un antenato ha un override sullo stesso campo** — che è il motivo per cui `extended`
     compariva a xl e xxl e non a md e lg.
 
+19. **Interlettera: spostata dagli stili `body/*` alle utility `utility/fs-*`**
+    (decisione dell'utente, 18/09). Il kit dichiara `letter-spacing: 0.3 %` **solo** sulle
+    utility `.fs-default` · `.fs-base` · `.fs-small` · `.fs-extrasmall`; la prosa di
+    `.content`, il `p` delle card, `.card-date`, `.tag`, `cite`, `.card-title`,
+    `.blockquote`, `.base-footer a` e `.list-file a` rendono `normal`, cioè **zero**. Gli
+    stili pubblicati `body/*` portavano il 0,3 % addosso, quindi lo mettevano dappertutto:
+    le quattro applicazioni della CODA 4.147/4.158 erano quattro sintomi di una causa sola.
+    Chiuso alla radice: creati i quattro stili **`utility/fs-default` · `utility/fs-base` ·
+    `utility/fs-small` · `utility/fs-extrasmall`** (geometria clonata da
+    `body/body-default` · `body-small` · `body-extrasmall` · `body-note`, interlettera 0,3 %,
+    descrizione che spiega a cosa servono); **azzerata** l'interlettera sui **12** stili
+    `body/*`, con una nota in coda a ogni descrizione; applicati gli `utility/fs-*` ai **200**
+    TEXT che il markup del kit mette davvero dentro un elemento `.fs-*` (match per stringa
+    esatta o per prefisso estratta dalle pagine risolte, su `index` · `foglia-comunicati` ·
+    `foglia-customerexp`, `fontSize` ∈ {12, 14, 16}, escludendo i nodi dentro istanze diverse
+    da `comp-card-portrait`).
+    ⚠ **Errore mio, pagato e corretto nello stesso giro**: i 36 titoli dentro i blocchi
+    `.content.fs-base` li avevo puntati a `utility/fs-base`, ma **una classe `.fs-*` del kit
+    dichiara solo dimensione e interlettera** — peso e interlinea restano quelli
+    dell'elemento. Puntandoci uno stile completo il titolo passava da Semi Bold 130 % a
+    Regular 150 % e `foglia-comunicati` peggiorava da ~+6 a ~+23 per tela. Rimesso
+    `heading/heading-5` (16 · Semi Bold · 130 %) e scritto `letterSpacing` **sul nodo**
+    (0,3 %). Dopo il rastrello la pagina chiude **meglio** di prima del giro:
+    +3,48 · +2,88 · +4,23 · +4,91 · +4,91 · +4,78 (era +6,48 … +7,91). Le altre 48 tavole
+    non si muovono di un centesimo.
+20. **Icona del link «English»** — il kit usa `042a-panorama-m`, Figma usava il globo
+    `083-language`. **Decisione dell'utente (18/09): si rispecchia il kit**, perché il criterio
+    è la fedeltà di resa e la stranezza del glifo resta una segnalazione (§22), non una licenza
+    a discostarsi. L'icona sta sul componente come `dettaglio/000a-placeholder-c` e il globo era
+    uno **scambio per istanza**: corretto il percorso sul componente più i **54** nodi di
+    pagina con `swapComponent`. Verificato 54 su 54, zero variazione di altezza.
+
 ## Trovati, da chiudere
 
 - **Barre a pillole e barra a tab di `index`** — due `.nav-tabs`: quella della fascia 2
@@ -181,8 +213,7 @@ fotografiche non si confrontano.
 - **Fill del `.card-body` di `card-portrait`** — il kit dichiara `rgba(255,255,255,0.8)`,
   Figma un neutro chiarissimo legato a variabile con opacita' 0,88. Da decidere se toccare un
   colore legato della library.
-- **Icona del link «English»** — il kit usa `042a-panorama-m` (lo stesso glifo della pillola
-  «Filtri»), che con un cambio di lingua non ha nessuna relazione; Figma usa il globo
-  `083-language`. Divergenza **tenuta di proposito** e segnalata al kit (§22): sulla pillola
-  «Filtri» il glifo del kit è neutro e l'abbiamo rispecchiato, qui rispecchiarlo sarebbe una
-  regressione visibile su tutti e 54 i frame.
+- **`textCase` dei titoli dentro `.content.fs-base`** — il kit li marca
+  `h3.h5.text-uppercase`, quindi rende **MAIUSCOLO**; in Figma i 36 TEXT sono
+  `textCase: ORIGINAL`. Non cambia l'altezza (stesso numero di righe alle sei tele, misurato
+  dopo il rastrello del giro 19), ma è una divergenza visibile.
