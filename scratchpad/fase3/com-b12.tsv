@@ -1,0 +1,115 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	margin-bottom	padding-top	padding-bottom	row-gap	column-gap	errore
+comunicati	375	light	0	section.mb-3	0	section mb-3	375	136	0	589	16px	0px	0px	normal	normal	
+comunicati	375	light	0	section.mb-3 .row.mb-5	0	row mb-5	375	50	0	589	32px	0px	0px	normal	normal	
+comunicati	375	light	0	section.mb-3 .input-group	0	input-group align-items-center	351	50	12	589	0px	0px	0px	normal	normal	
+comunicati	375	light	0	section.mb-3 .form-control	0	form-control form-control-lg input-search border border-1 border-secondary round	353	50	12	589	0px	6px	6px	normal	normal	
+comunicati	375	light	0	section.mb-3 .row.mb-2	0	row mb-2	375	54	0	671	8px	0px	0px	normal	normal	
+comunicati	375	light	0	section.mb-3 ul	0	list-unstyled gap-2 justify-content-start justify-content-md-center mb-0 pb-3	351	54	12	671	0px	0px	16px	8px	8px	
+comunicati	375	light	0	section.mb-3 ul li label	0	btn btn-icon btn-secondary btn-sm	90.3125	38	12	671	0px	6px	6px	4px	4px	
+comunicati	375	light	0	section.mb-3 ul li label	1	btn btn-secondary btn-sm	135.0781	38	110.3125	671	0px	6px	6px	normal	normal	
+comunicati	375	light	0	section.mb-3 ul li label	2	btn btn-secondary btn-sm	68.6875	38	253.3906	671	0px	6px	6px	normal	normal	
+comunicati	375	light	0	section.mb-3 ul li label	3	btn btn-secondary btn-sm	68.9688	38	330.0781	671	0px	6px	6px	normal	normal	
+comunicati	375	light	0	.collapse.show	0	collapse show	375	297	0	741	0px	0px	0px	normal	normal	
+comunicati	375	light	0	.collapse.show section	0	section bg-neutral-97 py-4	375	297	0	741	32px	24px	24px	normal	normal	
+comunicati	375	light	0	.collapse.show .col-md-4	0	col-md-4	375	67	0	765	0px	0px	0px	normal	normal	
+comunicati	375	light	0	.collapse.show .col-md-4	1	col-md-4	375	67	0	856	0px	0px	0px	normal	normal	
+comunicati	375	light	0	.collapse.show .col-md-4	2	col-md-4	375	67	0	947	0px	0px	0px	normal	normal	
+comunicati	375	light	0	.collapse.show .form-label	0	form-label	60.625	21	12	767	4px	0px	0px	normal	normal	
+comunicati	375	light	0	.collapse.show .form-label	1	form-label	21.2813	21	12	858	4px	0px	0px	normal	normal	
+comunicati	375	light	0	.collapse.show .form-label	2	form-label	12.7969	21	12	949	4px	0px	0px	normal	normal	
+comunicati	375	light	0	.collapse.show .form-select	0	form-select	351	40	12	792	0px	6px	6px	normal	normal	
+comunicati	744	light	0	section.mb-3	0	section mb-3	744	136	0	552.5938	16px	0px	0px	normal	normal	
+comunicati	744	light	0	section.mb-3 .row.mb-5	0	row mb-5	540	50	102	552.5938	32px	0px	0px	normal	normal	
+comunicati	744	light	0	section.mb-3 .input-group	0	input-group align-items-center	516	50	114	552.5938	0px	0px	0px	normal	normal	
+comunicati	744	light	0	section.mb-3 .form-control	0	form-control form-control-lg input-search border border-1 border-secondary round	518	50	114	552.5938	0px	6px	6px	normal	normal	
+comunicati	744	light	0	section.mb-3 .row.mb-2	0	row mb-2	540	54	102	634.5938	8px	0px	0px	normal	normal	
+comunicati	744	light	0	section.mb-3 ul	0	list-unstyled gap-2 justify-content-start justify-content-md-center mb-0 pb-3	516	54	114	634.5938	0px	0px	16px	8px	8px	
+comunicati	744	light	0	section.mb-3 ul li label	0	btn btn-icon btn-secondary btn-sm	90.3125	38	114	634.5938	0px	6px	6px	4px	4px	
+comunicati	744	light	0	section.mb-3 ul li label	1	btn btn-secondary btn-sm	135.0781	38	212.3125	634.5938	0px	6px	6px	normal	normal	
+comunicati	744	light	0	section.mb-3 ul li label	2	btn btn-secondary btn-sm	68.6875	38	355.3906	634.5938	0px	6px	6px	normal	normal	
+comunicati	744	light	0	section.mb-3 ul li label	3	btn btn-secondary btn-sm	68.9688	38	432.0781	634.5938	0px	6px	6px	normal	normal	
+comunicati	744	light	0	.collapse.show	0	collapse show	744	297	0	704.5938	0px	0px	0px	normal	normal	
+comunicati	744	light	0	.collapse.show section	0	section bg-neutral-97 py-4	744	297	0	704.5938	32px	24px	24px	normal	normal	
+comunicati	744	light	0	.collapse.show .col-md-4	0	col-md-4	540	67	102	728.5938	0px	0px	0px	normal	normal	
+comunicati	744	light	0	.collapse.show .col-md-4	1	col-md-4	540	67	102	819.5938	0px	0px	0px	normal	normal	
+comunicati	744	light	0	.collapse.show .col-md-4	2	col-md-4	540	67	102	910.5938	0px	0px	0px	normal	normal	
+comunicati	744	light	0	.collapse.show .form-label	0	form-label	60.625	21	114	730.5938	4px	0px	0px	normal	normal	
+comunicati	744	light	0	.collapse.show .form-label	1	form-label	21.2813	21	114	821.5938	4px	0px	0px	normal	normal	
+comunicati	744	light	0	.collapse.show .form-label	2	form-label	12.7969	21	114	912.5938	4px	0px	0px	normal	normal	
+comunicati	744	light	0	.collapse.show .form-select	0	form-select	516	40	114	755.5938	0px	6px	6px	normal	normal	
+comunicati	834	light	0	section.mb-3	0	section mb-3	834	136	0	626	16px	0px	0px	normal	normal	
+comunicati	834	light	0	section.mb-3 .row.mb-5	0	row mb-5	720	50	57	626	32px	0px	0px	normal	normal	
+comunicati	834	light	0	section.mb-3 .input-group	0	input-group align-items-center	696	50	69	626	0px	0px	0px	normal	normal	
+comunicati	834	light	0	section.mb-3 .form-control	0	form-control form-control-lg input-search border border-1 border-secondary round	698	50	69	626	0px	6px	6px	normal	normal	
+comunicati	834	light	0	section.mb-3 .row.mb-2	0	row mb-2	720	54	57	708	8px	0px	0px	normal	normal	
+comunicati	834	light	0	section.mb-3 ul	0	list-unstyled gap-2 justify-content-start justify-content-md-center mb-0 pb-3	696	54	69	708	0px	0px	16px	8px	8px	
+comunicati	834	light	0	section.mb-3 ul li label	0	btn btn-icon btn-secondary btn-sm	90.3125	38	184.9844	708	0px	6px	6px	4px	4px	
+comunicati	834	light	0	section.mb-3 ul li label	1	btn btn-secondary btn-sm	135.0781	38	283.2969	708	0px	6px	6px	normal	normal	
+comunicati	834	light	0	section.mb-3 ul li label	2	btn btn-secondary btn-sm	68.6875	38	426.375	708	0px	6px	6px	normal	normal	
+comunicati	834	light	0	section.mb-3 ul li label	3	btn btn-secondary btn-sm	68.9688	38	503.0625	708	0px	6px	6px	normal	normal	
+comunicati	834	light	0	.collapse.show	0	collapse show	834	115	0	778	0px	0px	0px	normal	normal	
+comunicati	834	light	0	.collapse.show section	0	section bg-neutral-97 py-4	834	115	0	778	48px	24px	24px	normal	normal	
+comunicati	834	light	0	.collapse.show .col-md-4	0	col-md-4	240	67	57	802	0px	0px	0px	normal	normal	
+comunicati	834	light	0	.collapse.show .col-md-4	1	col-md-4	240	67	297	802	0px	0px	0px	normal	normal	
+comunicati	834	light	0	.collapse.show .col-md-4	2	col-md-4	240	67	537	802	0px	0px	0px	normal	normal	
+comunicati	834	light	0	.collapse.show .form-label	0	form-label	60.625	21	69	804	4px	0px	0px	normal	normal	
+comunicati	834	light	0	.collapse.show .form-label	1	form-label	21.2813	21	309	804	4px	0px	0px	normal	normal	
+comunicati	834	light	0	.collapse.show .form-label	2	form-label	12.7969	21	549	804	4px	0px	0px	normal	normal	
+comunicati	834	light	0	.collapse.show .form-select	0	form-select	216	40	69	829	0px	6px	6px	normal	normal	
+comunicati	1024	light	0	section.mb-3	0	section mb-3	1024	136	0	626	16px	0px	0px	normal	normal	
+comunicati	1024	light	0	section.mb-3 .row.mb-5	0	row mb-5	960	50	32	626	32px	0px	0px	normal	normal	
+comunicati	1024	light	0	section.mb-3 .input-group	0	input-group align-items-center	776	50	123.9844	626	0px	0px	0px	normal	normal	
+comunicati	1024	light	0	section.mb-3 .form-control	0	form-control form-control-lg input-search border border-1 border-secondary round	778	50	123.9844	626	0px	6px	6px	normal	normal	
+comunicati	1024	light	0	section.mb-3 .row.mb-2	0	row mb-2	960	54	32	708	8px	0px	0px	normal	normal	
+comunicati	1024	light	0	section.mb-3 ul	0	list-unstyled gap-2 justify-content-start justify-content-md-center mb-0 pb-3	936	54	44	708	0px	0px	16px	8px	8px	
+comunicati	1024	light	0	section.mb-3 ul li label	0	btn btn-icon btn-secondary btn-sm	90.3125	38	279.9844	708	0px	6px	6px	4px	4px	
+comunicati	1024	light	0	section.mb-3 ul li label	1	btn btn-secondary btn-sm	135.0781	38	378.2969	708	0px	6px	6px	normal	normal	
+comunicati	1024	light	0	section.mb-3 ul li label	2	btn btn-secondary btn-sm	68.6875	38	521.375	708	0px	6px	6px	normal	normal	
+comunicati	1024	light	0	section.mb-3 ul li label	3	btn btn-secondary btn-sm	68.9688	38	598.0625	708	0px	6px	6px	normal	normal	
+comunicati	1024	light	0	.collapse.show	0	collapse show	1024	115	0	778	0px	0px	0px	normal	normal	
+comunicati	1024	light	0	.collapse.show section	0	section bg-neutral-97 py-4	1024	115	0	778	48px	24px	24px	normal	normal	
+comunicati	1024	light	0	.collapse.show .col-md-4	0	col-md-4	319.9844	67	32	802	0px	0px	0px	normal	normal	
+comunicati	1024	light	0	.collapse.show .col-md-4	1	col-md-4	319.9844	67	351.9844	802	0px	0px	0px	normal	normal	
+comunicati	1024	light	0	.collapse.show .col-md-4	2	col-md-4	319.9844	67	671.9688	802	0px	0px	0px	normal	normal	
+comunicati	1024	light	0	.collapse.show .form-label	0	form-label	60.625	21	44	804	4px	0px	0px	normal	normal	
+comunicati	1024	light	0	.collapse.show .form-label	1	form-label	21.2813	21	363.9844	804	4px	0px	0px	normal	normal	
+comunicati	1024	light	0	.collapse.show .form-label	2	form-label	12.7969	21	683.9688	804	4px	0px	0px	normal	normal	
+comunicati	1024	light	0	.collapse.show .form-select	0	form-select	295.9844	40	44	829	0px	6px	6px	normal	normal	
+comunicati	1280	light	0	section.mb-3	0	section mb-3	1280	136	0	626	16px	0px	0px	normal	normal	
+comunicati	1280	light	0	section.mb-3 .row.mb-5	0	row mb-5	1140	50	70	626	32px	0px	0px	normal	normal	
+comunicati	1280	light	0	section.mb-3 .input-group	0	input-group align-items-center	926	50	177	626	0px	0px	0px	normal	normal	
+comunicati	1280	light	0	section.mb-3 .form-control	0	form-control form-control-lg input-search border border-1 border-secondary round	928	50	177	626	0px	6px	6px	normal	normal	
+comunicati	1280	light	0	section.mb-3 .row.mb-2	0	row mb-2	1140	54	70	708	8px	0px	0px	normal	normal	
+comunicati	1280	light	0	section.mb-3 ul	0	list-unstyled gap-2 justify-content-start justify-content-md-center mb-0 pb-3	1116	54	82	708	0px	0px	16px	8px	8px	
+comunicati	1280	light	0	section.mb-3 ul li label	0	btn btn-icon btn-secondary btn-sm	90.3125	38	407.9844	708	0px	6px	6px	4px	4px	
+comunicati	1280	light	0	section.mb-3 ul li label	1	btn btn-secondary btn-sm	135.0781	38	506.2969	708	0px	6px	6px	normal	normal	
+comunicati	1280	light	0	section.mb-3 ul li label	2	btn btn-secondary btn-sm	68.6875	38	649.375	708	0px	6px	6px	normal	normal	
+comunicati	1280	light	0	section.mb-3 ul li label	3	btn btn-secondary btn-sm	68.9688	38	726.0625	708	0px	6px	6px	normal	normal	
+comunicati	1280	light	0	.collapse.show	0	collapse show	1280	115	0	778	0px	0px	0px	normal	normal	
+comunicati	1280	light	0	.collapse.show section	0	section bg-neutral-97 py-4	1280	115	0	778	48px	24px	24px	normal	normal	
+comunicati	1280	light	0	.collapse.show .col-md-4	0	col-md-4	380	67	70	802	0px	0px	0px	normal	normal	
+comunicati	1280	light	0	.collapse.show .col-md-4	1	col-md-4	380	67	450	802	0px	0px	0px	normal	normal	
+comunicati	1280	light	0	.collapse.show .col-md-4	2	col-md-4	380	67	830	802	0px	0px	0px	normal	normal	
+comunicati	1280	light	0	.collapse.show .form-label	0	form-label	60.625	21	82	804	4px	0px	0px	normal	normal	
+comunicati	1280	light	0	.collapse.show .form-label	1	form-label	21.2813	21	462	804	4px	0px	0px	normal	normal	
+comunicati	1280	light	0	.collapse.show .form-label	2	form-label	12.7969	21	842	804	4px	0px	0px	normal	normal	
+comunicati	1280	light	0	.collapse.show .form-select	0	form-select	356	40	82	829	0px	6px	6px	normal	normal	
+comunicati	1920	light	0	section.mb-3	0	section mb-3	1920	136	0	626	16px	0px	0px	normal	normal	
+comunicati	1920	light	0	section.mb-3 .row.mb-5	0	row mb-5	1320	50	300	626	32px	0px	0px	normal	normal	
+comunicati	1920	light	0	section.mb-3 .input-group	0	input-group align-items-center	1076	50	422	626	0px	0px	0px	normal	normal	
+comunicati	1920	light	0	section.mb-3 .form-control	0	form-control form-control-lg input-search border border-1 border-secondary round	1078	50	422	626	0px	6px	6px	normal	normal	
+comunicati	1920	light	0	section.mb-3 .row.mb-2	0	row mb-2	1320	54	300	708	8px	0px	0px	normal	normal	
+comunicati	1920	light	0	section.mb-3 ul	0	list-unstyled gap-2 justify-content-start justify-content-md-center mb-0 pb-3	1296	54	312	708	0px	0px	16px	8px	8px	
+comunicati	1920	light	0	section.mb-3 ul li label	0	btn btn-icon btn-secondary btn-sm	90.3125	38	727.9844	708	0px	6px	6px	4px	4px	
+comunicati	1920	light	0	section.mb-3 ul li label	1	btn btn-secondary btn-sm	135.0781	38	826.2969	708	0px	6px	6px	normal	normal	
+comunicati	1920	light	0	section.mb-3 ul li label	2	btn btn-secondary btn-sm	68.6875	38	969.375	708	0px	6px	6px	normal	normal	
+comunicati	1920	light	0	section.mb-3 ul li label	3	btn btn-secondary btn-sm	68.9688	38	1046.0625	708	0px	6px	6px	normal	normal	
+comunicati	1920	light	0	.collapse.show	0	collapse show	1920	115	0	778	0px	0px	0px	normal	normal	
+comunicati	1920	light	0	.collapse.show section	0	section bg-neutral-97 py-4	1920	115	0	778	48px	24px	24px	normal	normal	
+comunicati	1920	light	0	.collapse.show .col-md-4	0	col-md-4	440	67	300	802	0px	0px	0px	normal	normal	
+comunicati	1920	light	0	.collapse.show .col-md-4	1	col-md-4	440	67	740	802	0px	0px	0px	normal	normal	
+comunicati	1920	light	0	.collapse.show .col-md-4	2	col-md-4	440	67	1180	802	0px	0px	0px	normal	normal	
+comunicati	1920	light	0	.collapse.show .form-label	0	form-label	60.625	21	312	804	4px	0px	0px	normal	normal	
+comunicati	1920	light	0	.collapse.show .form-label	1	form-label	21.2813	21	752	804	4px	0px	0px	normal	normal	
+comunicati	1920	light	0	.collapse.show .form-label	2	form-label	12.7969	21	1192	804	4px	0px	0px	normal	normal	
+comunicati	1920	light	0	.collapse.show .form-select	0	form-select	416	40	312	829	0px	6px	6px	normal	normal	

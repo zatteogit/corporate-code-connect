@@ -444,6 +444,24 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Lo stacco fra l'intestazione di una section e la griglia di card sotto non e costante**:
   e **24 · 32 · 32 · 48 · 48 · 48** (`page/card-set/heading-gap-extra`, che vale 0 · 8 · 8 ·
   24 · 24 · 24 sopra i 24 di base). Lo stacco griglia → CTA invece e 24 a ogni tela.
+- **Un pavimento serve solo per il salto da una a due colonne.** Per passare da **una**
+  colonna a sm a **tre** a md il pavimento dovrebbe stare sopra 246 `(516−24)/2` e sotto 216
+  `(696−48)/3` insieme: finestra vuota. Lì serve una variabile per modo che sotto la soglia
+  valga **tutta** la riga (`page/body-column/md-4` = 351 · 516 · 216 · 296 · 356 · 416).
+  Prima di scegliere fra pavimento e variabile, calcolare la finestra.
+- **Figli `ABSOLUTE` dentro uno slot congelano la misura dello slot.** Sulle varianti
+  `elevation=none` di `comp-card-simple-text` le pillole del tag erano assolute e lo slot
+  restava 44×33 anche a `HUG` con padding 0: la `meta` faceva 33 invece di 24. È la cugina
+  della regola «un nodo i cui figli sono tutti `ABSOLUTE` non può fare HUG»: qui non precipita
+  a 1, tiene l'ultima misura. Si controlla `layoutPositioning` sui figli, non solo il padding.
+- **Un `maxLines` in Figma senza `line-clamp` nel kit è un troncamento inventato.** L'abstract
+  di `comp-card-simple-text` aveva `maxLines: 5`: a 351 il kit ne rende **8**. In tutto il CSS
+  del kit non c'è un solo `line-clamp`, quindi non ha ancora e va tolto. Un troncamento non si
+  vede finché il testo non è abbastanza lungo: cercarlo quando una card è più bassa del kit di
+  un numero **intero** di righe.
+- **La mezza interlinea sopra una label `inline-block` sta sulla colonna, non sul campo.** Il
+  `col-md-4` del filtro è 67 e il campo 65: i 2 di differenza sono il mezzo leading della label
+  dentro un blocco con `line-height: 24`. Si modellano come `paddingTop` del wrapper di colonna.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

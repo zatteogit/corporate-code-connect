@@ -1573,3 +1573,52 @@ I gap del modulo sono passati da 32 a 24. La section 5 chiude a **−0,39** a og
 
 **Restano cinque pagine e dodici fasce**: `comunicati` 3 · `sub-investitori` 1 (il grafico) ·
 `sub-sostenibilita` 2 (una solo da lg) · `foglia-comunicati` 1 · `foglia-customerexp` 6.
+
+## 18/09 — `comunicati` chiusa, e la page riordinata in sezioni
+
+**Due cose chieste dall'utente, fatte per prime.** La page «Pagine del kit» è ora divisa in
+tre sezioni — «Home e sub-home», «Foglie», «Liste e strutturali» — con 100 fra le tele, 400
+fra le pagine, 800 fra le sezioni e 200 di margine interno. E i sei frame di **`footer` sono
+usciti dalle pagine**: non è un esempio di pagina, quindi sono su «WIP - Showcase» in una
+sezione «Collaudo del footer alle sei tele». Non li ho cancellati: il collaudo del footer
+serve, ma sta con i componenti, non con le pagine.
+
+**`comunicati`**, tre fasce per sei tele. Anatomia completa in
+`scratchpad/fase3/corpo-comunicati.md`.
+
+| | 375 | 744 | 834 | 1024 | 1280 | 1920 |
+|---|---|---|---|---|---|---|
+| fascia 1 — ricerca e filtri | **0** | **0** | **0** | **0** | **0** | **0** |
+| fascia 2 — pannello dei filtri | **0** | **0** | **0** | **0** | **0** | **0** |
+| fascia 3 — elenco per mese | −2,88 | −2,13 | −1,94 | −1,75 | −1,56 | −1,38 |
+| **pagina** | −3,47 | −2,31 | −1,73 | −1,55 | −1,36 | −1,17 |
+
+**Quattro difetti di `comp-card-simple-text`, trovati misurando e corretti.**
+
+1. Le **pillole dentro lo slot del tag erano `ABSOLUTE`** sulle quattro varianti
+   `elevation=none`: lo slot restava 44×33 anche a `HUG` con padding 0, e la `meta` faceva 33
+   invece di 24. Sulle `elevation=default` erano già in flusso — per questo le card di
+   `foglia-educazione-finanziaria` tornavano e queste no.
+2. Lo **stesso slot aveva padding 16** su due varianti su tre.
+3. L'**abstract aveva `maxLines: 5` con troncamento**, e nel kit non c'è un solo `line-clamp`
+   in tutto il CSS: a 351 l'abstract della prima card fa **8** righe. Erano −76,5 su una card
+   sola. Tolto; sugli altri 59 frame non si è mosso niente.
+4. Il **footer della card aveva una sola direzione**. Il kit ne ha due — colonna (fef,
+   caroselli) e riga (qui) — e `layoutMode` non si sovrascrive su un figlio di istanza.
+   Nuovo asse **`cta-direction = vertical | horizontal`**, sei varianti, con lo stacco in riga
+   legato a `comp-card/cta-row-gap` (8 a xs, 24 da sm).
+
+**Lezione sui pavimenti.** Per i tre filtri `col-md-4` avevo messo un pavimento a 192: a sm ne
+stavano **due** per riga invece di una. Il pavimento dovrebbe stare sopra 246 e sotto 216
+insieme — finestra vuota. **Un pavimento serve solo per il salto da una a due colonne**; per il
+salto da una a tre serve una variabile per modo che sotto la soglia valga tutta la riga
+(`page/body-column/md-4`).
+
+**Tre variabili nuove**: `page/body-column/lg-10-offset-1` (il campo di ricerca),
+`page/body-column/md-4` (i tre filtri) e `comp-card/cta-row-gap`. Rimossa
+`BS/three-columns/stack-floor`, che era rimasta senza consumatori.
+
+**Restano quattro pagine e nove fasce**: `sub-investitori` 1 (il grafico) ·
+`sub-sostenibilita` 2 (una solo da lg) · `foglia-comunicati` 1 · `foglia-customerexp` 6.
+La prossima naturale è `foglia-comunicati`, che è una fascia sola e riusa le card appena
+sistemate.
