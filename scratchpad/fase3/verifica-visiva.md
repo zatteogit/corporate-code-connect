@@ -536,3 +536,31 @@ entrambi sistemici (su tutte e dieci le pagine):
 in basso.
 
 Le 54 altezze, dopo il rastrello: invariate.
+
+## 31 — I 22 commenti del 18/09 (utente, sul branch)
+
+Pin per pin, con la misura che li ha chiusi. `cmp*` in `tmp/rev/`.
+
+| # | pin | difetto | esito |
+|---|---|---|---|
+| 1 | mod-cardset-carousel (1073,2335) | traccia dipinta a 337 invece di 151 sulla variante `slides=2` | fatto (CODA 4.243) |
+| 2-4 | sub-investitori 744/834 | stessa traccia: copriva il titolo di fascia | fatto |
+| 5 | index @834, barra a pillole | misurata identica al kit (±1 su quattro pillole) | da chiarire (4.247) |
+| 6 | index @1920, section-visual | i due oggetti avevano la stessa foto | fatto (4.245) |
+| 7 | fcx @744 fascia 8 | segnaposto grigio al posto della foto | fatto (4.246) |
+| 8 | fcx @1024, tabella CdA | celle non a tutta riga, intestazione non centrata, spunte nere | fatto (4.237, 4.238) |
+| 9 | comunicati @744, ricerca | l icona e giusta: il kit usa `001b-arrow-forward-m`, non una lente | nessun difetto |
+| 10-11 | comunicati 375/744, intro | foto dentro il container invece che al vivo | fatto (4.234) |
+| 12 | comunicati @375, filtri | la riga sborda oltre i 363 del container | il wrapper clippa gia: resta l ultima pillola tagliata come nel kit |
+| 13 | comunicati @375, ricerca | segnaposto su due righe | fatto (4.241) |
+| 14 | comunicati @375, select | fondo bianco sopra la fascia grigia | fatto (4.242) |
+| 15 | foglia-comunicati @744, tabella | come 8, piu prima colonna grigia e numeri in grassetto | fatto (4.237) |
+| 16 | foglia-comunicati @375, intro | fascia senza il fondo `#F5F5F7`, `h1` grigio invece che blu, barretta gialla assente | fatto (4.240) |
+| 17-19 | fef 375/744/1920, intro | come 10-11; a 1920 si vedevano 96 di blu per lato | fatto (4.234) |
+| 20-21 | fcx 834/1280, intro boxed | la foto non si tagliava a destra; colonna di testo a 296 fissi | fatto (4.235) |
+| 22 | fcx @744, fascia 2 | «appiccicato»: mancavano i 32 sotto la foto | fatto (4.236) |
+
+Collaudo dopo il giro: **11 telai entro ±1, 41 entro ±5**, invariato. `foglia-customerexp`
+passa da −15,61/−14,22 a +16,39/+17,78 e si allinea alle altre quattro tele: adesso tutte e sei
+portano lo stesso scarto di arrotondamento della prosa (CODA 4.228), che e il segno che la
+fascia 1 non compensa piu.

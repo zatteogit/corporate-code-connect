@@ -766,6 +766,32 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   primo giro e la lista giusta al secondo, su quattro telai su sei (18/09). Non e un filtro
   sbagliato: si ripete la chiamata e si confronta il conto, e uno script che scrive va scritto
   perche **ripeterlo sia innocuo** (cerca cio che non e ancora a posto, non cio che c'e).
+- **`findAllWithCriteria` su un frame di una page che non e corrente torna quasi vuoto, senza
+  errore.** Quattro telai su sei hanno dato **zero** istanze al primo giro e la lista giusta al
+  secondo. Prima di qualunque ricerca su un frame di pagina si fa
+  `await figma.setCurrentPageAsync(page)`; e uno script che scrive va scritto perche **ripeterlo
+  sia innocuo** (cerca cio che non e ancora a posto, non cio che c e).
+- **Una regola CSS con `:has(+ .section-bg)` non e una proprieta del modulo.** I 32 sotto la foto
+  dell intro boxed valgono su `foglia-customerexp` e non su `sub-investitori`, che ha lo stesso
+  identico include: dipende dalla fascia **successiva**. Metterli sul componente rompe le pagine
+  giuste; vanno sulle istanze della pagina che soddisfa il selettore. Prima di correggere un
+  componente, verificare che il difetto ci sia su **tutte** le sue istanze.
+- **Scrivere `fills` sostituisce l array intero.** Rimpiazzando la foto di un `.visual-object`
+  con un paint solo ho cancellato il **velo scuro** che stava sopra (secondo paint) e il suo
+  binding. Si copia lo stack dal gemello che e giusto, si cambia solo l `imageHash`, e si ri-lega
+  il colore con `setBoundVariableForPaint`.
+- **`x` e `y` di un figlio `ABSOLUTE` sono relativi al padre**, non alla tela: scriverci le
+  coordinate assolute lo manda fuori schermo senza errori.
+- **In una riga di tabella non si mettono tutte le celle a `FILL`**: la riga e in `HUG` e
+  perderebbe l altezza. Si lascia `HUG` alla cella piu alta e si mettono a `FILL` le altre, cosi
+  la griglia dei bordi si chiude e l altezza non cambia.
+- **Il `<strong>` del kit e Semi Bold 600, non Bold**: dentro un `fw-medium` (500) e dentro un
+  `td` (400) `bolder` risolve a 600. Si scrive con `setRangeFontName` sul pezzo di testo, e il
+  TEXT diventa a piu segmenti — quindi il rastrello non lo tocca piu.
+- **Il colore dell icona di un bottone si legge dalla variante, non si sceglie.** 152 frecce di
+  carosello avevano il `Vector` legato al nero della library di illustrazioni
+  (`🎨 Illu_Cross/Nero`) invece che a `atom-button/icon/*`: si risale al `mainComponent`
+  dell istanza di bottone e si copia il binding che porta **quella** variante.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
