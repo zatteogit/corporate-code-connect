@@ -76,6 +76,51 @@ fotografiche non si confrontano.
    `Theme` serve per l'overlay scuro e resta). L'altezza non si muove, ed è per questo che il
    collaudo delle altezze non l'aveva mai visto.
 
+10. **Le slide di troppo negli slot dei caroselli** — 29 slot `cards` avevano piu' card di
+    quante il kit ne mostri (sei dove il kit ne mostra una, due o tre), e con
+    `primaryAxisAlignItems: 'CENTER'` la fila risultava **centrata e sbordante**: a `index`
+    fascia 7 la prima card partiva a −436 dal bordo dello slot e una quarta si vedeva tagliata
+    a destra. Il conto giusto e' il `slidesPerView` del kit (1·2·3·4 per 00 · 02 · 03,
+    1·2·3·3 per 01 · 05 · 06, 1·2·2·2 per 04): con quel numero la fila riempie lo slot
+    esattamente e `CENTER` coincide con `MIN`. ⚠ Uno **sbordo positivo** non e' un difetto:
+    per i caroselli a traccia rientrata (`slide-width-outer-nav`) il centraggio riproduce
+    esattamente il rientro del kit (+95,02 a xl e +110,02 a xxl), e per `card-portrait` e
+    `card-icon` riproduce il `m-auto` dentro una slide piu' larga della `max-width` della card
+    (+69 a sm, +80).
+11. **Peso dei titoli di fascia** — il kit rende ogni `h2.heading` con `fw-medium` (**500**,
+    misurato: 28px/36,4/normal/500); le 60 istanze di pagina portavano `heading/heading-2`,
+    che e' **Bold 700**, come override sul TEXT. Il componente `comp-intestazione-fascia` era
+    gia' giusto (`heading/heading-2-medium`, che la library **ha gia'**): l'errore era negli
+    override. Costo reale: il titolo di `foglia-comunicati` fascia 3 a 375 faceva **tre** righe
+    invece di due (+35,19 sulla fascia). Chiuso applicando `heading/heading-2-medium` ai 60.
+12. **`.card-text` ha `letter-spacing: normal`** — quarta applicazione della CODA 4.147: il
+    `p` delle card e' `.card-text` senza classe `.fs-*`, quindi il kit non gli mette
+    interlettera, mentre `body/body-default` ne porta 0,3 %. Su `foglia-educazione-finanziaria`
+    fascia 4 l'abstract faceva **tre** righe invece di due a 375 · 744 · 1280 · 1920
+    (+25 per tela). Azzerata su 69 TEXT `p` da 18 dentro le istanze; gli 828 TEXT con 0,3 %
+    restanti sono corretti, perche' modellano le utility `.fs-*` che quel valore lo dichiarano.
+13. **Il rack dell'intro, dentro** — il logo Top Employers non c'era (scatola senza fill), il
+    testo era «Lorem ipsum dolor sit amet…» invece di «Ipsum dolor sit amet…», la colonna del
+    logo aveva 8 di padding in piu' per lato e lo stacco fra testo e freccia era 4 invece di 8.
+    Chiusi: `logo-top-employers@2x.png` caricato dal kit (hash `f1d5aa65…`), testo del kit
+    sulle 18 istanze, padding a 0, `itemSpacing` a 8, e la colonna della freccia portata a
+    **24** (il `minWidth: 38` del bottone e' un pavimento che sull'istanza non si sovrascrive:
+    si fissa la colonna e il bottone sborda di 7 per lato senza farsi vedere). Risultato: il
+    testo e' 199 · 194 · 184 · 184 · 184 · 184 contro 199 · 194 · 184 · 184 · 184 · 184 del
+    kit, su tre righe come il kit.
+14. **Due altezze latch, e il rastrello che le scioglie** — durante il giro sono emerse due
+    misure **congelate** che nessuna lettura scioglieva:
+    (a) i footer di `sub-sostenibilita @1920` e `foglia-customerexp @1280` leggevano `HUG`
+    con figli che sommano 451 e rispondevano **160** (−267 sulla pagina). Il rastrello sui
+    TEXT non bastava: ha ceduto solo il giro `layoutSizingVertical = 'FIXED'` → `'HUG'`.
+    (b) 45 TEXT tenevano un'altezza vecchia: un titolo di card leggeva 52 (due righe) in una
+    scatola da 324 dove lo stesso testo appena creato misura **306** di larghezza naturale.
+    Anche qui `textAutoResize` riassegnato non serviva: ha ceduto solo **riscrivendo
+    `characters`** (una spazio in piu' e poi il testo di nuovo).
+    Dopo il rastrello forte su tutti e 54 i frame (3.865 TEXT, 45 mossi) le altezze sono
+    tornate esattamente quelle di prima del giro, con `comunicati @375` migliorata da
+    −3,47 a −1,47. **I numeri letti prima del rastrello non valevano niente.**
+
 ## Trovati, da chiudere
 
 - **Barra federata del header** — da md il kit mostra `Privati (attivo) · Business · Premium ·
@@ -87,25 +132,13 @@ fotografiche non si confrontano.
   due booleane.
 - **PST della barra federata** — il kit scrive `PST 9,12€` + pillola `+1,46`; Figma
   `PST 17,89€` + `+0,12%`. E' testo fisso nel markup, non dato dinamico.
-- **Icona del bottone di ricerca** (`comunicati`) — il kit usa `001b-arrow-forward-m`, Figma
-  una lente.
-- **Pillola «Filtri»** (`comunicati`) — nel kit l'`input.btn-check` e' `checked`, quindi la
-  label rende **piena** (blu, testo bianco) con icona `042a-panorama-m`; in Figma e' vuota con
-  una freccia.
 - **Barre a pillole e barra a tab di `index`** — due `.nav-tabs`: quella della fascia 2
   (`list-toggle list-toggle-evidence`, 936x63,36 a 1024, e' la CODA 4.29, segnaposto in Figma)
   e quella sopra la fascia 8 (942x61 a 1024, «Calendario finanziario | Bilancio e relazioni
   | Bilancio e relazioni»), che in Figma **non c'e' affatto** benche' lo spazio sia contato
   nel totale. Stessa famiglia: manca il componente.
-- **Peso dei titoli di fascia** — il kit ha `h2.heading.fw-medium` (500) con `<strong>` (700)
-  solo su una parte («La nostra **innovativa piattaforma** integrata e omnicanale», «Il
-  **valore** che generiamo»); in Figma il titolo e' tutto in grassetto. Va per intervalli di
-  testo (`setRangeFontName`), da censire su tutte le pagine.
 - **CTA della fascia 4 di `index`** (`content-evidence-dark`) — il kit rende un link con la
   freccia **prima** del testo; Figma una pastiglia bianca con la freccia dopo.
-- **Carosello della fascia 7 di `index`** — nello scatto Figma la fila di slide e' spostata a
-  sinistra e mostra una card tagliata al bordo, dove il kit ne mostra tre intere allineate al
-  container. Da misurare.
 - **Icona di «Salva in agenda»** (`index`, fascia 8) — il kit usa un'icona calendario, Figma
   una freccia.
 - **«© Poste Italiane 2026»** — nel kit e' un solo `span.text-nowrap`; in Figma sono due TEXT
@@ -113,5 +146,3 @@ fotografiche non si confrontano.
 - **Fill del `.card-body` di `card-portrait`** — il kit dichiara `rgba(255,255,255,0.8)`,
   Figma un neutro chiarissimo legato a variabile con opacita' 0,88. Da decidere se toccare un
   colore legato della library.
-- **Padding interno del rack dell'intro** — la colonna del logo in Figma e' 96 con il logo a
-  8 dentro (quindi il logo parte a 16 dal bordo del box), dove il kit lo mette a 8. 8px.

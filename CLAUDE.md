@@ -541,6 +541,22 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   inganna: la fascia filtri di `comunicati` *sembrava* rientrata di 40 per lato ed era
   identica. Ogni sospetto si misura prima di chiamarlo difetto. E le foto del kit sono
   rettangoli grigi (`eager.mjs`): quelle aree non si confrontano.
+- **Il rastrello buono è riscrivere `characters`, non riassegnare `textAutoResize`.** Un
+  titolo di card leggeva 52 (due righe) in una scatola da 324 dove lo stesso testo appena
+  creato misura 306 di larghezza naturale, e `textAutoResize` riassegnato non lo muoveva. Si
+  scrive `characters` due volte (testo + uno spazio, poi il testo) e **solo** dove
+  `getStyledTextSegments` dà un segmento: su un TEXT a più stili la riscrittura appiattisce.
+- **Un `HUG` o un `FILL` congelato su un figlio di istanza si scioglie col giro
+  `FIXED` → valore**: riassegnare lo stesso valore non invalida niente. Un footer leggeva
+  `HUG` con figli che sommano 451 e rispondeva 160.
+- **I titoli di fascia del kit sono `fw-medium` (500)**: `heading/heading-2` della library è
+  Bold 700, e per quelli va `heading/heading-2-medium`, che esiste già. Su un titolo da una
+  riga l'errore non si vede; su uno lungo costa una riga intera.
+- **`.card-text` non ha interlettera** (`letter-spacing: normal`): è il quarto regime della
+  regola sull'interlettera, e vale per il `p` di ogni card, che non porta classe `.fs-*`.
+- **In uno slot di carosello vanno le slide che il kit mostra**, non tutte: col numero giusto
+  la fila riempie lo slot e `CENTER` coincide con `MIN`. Uno sbordo **positivo** invece è
+  giusto — è il rientro della traccia o il `m-auto` di una card più stretta della slide.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
