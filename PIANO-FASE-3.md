@@ -1210,3 +1210,83 @@ md, dove il titolo va a due righe, come il kit.
 
 **16 segnaposto** restano: 11 corpi di pagina, la tabella, il carosello 06 a griglia, il
 module-display, l'immagine segnaposto e la barra a pillole dentro la fascia 2 di `index`.
+
+## I tre assi di library (18/09)
+
+Autorizzati dall'utente. Tutti e tre chiusi, e **sui 60 frame non si è mosso niente**: il
+censimento dopo è identico a quello prima, come deve essere per un'aggiunta di asse col
+valore di default uguale al comportamento storico.
+
+### La ricetta, provata tre volte
+
+1. **Rinominare tutte le varianti** aggiungendo `nuovo-asse=valore`. L'asse nasce da lì:
+   `addComponentProperty` serve solo per BOOLEAN, TEXT e INSTANCE_SWAP.
+2. **Clonare** le varianti che servono nel valore nuovo, spostando il clone **fuori dal set**
+   prima di rinominarlo (dentro, il nome collide).
+3. Rimetterlo dentro, **ricablare i riferimenti** e cambiare quel che l'asse deve cambiare.
+
+Il ricablaggio si fa camminando i due alberi **in parallelo per indice**, copiando
+`componentPropertyReferences`, fermandosi sulle `INSTANCE` e abortendo se nomi o numero di
+figli non combaciano. Su **34 riferimenti** in tre set: zero salti. Cercare per nome è più
+fragile, perché i nomi si ripetono (`cta-wrap`, `row`, `text`).
+
+### `comp-card-link` → `title-level = h3 | h4`
+
+Due varianti. `h3` (heading/heading-3, 24) è il default storico; `h4` (heading/heading-4, 20)
+è il `card-title h4 fw-medium` di `card-download-01`. Le dodici card di `sub-sostenibilita`
+portate su `h4`: card 112 (138 a md), fascia invariata.
+
+Qui è uscita una trappola nuova: **scrivere `fontSize` o `lineHeight` dopo
+`setTextStyleIdAsync` stacca lo stile.** Il `textStyleId` era tornato vuoto e la geometria era
+giusta solo per i due valori crudi che avevo scritto dopo.
+
+### `comp-intestazione-fascia` → `title-level = h2 | h3`
+
+Da 6 a 9 varianti: le tre `type=full` clonate per `h3`. Su `type=mini` il valore è `h3` per
+costruzione (il suo titolo *è* un h3); su `tabs` e `dropdown` non c'è titolo e il valore è
+inerte. Le sei intestazioni della fascia 5 di `foglia-customerexp` portate su `h3`: 55 di
+altezza, come l'override di stile che avevano prima — ma ora la fonte di verità è il
+componente.
+
+| variante | altezza |
+|---|---|
+| `type=full, title-level=h2` | 84 (24 separator + 20 caption + 4 + 36) |
+| `type=full, title-level=h3` | **79** (… + 31) |
+| `type=full, title-level=h3`, caption spenta | **55** = 24 + 31 |
+
+### `mod-lancio` → `right-content = cards | image`
+
+L'asse era la parte facile. Misurando il modulo sono venuti fuori **quattro scarti** rispetto
+al kit, che c'erano già:
+
+| | Figma prima | kit |
+|---|---|---|
+| gap fra le colonne | 32 | **24** (il gutter `g-4`) |
+| gap interno della colonna | 32 | **24** |
+| padding verticale di `.content-evidence` | 16 + 16 | **8 + 8** |
+| CTA | `size=default` (46) | **`sm`** (38) |
+
+Più un bottone **dentro** il blocco citazione, che nessuno dei tre include del kit ha
+(nascosto, non rimosso: è un componente condiviso). Corretti tutti, poi aggiunta la variante
+`image`.
+
+**Le colonne restano a `FILL` con un pavimento**, e questo dà il kit esatto senza token per
+modo: a md (696) 336 + 24 + 336, a lg 456, a xl 546, a xxl 636, e sotto md si impilano. Il
+token è `BS/two-columns/stack-floor` (360 a xs, 384 da sm), rinominato da
+`mod-visual/minimal/col-min-width` perché ora serve due moduli. È **meglio** dei token
+`page/body-column/*` che ho usato nelle fasce composte a mano: lì la larghezza è dichiarata,
+qui è derivata.
+
+Sulla variante `image` il kit ha **due** copie della foto — `d-lg-none` in linea fra
+intestazione e testo, `d-none d-lg-flex` a destra — e le governano due booleane
+(`has-img-inline`, `has-img-side`) da accendere per tela nel frame di pagina: Figma non può
+cambiare visibilità al breakpoint dentro una variante sola.
+
+Collaudo a 936: colonne **456 + 24 + 456**, immagine **456 × 234,55** — gli stessi numeri
+della fascia che avevo composto da atomi.
+
+### Quello che resta di questo giro
+
+Le tre fasce `section-spit` sono ancora **composte da atomi**, non istanze di `mod-lancio`.
+Ora il modulo esiste e misura giusto, quindi lo scambio è possibile e sarebbe più fedele allo
+scopo della fase 3 — ma è lavoro a parte, e le fasce già chiudono fra −0,34 e +0,47.

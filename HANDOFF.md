@@ -1378,3 +1378,51 @@ su un'altezza non ricalcolata: va ri-verificata. Regola nuova: **prima di chiama
 del font” uno scarto di una riga, forzare il ricalcolo.**
 
 Prossimo passo: i tre assi di library del punto 2, poi i corpi di pagina.
+
+## 18/09 — i tre assi, e un modulo che non era fedele
+
+Tutti e tre chiusi, e sui 60 frame **non si è mosso niente** — che è il risultato giusto per
+un'aggiunta di asse il cui default è il comportamento storico.
+
+**La ricetta**, provata tre volte: l'asse nasce dal **nome** delle varianti, non da
+`addComponentProperty` (che serve solo per BOOLEAN, TEXT e INSTANCE_SWAP). Si rinominano
+tutte le varianti, si clonano quelle che servono nel valore nuovo — spostando il clone
+**fuori dal set** prima di rinominarlo, altrimenti il nome collide — e si ricablano i
+riferimenti. Il ricablaggio si fa camminando i due alberi **in parallelo per indice**,
+fermandosi sulle `INSTANCE` e abortendo se nomi o numero di figli non combaciano: su **34
+riferimenti** in tre set, zero salti. Cercare per nome è più fragile, perché i nomi si
+ripetono (`cta-wrap`, `row`, `text`).
+
+**`comp-card-link`** → `title-level = h3 | h4`. Le dodici card download di
+`sub-sostenibilita` sono passate su `h4`, e qui è uscita una trappola nuova: **scrivere
+`fontSize` o `lineHeight` dopo `setTextStyleIdAsync` stacca lo stile.** Il `textStyleId` era
+tornato vuoto e la geometria era giusta solo per i due valori crudi scritti dopo. È il
+rovescio della trappola che già conoscevo, dove un override di `lineHeight` *sopravvive* al
+cambio di stile.
+
+**`comp-intestazione-fascia`** → `title-level = h2 | h3`, da 6 a 9 varianti. Le sei
+intestazioni della fascia 5 di `foglia-customerexp` ora prendono il livello dal componente
+invece che da un override di stile.
+
+**`mod-lancio`** è quello che ha insegnato di più, e non per l'asse. Misurandolo per
+aggiungere `right-content = cards | image` sono venuti fuori **quattro scarti che c'erano
+già**: gap fra le colonne 32 dove il gutter `g-4` è 24, gap interno 32 invece di 24, padding
+verticale del blocco `.content-evidence` 16+16 invece di 8+8, CTA a 46 invece di 38. Più un
+bottone dentro il blocco citazione che nessun include del kit ha. **Aggiungere un asse a un
+modulo obbliga a misurarlo, e misurarlo trova quello che nessuno aveva guardato.**
+
+E una cosa che rimette in discussione una mia scelta: **le colonne a `FILL` con un pavimento
+danno il kit esatto senza token per modo** (336+24+336 a md, 456 a lg, 546 a xl, 636 a xxl, e
+impilate sotto md). Il token è `BS/two-columns/stack-floor`, rinominato da
+`mod-visual/minimal/col-min-width` perché ora serve due moduli. Nelle fasce che ho composto a
+mano ho usato `page/body-column/*`, che **fissa** la larghezza: funziona ma è più rigido —
+là la larghezza è dichiarata, qui è derivata. Da tenere presente per i corpi di pagina.
+
+**Una verifica che ha corretto una diagnosi**: ho riprovato il rastrello di ricalcolo sul
++26,23 della fascia 5 di `foglia-customerexp` a sm, e quello **è reale** (una riga in più
+nella misura del testo di Figma a 516 di colonna). Il +24 di `sub-sostenibilita` era stale,
+questo no: due casi che sembravano identici e non lo erano.
+
+Prossimo passo: gli **11 corpi di pagina**. Le tre fasce `section-spit` restano composte da
+atomi; ora che `mod-lancio` esiste e misura giusto si potrebbero scambiare con istanze, ma è
+lavoro a parte e le fasce già chiudono fra −0,34 e +0,47.

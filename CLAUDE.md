@@ -357,6 +357,31 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `count` e `nodeIds` mette il JPG come fill sui nodi indicati (`scaleMode: 'FILL'` = il
   `background-size: cover` del CSS). Vale per fondi e pattern; icone e illustrazioni restano
   istanze remote della library esterna.
+- **La ricetta per aggiungere un asse di variante a un set esistente**, provata su tre set il
+  18/09: (1) rinominare **tutte** le varianti aggiungendo `nuovo-asse=valore` — l'asse nasce
+  da lì, non da `addComponentProperty`, che serve solo a BOOLEAN/TEXT/INSTANCE_SWAP; (2)
+  clonare le varianti che servono nel valore nuovo, **spostando il clone fuori dal set**
+  prima di rinominarlo, altrimenti il nome collide; (3) rimetterlo dentro, ricablare i
+  riferimenti, cambiare quel che l'asse deve cambiare. Un set `FIXED` in verticale va portato
+  a `HUG` dopo, o le varianti nuove restano tagliate.
+- **Il ricablaggio dopo un `clone()` si fa camminando i due alberi in parallelo per indice**,
+  copiando `componentPropertyReferences`, fermandosi sulle `INSTANCE` (i loro riferimenti
+  interni appartengono al loro componente) e abortendo se nomi o numero di figli non
+  combaciano. Su 34 riferimenti in tre set: zero salti. Cercare per nome è più fragile,
+  perché i nomi si ripetono (`cta-wrap`, `row`, `text`).
+- **Scrivere `fontSize` o `lineHeight` dopo `setTextStyleIdAsync` stacca lo stile**: il
+  `textStyleId` torna vuoto e la geometria resta giusta solo per i valori crudi appena
+  scritti. È il rovescio della trappola nota (un override di `lineHeight` *sopravvive* al
+  cambio di stile): si applica lo stile **e basta**, poi si rilegge `textStyleId` in una
+  chiamata separata.
+- **Cambiare un asse di variante con `setProperties` non azzera gli override**, contenuto
+  degli slot compreso: verificato sulle dodici card download e sulle sei intestazioni, dove
+  slot, booleane, testi, padding e allineamenti sono rimasti. La trappola dell'azzeramento
+  vale per il cambio di variante **guidato da una variabile**, non per quello diretto.
+- **Due colonne `col-md-6` a `FILL` più un pavimento danno il kit esatto, senza token per
+  modo**: a md (696) fanno 336 + 24 + 336, a lg 456, a xl 546, a xxl 636, e sotto md si
+  impilano. Il token è `BS/two-columns/stack-floor` (360 a xs, 384 da sm). È meglio di
+  fissare la larghezza con un token per modo: la derivi invece di dichiararla.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
