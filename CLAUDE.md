@@ -792,6 +792,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   carosello avevano il `Vector` legato al nero della library di illustrazioni
   (`🎨 Illu_Cross/Nero`) invece che a `atom-button/icon/*`: si risale al `mainComponent`
   dell istanza di bottone e si copia il binding che porta **quella** variante.
+- **Una variante che serve due tele non puo portare numeri crudi.** `slides=1` di
+  `mod-cardset-carousel` vale a xs **e** a sm, ma la traccia dipinta cambia a 576: raggio 0 →
+  20 e sbordo −28 → 0. Il raggio si e risolto con una variabile per modo; lo sbordo no, perche
+  `x` di un figlio `ABSOLUTE` non si lega a una variabile. Si sceglie allora il valore che rende
+  **uguale a tutte e due** le tele: −24 per lato copre comunque la tela a xs (351 + 48 = 399 su
+  375) ed e esatto a sm. Quando un asse non e legabile, si cerca il numero che non si vede.
+- **Un `::before` con `min-height` e percentuali si misura, non si deriva.** Il pannello giallo
+  della fascia foto dichiara `height: calc(100% + 4rem)` ma il `100%` cambia contenitore alla
+  soglia md, e `min-height: 25rem` morde solo dove il blocco e corto: le sei larghezze rese non
+  seguono nessuna formula unica. Si prende la misura dal DOM a ogni tela.
+- **Un pannello che sta dietro o davanti alla foto e una questione di ordine dei figli.** Sotto
+  md il kit impila (titolo, poi foto) e la foto copre il pannello; da md il titolo sta sopra la
+  foto e il pannello si vede. In Figma e lo stesso nodo a indice 0 oppure 1 dentro la fascia.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

@@ -564,3 +564,13 @@ Collaudo dopo il giro: **11 telai entro ±1, 41 entro ±5**, invariato. `foglia-
 passa da −15,61/−14,22 a +16,39/+17,78 e si allinea alle altre quattro tele: adesso tutte e sei
 portano lo stesso scarto di arrotondamento della prosa (CODA 4.228), che e il segno che la
 fascia 1 non compensa piu.
+
+## 32 — I quattro commenti del 19/09
+
+| pin | difetto | esito |
+|---|---|---|
+| index @744 (672,1256) e (665,2730) | traccia dipinta senza stondatura e 32 troppo larga: la variante `slides=1` serve xs **e** sm e portava i numeri di xs | fatto (CODA 4.249) |
+| fcx @834 (191,6317) | manca il pannello giallo dietro il titolo della fascia foto | fatto (CODA 4.250) |
+| index @834 (304,5791) | le badge del piede sono centrate dove il kit le allinea a sinistra (e a destra da lg) | fatto (CODA 4.251) |
+
+Le 54 altezze non si muovono: 11 entro ±1, 41 entro ±5, come il 18/09.
