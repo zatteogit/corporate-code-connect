@@ -2129,3 +2129,57 @@ telai è **orizzontale**, ed è quella che conta: è la griglia.
 **Restano fuori**, e vanno decise: `Modale` e `Focus intro`, che sul main sono due sezioni di
 questa page. La prima è un overlay, la seconda una vetrina delle intro — nessuna delle due è
 un layout di pagina, e finché non si sa se servono qui o altrove non le ricostruisco.
+
+---
+
+## 19/09 — foundations: «WIP - Showcase» verificata e sistemata
+
+L'utente ha chiesto di fare le foundations sistemando la vetrina che c'era già, «verificandolo
+per bene». Verificata riga per riga contro il file e contro il kit. Il risultato in una frase:
+**quasi ogni numero dichiarato era vecchio, e ogni nome di token citato era giusto.**
+
+### Cosa non tornava
+
+| capitolo | difetto | vero |
+|---|---|---|
+| 01 Colori | 13 catene di alias su 14 | `colors/primary/25` dichiarava 15 consumatori, ne ha **2**; `neutral/100` ne dichiarava 5, ne ha **45** |
+| 01 Colori | 7 etichette hex | nessuno dei 7 valori dichiarati compare nel kit; tutti e 7 i valori **resi** sì |
+| 01 Colori | 6 famiglie su 14, con intrusi | `ultramarine-blue/30` (#03338F, il blu dei bottoni) **non c'era**: al suo posto `midnight-blue/18` |
+| 02 Tipografia | misure di **tutti** i titoli | `display-5` 32 px Bold → **52 Semi Bold**; `heading-1` 32 Semi Bold → **36 Bold** |
+| 02 Tipografia | 30 interlinee `lh 130px` | sono **130 %** — l'unità persa in trascrizione |
+| 02 Tipografia | conteggi di gruppo 7 · 13 · 8 | **13 · 16 · 12** |
+| 03 Spaziatura | «Collezione Layout, 76 variabili» | si chiama **`Responsive`** e ne ha **186** |
+| 03 Spaziatura | scala stroke a 4 step, ombra offset (2,2) | **5** step, offset **(0, 3)** |
+| 05 / 07 Bottone | tipi `primary-transparent` e `tertiary-ghost` | nel kit **non esistono**: sono `primary-basic` e `link` |
+| 05 / 07 Bottone | tabella specifiche | 48/40 → **46/38**, raggio 4 → **32**, font 15 → **20/16**, bordo 1,5 → **2** |
+| 06 Card | 7 famiglie, «5 ratio», «6 varianti» | **8** famiglie, portrait ha **6** rapporti e 11 varianti, reactive **7** |
+
+### Cosa reggeva
+
+I **122 nomi di token citati a testo esistono tutti**. E i 45 swatch della palette erano legati
+tutti e 45: il «45 su 495» che avevo in testa contava ogni riempimento della page, piastre e
+sfondi compresi — predicato sbagliato, non difetto.
+
+### Come l'ho chiusa
+
+Il materiale **derivabile** non si ritocca, si rigenera: catene di alias, palette e specifiche
+di tipografia sono ora scritte da uno script che legge le variabili e gli stili. Quel che è
+rimasto a mano è solo il giudizio — quando usare un tipo, perché una scelta. Lo stesso script
+si rilancia come collaudo.
+
+### L'ordine della tavola
+
+Ventisette telai sciolti che si sovrapponevano erano **cinque schede di componente** impilate in
+cascata a passo 24 (la firma dell'incolla ripetuto). Impacchettate in `07 · Bottone`,
+`08 · Bottone pill (ritirato)`, `09 · Campo input`, `10 · Text area`, `11 · Radio e checkbox`;
+la tavola rifilata su due file, i `doc/*` e il banco del footer in coda. Zero materiale sciolto,
+zero sovrapposizioni.
+
+### Due cose che restano
+
+1. **`atom-button/border/width` risolve a 1** (`border/default → stroke/2`) mentre le quattro
+   varianti che hanno un bordo lo scrivono a **2** a mano: il token non lo usa nessuno. O si
+   porta a `stroke/3` e si lega, o si toglie.
+2. **25 primitivi senza consumatori, 11 senza nemmeno un'ancora nel kit** — e `cool-gray/95` è
+   un doppione di `greyscale/97`. Il censimento completo resta CODA 4.257, che chiede uno
+   strumento nel repo.

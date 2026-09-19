@@ -842,12 +842,25 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (`node.annotations = [{label, categoryId}]`, categoria *Spec*) stanno **fuori** dai figli del
   nodo, quindi il frame resta vuoto davvero; si vedono pero solo in Dev Mode, e per la lettura a
   canvas serve un'etichetta in piu, messa `ABSOLUTE` perche non entri nel flusso.
+- **Una vetrina che dichiara numeri invecchia, e non se ne accorge nessuno.** Su
+  «WIP - Showcase» erano sbagliate: **13 catene di alias su 14**, le misure di **tutti** i
+  titoli (`display-5` dichiarato 32 px Bold, vero 52 Semi Bold), sette etichette hex, la
+  taglia del bottone (48/40 invece di 46/38), il suo raggio (4 invece di 32) e l'offset
+  dell'ombra. Tutto materiale **derivabile**: si rigenera dal file con uno script invece di
+  ritoccarlo, e lo stesso script rimane come collaudo. Quel che va scritto a mano è solo il
+  giudizio — quando usare un tipo, perché una scelta.
+- **Una `lh 130px` è quasi sempre un 130 %.** Un'interlinea in pixel pari a quattro volte il
+  corpo non esiste: se una specifica la dichiara, l'unità è stata persa nella trascrizione.
+- **Prima di dare un numero per sbagliato, guardare il predicato.** «45 fill legati su 495»
+  contava ogni riempimento della page, sfondi e piastre comprese: gli **swatch** sono 45 e
+  sono legati tutti e 45. È la stessa regola del censimento che accusa mezza popolazione.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
 
 - **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
-  La collection Figma **`Layout`** ha i sei modi `xs sm md lg xl xxl` (118 variabili).
+  La collection Figma si chiama **`Responsive`** e ha i sei modi `xs sm md lg xl xxl`
+  (186 variabili). Nei testi più vecchi compare come «Layout»: è la stessa.
 - **Le tele di pagina sono sei, una per modo** (decisione dell'utente, 17/09):
   **375** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1280** (xl) · **1920** (xxl).
   Scelte incrociando due vincoli posti dall'utente: la larghezza più rappresentativa degli
@@ -893,13 +906,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   frammento in `docs/includes/code/`). Il viewer del kit li sceglie con un condizionale
   sulla QUERY_STRING che `ssi_inline.mjs` non valuta: la sonda ricostruisce l'involucro
   da sé (`misura_elementi.mjs --provini=`).
-- **Page del branch dopo la pulizia del 17/09**: Cover · Moduli · Template (vuota) ·
+- **Page del branch dopo la pulizia del 17/09**: Cover · Moduli · Template (riempita il 19/09) ·
   Menu · Componenti ⚙️ · RFA 2025 · WIP - Showcase · Backup. «Pagine di esempio» e
   «WIP 🚧» sono state rimosse (inventario in
   `scratchpad/figma/inventario-pagine-rimosse.md`).
-- **Variabili locali del branch**: 415 (Primitive 114 · Semantic 47 · Theme 131 ·
-  Layout 118 · Data 5) + 58 stili di testo (39 pubblici — i quattro `utility/fs-*` e `heading/heading-5-uppercase` sono del 18/09 —, 19 `.utility/.doc/*`),
-  1 effetto, 1 fill, 2 griglie. Kit e Figma **non condividono un solo nome di token**:
+- **Variabili locali del branch**: **495** in **quattro** collection — `.Primitive` 119 ·
+  `Responsive` 186 · `Semantic` 47 · `Theme` 143 (censite il 19/09; il conto di 415 su cinque
+  collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
+  **`Responsive`**). Stili di testo **76**: 57 pubblici (heading 13 · body 16 · label 12 ·
+  asset-specific 12 · utility 4 — questi ultimi e `heading/heading-5-uppercase` sono del 18/09)
+  e 19 `.documentation/*`. Un effetto (`card-shadow`: blur 24, offset 0/3, spread 0), 1 fill,
+  2 griglie. Kit e Figma **non condividono un solo nome di token**:
   ogni confronto è per valore (v. `scratchpad/fondamenta/rapporto.md`).
 - **Il kit ha il tema scuro**: 39 regole `[data-bs-theme=dark]` in `core.css`, usate in
   4 pagine e 5 vetrine. La collection `Theme` (light/dark) ha quindi un'ancora.
