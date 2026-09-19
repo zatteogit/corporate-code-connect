@@ -40,7 +40,7 @@ le regole CSS (`--bs-btn-hover-*`) e si confrontano con le varianti `state=hover
 | ui-button | 5 | `.atom-button` [36] | **fatta il 18/09** |
 | ui-cards | 9 (+ 13 casi) | `comp-card-simple-text`, `-reactive`, `comp-card-link`, `comp-card-portrait` [11], `comp-card-icon` [6], `comp-card-mini` | da fare |
 | ui-module | 8 | `mod-intro-boxed`, `mod-intro-background`, `.atom-intro-boxed-element` [9], `.atom-intro-photo-element` [7] | da fare |
-| ui-form | 4 | `comp-input-field` [36], `comp-select` [14], `comp-selection`, `comp-text-area` [12], `.atom-checkbox-item` [10], `.atom-radio-item` [10] | da fare — **gli stati non sono mai stati collaudati** |
+| ui-form | 4 | `comp-input-field` [36], `comp-select` [14], `comp-selection`, `comp-text-area` [12], `.atom-checkbox-item` [10], `.atom-radio-item` [10] | **stati fatti il 19/09** (5 difetti, CODA 4.275-4.276); restano da collaudare i controlli di selezione |
 | ui-content | 4 | (prosa: non è un componente) + `mod-lancio` | da fare |
 | ui-carousel | 2 | `mod-cardset-carousel` [10], `mod-gallery` | da fare |
 | ui-contextual | 3 | `mod-contextual` [2], `.atom-contextual-*` | da fare |
@@ -48,7 +48,7 @@ le regole CSS (`--bs-btn-hover-*`) e si confrontano con le varianti `state=hover
 | ui-tabs | 2 | `.atom-nav-tabs` [3], `.atom-list-toggle` | **appena costruiti** (18/09) |
 | ui-paths | 2 | `.atom-breadcrumbs`, `comp-navigazione-pager` | da fare — **la paginazione non è mai stata collaudata** |
 | ui-masonry | 1 | `mod-masonry-gallery` | da fare — **mai collaudato, e nel kit è spento in tutte le pagine** |
-| ui-tabelle | 1 | `mod-tabella` [4] | da fare |
+| ui-tabelle | 1 | `mod-tabella` [4], `comp-figure-table` | **fatta il 19/09** (CODA 4.273-4.274) |
 | ui-timeline | 1 | `mod-v-steps`, `.atom-v-steps` [6] | da fare |
 | ui-accordion | 1 | `.atom-accordion-element` [2], `mod-accordion` | da fare — **mai collaudato** |
 | ui-box | 1 | — | **buco**: il rack del kit non è in Figma (CODA 4.4) |

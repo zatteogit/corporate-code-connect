@@ -910,6 +910,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   tela di default.** `comp-figure-table` misura 768 sulla page (modo xs) e 606,56 dentro il
   frame a 1920: non e un difetto, e il comportamento giusto. Prima di rincorrere un'altezza
   «sbagliata» su una main, guardare a che modo si sta risolvendo.
+- **Il bordo del campo ha due spessori, e la regola e per stato, non per gravita.** Il kit
+  rende **1px** a riposo, in `is-valid` e in `is-invalid`; **2px** solo a **fuoco**
+  (`#0047BB`) e da **disabilitato** (tratteggiato `#C6C6C9`). L'istinto di fare piu spesso
+  lo stato d'errore e sbagliato: l'errore lo porta il **colore**, non lo spessore.
+- **Il blu del focus del campo e #0047BB**, lo stesso di checkbox e radio — non il #03338F
+  dei bottoni. Vale per input, select, textarea e ricerca.
+- **`.input-search` ha il bordo solo sotto**, come gli altri campi (`border-width: 0 0 1px 0`),
+  ma raggio **32** e altezza **50**: il raggio non implica un bordo intero.
+- **Un override su un'istanza sopravvive alla correzione della main, e lascia indietro un nodo
+  solo.** Tolto il padding dall'icona di stato (36 → 24), 29 istanze su 30 hanno seguito e una
+  no, perche portava l'override. E il gemello della trappola del 4.255: li il binding
+  **cancella** l'override, qui la modifica del valore **non lo tocca**. In tutti e due i casi
+  si censiscono gli override prima, e si rilegge dopo.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
