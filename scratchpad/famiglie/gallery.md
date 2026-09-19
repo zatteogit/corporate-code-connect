@@ -64,7 +64,7 @@ sempre 8. È il modo del kit per non far saltare la fila quando cambia la selezi
    superiore della striscia). Le miniature in fila stanno dentro
    `.atom-card-carousel-controls`, già chiuso sui numeri del carosello: allinearlo
    alla gallery vuol dire toccare un atomo condiviso. → CODA.md
-2. **Il bottone sovrapposto alla slide** (`comp-standard-button` con l'icona
+2. **Il bottone sovrapposto alla slide** (`.atom-button` con l'icona
    `video-library`, 56×46, assoluto) non ha ancora: l'include del kit ha soltanto
    il `.ratio`, l'immagine e la didascalia. La descrizione del modulo dice «foto o
    video», quindi è plausibile per gli elementi video, ma il kit non lo mostra.

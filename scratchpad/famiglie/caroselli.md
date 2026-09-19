@@ -172,7 +172,7 @@ Il kit ha una forma quadrata per il bottone senza etichetta:
 .btn.btn-sm.btn-cta     { width: 2.375rem }    /* 38 × 38 */
 ```
 
-`comp-standard-button` **non ce l'ha**: con `show-label=false` resta largo quanto icona +
+`.atom-button` **non ce l'ha**: con `show-label=false` resta largo quanto icona +
 padding (56 a taglia default, 52 a `sm`), e il `minWidth` valeva 46 su *tutte* le 36
 varianti. Due mosse:
 
@@ -181,7 +181,7 @@ varianti. Due mosse:
 - sulle istanze del rail, larghezza **FIXED 38** — un aggiramento, non la cura.
 
 La cura è un asse forma sul bottone (`shape=label|icon`), e **non si fa dentro la famiglia
-caroselli**: `comp-standard-button` è usato ovunque. Sta in coda come voce della famiglia
+caroselli**: `.atom-button` è usato ovunque. Sta in coda come voce della famiglia
 bottoni.
 
 ## 11. Residui, nominati
@@ -331,7 +331,7 @@ Sul DOM (`carosello-004.tsv`), con `slidesPerView: 1/2/2/2`:
 La griglia cambia **una volta sola**, a 1400: è l'unico `col-xxl-*` in gioco. E il gutter è
 24 in tutte e due le direzioni (`g-4`), come nel resto del kit.
 
-## 21. `.atom-swiper-slide-grid`
+## 21. `mod-swiper-slide-grid`
 
 Nuovo componente in `.atoms`, due varianti:
 

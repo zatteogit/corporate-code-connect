@@ -820,6 +820,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   96·112, tutti alias dello stesso primitivo in tutti e sei i modi, quindi legarli non cambia
   geometria). I numeri del kit che **non** ci stanno — 12 (il mezzo gutter), 40, 14, 6, 2, 3,
   10, 11, 20 — non sono errori: sono misure. Si legano solo i valori che combaciano.
+- **Rinominare un set pubblicato non rinomina le sue istanze.** Le istanze continuano a
+  puntare alla main giusta e non si rompono, ma il loro **nome letterale** resta quello
+  vecchio: dopo la rinomina di `comp-standard-button` in `.atom-button` (19/09) ne sono
+  rimasti 314 da riscrivere a mano sulle quattro page. E la rinomina e una mutazione come
+  le altre: sei telai hanno letto un altezza diversa finche non ci e passato il rastrello.
+- **I tier sono `.atom-*` ⊂ `comp-*` ⊂ `mod-*`**, e una violazione e un tier basso che
+  contiene un tier alto. Il bottone e un **atomo** (`.atom-button`): decisione dell utente
+  del 19/09, perche 15 `.atom-*` lo compongono. Un componente senza prefisso e utility o
+  icona, e sta fuori dalla scala apposta.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -943,7 +952,7 @@ state **ri-misurate su questo kit**, non copiate.
 - **La ricetta della superficie (il `border-box`)**: bordo `strokeAlign: INSIDE` +
   `strokesIncludedInLayout: true`, con il padding uguale al padding CSS. ⚠ Il Corporate
   oggi codifica la **stessa geometria** in un altro modo — padding = padding CSS + bordo,
-  con gli stroke **esclusi** dal layout — ed è corretto: `comp-standard-button` ha
+  con gli stroke **esclusi** dal layout — ed è corretto: `.atom-button` ha
   padding 16 dove il kit ha 14+2. Le due codifiche sono equivalenti al pixel; portare il
   Corporate sulla ricetta significa cambiare **insieme** padding e flag, mai uno solo
   (provato e sbagliato il 17/09: solo il flag allarga di 4px).

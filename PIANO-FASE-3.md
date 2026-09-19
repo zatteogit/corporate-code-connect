@@ -659,7 +659,7 @@ Dichiarati i tre slot che la fase 3 usa:
 
 | slot | accetta | impostazioni |
 |---|---|---|
-| `mod-cardset-carousel` / `cards` | `comp-card-icon`, `comp-card-simple-text`, `comp-card-simple-reactive`, `comp-card-portrait`, `.atom-swiper-slide-grid` | min 2, solo questi, **niente stretch** (le slide hanno larghezza propria e sbordano) |
+| `mod-cardset-carousel` / `cards` | `comp-card-icon`, `comp-card-simple-text`, `comp-card-simple-reactive`, `comp-card-portrait`, `mod-swiper-slide-grid` | min 2, solo questi, **niente stretch** (le slide hanno larghezza propria e sbordano) |
 | `mod-v-steps` / `steps` | `.atom-v-steps` | min 2, solo questo, **stretch** (i passi sono `FILL`) |
 | `mod-tabella` / `rows` | `.atom-table-row` | min 1, solo questo, **stretch** |
 
@@ -976,7 +976,7 @@ undici varianti — sono disegnate su 360, quindi senza il blocco a 375 restavan
 
 Non c'era niente da costruire. È `comp-card-simple-text` con `has-abstract=false`,
 `has-CTAs=true`, `has-2nd-CTA=false`, `has-details=false` e lo slot `tag` vuoto. E
-**`.atom-swiper-slide-grid` era già esatta**: 456×582 a xs (tre card impilate, gap 24) e
+**`mod-swiper-slide-grid` era già esatta**: 456×582 a xs (tre card impilate, gap 24) e
 636×406 a xxl (una `row` di due card da 306 più una da 636).
 
 Serviva un token solo: `mod-cardset/carousel/track-over/padding-top` = 48·48·48·48·24·24,

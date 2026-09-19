@@ -37,7 +37,7 @@ le regole CSS (`--bs-btn-hover-*`) e si confrontano con le varianti `state=hover
 
 | vetrina | provini | componente Figma | stato |
 |---|---|---|---|
-| ui-button | 5 | `comp-standard-button` [36] | **fatta il 18/09** |
+| ui-button | 5 | `.atom-button` [36] | **fatta il 18/09** |
 | ui-cards | 9 (+ 13 casi) | `comp-card-simple-text`, `-reactive`, `comp-card-link`, `comp-card-portrait` [11], `comp-card-icon` [6], `comp-card-mini` | da fare |
 | ui-module | 8 | `mod-intro-boxed`, `mod-intro-background`, `.atom-intro-boxed-element` [9], `.atom-intro-photo-element` [7] | da fare |
 | ui-form | 4 | `comp-input-field` [36], `comp-select` [14], `comp-selection`, `comp-text-area` [12], `.atom-checkbox-item` [10], `.atom-radio-item` [10] | da fare — **gli stati non sono mai stati collaudati** |
@@ -118,7 +118,7 @@ dell'icona è 4 come il kit, l'icona è 24×24. La geometria 46/38 combacia.
    disabilitato — `#C6C6C9` in luce e in scuro, misurato sul DOM di `uibutton0005` — e su fondo
    scuro `#AAABAE` ha **meno** contrasto, non più. Portato a `#C6C6C9`.
 2. **`atom-button/icon/disabled`, modo scuro**: valeva `#909194`, stessa storia, stessa
-   correzione. (Consumatori dei due token: 19, di cui 12 su `comp-standard-button` e 7 su
+   correzione. (Consumatori dei due token: 19, di cui 12 su `.atom-button` e 7 su
    `.comp-pill-button`, che è ritirato.)
 3. **`type=link, state=hover`**: mancava il sottolineato. Il kit ha
    `.btn.btn-link:hover { text-decoration: underline }`. Messo su entrambe le dimensioni.
@@ -270,7 +270,7 @@ spunta bianca) e il colore dell'etichetta negli stati.
 - **`uiform0004` non è uno switch.** È `btn-check`: checkbox e radio nascosti con l'etichetta
   vestita da `.btn.btn-secondary.btn-sm`, dentro una `ul.list-toggle.gap-2.p-1.pb-3` — cioè
   **la stessa barra a pillole** che avevamo già costruito per `index`. I due componenti che
-  servono (`comp-standard-button` e `.atom-list-toggle`) sono entrambi verificati. Resta
+  servono (`.atom-button` e `.atom-list-toggle`) sono entrambi verificati. Resta
   nominato che `.atom-list-toggle` ha quattro pillole fisse (una attiva e tre no) invece di un
   asse `selected`: va bene per `index`, non è un componente generale.
 - **`read-only` non ha àncora**: `grep readonly core.css` non trova **una sola regola**. È il

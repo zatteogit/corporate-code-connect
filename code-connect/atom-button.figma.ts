@@ -1,12 +1,12 @@
 // url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4408-11912
 // source=html kit/docs/includes/code/code-html-ui-button.html (vetrina: docs/ui-button.shtml)
-// component=comp-standard-button
+// component=.atom-button
 //
 // I valori delle varianti sono i selettori del kit: `type` dà la classe `btn-*`,
 // `size` dà `btn-sm` (il default del kit non ha classe), `state=disabled` dà
 // l'attributo. Rinominati il 17/09 — prima Figma diceva `tertiary-ghost`,
 // `primary-transparent` e `large`, e il template generava classi che nel kit non
-// esistono.
+// esistono. Rinominato `.atom-button` il 19/09: il bottone è un atomo.
 import figma from 'figma'
 
 const instance = figma.selectedInstance

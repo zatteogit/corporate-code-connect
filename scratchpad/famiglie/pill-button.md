@@ -56,7 +56,7 @@ La proposta, in ordine di esecuzione — **non eseguita, perché tocca un compon
 pubblicato**:
 
 1. sulle 16 istanze dentro `comp-navigazione-rail`, `swapComponent` verso
-   `comp-standard-button` con `size=sm`, mappando i tipi:
+   `.atom-button` con `size=sm`, mappando i tipi:
    `primary`→`primary`, `primary-accent`→`primary-accent`,
    `primary-transparent`→`primary-basic`, `secondary`→`secondary`,
    `tertiary-ghost`→`tertiary`, `tertiary`→`link`, e `secondary-lighter`→**da decidere**
@@ -79,10 +79,10 @@ esplicitamente, perché il default del bottone standard è `default` (h 46), non
 
 | Passo | Esito |
 |---|---|
-| swap delle 16 istanze nel rail | tutte su `comp-standard-button`, `size=sm`, `state=default`. Tipi: `secondary` → `secondary`; **`secondary-lighter` → `secondary`**, perché nel kit non esiste (11 chip su 16) |
+| swap delle 16 istanze nel rail | tutte su `.atom-button`, `size=sm`, `state=default`. Tipi: `secondary` → `secondary`; **`secondary-lighter` → `secondary`**, perché nel kit non esiste (11 chip su 16) |
 | altezza | ⚠ la verifica le ha trovate a **40**, non 38: avevo messo `HUG`, e il contenuto del bottone piccolo chiede 40. **Il kit dichiara `height: 2.375rem` su `.btn.btn-sm`** (`_base-element.scss:1470`), cioè comprime di 2px quello che il suo stesso box chiederebbe. Rimesse a **38 fisse**: è un'altezza dichiarata, non derivata |
 | il rail | `overflow=false` passa da 96 a **102** di altezza, `overflow=true` resta 110: le chip sono 6px più alte, ed è giusto così |
-| il set | rinominato **`.comp-pill-button`**: il punto iniziale lo tiene fuori dalla libreria pubblicata, ed è la forma reversibile del ritiro. La descrizione dice perché, e che lo sostituisce `comp-standard-button` a `size=sm` |
+| il set | rinominato **`.comp-pill-button`**: il punto iniziale lo tiene fuori dalla libreria pubblicata, ed è la forma reversibile del ritiro. La descrizione dice perché, e che lo sostituisce `.atom-button` a `size=sm` |
 | Code Connect | cancellato `code-connect/comp-pill-button.figma.ts` (generava `btn btn-primary rounded-pill px-4`, che nel kit non esiste); riscritto `comp-navigazione-rail.figma.ts`, che generava `nav-rail`, `btn-outline-secondary` e `me-2` — tre classi inesistenti — e importava da un pacchetto `corporate-ui` che non c'è |
 
 **Cosa resta**, e perché non l'ho fatto:

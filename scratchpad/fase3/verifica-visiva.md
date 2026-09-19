@@ -221,7 +221,7 @@ fotografiche non si confrontano.
     puntando il riferimento e spegnendo il valore statico su tutte e cinque.
 
     **Barra a pillole (fascia 2).** Costruito `.atom-list-toggle` con quattro
-    `comp-standard-button` a `size=sm` (la prima `primary` con l'icona, le altre tre
+    `.atom-button` a `size=sm` (la prima `primary` con l'icona, le altre tre
     `secondary` senza), altezza **56,4531** fino a sm e **60,3594** da md, portata da
     `atom-list-toggle/padding-bottom`. Il CSS di questa barra dichiara **due cose che non
     rende**: il `gap: 8`, inerte perché la `ul` è `display: block` (lo stacco vero è il glifo

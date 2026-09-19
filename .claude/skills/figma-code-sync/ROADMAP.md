@@ -398,6 +398,8 @@ Due reperti che prima non erano visibili per costruzione:
 - **17 archi di annidamento verso l'alto**, tutti `.atom-* → comp-standard-button`,
   da 12 atomi diversi. O il bottone è un atomo con il nome sbagliato, o lo sono
   gli altri: in ogni caso è una decisione, non un dettaglio.
+  → Decisa il 19/09 sul Corporate: il bottone **è** un atomo, il set è stato
+  rinominato `.atom-button` e le violazioni di tier sono scese a zero.
 
 Il merge **rifiuta** con exit 2 se gli si passa una pagina sola, e rifiuta il
 controllo di tier se non gli si configura una scala — dedurla dalla forma dei
