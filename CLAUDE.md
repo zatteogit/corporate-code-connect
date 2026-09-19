@@ -952,6 +952,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `div.d-lg-none.border-bottom` che lo contiene, che è un **blocco**: il bordo è largo quanto la
   colonna (351 · 516 · 696) e la riga è alta 47 (46 + 1). Da lg quel div è `display: none` e al
   suo posto c'è un `h2` alto 26, largo la colonna, **senza bordo né chevron**.
+- **⚠ Con `SPACE_BETWEEN` e figli `FILL`, `itemSpacing` è inerte.** Due nodi possono portare
+  scritto lo stesso gap e rendere geometrie diverse: nelle varianti di `mod-tabella`
+  l'intestazione con `gap: 24` e `SPACE_BETWEEN` rendeva contigua (323 · 323 · 323 a 0/323/646)
+  mentre le righe con lo stesso 24 e `MIN` rendevano staccate (307 a 0/331/662) — ed è per
+  questo che la griglia era sfalsata. Il gap non si legge da solo: si legge insieme a
+  `primaryAxisAlignItems`, e la prova è la **posizione dei figli**, non il numero dichiarato.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

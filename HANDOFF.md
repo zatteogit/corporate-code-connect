@@ -2444,3 +2444,21 @@ dalla sorgente più grande e l'uso. Non sono asset di libreria: sono contenuto d
 L'utente le ha rinominate: «WIP - Showcase» → **Foundations**, «Pagine del kit» → **Pagine**,
 «Template» → **Layout**, più le nuove **Image assets** ed **Extra**. Gli id sono in `CLAUDE.md`:
 si cercano per id, non per nome.
+
+## 19/09 — La griglia di `mod-tabella`
+
+Quattro commenti, uno per variante. Le **main** di `.atom-table-heading` e `.atom-table-row`
+sono giuste (`itemSpacing: -1`, `SPACE_BETWEEN`): erano le 24 istanze dentro il modulo a portare
+override, e ce n'erano tre sovrapposti — `itemSpacing: 24` su tutte, `primaryAxisAlignItems` a
+`MIN` sulle righe del corpo di col=3 e col=5, e un `padding` orizzontale di 16 su otto righe e
+un'intestazione.
+
+La parte che vale come regola è la seconda. **Con `SPACE_BETWEEN` e figli `FILL` Figma ignora
+`itemSpacing`**: l'intestazione con gap 24 rendeva contigua (323 · 323 · 323 a 0/323/646) e le
+righe con lo *stesso* 24, ma `MIN`, rendevano staccate (307 a 0/331/662). Stesso numero scritto,
+due geometrie: il gap non si legge da solo, si legge insieme all'allineamento, e la prova è
+dove cadono i figli.
+
+Rimesse tutte e 24 al modello delle main. Le colonne ora coincidono fra intestazione e corpo in
+tutte e quattro le varianti, l'altezza resta 514, e il censimento su tutte e nove le page dice
+che fuori norma c'era solo questo modulo.
