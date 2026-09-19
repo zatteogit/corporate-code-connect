@@ -842,6 +842,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (`node.annotations = [{label, categoryId}]`, categoria *Spec*) stanno **fuori** dai figli del
   nodo, quindi il frame resta vuoto davvero; si vedono pero solo in Dev Mode, e per la lettura a
   canvas serve un'etichetta in piu, messa `ABSOLUTE` perche non entri nel flusso.
+- **⚠ Ma un'annotazione per frame e un muro di pallini.** Su «Template» ne erano 240 — una per
+  ogni frame di ogni telaio — e a canvas non si leggeva piu niente (rilievo dell'utente, 19/09).
+  Un'annotazione serve dove porta **una regola o una misura**, e una regola si scrive **una
+  volta**, sul telaio di riferimento (`lg`), non sei volte. Ne sono rimaste **sette**. Quel che
+  distingue le aree lo fa meglio il **colore**: una tinta per area sui riquadri segnaposto, piu
+  una legenda nel blocco titolo. E la tinta va sui **segnaposto**, non sui frame `area-*`: quelli
+  sono la struttura che si duplica, e un padding o un fondo messi li se li porterebbe dietro ogni
+  pagina nuova.
 - **Una vetrina che dichiara numeri invecchia, e non se ne accorge nessuno.** Su
   «WIP - Showcase» erano sbagliate: **13 catene di alias su 14**, le misure di **tutti** i
   titoli (`display-5` dichiarato 32 px Bold, vero 52 Semi Bold), sette etichette hex, la

@@ -2351,3 +2351,31 @@ In `SEGNALAZIONI-KIT.md`: `.bg-primary-60` è `#C5CEE1`, che misura L\* **82,6**
 L\* è quel che si fa, prende un contrasto che non si aspetta. Più `.bg-evidence-40` (60,0) e
 `.bg-evidence-20` (30,6), e l'hover della fascia ritratto dichiarato `0.9019607843`, cioè
 230/255. La library li eredita e li nomina nelle descrizioni: non li corregge in silenzio.
+
+## 19/09 — «Template» rifatta leggibile
+
+Rilievo dell'utente, con lo scatto: *«sulla pagina template non ci si capisce nulla… Bastavano
+i commenti necessari e colorare le aree»*. Aveva ragione, e l'errore era di **dose**: avevo
+messo un'annotazione Spec su ogni frame di ogni telaio — **240** — e a canvas restavano solo i
+pallini.
+
+**Tolte tutte, rimesse sette**, tutte sul telaio `lg` di ogni sezione, che fa da riferimento:
+l'HUG del header (52/64, l'istanza fa da sé i 96 e i 108 di `padding-top`), l'assenza di
+`sez-intro` su `foglia-comunicati`, la larghezza del container legata a
+`BS/container/default-width`, il ritmo `page/section-gap` contro `section/section-spacer`, la
+composizione del piede, la WRAP con `gx-lg-6` (itemSpacing 48 orizzontale, counterAxisSpacing 24
+verticale) e il `flex-lg-row-reverse` scritto nell'ordine dei figli.
+
+**Al posto delle altre, il colore.** I 102 riquadri segnaposto sono tinti per area:
+
+| area | token | hex |
+|---|---|---|
+| `area-top` | `colors/primary/95` | `#EEF0FF` |
+| `area-contenuti` | `colors/neutral/95` | `#F3F3F3` |
+| `area-footer` | `colors/feedback/evidence-95` | `#FFF0E5` |
+
+con la legenda (swatch + nome + sezioni) in coda al blocco titolo di ognuna delle tre sezioni.
+
+⚠ La tinta sta sui **segnaposto**, non sui frame `area-*`. Quelli sono la struttura che si
+duplica per fare una pagina nuova: un fondo o un padding messi lì se li porterebbe dietro ogni
+telaio riempito. Sui segnaposto invece si cancellano insieme al segnaposto.
