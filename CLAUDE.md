@@ -909,11 +909,18 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   un'istanza non si aggiungono ne si tolgono figli, quindi tre voci fisse non servono la pagina
   che ne ha due. Vale per le note a pie di tabella come per le righe: `comp-figure-table` ha
   due slot (`table`, `footnotes`) e nessuna variante.
-- **Un'affordance che il kit non disegna si modella come segno di tela, non come geometria.**
-  La `.table-responsive` del kit ha `overflow-x: auto` e basta: lo scorrimento lo mostra la
-  barra del browser. In Figma l'indicatore e un riquadro tratteggiato `ABSOLUTE` con constraints
-  `STRETCH` — **costo geometrico zero** — dietro una booleana `default false`, accesa solo dove
-  la misura dice che sborda davvero, piu un'annotazione che dice di non portarlo in codice.
+- **⚠ Prima di dire che il kit non disegna un'affordance, cercare la classe che il JS aggiunge.**
+  Avevo chiuso lo scorrimento della tabella come «segno di tela» perche `.table-responsive`
+  dichiara `overflow-x: auto` e basta. Falso: `tableIndicators()` in `poste-it.js` aggiunge
+  `table-overflow-start` / `-end` quando `scrollWidth > clientWidth`, e `core.css:17826` gli da
+  **`border-left` / `border-right: 2px solid #E47701`**. A riposo (`scrollLeft 0`) c'e **solo il
+  bordo destro**; scorrendo si accendono tutti e due; in fondo resta il solo sinistro. Misurato
+  sul DOM di `foglia-customerexp`: a 375 e 744 il wrap porta `table-overflow-end` con
+  `border-right-width: 2px` e `rgb(228,119,1)`, da md in su nessuna classe e 0px. Il bordo sta
+  **dentro** la scatola, quindi la larghezza esterna del wrap non cambia (351 e 516): in Figma e
+  un frame `ABSOLUTE` con constraints `STRETCH`, **costo geometrico zero**, ma **pieno e su un
+  lato solo**, non un tratteggio su quattro. Un `grep` sul CSS della classe che si vede nel
+  markup non basta: la classe che porta la regola la mette il JavaScript.
 - **Un componente non deve appuntare il modo `Responsive`, e allora la sua main si legge alla
   tela di default.** `comp-figure-table` misura 768 sulla page (modo xs) e 606,56 dentro il
   frame a 1920: non e un difetto, e il comportamento giusto. Prima di rincorrere un'altezza
@@ -931,6 +938,20 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   no, perche portava l'override. E il gemello della trappola del 4.255: li il binding
   **cancella** l'override, qui la modifica del valore **non lo tocca**. In tutti e due i casi
   si censiscono gli override prima, e si rilegge dopo.
+- **⚠ La `x` che la sonda dà a uno pseudo-elemento è quella del genitore letterale, non del
+  blocco contenitore.** Uno pseudo `position: absolute` si posiziona rispetto all'antenato
+  **posizionato**, e la sonda invece ricompone la scatola a partire dal nodo su cui è scritto il
+  selettore. Sul pannello giallo di `.concept-photo` sotto md il contenitore è `.concept-photo`
+  (`relative`) mentre `.module-wrap` è `static`: la sonda dava `x: 90` a 744 dove il vero è
+  **−24**, e in Figma restava una striscia bianca a sinistra di un pannello che il kit rende al
+  vivo. Da md il contenitore diventa `.module`, che lì è `relative`, e la sonda torna giusta.
+  Quando una misura di pseudo non torna, la prima cosa da guardare è **chi è `position:
+  relative`**; la seconda sono i **pixel dello scatto**, che non sbagliano blocco contenitore.
+- **Un bordo sotto un titolo cliccabile sta sul blocco che lo avvolge, non sul bottone.** Il
+  toggle del menu contestuale è un `inline-flex` largo 246,81, ma il `border-bottom` è sul
+  `div.d-lg-none.border-bottom` che lo contiene, che è un **blocco**: il bordo è largo quanto la
+  colonna (351 · 516 · 696) e la riga è alta 47 (46 + 1). Da lg quel div è `display: none` e al
+  suo posto c'è un `h2` alto 26, largo la colonna, **senza bordo né chevron**.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

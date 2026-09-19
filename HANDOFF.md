@@ -2379,3 +2379,29 @@ con la legenda (swatch + nome + sezioni) in coda al blocco titolo di ognuna dell
 ⚠ La tinta sta sui **segnaposto**, non sui frame `area-*`. Quelli sono la struttura che si
 duplica per fare una pagina nuova: un fondo o un padding messi lì se li porterebbe dietro ogni
 telaio riempito. Sui segnaposto invece si cancellano insieme al segnaposto.
+
+## 19/09 — Tre commenti chiusi con la verifica visiva
+
+**L'indicatore di scorrimento della tabella: avevo sbagliato, e il kit lo disegna.**
+*«no, non ci siamo! fai verifica visiva su kit»*. Avevo cercato la regola sotto
+`.table-responsive`, che dichiara `overflow-x: auto` e basta, e concluso che l'affordance non
+esistesse. Ma la classe che porta la regola la mette il **JavaScript**: `tableIndicators()` in
+`poste-it.js:120` aggiunge `table-overflow-start` / `-end`, e `core.css:17826` gli dà
+`border-left` / `border-right: 2px solid #E47701`. A riposo c'è **solo il bordo destro**.
+Misurato sul DOM: a 375 e 744 il wrap porta `table-overflow-end` con `border-right-width: 2px`
+e `rgb(228,119,1)`, da md nessuna classe. Il colore era già giusto e le due tele accese pure —
+sbagliata la **forma**: tratteggio su quattro lati invece di un bordo pieno a destra. Corretto,
+e lo scatto del kit a 375 contro l'export del frame ora combacia.
+
+**Il pannello giallo della fascia foto** (`fix posizione`, `foglia-customerexp @744`) partiva a
+90 invece che a −24: la sonda ricompone la scatola di uno pseudo dal genitore *letterale*,
+mentre `position: absolute` guarda l'antenato **posizionato**. Sotto md è `.concept-photo`, non
+`.module-wrap`. Dopo la correzione il giallo rende `x 0→743`, come il kit.
+
+**Il bordo sotto «Educazione finanziaria»** (`check aspetto su kit`, `@834`) era largo quanto il
+bottone (246) invece che quanto la colonna (696): nel kit il `border-bottom` sta sul `div` che
+avvolge il toggle. `.atom-nav-v-element` era `FIXED` dentro `mod-nav-v`: messo a `FILL`, le sei
+tele rendono 351 · 516 · 696 e 280 · 340 · 400. Resta un residuo di 4 px sulla posizione del
+chevron, che è larghezza di glifi, non geometria.
+
+Le 54 altezze di pagina restano dove erano: 11 entro ±1, 41 entro ±5, massimo 230,57.
