@@ -2073,3 +2073,59 @@ cancellato (4.7), le righe alternate della tabella (4.26), gli assi senza àncor
 `.atom-v-steps-indicator` (4.23), il ritmo della gallery (4.30), `mod-visual-accent` (4.14), il
 campo data (4.21), `figure:has(.blockquote)` (4.109), i rapporti 21:9 e 21:5 (4.5), la forma
 solo-icona del bottone (4.11).
+
+---
+
+## 19/09 — la page «Template»
+
+**Cosa c'era.** Sul branch la page `4490:7288` era **vuota**. Sul main la stessa page ha cinque
+sezioni — `Template - Layout default`, `…con spalla sx`, `…con spalla dx`, `Modale`,
+`Focus intro` — ognuna con sei telai chiamati `area-top` / `area-contenuti` / `area-footer`,
+sulla **vecchia** serie di tele (414 · 744 · 834 · 1024 · 1368 · 1728) e piene di istanze.
+
+**Cosa ho costruito.** Tre sezioni, sei telai ciascuna, alle tele di progetto
+(375 · 744 · 834 · 1024 · 1280 · 1920). Telai **vuoti**: nessuna istanza, solo la struttura
+che il CMS compone, col vocabolario dei RU preso dal main.
+
+```
+tela            FIXED su BS/viewport/default-width, modo Responsive appuntato,
+│               fondo body/background/default
+├── area-top
+│   ├── sez-header        vuoto — mod-header
+│   └── sez-intro         vuoto — mod-intro-*
+├── area-contenuti        gap = page/section-gap
+│   ├── sez-principale
+│   │   └── container     FIXED su BS/container/default-width, padding x 12
+│   │       └── col-12    vuoto — qui vanno i moduli
+│   └── sez-prefooter     stessa griglia
+└── area-footer
+    └── sez-footer        vuoto — mod-footer
+```
+
+**La spalla, senza varianti.** Nel kit è `.row.gx-lg-6` con `.col.col-12.col-lg-4` e
+`.col.col-lg-8`: si impilano sotto lg, vanno a fianco da lg con gutter **48**. In Figma è una
+**sola WRAP** con `itemSpacing` 48 (morde solo da lg) e `counterAxisSpacing` 24 (solo sotto), e
+le due larghezze legate a `page/body-column/lg-4-gutter-48` e `…/lg-8-gutter-48` — token che
+**esistevano già** e che sotto lg valgono tutta la colonna. Le misure rese combaciano col DOM
+alle sei tele: 351 · 516 · 696 poi 280+48+608 · 340+48+728 · 400+48+848, cioè esattamente
+`container − 24`.
+
+**L'inversione è scritta nei telai.** `foglia-manager` e `menu` portano
+`flex-lg-row-reverse`: la spalla sta **in cima** sotto lg e **a destra** da lg. Figma non
+riordina i figli per modo, quindi nei telai xs/sm/md `sez-nav` è il primo figlio della riga e
+da lg è il secondo — lo stesso trattamento dato a `order-md-*` sulle pagine.
+
+**Le annotazioni.** 240 annotazioni native (categoria *Spec*) su ogni area, sezione, riga,
+container e colonna: cosa ci va, con che classi del kit, con che token e con che misure.
+Si vedono in Dev Mode; a vista ogni casella porta un'etichetta assoluta
+(`.documentation/.wireframe-label`) col nome dello slot. Più tre legende di sezione e una
+quarta sezione, *Quale template per quale pagina*, che mappa le dieci pagine del kit sui tre
+telai (sette default, una spalla sx, due spalla dx).
+
+**Le altezze dei riquadri sono segnaposto**, non misure del kit: il `minHeight` serve solo a
+non far collassare un auto-layout vuoto, e l'annotazione lo dice. L'unica misura vera nei
+telai è **orizzontale**, ed è quella che conta: è la griglia.
+
+**Restano fuori**, e vanno decise: `Modale` e `Focus intro`, che sul main sono due sezioni di
+questa page. La prima è un overlay, la seconda una vetrina delle intro — nessuna delle due è
+un layout di pagina, e finché non si sa se servono qui o altrove non le ricostruisco.

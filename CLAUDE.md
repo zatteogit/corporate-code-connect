@@ -829,6 +829,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   contiene un tier alto. Il bottone e un **atomo** (`.atom-button`): decisione dell utente
   del 19/09, perche 15 `.atom-*` lo compongono. Un componente senza prefisso e utility o
   icona, e sta fuori dalla scala apposta.
+- **Due colonne che si impilano a una soglia sono una WRAP sola, non due varianti.** In una
+  `WRAP` l'`itemSpacing` e il gap **orizzontale** e il `counterAxisSpacing` quello **verticale**:
+  quando il kit cambia gutter alla soglia (`gx-lg-6`: 24 sotto lg, 48 da lg) si mette 48 sul
+  primo e 24 sul secondo, e ognuno morde solo dove serve. Con le larghezze legate a token che
+  **sotto la soglia valgono tutta la colonna** (`page/body-column/lg-4-gutter-48`), l'impilamento
+  viene da se: niente varianti, niente pavimenti.
+- **Il vocabolario della page «Template» sono i RU**: `area-top` (`sez-header`, `sez-intro`) ·
+  `area-contenuti` (`sez-principale`, `sez-nav`, `sez-prefooter`) · `area-footer` (`sez-footer`).
+  Viene dal main, e un telaio nuovo lo rispetta.
+- **Un telaio vuoto si annota, non si didascalizza.** Le annotazioni native di Figma
+  (`node.annotations = [{label, categoryId}]`, categoria *Spec*) stanno **fuori** dai figli del
+  nodo, quindi il frame resta vuoto davvero; si vedono pero solo in Dev Mode, e per la lettura a
+  canvas serve un'etichetta in piu, messa `ABSOLUTE` perche non entri nel flusso.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
