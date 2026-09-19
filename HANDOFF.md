@@ -2276,3 +2276,78 @@ variabile, dove la trova chi la apre.
 consumatori: **17 → 3**. Gli scopes dei nuovi token copiano quelli dei fratelli (`ALL_SCOPES`):
 è la convenzione del file, non una scelta mia — se un giorno si stringono, si stringono tutti
 insieme.
+
+---
+
+## 19/09 — allineamento al kit e la scala di opacità
+
+### L'alfa si lega davvero, e avevo cercato nel posto sbagliato
+
+Avevo concluso che l'opacità di un colore non fosse legabile. Era sbagliato, e la prova lo
+mostrava solo perché guardava il posto sbagliato: `setBoundVariableForPaint(paint, 'opacity', …)`
+**non esiste** — l'unico campo legabile di un *paint* è `color`. Ma il valore che
+`setValueForMode` accetta su una variabile COLOR non è solo RGBA o un alias: è anche
+
+```js
+{ color: { type: 'VARIABLE_ALIAS', id }, opacity: { type: 'VARIABLE_ALIAS', id } }
+```
+
+cioè esattamente il campo «100 %» che si vede accanto all'esadecimale nel pannello delle
+variabili. L'ho trovato facendo **stampare a Figma l'elenco delle forme che accetta**: gli si
+passa un oggetto sbagliato (`{pippo: 1}`) e l'errore di validazione enumera tutta l'unione.
+
+⚠ **L'opacità è in percentuale**: scrivere `0.8` rende `0,008`.
+
+### Cosa ne è venuto
+
+Creata la scala `opacity/0 · 5 · 8 · 12 · 20 · 40 · 60 · 80 · 88 · 90` in `.Primitive`, ognuna
+con l'àncora del kit nella descrizione — 12 è l'ombra della card
+(`--bs-box-shadow: 0px 3px 24px 0px rgba(0, 0, 0, 0.12)`), 40 e 60 i veli del `.visual-object`,
+80 la fascia chiara della card ritratto.
+
+Poi **ricomposti tutti e 17 i colori traslucidi del file**: i cinque primitivi `-alpha-*`, le
+due `shadow/color/*` e otto modi di token di Theme. Questi ultimi puntano al **semantico**, non
+al primitivo, come vuole il tier. Un colore traslucido non è più un primitivo a sé: è un colore
+più un'opacità.
+
+Verificata la catena a mano su 19 token — rendono tutti identico al centesimo. (La verifica
+applicando il token a un nodo di prova **non funziona** dentro lo stesso script: il modo
+appuntato non ricalcola, e i quattro modi `dark` tornavano il paint non legato.)
+
+### L'allineamento dei nomi, deciso da una misura
+
+Le utility `.bg-<ruolo>-<gradino>` del kit nominano il gradino con la **chiarezza CIE L\***:
+su 35 primitivi, **30 hanno il numero uguale alla L\* entro ±2**. Non è una convenzione da
+indovinare, è una da misurare — e misurandola si vede chi ha ragione dove kit e Figma
+divergevano: `#00297A` misura **20,0**, il kit lo chiama `primary-20`, Figma lo chiamava
+`primary/25`. Aveva ragione il kit.
+
+Rinominati 2 primitivi e 9 semantici:
+
+| prima | ora | perché |
+|---|---|---|
+| `ultramarine-blue/25 · /30` | `/20 · /25` | L\* 20,0 e 24,9 |
+| `colors/primary/25 · /30` | `/20 · /25` | `.bg-primary-20` e `-25` |
+| `colors/subtle/97` | `colors/primary/97` | `.bg-primary-97`: è un gradino, non una famiglia |
+| `colors/accent/87 · 90 · 95` | `colors/secondary/*` | il kit chiama «secondary» la rampa gialla |
+| `colors/feedback/alert-*` | `colors/feedback/error-*` | il kit chiama «error» la rampa rossa |
+
+⚠ **`accent` resta sul bottone** (`atom-button/surface/accent`): lì è il kit stesso a dire
+`btn-primary-accent`. È il nome del *tipo*, non della rampa.
+
+### La trappola del giro
+
+Dopo il lotto, **21 telai su 54** leggevano un'altezza diversa, con scarti da −26 a +153 —
+numeri che sembravano veri, non rumore. Non lo erano: un cambio di nome o di colore non può
+muovere un layout, e il rastrello li ha riportati tutti e 21 **al centesimo** di prima. Il
+censimento fatto prima del rastrello dice di sì anche quando la risposta è no.
+
+(Il rastrello su tutti i 54 telai in una chiamata sola va in timeout: si fa a lotti di ~10.)
+
+### Quattro cose tornate al kit
+
+In `SEGNALAZIONI-KIT.md`: `.bg-primary-60` è `#C5CEE1`, che misura L\* **82,6** e su bianco dà
+**1,3:1** invece del ~4:1 che un gradino 60 promette — chi sceglie dal nome, e con una scala
+L\* è quel che si fa, prende un contrasto che non si aspetta. Più `.bg-evidence-40` (60,0) e
+`.bg-evidence-20` (30,6), e l'hover della fascia ritratto dichiarato `0.9019607843`, cioè
+230/255. La library li eredita e li nomina nelle descrizioni: non li corregge in silenzio.

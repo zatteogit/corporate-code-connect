@@ -394,3 +394,47 @@ Due cose, entrambe innocue per la resa ma fuorvianti per chi legge il markup.
 
 In Figma la prima è stata ricreata dal path come componente locale
 (`icon-inline/000-bar-chart-m`), nominata per quello che è.
+
+---
+
+## Tre gradini della scala colore non corrispondono alla loro chiarezza
+
+**Dove**: `dist/assets/core/css/core.css`, le utility `.bg-<ruolo>-<gradino>`.
+
+La scala colore del kit nomina ogni gradino con la **chiarezza CIE L\*** del colore: su 20
+utility verificate, 17 combaciano entro ±2 (`.bg-neutral-40` è #5D5E61, L\* 39,9;
+`.bg-success-60` è #00A751, L\* 60,1; `.bg-primary-95` è #EEF0FF, L\* 95,0). È una convenzione
+ottima, e proprio per questo le tre eccezioni saltano all'occhio:
+
+| classe | colore | L\* misurata | scarto |
+|---|---|---|---|
+| `.bg-primary-60` | `#C5CEE1` | **82,6** | +22,6 |
+| `.bg-evidence-40` | `#DF7400` | **60,0** | +20,0 |
+| `.bg-evidence-20` | `#703A00` | **30,6** | +10,6 |
+
+`.bg-primary-60` è il caso più forte: con L\* 83 è un azzurro chiarissimo, mentre il nome lo
+colloca a metà scala, fra `primary-50` (#4270E4, L\* 49,9) e `primary-90` (#DAE2FF, L\* 90,1).
+Chi sceglie un colore dal nome — e con una scala L\* è esattamente quello che si fa — prende
+un contrasto che non è quello che si aspetta: su fondo bianco `.bg-primary-60` dà 1,3:1, non
+il ~4:1 che un gradino 60 promette.
+
+Proposta: rinominarle `.bg-primary-83`, `.bg-evidence-60` e `.bg-evidence-30`, oppure — se i
+nomi sono ormai in uso e non si toccano — dichiarare nella documentazione che quei tre gradini
+sono etichette storiche e non chiarezze.
+
+In Figma la library seguiva il kit su questi tre e li ha ereditati: sono nominati nella
+descrizione delle variabili, non corretti in silenzio.
+
+---
+
+## L'hover della fascia della card ritratto usa un ottavo di bit
+
+**Dove**: `dist/assets/core/css/core.css`,
+`.card.card-portrait:hover .card-overlay .card-body`.
+
+La regola dichiara `background-color: rgba(255, 255, 255, 0.9019607843)`. Il numero è
+**230/255**, cioè un valore pensato in byte e scritto in decimale con dieci cifre. A riposo la
+stessa fascia è un pulito `rgba(255, 255, 255, 0.8)`.
+
+Non cambia nulla nella resa, ma costringe chiunque ricostruisca il token a portarsi dietro
+`90,19607843137255 %` invece di `90 %`. Proposta: `0.9`.

@@ -877,6 +877,26 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   livello a cui il kit pubblica la sua scala. Un **primitivo** senza consumatori è peso morto.
   Dove l'àncora è debole (un colore che compare solo dentro un `mask-image`) non si inventa un
   ruolo: si scrive il perché nella descrizione e lo si lascia orfano, nominato.
+- **L'alfa di una variabile colore si lega, ed è un valore composto.** Il valore accettato da
+  `setValueForMode` su una COLOR non è solo RGBA o un alias: è anche
+  **`{ color: <alias|RGB>, opacity: <alias|numero> }`**, ed è il campo «100 %» che si vede
+  accanto all'esadecimale nel pannello delle variabili. ⚠ L'opacità è in **percentuale**:
+  scrivere `0.8` rende `0,008`. Così un colore traslucido non è più un primitivo a sé
+  (`white/100-alpha-80`) ma la composizione di un colore e di un `opacity/80`.
+  Da non confondere con `setBoundVariableForPaint(paint, 'opacity', …)`, che **non esiste**
+  (l'unico campo legabile di un paint è `color`), e con `node.setBoundVariable('opacity', …)`,
+  che invece esiste ma sbiadisce **anche i figli**: per un fondo traslucido è la mossa sbagliata.
+- **Il gradino di un colore è la sua chiarezza L\*.** Su questa library 30 primitivi su 35 hanno
+  il numero uguale alla L\* CIE entro ±2. È il modo di decidere chi ha ragione quando kit e
+  Figma divergono: `#00297A` misura 20,0, e il kit lo chiama `primary-20` mentre Figma lo
+  chiamava `primary/25` — aveva ragione il kit. Le eccezioni note sono tre, e sono del kit:
+  `.bg-primary-60` (L\* 82,6), `.bg-evidence-40` (60,0), `.bg-evidence-20` (30,6).
+- **Il vocabolario dei colori è ora quello del kit** (allineato il 19/09): la rampa gialla è
+  `colors/secondary/*` (non `accent`), quella rossa `colors/feedback/error-*` (non `alert`),
+  `#F2F8FF` è `colors/primary/97` (non `subtle/97`), e il blu è sceso di un gradino
+  (`primary/20` e `/25`, come `.bg-primary-20` e `-25`). ⚠ `accent` resta la parola giusta
+  **sul bottone** (`atom-button/surface/accent`), perché lì è il kit stesso a dire
+  `btn-primary-accent`: è il nome del tipo, non della rampa.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -933,9 +953,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   Menu · Componenti ⚙️ · RFA 2025 · WIP - Showcase · Backup. «Pagine di esempio» e
   «WIP 🚧» sono state rimosse (inventario in
   `scratchpad/figma/inventario-pagine-rimosse.md`).
-- **Variabili locali del branch**: **496** in **quattro** collection — `.Primitive` 107 ·
+- **Variabili locali del branch**: **506** in **quattro** collection — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
-  primitivi morti e i 13 semantici nuovi; il conto di 415 su cinque
+  primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
   **`Responsive`**). Stili di testo **76**: 57 pubblici (heading 13 · body 16 · label 12 ·
   asset-specific 12 · utility 4 — questi ultimi e `heading/heading-5-uppercase` sono del 18/09)
