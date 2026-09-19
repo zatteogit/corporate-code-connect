@@ -2462,3 +2462,48 @@ dove cadono i figli.
 Rimesse tutte e 24 al modello delle main. Le colonne ora coincidono fra intestazione e corpo in
 tutte e quattro le varianti, l'altezza resta 514, e il censimento su tutte e nove le page dice
 che fuori norma c'era solo questo modulo.
+
+## 19/09 — I componenti divisi per funzione
+
+Richiesta dell'utente, col metodo di Poste.it. Là gli assi sono tre e non vanno confusi: la
+**funzione** sta nella *page*, il **tier** nel *prefisso del nome*, la **visibilità** nel punto
+iniziale. Su Corporate il tier è già nel nome (`.atom-` ⊂ `comp-` ⊂ `mod-`), quindi restava da
+dare una casa alla funzione.
+
+Di Poste.it si prendono **cinque** delle otto page — quelle che qui hanno dentro qualcosa
+(decisione dell'utente): **Action · Containment · Display · Input · Navigation**. `Feedback` e
+`Overlays` nascerebbero vuote: si creano al primo componente.
+
+«Components ⚙️» teneva **78** fra set e componenti in otto sezioni mescolate. Ora:
+
+| page | famiglie | cosa c'è |
+|---|---|---|
+| Action | 2 | `.atom-button` (36 varianti), `.atom-pill` |
+| Containment | 13 | le otto `comp-card-*`, `.atom-cardset-bg`, `.atom-card-overlay`, `.atom-accordion-element`, `mod-swiper-slide-grid`, `.atom-contextual-object` |
+| Display | 25 | tabelle (7), dati e grafici (4), visual (3), timeline (3), `.atom-ul`, i 7 segnaposto |
+| Input | 9 | i cinque `comp-*` del form più i quattro atomi |
+| Navigation | 25 | header, footer, pager, rail, spalla, menu, tab, briciole, controlli di carosello |
+
+Altre **4** sono andate su «Content sections», che è la page delle fasce, perché la loro
+funzione *è* essere una sezione di pagina: `.atom-intro-boxed-element`,
+`.atom-intro-photo-element`, `.atom-main-headings` in `sez-intro` e `comp-intestazione-fascia`
+in `sez-principale`. Le sei sezioni di quella page sono rimesse nell'ordine dei RU.
+
+Le tre sezioni di mockup del menu (`Desktop`, `Mobile`, «su pagine non a perimetro») restano
+sulla page Navigation, rifilate a destra dopo i componenti: sono lavoro di altri, e sono
+navigazione anche loro.
+
+Tavola rifilata su tutte e cinque: gutter 400 fra le sezioni, 160 dentro, zero sovrapposizioni.
+«Components ⚙️» rimossa a zero componenti residui. Le 54 altezze di pagina: **zero** movimento.
+
+### I dieci fantasmi, tolti
+
+Decisione dell'utente su CODA 4.256. Stavano tutti dentro `Desktop / 00 - Home page` e
+`Mobile / 00 - Home`, due mockup a **misura fissa**: i telai misurano 912 e 900 prima e dopo,
+quindi togliere le istanze non ha spostato niente di quel lavoro. Il censimento su tutte le page
+dice ora **zero** fantasmi sulle page vive; ne restano 14 su `.Backup`, che è l'archivio.
+
+### Deciso, non ancora fatto
+
+`Modale` va su **Containment** (finché non c'è una page `Overlays`), «Focus intro» su
+**Content sections**, in `sez-intro`, dove sono già andati i suoi atomi. CODA 4.260.

@@ -1010,14 +1010,18 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   frammento in `docs/includes/code/`). Il viewer del kit li sceglie con un condizionale
   sulla QUERY_STRING che `ssi_inline.mjs` non valuta: la sonda ricostruisce l'involucro
   da sé (`misura_elementi.mjs --provini=`).
-- **⚠ Le page sono state rinominate dall'utente il 19/09**, e i nomi vecchi non esistono più:
-  Cover · **Foundations** (era «WIP - Showcase») · --- · **Pagine** (era «Pagine del kit») ·
-  Moduli · --- · **Components ⚙️** · Menu · --- · **Layout** (era «Template») ·
-  **Image assets** (nuova) · **Extra** (nuova) · --- · **.Backup**. «Pagine di esempio»,
-  «WIP 🚧» e «RFA 2025» non ci sono più (inventario in
-  `scratchpad/figma/inventario-pagine-rimosse.md`). Le page si cercano **per id**, non per nome:
-  Foundations `16272:4213` · Pagine `17348:2023` · Moduli `4292:29517` · Components ⚙️
-  `2203:3156` · Menu `13194:219962` · Layout `4490:7288` · Image assets `17922:95113` ·
+- **⚠ Le page sono cambiate il 19/09**, prima rinominate dall'utente e poi divise per funzione:
+  Cover · **Foundations** · --- · **Pages** · **Content sections** · --- · **Action** ·
+  **Containment** · **Display** · **Input** · **Navigation** · --- · **Layout** ·
+  **Image assets** · **Extra** · --- · **.Backup**. «Components ⚙️», «Moduli», «Menu»,
+  «Template», «Pagine del kit», «WIP - Showcase», «Pagine di esempio», «WIP 🚧» e «RFA 2025»
+  non esistono più. **La funzione sta nella page, il tier nel prefisso del nome**
+  (`.atom-` ⊂ `comp-` ⊂ `mod-`): i due assi non si confondono, ed è il metodo di Poste.it.
+  `Feedback` e `Overlays` non ci sono perché su Corporate sarebbero vuote: si creano al primo
+  componente. Le page si cercano **per id**, non per nome: Foundations `16272:4213` ·
+  Pages `17348:2023` · Content sections `4292:29517` · Action `17941:16836` ·
+  Containment `17941:16837` · Display `17941:16838` · Input `17941:16839` ·
+  Navigation `13194:219962` · Layout `4490:7288` · Image assets `17922:95113` ·
   Extra `17922:95114` · .Backup `11412:33493`.
 - **Le foto delle pagine sono quelle del kit, e stanno su «Image assets»**: 19 foto distinte
   (20 file, `669` in due rapporti) scaricate dagli URL `picsum.photos/id/NNN/w/h` che il kit
