@@ -1004,10 +1004,21 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   frammento in `docs/includes/code/`). Il viewer del kit li sceglie con un condizionale
   sulla QUERY_STRING che `ssi_inline.mjs` non valuta: la sonda ricostruisce l'involucro
   da sé (`misura_elementi.mjs --provini=`).
-- **Page del branch dopo la pulizia del 17/09**: Cover · Moduli · Template (riempita il 19/09) ·
-  Menu · Componenti ⚙️ · RFA 2025 · WIP - Showcase · Backup. «Pagine di esempio» e
-  «WIP 🚧» sono state rimosse (inventario in
-  `scratchpad/figma/inventario-pagine-rimosse.md`).
+- **⚠ Le page sono state rinominate dall'utente il 19/09**, e i nomi vecchi non esistono più:
+  Cover · **Foundations** (era «WIP - Showcase») · --- · **Pagine** (era «Pagine del kit») ·
+  Moduli · --- · **Components ⚙️** · Menu · --- · **Layout** (era «Template») ·
+  **Image assets** (nuova) · **Extra** (nuova) · --- · **.Backup**. «Pagine di esempio»,
+  «WIP 🚧» e «RFA 2025» non ci sono più (inventario in
+  `scratchpad/figma/inventario-pagine-rimosse.md`). Le page si cercano **per id**, non per nome:
+  Foundations `16272:4213` · Pagine `17348:2023` · Moduli `4292:29517` · Components ⚙️
+  `2203:3156` · Menu `13194:219962` · Layout `4490:7288` · Image assets `17922:95113` ·
+  Extra `17922:95114` · .Backup `11412:33493`.
+- **Le foto delle pagine sono quelle del kit, e stanno su «Image assets»**: 19 foto distinte
+  (20 file, `669` in due rapporti) scaricate dagli URL `picsum.photos/id/NNN/w/h` che il kit
+  dichiara nel markup — il pacchetto non contiene foto, solo loghi, il pattern di fondo e il
+  segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
+  di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
+  `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
 - **Variabili locali del branch**: **506** in **quattro** collection — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque

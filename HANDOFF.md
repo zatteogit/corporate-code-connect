@@ -2405,3 +2405,42 @@ tele rendono 351 · 516 · 696 e 280 · 340 · 400. Resta un residuo di 4 px sul
 chevron, che è larghezza di glifi, non geometria.
 
 Le 54 altezze di pagina restano dove erano: 11 entro ±1, 41 entro ±5, massimo 230,57.
+
+## 19/09 — Le foto del kit dentro Figma
+
+*«prendi le immagini dal kit (vale anche per gli altri)»*. Il pacchetto del kit **non contiene
+foto**: ci sono 28 immagini in tutto e sono loghi, il pattern di fondo e il segnaposto del
+grafico. Le foto stanno negli **URL del markup** — `picsum.photos/id/NNN/w/h`, 118 riferimenti
+in 37 file — e picsum risponde, quindi «prendere dal kit» vuol dire scaricare quello che il kit
+dichiara.
+
+Le dieci pagine usano **19 foto distinte**. Scaricate in 20 file (`669` serve in due rapporti:
+orizzontale per l'intro boxed, verticale per la card ritratto e la foto del rail), caricate con
+`upload_assets` e messe come fill su **233 nodi**. La mappa la detta il markup:
+
+| foto | dove |
+|---|---|
+| `476` | intro fotografica (index, comunicati, educazione finanziaria) e concept-photo (customerexp) |
+| `190` · `737` · `669` | intro boxed (customerexp/sostenibilità · investitori · manager/menu) |
+| `109` · `504` | card reattive |
+| `212` | content-evidence |
+| `669` verticale | card ritratto e foto del rail |
+| `1` · `12`…`19` | gallery, slide e miniature nell'ordine |
+| `883` · `919` | i due visual-object |
+
+Restano com'erano i due badge del piede, il logo Top Employers dell'overlay, il pattern di fondo
+e il segnaposto del grafico: quelli nel kit sono file veri.
+
+⚠ I paint sono stati **rimappati**, non riscritti: `fills = [...]` avrebbe cancellato il velo
+scuro dei `visual-object` e il suo binding (è la trappola del 4.245). Verificato dopo: i due
+oggetti portano `883` e `919` con il velo a 0,4 legato alla variabile. Le 54 altezze di pagina:
+**zero** movimento — un fill non fa geometria.
+
+Le venti foto stanno sulla page **«Image assets»**, ognuna col proprio id, la misura dichiarata
+dalla sorgente più grande e l'uso. Non sono asset di libreria: sono contenuto d'esempio.
+
+### Le page hanno nomi nuovi
+
+L'utente le ha rinominate: «WIP - Showcase» → **Foundations**, «Pagine del kit» → **Pagine**,
+«Template» → **Layout**, più le nuove **Image assets** ed **Extra**. Gli id sono in `CLAUDE.md`:
+si cercano per id, non per nome.
