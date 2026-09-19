@@ -897,6 +897,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (`primary/20` e `/25`, come `.bg-primary-20` e `-25`). ⚠ `accent` resta la parola giusta
   **sul bottone** (`atom-button/surface/accent`), perché lì è il kit stesso a dire
   `btn-primary-accent`: è il nome del tipo, non della rampa.
+- **Un elenco di lunghezza variabile dentro un componente e uno SLOT, non dei TEXT.** Dentro
+  un'istanza non si aggiungono ne si tolgono figli, quindi tre voci fisse non servono la pagina
+  che ne ha due. Vale per le note a pie di tabella come per le righe: `comp-figure-table` ha
+  due slot (`table`, `footnotes`) e nessuna variante.
+- **Un'affordance che il kit non disegna si modella come segno di tela, non come geometria.**
+  La `.table-responsive` del kit ha `overflow-x: auto` e basta: lo scorrimento lo mostra la
+  barra del browser. In Figma l'indicatore e un riquadro tratteggiato `ABSOLUTE` con constraints
+  `STRETCH` — **costo geometrico zero** — dietro una booleana `default false`, accesa solo dove
+  la misura dice che sborda davvero, piu un'annotazione che dice di non portarlo in codice.
+- **Un componente non deve appuntare il modo `Responsive`, e allora la sua main si legge alla
+  tela di default.** `comp-figure-table` misura 768 sulla page (modo xs) e 606,56 dentro il
+  frame a 1920: non e un difetto, e il comportamento giusto. Prima di rincorrere un'altezza
+  «sbagliata» su una main, guardare a che modo si sta risolvendo.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
