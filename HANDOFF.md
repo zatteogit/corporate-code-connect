@@ -2223,3 +2223,56 @@ Variabili **495 → 483**, `.Primitive` 119 → **107**. `vivid-green/90` resta 
 kit) e gli è stata rimessa la riga in palette. I **17 primitivi senza consumatori che restano
 hanno tutti un'àncora**: sono colori che il kit usa e che Figma non ha ancora legato a un
 token semantico — quello è materiale per il passo successivo, non da cancellare.
+
+---
+
+## 19/09 — i primitivi orfani legati: 17 → 3
+
+**Il nome gliel'ha dato il kit.** Prima di inventare ruoli semantici ho estratto le utility
+`.bg-<ruolo>-<gradino>` da `core.css`: sono **33 classi**, e *sono* la scala semantica, già
+battezzata dal kit. Undici orfani su diciassette avevano lì il proprio nome, pronto.
+
+| primitivo orfano | classe del kit | token creato |
+|---|---|---|
+| `ultramarine-blue/90` | `.bg-primary-90` | `colors/primary/90` |
+| `ultramarine-blue/95` | `.bg-primary-95` | `colors/primary/95` |
+| `luminous-yellow/90` | `.bg-secondary-90` | `colors/accent/90` |
+| `forest-green/60` | `.bg-success-60` | `colors/feedback/success-60` |
+| `vivid-green/90` | `.bg-success-90` | `colors/feedback/success-90` |
+| `forest-green/95` | `.bg-success-95` | `colors/feedback/success-95` |
+| `red/90` · `red/95` | `.bg-error-90` · `-95` | `colors/feedback/alert-90` · `-95` |
+| `orange/20` · `90` · `95` | `.bg-evidence-20` · `-90` · `-95` | `colors/feedback/evidence-20` · `-90` · `-95` |
+| `orange/outline-onlight` | `.focus-visible { outline-color }` | `colors/focus/outline` |
+| `black/0` | — (base di veli e maschere) | `colors/neutral/0` |
+
+Il dodicesimo, **`white/100-alpha-80`**, non chiedeva un token nuovo: bastava ripuntare
+`comp-card/surface/background-transparent`, che portava `#FFFFFF @80%` **a mano**, sul primitivo
+che già lo dice. È esattamente il `rgba(255, 255, 255, 0.8)` della fascia chiara di
+`.card.card-portrait`, e i sei consumatori rendono identico prima e dopo.
+
+### Due scoperte che cambiano come si confronta
+
+1. **Kit e library non usano gli stessi gradini né gli stessi nomi di famiglia.**
+   `.bg-primary-20` del kit è `colors/primary/25` della library; il kit dice `secondary` ed
+   `error` dove la library dice `accent` e `feedback/alert`. Il confronto resta **per valore** —
+   che è la regola di sempre, ma adesso si sa anche *dove* i due vocabolari divergono.
+2. **La rampa `success` del kit mescola due famiglie primitive**: 40, 60 e 95 vengono da
+   `forest-green`, il **90 da `vivid-green`**. È per questo che `vivid-green/90` esiste e gli
+   altri due gradini di quella famiglia no — ed è la ragione per cui ieri sarebbe stato un
+   errore cancellarla tutta.
+
+### Le tre che restano orfane, e perché
+
+- **`white/100-alpha-90`** è l'hover della stessa fascia (il kit lo dichiara a `0.9019607843`),
+  ma `comp-card-portrait` **non ha un asse di stato**: il valore è giusto e non ha dove
+  attaccarsi. Quando il componente avrà l'hover, quello è il suo colore.
+- **`black/0-alpha-5`** e **`black/0-alpha-80`** compaiono solo dentro il `mask-image` di
+  `.placeholder-wave`, lo scheletro di caricamento di Bootstrap: non sono né un velo né un fondo.
+
+Nessuna delle tre ha ricevuto un ruolo inventato: la ragione sta nella descrizione della
+variabile, dove la trova chi la apre.
+
+**Conti.** Variabili 483 → **496**, `Semantic` 47 → **60**. Primitivi di colore senza
+consumatori: **17 → 3**. Gli scopes dei nuovi token copiano quelli dei fratelli (`ALL_SCOPES`):
+è la convenzione del file, non una scelta mia — se un giorno si stringono, si stringono tutti
+insieme.

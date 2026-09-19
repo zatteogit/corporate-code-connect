@@ -864,6 +864,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `figma.skipInvisibleInstanceChildren = false`) più gli stili di colore e di effetto. E gli
   swatch di una vetrina che documenta quel token **non sono consumatori**: sono la sua
   didascalia, e vanno tolti prima, altrimenti restano con un colore crudo che sembra vero.
+- **Il nome semantico di un colore lo dà il kit, non il gradino del primitivo.** Le utility
+  `.bg-<ruolo>-<gradino>` di `core.css` **sono** la scala semantica, già battezzata:
+  `primary` · `secondary` · `neutral` · `success` · `error` · `evidence`, 33 classi in tutto.
+  Prima di inventare un nome si estraggono quelle. ⚠ Due avvertenze: il kit e la library non
+  usano gli stessi gradini sul blu (`.bg-primary-20` è `colors/primary/25`) e non usano gli
+  stessi nomi di famiglia (kit `secondary` e `error`, library `accent` e `feedback/alert`) —
+  il confronto resta **per valore**. E la rampa `success` del kit prende il gradino 90 da
+  **`vivid-green`**, non da `forest-green`: una rampa può mescolare due famiglie primitive.
+- **Un primitivo senza consumatori si lega creando il semantico che manca, non cancellandolo** —
+  ma solo se ha un'àncora. Un semantico senza consumatori è normale: è superficie d'API, ed è il
+  livello a cui il kit pubblica la sua scala. Un **primitivo** senza consumatori è peso morto.
+  Dove l'àncora è debole (un colore che compare solo dentro un `mask-image`) non si inventa un
+  ruolo: si scrive il perché nella descrizione e lo si lascia orfano, nominato.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -920,9 +933,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   Menu · Componenti ⚙️ · RFA 2025 · WIP - Showcase · Backup. «Pagine di esempio» e
   «WIP 🚧» sono state rimosse (inventario in
   `scratchpad/figma/inventario-pagine-rimosse.md`).
-- **Variabili locali del branch**: **483** in **quattro** collection — `.Primitive` 107 ·
-  `Responsive` 186 · `Semantic` 47 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
-  primitivi morti; il conto di 415 su cinque
+- **Variabili locali del branch**: **496** in **quattro** collection — `.Primitive` 107 ·
+  `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
+  primitivi morti e i 13 semantici nuovi; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
   **`Responsive`**). Stili di testo **76**: 57 pubblici (heading 13 · body 16 · label 12 ·
   asset-specific 12 · utility 4 — questi ultimi e `heading/heading-5-uppercase` sono del 18/09)
