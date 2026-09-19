@@ -805,6 +805,21 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un pannello che sta dietro o davanti alla foto e una questione di ordine dei figli.** Sotto
   md il kit impila (titolo, poi foto) e la foto copre il pannello; da md il titolo sta sopra la
   foto e il pannello si vede. In Figma e lo stesso nodo a indice 0 oppure 1 dentro la fascia.
+- **⚠ Legare una variabile su una main cancella l override della stessa proprieta sulle
+  istanze.** Legato `paddingBottom` di `.atom-contextual-share` a `BS/spacer/4` (24, lo stesso
+  valore che aveva), le quattro istanze che portavano l override `0` sono tornate a 24: +24 su
+  `foglia-manager` e `menu` a xs e sm. Prima di legare una proprieta su un componente si
+  **censiscono gli override** di quella proprieta sulle istanze, e dopo si rilegge il collaudo.
+  Il binding non e mai «a costo zero» solo perche il valore non cambia.
+- **Il nome del layer e il selettore del kit, non la didascalia.** La misura (`— kit 461 (-1)`)
+  e la spiegazione (`— 2 in cima: la mezza interlinea…`) stanno in CODA, non nel pannello dei
+  livelli. Le fasce si chiamano `NN <include del kit>` (`02 carosello 00`). Non si toccano i
+  **nomi di variante** (`pi-position=track, slides=1`), che sono gli assi, ne il marcatore degli
+  asset che la library non ha.
+- **La scala di spaziatura del file e Bootstrap** (`BS/spacer/0…10` = 0·4·8·16·24·32·48·64·80·
+  96·112, tutti alias dello stesso primitivo in tutti e sei i modi, quindi legarli non cambia
+  geometria). I numeri del kit che **non** ci stanno — 12 (il mezzo gutter), 40, 14, 6, 2, 3,
+  10, 11, 20 — non sono errori: sono misure. Si legano solo i valori che combaciano.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
