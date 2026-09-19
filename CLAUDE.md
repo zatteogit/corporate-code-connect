@@ -958,6 +958,24 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   mentre le righe con lo stesso 24 e `MIN` rendevano staccate (307 a 0/331/662) — ed è per
   questo che la griglia era sfalsata. Il gap non si legge da solo: si legge insieme a
   `primaryAxisAlignItems`, e la prova è la **posizione dei figli**, non il numero dichiarato.
+- **Il ritmo fra le fasce è `padding` sulle fasce, non un frame distanziatore, e non può essere
+  un `itemSpacing`.** Misurato sul kit alle sei tele: gli stacchi fra i `main > section` sono
+  **identici a 375 e 744** e **identici da 834 in su** — due regimi — ma **dentro la stessa
+  pagina non sono costanti**, quindi un gap solo su `main` non li porta. La cascata che li
+  spiega tutti è quattro regole: `main .section { margin-bottom: 32/48 }`;
+  `:has(+ .section)` che **raddoppia** a 64/96; le regole su `section-bg` · `section-visual` ·
+  `section-module` che lo riportano alla base o lo **azzerano**; e il **−24** quando la fascia
+  dopo è un carosello con la traccia (il `margin-top: -1.5rem` della `.swiper` collassa
+  attraverso il bordo). I token sono `page/section-gap` (32/48) · `…-double` (64/96) ·
+  `…-before-track` (8/24) · `…-double-before-track` (40/72) · `…-before-context` (64 sotto md
+  e **48** da md, l'unico che **scende**: da md il selettore include `+ .section-context`).
+  Il gap va sul `paddingBottom` della fascia **sopra** — come dice il CSS — tranne dove quella
+  fascia ha un **fondo**: lì il padding dipingerebbe, e si mette `paddingTop` su quella sotto.
+- **⚠ Su un frame senza auto-layout il `padding` non fa niente, e non solleva errori.**
+  `08 module-display.concept-photo` è `layoutMode: NONE`: il `paddingBottom` che gli ho scritto
+  è stato accettato e ignorato, e sei telai sono calati di 32/48 senza che niente lo dicesse.
+  Prima di affidare una misura a un padding si legge `layoutMode` (e `layoutSizingVertical`:
+  su un `FIXED` il padding stringe il contenuto invece di crescere).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1012,7 +1030,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   da sé (`misura_elementi.mjs --provini=`).
 - **⚠ Le page sono cambiate il 19/09**, prima rinominate dall'utente e poi divise per funzione:
   Cover · **Foundations** · --- · **Pages** · **Content sections** · --- · **Action** ·
-  **Containment** · **Display** · **Input** · **Navigation** · --- · **Layout** ·
+  **Display** · **Input** · **Navigation** · --- · **Layout** ·
   **Image assets** · **Extra** · --- · **.Backup**. «Components ⚙️», «Moduli», «Menu»,
   «Template», «Pagine del kit», «WIP - Showcase», «Pagine di esempio», «WIP 🚧» e «RFA 2025»
   non esistono più. **La funzione sta nella page, il tier nel prefisso del nome**
@@ -1020,7 +1038,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `Feedback` e `Overlays` non ci sono perché su Corporate sarebbero vuote: si creano al primo
   componente. Le page si cercano **per id**, non per nome: Foundations `16272:4213` ·
   Pages `17348:2023` · Content sections `4292:29517` · Action `17941:16836` ·
-  Containment `17941:16837` · Display `17941:16838` · Input `17941:16839` ·
+  Display `17941:16838` · Input `17941:16839` ·
   Navigation `13194:219962` · Layout `4490:7288` · Image assets `17922:95113` ·
   Extra `17922:95114` · .Backup `11412:33493`.
 - **Le foto delle pagine sono quelle del kit, e stanno su «Image assets»**: 19 foto distinte

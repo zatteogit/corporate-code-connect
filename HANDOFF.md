@@ -2507,3 +2507,46 @@ dice ora **zero** fantasmi sulle page vive; ne restano 14 su `.Backup`, che è l
 
 `Modale` va su **Containment** (finché non c'è una page `Overlays`), «Focus intro» su
 **Content sections**, in `sez-intro`, dove sono già andati i suoi atomi. CODA 4.260.
+
+## 19/09 — Il ritmo di pagina, da frame a padding
+
+Rilievo dell'utente: *«nelle page la distanza fra le fasce è fatta con un frame… andrebbe
+fatta con gap e padding»*. Misurato il kit sulle dieci pagine alle sei tele, e il risultato è
+più pulito di quanto sembrasse: gli stacchi fra i `main > section` sono **identici a 375 e
+744** e **identici da 834 in su** — due regimi soli — e la cascata del CSS li spiega tutti.
+
+| regola del kit | sotto md | da md | token |
+|---|---|---|---|
+| `main .section { margin-bottom }` | 32 | 48 | `page/section-gap` |
+| `main .section:has(+ .section)` | 64 | 96 | `page/section-gap-double` |
+| base, meno il carosello che segue | 8 | 24 | `page/section-gap-before-track` |
+| doppio, meno il carosello che segue | 40 | 72 | `page/section-gap-double-before-track` |
+| prima di una `.section-context` | 64 | **48** | `page/section-gap-before-context` |
+| `section-bg`/`visual`/`module` seguite da una loro pari | 0 | 0 | — |
+
+Il **−24** è il `margin-top: -1.5rem` della `.swiper` che collassa attraverso il bordo della
+section. E `…-before-context` è l'unico token di ritmo che **scende** passando a md: da lì il
+selettore `:has(+ …)` include anche `.section-context` e riporta il margine alla base.
+
+Tolti tutti e **43** i frame distanziatori dai 54 telai. Il gap va sul `paddingBottom` della
+fascia **sopra**, come dice il CSS; dove quella fascia ha un **fondo** (le `section-bg`, la
+fascia col pattern) il padding dipingerebbe, e allora va come `paddingTop` su quella sotto.
+**76 padding legati su 76**, e le 54 altezze sono rimaste al centesimo.
+
+⚠ Due trappole. **Su un frame senza auto-layout il padding non fa niente e non lo dice**:
+`08 module-display.concept-photo` è `layoutMode: NONE`, ha accettato il `paddingBottom` e l'ha
+ignorato, e sei telai sono calati di 32/48 prima che il collaudo lo mostrasse. E
+**`main.itemSpacing` non può portare il ritmo**: dentro la stessa pagina non è costante — su
+`index` a 1024 gli stacchi sono 0 · 24 · 48 · 24 · 48 · 24 · 96 — e Figma non sa sottrarre.
+
+## 19/09 — Quattro correzioni alla divisione in page
+
+Dai commenti: `Containment` non regge da sola su Corporate ed è stata **unita a Display**;
+`.atom-pill` è un'etichetta e non un comando, quindi è passata a Display con `.atom-badge` e
+`.atom-stock-pill`; i sette segnaposto di immagine sono andati su **Image assets**, accanto
+alle foto del kit. E `comp-intestazione-fascia` era davvero un intruso in `sez-principale` —
+ma gli intrusi erano **quattro**, perché avevo messo anche i tre atomi dell'intro in
+`sez-intro`. Ora stanno in una corsia a parte, `pezzi di fascia`, e le sei corsie `sez-*`
+tengono solo `mod-*`.
+
+Page vive: **Action · Display · Input · Navigation**, più Content sections per le fasce.
