@@ -2183,3 +2183,43 @@ zero sovrapposizioni.
 2. **25 primitivi senza consumatori, 11 senza nemmeno un'ancora nel kit** — e `cool-gray/95` è
    un doppione di `greyscale/97`. Il censimento completo resta CODA 4.257, che chiede uno
    strumento nel repo.
+
+---
+
+## 19/09 — le due decisioni di chiusura delle foundations
+
+**1. Lo spessore del bordo del bottone, dichiarato.** `atom-button/border/width` aliasava
+`border/default` (→ `stroke/2` = **1**) mentre le quattro varianti che hanno un bordo lo
+scrivevano a **2** a mano: il token non lo usava nessuno. Portato a `border/medium`
+(→ `stroke/3` = **2**, che è quel che il kit rende su `.btn`) e legato alle quattro varianti,
+quattro lati su quattro. I due modi di `Theme` coincidono per costruzione — è geometria, non
+un asse di tema — e la descrizione del token adesso lo dice. Nessuna istanza portava un
+override di spessore, quindi il binding non ne ha cancellato nessuno (la trappola del 4.255).
+
+⚠ **Trappola nuova.** Figma tiene lo spessore **per lato**: un `setBoundVariable('strokeWeight', v)`
+finisce su `strokeTopWeight`/`Right`/`Bottom`/`Left`, e rileggere `boundVariables.strokeWeight`
+risponde `undefined`. La mia prima verifica leggeva quella chiave e mi aveva fatto dire che il
+legame non aveva attaccato: aveva attaccato, era sbagliato il predicato. Vale anche per il raggio.
+
+**2. Dodici primitivi di colore rimossi.** Erano senza consumatori **e** senza un valore che
+comparisse nel kit: `cool-gray/28 · 58 · 95`, `midnight-blue/18`, `orange/80`, `powder-blue/95`,
+`purple/30 · 70`, `red/60 · 70`, `vivid-green/20 · 80`. `cool-gray/95` era per giunta un doppione
+esatto di `greyscale/97` (#F5F5F7), col consumatore sul secondo.
+
+Il giro prima di togliere, perché un censimento sugli alias non basta:
+
+- alias entranti da qualunque collection → **zero**;
+- `boundVariables` di **ogni nodo** su tutte e nove le page (`skipInvisibleInstanceChildren`
+  spento): ~145.000 nodi letti → **zero usi**, salvo gli swatch della vetrina;
+- stili di colore e di effetto → zero.
+
+Gli swatch della vetrina non sono consumatori: sono la didascalia del token. Tolti **prima**,
+altrimenti restavano con un colore crudo che sembra vero.
+
+**Collaudo dopo:** le 54 altezze di pagina **identiche** — 11 entro ±1, 41 entro ±5, massimo
+230,57 (il caso noto di `mod-infografica`). La rimozione era inerte, come doveva essere.
+
+Variabili **495 → 483**, `.Primitive` 119 → **107**. `vivid-green/90` resta (ha un'àncora nel
+kit) e gli è stata rimessa la riga in palette. I **17 primitivi senza consumatori che restano
+hanno tutti un'àncora**: sono colori che il kit usa e che Figma non ha ancora legato a un
+token semantico — quello è materiale per il passo successivo, non da cancellare.

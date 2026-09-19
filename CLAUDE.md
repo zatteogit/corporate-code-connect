@@ -854,6 +854,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Prima di dare un numero per sbagliato, guardare il predicato.** «45 fill legati su 495»
   contava ogni riempimento della page, sfondi e piastre comprese: gli **swatch** sono 45 e
   sono legati tutti e 45. È la stessa regola del censimento che accusa mezza popolazione.
+- **Lo spessore del bordo Figma lo tiene per lato, non su `strokeWeight`.** Un binding messo
+  con `setBoundVariable('strokeWeight', v)` finisce su `strokeTopWeight`/`Right`/`Bottom`/`Left`,
+  e rileggere `boundVariables.strokeWeight` dice **`undefined`**: sembra che non abbia attaccato.
+  Si verifica sui quattro campi per lato. Vale anche per il raggio (`topLeftRadius`…).
+- **Un token si toglie solo dopo aver cercato i suoi consumatori anche fra i nodi.** Zero alias
+  entranti non basta: una variabile può essere legata direttamente a un fill. Il giro è su
+  **tutte** le page (`boundVariables` di ogni nodo, con
+  `figma.skipInvisibleInstanceChildren = false`) più gli stili di colore e di effetto. E gli
+  swatch di una vetrina che documenta quel token **non sono consumatori**: sono la sua
+  didascalia, e vanno tolti prima, altrimenti restano con un colore crudo che sembra vero.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -910,8 +920,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   Menu · Componenti ⚙️ · RFA 2025 · WIP - Showcase · Backup. «Pagine di esempio» e
   «WIP 🚧» sono state rimosse (inventario in
   `scratchpad/figma/inventario-pagine-rimosse.md`).
-- **Variabili locali del branch**: **495** in **quattro** collection — `.Primitive` 119 ·
-  `Responsive` 186 · `Semantic` 47 · `Theme` 143 (censite il 19/09; il conto di 415 su cinque
+- **Variabili locali del branch**: **483** in **quattro** collection — `.Primitive` 107 ·
+  `Responsive` 186 · `Semantic` 47 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
+  primitivi morti; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
   **`Responsive`**). Stili di testo **76**: 57 pubblici (heading 13 · body 16 · label 12 ·
   asset-specific 12 · utility 4 — questi ultimi e `heading/heading-5-uppercase` sono del 18/09)
