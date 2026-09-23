@@ -626,3 +626,39 @@ con 13 tappe. Contenuti estratti dall'HTML con `scratchpad/prod-render/sto-src/s
   lista del TEXT, come negli altri telai. **residuo nominato**.
 - **`h3` «Informazioni»** 24/500/31,2 con `padding-top: 48`, e un capoverso di righe separate da `<br>` (in Figma
   ` `), con link `#0047BB` sottolineati.
+
+---
+
+# Progetto Polis (`/it/progetto-polis`)
+
+Intro fotografica con tre foto (s/m/l), cinque `section` di prosa a `col-lg-10` e tre `swiper-fascia` in
+`data-view=grid`: «Sportello Unico / Spazi per l'Italia» (due card reattive), «Principali obiettivi» in una
+`section-bg bg-neutral` (nove card-icon e la CTA «Gli interventi già realizzati»), sei card-icon di numeri
+d'impatto, e «L'evento di presentazione» (tre card con CTA «Leggi le ultime news dal territorio»). Testi da
+`scratchpad/prod-render/pol-src/pol_parse.py`, testi delle card dalla sonda.
+
+- **Nessuna delle tre swiper ha `bg-track`**: il markup è `swiper card-set swiper-grid`, e a nessuna tela c'è la
+  traccia grigia dipinta. Le fasce clonate da «Investitori» se la portavano dietro: spenta (`bg-wrap` nascosto) e
+  tolto `.bg-track` dal nome. **pagina**.
+- **Card-icon della produzione**: titolo `h3 fw-semibold` 24/600/31,2 (il box dello `span` è 29, la riga 31,2),
+  `.caption` 16/600/20 maiuscola a 0,16 px, con `mt-3`. È la `size=large` della library.
+- **`<p>&nbsp;</p>` in testa alla didascalia** in tre card su nove di «Principali obiettivi»: una riga vuota da 20
+  sopra il testo. In Figma `  ` in testa al TEXT. Senza, la card a 375 e 744 era 20 più bassa. **pagina**.
+- **`p.note` dentro la didascalia** (due card d'impatto): 14/400/21 maiuscola a 0,042 px, dopo una riga 16/600 —
+  un TEXT solo con ` ` e lo stile a range sulla nota. **pagina**.
+- **Pareggio JavaScript delle card** (`equalizeHeightCard-*`): da md tutte le card di un gruppo prendono l'altezza
+  della più alta, **anche fuori riga**. «Principali obiettivi» 282,4 · 302,4 · 282,4 · 251,2 (834 · 1024 · 1280 ·
+  1920), impatti 295,2 · 315,2 · 274,2 · 274,2. In Figma altezza `FIXED` per tela sulle istanze e contenuto in
+  cima (`primaryAxisAlignItems: MIN`: la card-icon centra). Sotto md il pareggio è spento. Nelle due card reattive
+  il pareggio è la card più alta in `HUG` e l'altra in `FILL` fino al corpo. **pagina**.
+- **Fascia senza intestazione**: i 24 di `padding-top` della `.content-heading` restavano sulle fasce 2 e 5 anche
+  con l'intestazione spenta. A 834 e 1024 compensavano un'immagine di card più bassa di 24 (il `FILL` stava sulla
+  card sbagliata). Tolti. **pagina**.
+- **Da xl la `.swiper` ha 24 di `margin-bottom`** anche senza controlli: un frame da 24 dopo la swiper nelle
+  fasce 2 e 5. Nella fascia 7 il `.btn-container` perde il suo `padding-top: 4` da xl.
+- **CTA «Leggi le ultime news dal territorio»**: freccia **in testa**, non in coda come le CTA di sezione di
+  «Investitori». **pagina**.
+- **Pittogrammi** delle 15 card-icon: PNG di `media.poste.it`, la library esterna non li ha. Restano segnaposto.
+  **residuo**.
+- **Frecce del carosello** 38 contro 46 della produzione: −8 per fascia sotto lg (tre fasce a 375 e 744, due a
+  834). **residuo nominato**.

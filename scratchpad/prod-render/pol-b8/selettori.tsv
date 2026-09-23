@@ -1,0 +1,31 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding-top	padding-bottom	margin-top	margin-bottom
+polis	375	main > section:nth-of-type(8) .content-heading	0	div	content-heading separator text-center	351	60.4063	12	6359.625	L’evento di presentazione	24px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .swiper	0	div	swiper card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	375	567.5625	0	6420.0313	Polis, il racconto dell’evento per immaginiÈ stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea di 5.000 sindaci: ecco gli	24px	24px	-24px	8px
+polis	375	main > section:nth-of-type(8) .swiper + div	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	351	108	12	6995.5938	Leggi le ultime news dal territorio Slide precendente Slide successiva	0px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .swiper-action	0	div	swiper-action d-flex mx-auto	351	38	12	7065.5938	Leggi le ultime news dal territorio	0px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .swiper-action	1	div	swiper-action d-flex justify-content-end gap-2 ms-auto d-lg-none	351	46	12	6995.5938	Slide precendente Slide successiva	0px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .card	0	div	card equalizeHeightCard-moduli-it-progetto-polis-fascia-cards-news	351	471.5625	12	6444.0313	Polis, il racconto dell’evento per immaginiÈ stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea di 5.000 sindaci: ecco gli	0px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .card	1	div	card equalizeHeightCard-moduli-it-progetto-polis-fascia-cards-news	351	519.5625	387	6444.0313	Il servizio del TGPoste dedicato all’eventoDavanti ad oltre 5.000 sindaci provenienti da tutta Italia, la presidente Maria Bianca Farina e l’AD Matteo Del Fante	0px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .card	2	div	card equalizeHeightCard-moduli-it-progetto-polis-fascia-cards-news	351	423.5625	762	6444.0313	Polis: al TG il Condirettore Lasco illustra tutti i numeri del progettoProgetto Polis, coinvolti 7 mila Uffici Postali: completati i lavori in 40, entro l'anno 	0px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .btn-container												
+polis	375	main > section:nth-of-type(8) .btn	0	a	btn btn-sm btn-link btn-icon	137.0156	38	28	6861.5938	Guarda le foto	6px	6px	0px	0px
+polis	375	main > section:nth-of-type(8) .btn	1	a	btn btn-sm btn-link btn-icon	134.5	38	403	6909.5938	Vai al servizio	6px	6px	0px	0px
+polis	375	main > section:nth-of-type(8) .btn	2	a	btn btn-sm btn-link btn-icon	143.2344	38	778	6813.5938	Guarda il video	6px	6px	0px	0px
+polis	375	main > section:nth-of-type(8) .btn	3	a	btn btn-sm btn-secondary btn-icon	313.3594	38	12	7065.5938	Leggi le ultime news dal territorio	6px	6px	0px	0px
+polis	375	main > section:nth-of-type(8) .btn	4	button	swiper-btn swiper-btn-prev btn btn-cta btn-primary-accent swiper-button-disabled	46	46	263	6995.5938	Slide precendente	0px	0px	0px	0px
+polis	375	main > section:nth-of-type(8) .btn	5	button	swiper-btn swiper-btn-next btn btn-cta btn-primary-accent	46	46	317	6995.5938	Slide successiva	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .content-heading	0	div	content-heading separator text-center	696	60.4063	69	4780.7813	L’evento di presentazione	24px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .swiper	0	div	swiper card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	744	559.125	45	4841.1875	Polis, il racconto dell’evento per immaginiÈ stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea di 5.000 sindaci: ecco gli	24px	24px	-24px	4px
+polis	834	main > section:nth-of-type(8) .swiper + div	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	696	46	69	5404.3125	Leggi le ultime news dal territorio Slide precendente Slide successiva	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .swiper-action	0	div	swiper-action d-flex mx-auto	313.3594	46	163.2031	5404.3125	Leggi le ultime news dal territorio	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .swiper-action	1	div	swiper-action d-flex justify-content-end gap-2 ms-auto d-lg-none	100	46	664.9688	5404.3125	Slide precendente Slide successiva	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .card	0	div	card equalizeHeightCard-moduli-it-progetto-polis-fascia-cards-news	336	511.125	69	4865.1875	Polis, il racconto dell’evento per immaginiÈ stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea di 5.000 sindaci: ecco gli	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .card	1	div	card equalizeHeightCard-moduli-it-progetto-polis-fascia-cards-news	336	511.125	429	4865.1875	Il servizio del TGPoste dedicato all’eventoDavanti ad oltre 5.000 sindaci provenienti da tutta Italia, la presidente Maria Bianca Farina e l’AD Matteo Del Fante	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .card	2	div	card equalizeHeightCard-moduli-it-progetto-polis-fascia-cards-news	336	511.125	789	4865.1875	Polis: al TG il Condirettore Lasco illustra tutti i numeri del progettoProgetto Polis, coinvolti 7 mila Uffici Postali: completati i lavori in 40, entro l'anno 	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .btn-container												
+polis	834	main > section:nth-of-type(8) .btn	0	a	btn btn-sm btn-link btn-icon	137.0156	38	85	5322.3125	Guarda le foto	6px	6px	0px	0px
+polis	834	main > section:nth-of-type(8) .btn	1	a	btn btn-sm btn-link btn-icon	134.5	38	445	5322.3125	Vai al servizio	6px	6px	0px	0px
+polis	834	main > section:nth-of-type(8) .btn	2	a	btn btn-sm btn-link btn-icon	143.2344	38	805	5322.3125	Guarda il video	6px	6px	0px	0px
+polis	834	main > section:nth-of-type(8) .btn	3	a	btn btn-sm btn-secondary btn-icon	313.3594	38	163.2031	5404.3125	Leggi le ultime news dal territorio	6px	6px	0px	0px
+polis	834	main > section:nth-of-type(8) .btn	4	button	swiper-btn swiper-btn-prev btn btn-cta btn-primary-accent swiper-button-disabled	46	46	664.9688	5404.3125	Slide precendente	0px	0px	0px	0px
+polis	834	main > section:nth-of-type(8) .btn	5	button	swiper-btn swiper-btn-next btn btn-cta btn-primary-accent	46	46	718.9688	5404.3125	Slide successiva	0px	0px	0px	0px

@@ -1118,6 +1118,21 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un TEXT nuovo messo a `FILL` prima di avere il contenuto resta largo 0.** Scritti poi i caratteri, cresce in
   altezza fino a decine di migliaia di px (una fascia di prosa misurava 26 281). Si scrive il testo, **poi** si
   mette `FILL`; se è già successo, giro `FIXED` → `resize` alla larghezza del genitore → `FILL`.
+- **Una fascia di carosello clonata porta la traccia anche dove la produzione non ce l'ha.** Le tre swiper di
+  «Polis» sono `swiper card-set swiper-grid`, senza `bg-track`: niente fondo grigio a nessuna tela. Prima di
+  riusare una fascia si legge la classe della `.swiper`, e il `bg-wrap` si spegne dove la classe manca.
+- **Un'intestazione di fascia spenta lascia i suoi 24 di `padding-top`.** Sulla fascia «due card» di «Polis»
+  compensavano a 834 e 1024 una card 24 più bassa, perché il `FILL` del pareggio stava sulla card corta e non
+  su quella che deve dettare l'altezza: due errori che si annullavano. Il pareggio vuole la card **più alta** in
+  `HUG` e le altre in `FILL`, fino al corpo.
+- **Il pareggio JS delle card-icon si fa con un'altezza `FIXED` per tela, e la card-icon va messa in cima**: il
+  componente centra il contenuto in verticale (`primaryAxisAlignItems: CENTER`), che a `HUG` non si vede e a
+  `FIXED` sposta l'icona in basso. In una `WRAP` il `FILL` non serve (v. sopra), e il massimo si prende su
+  **tutto il gruppo**, anche fuori riga.
+- **Un `<p>&nbsp;</p>` è una riga vuota, e una `p.note` è un secondo stile nello stesso blocco.** Le didascalie
+  delle card di «Polis» ne hanno: `\u00a0\u2028` in testa al TEXT, e la nota dopo un `\u2028` con lo stile a
+  range (14/400/21). È la stessa regola dell'HTML grezzo: una card una riga più bassa a ogni tela si guarda nel
+  sorgente, non nella metrica.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

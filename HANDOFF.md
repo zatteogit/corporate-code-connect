@@ -3019,3 +3019,13 @@ perché l'atomo della library non regge l'immagine tonda da 140. Ogni capoverso,
 del browser; gli scarti sono arrotondamento e le frecce del carosello. CODA 4.326.
 
 **Prossimo passo**: Polis (`/it/progetto-polis`), poi Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Progetto Polis» alle sei tele
+
+Cinque prose, tre caroselli a griglia e quindici card-icon. Tre cose che l'altezza di pagina nascondeva: le
+swiper della produzione non hanno la traccia grigia, le didascalie hanno righe vuote e note a 14 scritte
+nell'HTML, e il pareggio JS delle card da md prende la più alta del gruppo. Nella fascia delle due card i 24
+dell'intestazione spenta compensavano un `FILL` messo sulla card sbagliata: due errori che si annullavano a 834
+e 1024. Scarti di `main` entro ±2 da lg, −24 sotto (le frecce). CODA 4.327.
+
+**Prossimo passo**: Casina Poste (`/it/azienda/casina-poste`), l'ultima pagina di `PIANO-PAGINE-PRODUZIONE.md`.

@@ -1,0 +1,386 @@
+[
+ {
+  "nome": "polis",
+  "url": "https://www.posteitaliane.it/it/progetto-polis",
+  "larghezza": 375,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7840.9219,
+  "header": 0,
+  "main": 7007.5938,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   40,
+   32,
+   8,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 362.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 350.25
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 547.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg bg-neutral",
+    "h": 2765.6406
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 797.3125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 400.2031
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 808.0625
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 767.9688
+   }
+  ]
+ },
+ {
+  "nome": "polis",
+  "url": "https://www.posteitaliane.it/it/progetto-polis",
+  "larghezza": 744,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7258.0469,
+  "header": 0,
+  "main": 6475.3125,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8,
+   40,
+   32,
+   8,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 362.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 249.5
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 612.4375
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg bg-neutral",
+    "h": 2683.2344
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 584.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 396.2031
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 619.9063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 758.8438
+   }
+  ]
+ },
+ {
+  "nome": "polis",
+  "url": "https://www.posteitaliane.it/it/progetto-polis",
+  "larghezza": 834,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 6132.25,
+  "header": 0,
+  "main": 5342.3125,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24,
+   24,
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 199.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 485.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg bg-neutral",
+    "h": 1837.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 483.8438
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 393.2031
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 540.2656
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 693.5313
+   }
+  ]
+ },
+ {
+  "nome": "polis",
+  "url": "https://www.posteitaliane.it/it/progetto-polis",
+  "larghezza": 1024,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5575.4844,
+  "header": 0,
+  "main": 4984.6875,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24,
+   24,
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 199.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 484
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg bg-neutral",
+    "h": 1269.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 433.4688
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 702.2031
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 499.2656
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 687.4063
+   }
+  ]
+ },
+ {
+  "nome": "polis",
+  "url": "https://www.posteitaliane.it/it/progetto-polis",
+  "larghezza": 1280,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5444.7188,
+  "header": 0,
+  "main": 4877.9219,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24,
+   24,
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 148.75
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 550
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg bg-neutral",
+    "h": 1209.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 383.0938
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 644.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 491.6719
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 740.7813
+   }
+  ]
+ },
+ {
+  "nome": "polis",
+  "url": "https://www.posteitaliane.it/it/progetto-polis",
+  "larghezza": 1920,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5371.5781,
+  "header": 0,
+  "main": 4804.7813,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24,
+   24,
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 148.75
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 568.0781
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg bg-neutral",
+    "h": 1115.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 357.9063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 644.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 509.2656
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 750.5625
+   }
+  ]
+ }
+]
