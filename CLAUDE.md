@@ -1036,6 +1036,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   Figma arrotonda l'altezza di ogni TEXT a intero: il costo è ~0,45 per paragrafo e **+2,06
   per elenco**, e dipende dal **numero di nodi**, non dalla larghezza. Se lo stesso blocco
   porta lo stesso scarto a 375 e a 1024 mentre le righe raddoppiano, è questo, ed è nominato.
+- **Uno scarto che cambia segno fra le tele non è un errore di misura: è una struttura
+  diversa.** La fascia 3 di `sub-investitori` dava +230 a 375 e −128 a 1024 perché in Figma
+  c'era un modulo alto sempre uguale dove il kit ha un `<img>` che scala. Un difetto di
+  padding o di riga ha lo stesso segno ovunque; un difetto di **composizione** no.
+- **La fascia 3 di `sub-investitori` è un segnaposto, non un modulo**: `bg-placeholder-chart.png`
+  (800×500, `img-fluid`, `opacity: .1`) centrato fra due `<br />` dentro `.content.content-pills`
+  (`padding: 16px 24px`). Reso **303 · 468 · 648 · 800 · 800 · 800**, altezza = larghezza / 1,6.
+  Il `<br />` di prosa vale **25,1875**.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

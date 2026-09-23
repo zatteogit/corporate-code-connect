@@ -2680,3 +2680,36 @@ dipende dal numero di nodi e non dalla larghezza. Nominato.
 | somma degli scarti | 1346,8 | **960,6** |
 
 Resta fuori solo `sub-investitori` (sei tele, il caso `mod-infografica`).
+
+### Terzo lotto del 23/09 — `sub-investitori`: il collaudo si chiude
+
+Lo scarto di `sub-investitori` cambiava **segno** fra le tele (+230 a 375, −128 a 1024): non è
+un difetto di padding — è una composizione diversa. Scomponendo, cinque fasce su sei stanno
+entro 3,6 e tutto sta nella terza.
+
+In Figma quella fascia era `mod-infografica` con `.atom-PST-card`, alta ~500 a ogni tela. Nel
+kit il markup è **un `<img>` e basta**: `bg-placeholder-chart.png`, `img-fluid`,
+`style="opacity: 0.1"`, centrato fra due `<br />` dentro un `.content.content-pills`. Nessuna
+intestazione, nessun CTA, nessun modulo — e quindi, per la regola dell'ancora, nessun PST.
+
+Rifatta come il kit la rende: `paddingTop` 24 (il gutter della `.row g-4`), `.content` con
+`padding: 16px 24px`, due `br` da **25,1875**, immagine `min(colonna − 48, 800)` a rapporto 1,6
+→ 303 · 468 · 648 · 800 · 800 · 800. Il PNG è un file vero del kit, caricato con `upload_assets`
+sui sei nodi e catalogato su «Image assets» con la sua didascalia.
+
+⚠ `mod-infografica` e `.atom-PST-card` restano dove stavano, sulla loro page: sono componenti
+di library, e servono per il widget di borsa della Home di produzione. Se la fascia del kit
+dovesse tornare a mostrare il widget invece del segnaposto, è una sostituzione di istanza.
+
+### Collaudo chiuso
+
+| soglia | inizio giornata | ora |
+|---|---|---|
+| entro 1 | — | 12 |
+| entro 5 | 8 | **45** |
+| entro 10 | 17 | **48** |
+| entro 20 | 26 | **54 / 54** |
+| somma degli scarti | 1346,8 | **211,3** |
+
+Il massimo residuo è `foglia-customerexp` (+16…+18 a ogni tela), che è l'arrotondamento della
+scatola dei TEXT e non un difetto (CODA 4.295). Il secondo è `index @375` a −5,25.
