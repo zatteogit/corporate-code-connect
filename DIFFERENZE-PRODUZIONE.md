@@ -534,3 +534,17 @@ contatti strutturati, carosello). Sorgente in `scratchpad/prod-render/cof-src/` 
   è un `&nbsp;`). **pagina**.
 - **I `&nbsp;` dell'HTML contano**: «2026 –&nbsp;**Accordo**» e «Group.&nbsp;**Nasce**» non vanno a capo lì;
   con uno spazio normale Figma faceva una riga in meno a 375 (−25). Ripristinati nel TEXT.
+
+---
+
+# Calendario finanziario (`/it/investitori/calendario-finanziario`)
+
+Stesso impianto dei comunicati (widget Angular): intro boxed con foto, ricerca «Cerca fra gli eventi», le
+stesse cinque pillole, due gruppi — «Prossimi eventi» (3) ed «Eventi passati» (7) — e la paginazione. Niente
+fascia in evidenza: lo stacco dopo l'intro è la `section` normale (32/48).
+
+- **Intro senza briciola** anche da lg: il titolo sta in cima alla colonna. In Figma la colonna del titolo
+  dell'intro boxed perde i 56 che tiene per la briciola (override `paddingTop` 0 sull'istanza). **pagina**.
+- **Card senza testo**: data (22,39, come nei comunicati: `card-wrap` flex), titolo, CTA «Scopri di più» e
+  «Scarica» con l'icona **`013a-today-m`** (il calendario: scarica l'evento). L'«Assemblea Straordinaria» del
+  18 giugno ha solo «Scarica». **pagina**.

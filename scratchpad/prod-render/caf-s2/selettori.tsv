@@ -1,0 +1,151 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@placeholder
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	0	div	col-12	351	0	12	498.2969		
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	1	div	col-lg-10 offset-lg-1	375	50	0	522.2969	Avvia la ricerca	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	2	div	col-12	375	54	0	596.2969	Filtri Ultimi 12 mesi 2026 2025 2024	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	3	div	col-12	0	0	0	0	Effettua una ricercaDalAl	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	4	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	706.2969	Prossimi eventi	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	5	div	col-12 col-lg-10 offset-lg-1	375	280.3906	0	798.7031	25 Novembre 2026 Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novemb	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	6	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	1111.0938	12 Novembre 2026 Presentazione dei risultati di Gruppo Q3 & 9M-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	7	div	col-12 col-lg-10 offset-lg-1	375	202.3906	0	1319.4844	11 Novembre 2026 Approvazione del resoconto intermedio di gestione al 30 settembre 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	8	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	1577.875	Eventi passati	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	9	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	1670.2813	24 Luglio 2026 Presentazione dei risultati di Gruppo Q2 & H1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	10	div	col-12 col-lg-10 offset-lg-1	375	202.3906	0	1878.6719	23 Luglio 2026 Approvazione della relazione finanziaria semestrale al 30 giugno 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	11	div	col-12 col-lg-10 offset-lg-1	375	306.3906	0	2113.0625	24 Giugno 2026 Pagamento del saldo del dividendo dell’esercizio 2025, con “data stacco” coincidente con il 22 giugno 2026 e record date (ossia data di legittima	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	12	div	col-12 col-lg-10 offset-lg-1	375	358.3906	0	2451.4531	18 Giugno 2026 Assemblea Straordinaria - Proposta di attribuzione al Consiglio di Amministrazione di aumentare il capitale sociale a servizio di un’offerta pubb	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	13	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	2841.8438	07 Maggio 2026 Presentazione dei risultati di Gruppo Q1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	14	div	col-12 col-lg-10 offset-lg-1	375	202.3906	0	3050.2344	06 Maggio 2026 Approvazione del resoconto intermedio di gestione al 31 marzo 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	15	div	col-12 col-lg-10 offset-lg-1	375	150.3906	0	3284.625	27 Aprile 2026 Assemblea degli AzionistiScopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .container > .row > *	16	div	col-12 col-lg-10 offset-lg-1	375	54	0	3491.0156	«‹123›»	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	0	div	card	351	280.3906	12	798.7031	25 Novembre 2026 Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novemb	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	1	div	card	351	176.3906	12	1111.0938	12 Novembre 2026 Presentazione dei risultati di Gruppo Q3 & 9M-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	2	div	card	351	202.3906	12	1319.4844	11 Novembre 2026 Approvazione del resoconto intermedio di gestione al 30 settembre 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	3	div	card	351	176.3906	12	1670.2813	24 Luglio 2026 Presentazione dei risultati di Gruppo Q2 & H1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	4	div	card	351	202.3906	12	1878.6719	23 Luglio 2026 Approvazione della relazione finanziaria semestrale al 30 giugno 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	5	div	card	351	306.3906	12	2113.0625	24 Giugno 2026 Pagamento del saldo del dividendo dell’esercizio 2025, con “data stacco” coincidente con il 22 giugno 2026 e record date (ossia data di legittima	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	6	div	card	351	358.3906	12	2451.4531	18 Giugno 2026 Assemblea Straordinaria - Proposta di attribuzione al Consiglio di Amministrazione di aumentare il capitale sociale a servizio di un’offerta pubb	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	7	div	card	351	176.3906	12	2841.8438	07 Maggio 2026 Presentazione dei risultati di Gruppo Q1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	8	div	card	351	202.3906	12	3050.2344	06 Maggio 2026 Approvazione del resoconto intermedio di gestione al 31 marzo 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card	9	div	card	351	150.3906	12	3284.625	27 Aprile 2026 Assemblea degli AzionistiScopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	0	span	card-date	145.7813	22.3906	28	814.7031	25 Novembre 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	1	span	card-date	143.4844	22.3906	28	1127.0938	12 Novembre 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	2	span	card-date	141.2344	22.3906	28	1335.4844	11 Novembre 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	3	span	card-date	113.2344	22.3906	28	1686.2813	24 Luglio 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	4	span	card-date	113.3906	22.3906	28	1894.6719	23 Luglio 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	5	span	card-date	122.2344	22.3906	28	2129.0625	24 Giugno 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	6	span	card-date	119.8281	22.3906	28	2467.4531	18 Giugno 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	7	span	card-date	123.25	22.3906	28	2857.8438	07 Maggio 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	8	span	card-date	124.4219	22.3906	28	3066.2344	06 Maggio 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-date	9	span	card-date	110.5938	22.3906	28	3300.625	27 Aprile 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	0	h3	card-title h4 fw-medium	319	156	28	853.0938	Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novembre 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	1	h3	card-title h4 fw-medium	319	52	28	1165.4844	Presentazione dei risultati di Gruppo Q3 & 9M-26	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	2	h3	card-title h4 fw-medium	319	78	28	1373.875	Approvazione del resoconto intermedio di gestione al 30 settembre 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	3	h3	card-title h4 fw-medium	319	52	28	1724.6719	Presentazione dei risultati di Gruppo Q2 & H1-26	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	4	h3	card-title h4 fw-medium	319	78	28	1933.0625	Approvazione della relazione finanziaria semestrale al 30 giugno 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	5	h3	card-title h4 fw-medium	319	182	28	2167.4531	Pagamento del saldo del dividendo dell’esercizio 2025, con “data stacco” coincidente con il 22 giugno 2026 e record date (ossia data di legittimazione al pagame	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	6	h3	card-title h4 fw-medium	319	234	28	2505.8438	Assemblea Straordinaria - Proposta di attribuzione al Consiglio di Amministrazione di aumentare il capitale sociale a servizio di un’offerta pubblica volontaria	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	7	h3	card-title h4 fw-medium	319	52	28	2896.2344	Presentazione dei risultati di Gruppo Q1-26	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	8	h3	card-title h4 fw-medium	319	78	28	3104.625	Approvazione del resoconto intermedio di gestione al 31 marzo 2026	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-title	9	h3	card-title h4 fw-medium	319	26	28	3339.0156	Assemblea degli Azionisti	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	0	div	card-footer	351	62	12	1017.0938	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	1	div	card-footer	351	62	12	1225.4844	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	2	div	card-footer	351	62	12	1459.875	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	3	div	card-footer	351	62	12	1784.6719	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	4	div	card-footer	351	62	12	2019.0625	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	5	div	card-footer	351	62	12	2357.4531	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	6	div	card-footer	351	62	12	2747.8438	ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	7	div	card-footer	351	62	12	2956.2344	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	8	div	card-footer	351	62	12	3190.625	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) .card-footer	9	div	card-footer	351	62	12	3373.0156	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	375	main > section:nth-of-type(2) h2	0	h2	heading fw-bold	351	36.4063	12	730.2969	Prossimi eventi	
+calendario-finanziario	375	main > section:nth-of-type(2) h2	1	h2	heading fw-bold	351	36.4063	12	1601.875	Eventi passati	
+calendario-finanziario	375	main > section:nth-of-type(2) .pagination li	0	li	pagination-first page-item disabled	38	38	15.5	3491.0156	«	
+calendario-finanziario	375	main > section:nth-of-type(2) .pagination li	1	li	pagination-prev page-item disabled	37	38	67.5	3491.0156	‹	
+calendario-finanziario	375	main > section:nth-of-type(2) .pagination li	2	li	pagination-page page-item active	37	38	118.5	3491.0156	1	
+calendario-finanziario	375	main > section:nth-of-type(2) .pagination li	3	li	pagination-page page-item	37	38	169.5	3491.0156	2	
+calendario-finanziario	375	main > section:nth-of-type(2) .pagination li	4	li	pagination-page page-item	37	38	220.5	3491.0156	3	
+calendario-finanziario	375	main > section:nth-of-type(2) .pagination li	5	li	pagination-next page-item	37	38	271.5	3491.0156	›	
+calendario-finanziario	375	main > section:nth-of-type(2) .pagination li	6	li	pagination-last page-item	37	38	322.5	3491.0156	»	
+calendario-finanziario	375	main > section:nth-of-type(2) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	351	50	12	522.2969		Cerca fra gli eventi
+calendario-finanziario	375	main > section:nth-of-type(2) fieldset label	0	label	btn btn-icon btn-secondary btn-sm btn-filtri	90.3125	38	12	604.2969	Filtri	
+calendario-finanziario	375	main > section:nth-of-type(2) fieldset label	1	label	btn btn-secondary btn-sm	135.0781	38	110.3125	604.2969	Ultimi 12 mesi	
+calendario-finanziario	375	main > section:nth-of-type(2) fieldset label	2	label	btn btn-secondary btn-sm	68.9375	38	253.3906	604.2969	2026	
+calendario-finanziario	375	main > section:nth-of-type(2) fieldset label	3	label	btn btn-secondary btn-sm	68.6875	38	330.3281	604.2969	2025	
+calendario-finanziario	375	main > section:nth-of-type(2) fieldset label	4	label	btn btn-secondary btn-sm	68.9688	38	407.0156	604.2969	2024	
+calendario-finanziario	375	main > section:nth-of-type(2) fieldset label	5	label	form-label	0	0	0	0	Dal	
+calendario-finanziario	375	main > section:nth-of-type(2) fieldset label	6	label	form-label	0	0	0	0	Al	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	0	div	col-12	936	0	44	610		
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	1	div	col-lg-10 offset-lg-1	800	50	111.9844	634	Avvia la ricerca	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	2	div	col-12	960	54	32	708	Filtri Ultimi 12 mesi 2026 2025 2024	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	3	div	col-12	0	0	0	0	Effettua una ricercaDalAl	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	4	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	818	Prossimi eventi	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	5	div	col-12 col-lg-10 offset-lg-1	800	202.3906	111.9844	910.4063	25 Novembre 2026 Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novemb	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	6	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1144.7969	12 Novembre 2026 Presentazione dei risultati di Gruppo Q3 & 9M-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	7	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1327.1875	11 Novembre 2026 Approvazione del resoconto intermedio di gestione al 30 settembre 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	8	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	1533.5781	Eventi passati	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	9	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1625.9844	24 Luglio 2026 Presentazione dei risultati di Gruppo Q2 & H1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	10	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1808.375	23 Luglio 2026 Approvazione della relazione finanziaria semestrale al 30 giugno 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	11	div	col-12 col-lg-10 offset-lg-1	800	202.3906	111.9844	1990.7656	24 Giugno 2026 Pagamento del saldo del dividendo dell’esercizio 2025, con “data stacco” coincidente con il 22 giugno 2026 e record date (ossia data di legittima	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	12	div	col-12 col-lg-10 offset-lg-1	800	228.3906	111.9844	2225.1563	18 Giugno 2026 Assemblea Straordinaria - Proposta di attribuzione al Consiglio di Amministrazione di aumentare il capitale sociale a servizio di un’offerta pubb	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	13	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	2485.5469	07 Maggio 2026 Presentazione dei risultati di Gruppo Q1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	14	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	2667.9375	06 Maggio 2026 Approvazione del resoconto intermedio di gestione al 31 marzo 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	15	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	2850.3281	27 Aprile 2026 Assemblea degli AzionistiScopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .container > .row > *	16	div	col-12 col-lg-10 offset-lg-1	800	54	111.9844	3056.7188	«‹12345›»	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	0	div	card	776	202.3906	123.9844	910.4063	25 Novembre 2026 Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novemb	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	1	div	card	776	150.3906	123.9844	1144.7969	12 Novembre 2026 Presentazione dei risultati di Gruppo Q3 & 9M-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	2	div	card	776	150.3906	123.9844	1327.1875	11 Novembre 2026 Approvazione del resoconto intermedio di gestione al 30 settembre 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	3	div	card	776	150.3906	123.9844	1625.9844	24 Luglio 2026 Presentazione dei risultati di Gruppo Q2 & H1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	4	div	card	776	150.3906	123.9844	1808.375	23 Luglio 2026 Approvazione della relazione finanziaria semestrale al 30 giugno 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	5	div	card	776	202.3906	123.9844	1990.7656	24 Giugno 2026 Pagamento del saldo del dividendo dell’esercizio 2025, con “data stacco” coincidente con il 22 giugno 2026 e record date (ossia data di legittima	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	6	div	card	776	228.3906	123.9844	2225.1563	18 Giugno 2026 Assemblea Straordinaria - Proposta di attribuzione al Consiglio di Amministrazione di aumentare il capitale sociale a servizio di un’offerta pubb	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	7	div	card	776	150.3906	123.9844	2485.5469	07 Maggio 2026 Presentazione dei risultati di Gruppo Q1-26Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	8	div	card	776	150.3906	123.9844	2667.9375	06 Maggio 2026 Approvazione del resoconto intermedio di gestione al 31 marzo 2026Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card	9	div	card	776	150.3906	123.9844	2850.3281	27 Aprile 2026 Assemblea degli AzionistiScopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	0	span	card-date	145.7813	22.3906	139.9844	926.4063	25 Novembre 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	1	span	card-date	143.4844	22.3906	139.9844	1160.7969	12 Novembre 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	2	span	card-date	141.2344	22.3906	139.9844	1343.1875	11 Novembre 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	3	span	card-date	113.2344	22.3906	139.9844	1641.9844	24 Luglio 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	4	span	card-date	113.3906	22.3906	139.9844	1824.375	23 Luglio 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	5	span	card-date	122.2344	22.3906	139.9844	2006.7656	24 Giugno 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	6	span	card-date	119.8281	22.3906	139.9844	2241.1563	18 Giugno 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	7	span	card-date	123.25	22.3906	139.9844	2501.5469	07 Maggio 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	8	span	card-date	124.4219	22.3906	139.9844	2683.9375	06 Maggio 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-date	9	span	card-date	110.5938	22.3906	139.9844	2866.3281	27 Aprile 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	0	h3	card-title h4 fw-medium	744	78	139.9844	964.7969	Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novembre 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	1	h3	card-title h4 fw-medium	744	26	139.9844	1199.1875	Presentazione dei risultati di Gruppo Q3 & 9M-26	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	2	h3	card-title h4 fw-medium	744	26	139.9844	1381.5781	Approvazione del resoconto intermedio di gestione al 30 settembre 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	3	h3	card-title h4 fw-medium	744	26	139.9844	1680.375	Presentazione dei risultati di Gruppo Q2 & H1-26	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	4	h3	card-title h4 fw-medium	744	26	139.9844	1862.7656	Approvazione della relazione finanziaria semestrale al 30 giugno 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	5	h3	card-title h4 fw-medium	744	78	139.9844	2045.1563	Pagamento del saldo del dividendo dell’esercizio 2025, con “data stacco” coincidente con il 22 giugno 2026 e record date (ossia data di legittimazione al pagame	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	6	h3	card-title h4 fw-medium	744	104	139.9844	2279.5469	Assemblea Straordinaria - Proposta di attribuzione al Consiglio di Amministrazione di aumentare il capitale sociale a servizio di un’offerta pubblica volontaria	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	7	h3	card-title h4 fw-medium	744	26	139.9844	2539.9375	Presentazione dei risultati di Gruppo Q1-26	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	8	h3	card-title h4 fw-medium	744	26	139.9844	2722.3281	Approvazione del resoconto intermedio di gestione al 31 marzo 2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-title	9	h3	card-title h4 fw-medium	744	26	139.9844	2904.7188	Assemblea degli Azionisti	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	0	div	card-footer	776	62	123.9844	1050.7969	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	1	div	card-footer	776	62	123.9844	1233.1875	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	2	div	card-footer	776	62	123.9844	1415.5781	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	3	div	card-footer	776	62	123.9844	1714.375	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	4	div	card-footer	776	62	123.9844	1896.7656	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	5	div	card-footer	776	62	123.9844	2131.1563	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	6	div	card-footer	776	62	123.9844	2391.5469	ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	7	div	card-footer	776	62	123.9844	2573.9375	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	8	div	card-footer	776	62	123.9844	2756.3281	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer	9	div	card-footer	776	62	123.9844	2938.7188	Scopri di più Scopri di più ScaricaScarica	
+calendario-finanziario	1024	main > section:nth-of-type(2) h2	0	h2	heading fw-bold	776	36.4063	123.9844	842	Prossimi eventi	
+calendario-finanziario	1024	main > section:nth-of-type(2) h2	1	h2	heading fw-bold	776	36.4063	123.9844	1557.5781	Eventi passati	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	0	li	pagination-first page-item disabled	38	38	288.9844	3056.7188	«	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	1	li	pagination-prev page-item disabled	37	38	340.9844	3056.7188	‹	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	2	li	pagination-page page-item active	37	38	391.9844	3056.7188	1	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	3	li	pagination-page page-item	37	38	442.9844	3056.7188	2	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	4	li	pagination-page page-item	37	38	493.9844	3056.7188	3	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	5	li	pagination-page page-item	37	38	544.9844	3056.7188	4	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	6	li	pagination-page page-item	37	38	595.9844	3056.7188	5	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	7	li	pagination-next page-item	37	38	646.9844	3056.7188	›	
+calendario-finanziario	1024	main > section:nth-of-type(2) .pagination li	8	li	pagination-last page-item	37	38	697.9844	3056.7188	»	
+calendario-finanziario	1024	main > section:nth-of-type(2) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	776	50	123.9844	634		Cerca fra gli eventi
+calendario-finanziario	1024	main > section:nth-of-type(2) fieldset label	0	label	btn btn-icon btn-secondary btn-sm btn-filtri	90.3125	38	280	716	Filtri	
+calendario-finanziario	1024	main > section:nth-of-type(2) fieldset label	1	label	btn btn-secondary btn-sm	135.0781	38	378.3125	716	Ultimi 12 mesi	
+calendario-finanziario	1024	main > section:nth-of-type(2) fieldset label	2	label	btn btn-secondary btn-sm	68.9375	38	521.3906	716	2026	
+calendario-finanziario	1024	main > section:nth-of-type(2) fieldset label	3	label	btn btn-secondary btn-sm	68.6875	38	598.3281	716	2025	
+calendario-finanziario	1024	main > section:nth-of-type(2) fieldset label	4	label	btn btn-secondary btn-sm	68.9688	38	675.0156	716	2024	
+calendario-finanziario	1024	main > section:nth-of-type(2) fieldset label	5	label	form-label	0	0	0	0	Dal	
+calendario-finanziario	1024	main > section:nth-of-type(2) fieldset label	6	label	form-label	0	0	0	0	Al	

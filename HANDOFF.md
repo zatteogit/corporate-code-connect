@@ -2971,3 +2971,11 @@ bottoni di condivisione stavano 24 sotto il punto giusto. CODA 4.320.
 **Prossimo passo**: calendario finanziario (`/it/investitori/calendario-finanziario`), poi eventi,
 presentazioni, bilanci e relazioni, trend di mercato, la nostra storia, Polis, Casina Poste — secondo
 `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Calendario finanziario» alle sei tele
+
+Variante dei comunicati: due gruppi di card senza testo, icona del calendario su «Scarica», intro senza
+briciola. Elenco +5,28 a ogni tela, tutto arrotondamento delle date. CODA 4.321.
+
+**Prossimo passo**: eventi (`/it/media/eventi`), poi presentazioni, bilanci e relazioni, trend di mercato,
+la nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.

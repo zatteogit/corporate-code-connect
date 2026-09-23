@@ -1,0 +1,37 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@href	@src	@srcset	@placeholder
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	0	use	[object SVGAnimatedString]	15.375	14.9125	143.9844	1070.7969		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	1	use	[object SVGAnimatedString]	17.95	19.95	290.9531	1067.7969		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	2	use	[object SVGAnimatedString]	15.375	14.9125	143.9844	1253.1875		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	3	use	[object SVGAnimatedString]	17.95	19.95	290.9531	1250.1875		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	4	use	[object SVGAnimatedString]	15.375	14.9125	143.9844	1435.5781		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	5	use	[object SVGAnimatedString]	17.95	19.95	290.9531	1432.5781		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	6	use	[object SVGAnimatedString]	15.375	14.9125	143.9844	1734.375		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	7	use	[object SVGAnimatedString]	17.95	19.95	290.9531	1731.375		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	8	use	[object SVGAnimatedString]	15.375	14.9125	143.9844	1916.7656		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	9	use	[object SVGAnimatedString]	17.95	19.95	290.9531	1913.7656		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	10	use	[object SVGAnimatedString]	15.375	14.9126	143.9844	2151.1563		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	11	use	[object SVGAnimatedString]	17.95	19.95	290.9531	2148.1563		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	12	use	[object SVGAnimatedString]	17.95	19.95	142.9844	2408.5469		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	13	use	[object SVGAnimatedString]	15.375	14.9126	143.9844	2593.9375		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	14	use	[object SVGAnimatedString]	17.95	19.95	290.9531	2590.9375		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	15	use	[object SVGAnimatedString]	15.375	14.9126	143.9844	2776.3281		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	16	use	[object SVGAnimatedString]	17.95	19.95	290.9531	2773.3281		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	17	use	[object SVGAnimatedString]	15.375	14.9126	143.9844	2958.7188		/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m			
+calendario-finanziario	1024	main > section:nth-of-type(2) .card-footer use	18	use	[object SVGAnimatedString]	17.95	19.95	290.9531	2955.7188		/dist/assets/core/images/iconset/sprite.svg#013a-today-m			
+calendario-finanziario	1024	main > section:nth-of-type(1) img	0	img		912	390	351.9844	140			https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/lg/webp/corpmoduleintrobox-l-calendariofinanziario@2x		
+calendario-finanziario	1024	main > section:nth-of-type(1) source	0	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/sm/webp/corpmoduleintrobox-s-calendariofinanziario@2x 2x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	1	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/sm/webp/corpmoduleintrobox-s-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	2	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/sm/jpeg/corpmoduleintrobox-s-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	3	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/md/webp/corpmoduleintrobox-m-calendariofinanziario@2x 2x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	4	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/md/webp/corpmoduleintrobox-m-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	5	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/md/jpeg/corpmoduleintrobox-m-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	6	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/lg/webp/corpmoduleintrobox-l-calendariofinanziario@2x 2x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	7	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/md/webp/corpmoduleintrobox-m-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	8	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/md/jpeg/corpmoduleintrobox-m-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	9	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/lg/webp/corpmoduleintrobox-l-calendariofinanziario@2x 2x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	10	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/lg/webp/corpmoduleintrobox-l-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) source	11	source		0	0	351.9844	140				https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/lg/png/corpmoduleintrobox-l-calendariofinanziario@1x 1x	
+calendario-finanziario	1024	main > section:nth-of-type(1) .breadcrumb li												
+calendario-finanziario	1024	main > section:nth-of-type(1) .module-heading > *	0	h1	heading h2	295.9844	83.1875	44	140	Calendario finanziario				
+calendario-finanziario	1024	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	295.9844	52.375	44	239.1875	Tutti gli eventi finanziari di Poste Italiane				
+calendario-finanziario	1024	main > section:nth-of-type(2) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	776	50	123.9844	634					Cerca fra gli eventi

@@ -1,0 +1,3 @@
+intro-s	https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/sm/webp/corpmoduleintrobox-s-calendariofinanziario@2x
+intro-m	https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/md/webp/corpmoduleintrobox-m-calendariofinanziario@2x
+intro-l	https://www.media.poste.it/da73ddaa-2ca8-42f0-ab1e-e9d2717cb109/lg/webp/corpmoduleintrobox-l-calendariofinanziario@2x
