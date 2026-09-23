@@ -2924,3 +2924,11 @@ riga di prosa a 834. CODA 4.315.
 
 **Prossimo passo**: database finanziario (`/it/investitori/database-finanziario`), poi glossario, cerca,
 … secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Database finanziario» alle sei tele
+
+Intro boxed e fisarmonica per anno, dai telai del codice etico. Fasce entro 1,62. Corrette di passaggio le
+icone della `list-file` (nere invece di `#0047BB`, anche sul kit). CODA 4.316.
+
+**Prossimo passo**: glossario (`/it/education/educazione-finanziaria/glossario`), poi cerca, comunicati, …
+secondo `PIANO-PAGINE-PRODUZIONE.md`.

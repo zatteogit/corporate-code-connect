@@ -417,3 +417,18 @@ col modale del video (alta 0).
   (v. CODA 4.315). **Il testo della voce aperta**: il primo paragrafo ha un `<br>` (in Figma ` `) e
   i valori hanno il nome in grassetto. A 834 un paragrafo va a capo una riga prima in produzione (6 contro
   5, verificato su un TEXT nuovo): **−25,19**, metrica del font, nominato. **pagina**.
+
+---
+
+# Database finanziario (`/it/investitori/database-finanziario`)
+
+Intro boxed (solo titolo, briciola a un livello «INVESTITORI») e una fisarmonica per anno, 2026 aperta con
+due `ul.list-file` (link XLS). Tutto è kit, tranne:
+
+- **Titolo senza sottotitolo**: il `margin-bottom: 8` dell'`h2` resta dentro la colonna (con il
+  sottotitolo collassava col suo `mt-3`). Sotto lg la colonna porta 8 sotto il titolo, come nelle pagine
+  dei manager. **pagina**.
+- **Link della `list-file` sottolineati** (`#0047BB`, `text-decoration: underline`); nella `list-file` del
+  kit (`foglia-customerexp`) il link è composto senza sottolineatura. **pagina**, da verificare sul kit.
+- **Residuo nominato**: ogni voce della `list-file` è un TEXT da 25,19 che Figma arrotonda a 26: +0,81 a
+  voce, **+1,62** sulla fascia.
