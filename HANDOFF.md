@@ -2657,3 +2657,26 @@ sono 21 e **tutti** `tag-dot`: nessun tag pieno, quindi nessuna controindicazion
 `sub-investitori` (+230 · +199 · −134 · −127 · −58 · +19: il caso `mod-infografica`, l'unico
 con una struttura diversa per tela) · `foglia-customerexp` (+16…+18 costante, +53 a 1280) ·
 `foglia-comunicati` (−28 sotto lg, +4,9 da lg) · `sub-sostenibilita @375` (+33,5).
+
+### Secondo lotto del 23/09 — altri tre difetti, e un residuo nominato
+
+| difetto | dove | costava |
+|---|---|---|
+| `minWidth` su `BS/container/min-content-width` (356 a xl) ancora su 6+2 varianti | `comp-card-simple-reactive`, `comp-card-simple-text` | +35,6 su `foglia-customerexp @1280` |
+| i 32 sotto tolti anche alle varianti `has-img=false`, che sono l'**intro piana** (32/32 sempre) | `.atom-intro-boxed-element` | −32 su `foglia-comunicati` sotto lg |
+| `paddingLeft`/`Right` 16+16 su una sola variante di intestazione centrata | `comp-intestazione-fascia` | +35,2 su `sub-sostenibilita @375` |
+
+Il **+17 costante di `foglia-customerexp`** invece non è un difetto: scomposto a 375 e a 1024,
+gli stessi tre blocchi di prosa portano lo stesso scarto benché a 375 facciano molte più righe.
+È l'arrotondamento della scatola di ogni TEXT (~0,45 a paragrafo, **+2,06 a elenco**), che
+dipende dal numero di nodi e non dalla larghezza. Nominato.
+
+| soglia | inizio giornata | ora |
+|---|---|---|
+| entro 1 | — | 11 |
+| entro 5 | 8 | **41** |
+| entro 10 | 17 | **42** |
+| entro 20 | 26 | **49** |
+| somma degli scarti | 1346,8 | **960,6** |
+
+Resta fuori solo `sub-investitori` (sei tele, il caso `mod-infografica`).

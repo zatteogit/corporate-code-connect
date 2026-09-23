@@ -1023,6 +1023,19 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un padding legato a `BS/spacer/1` su un'etichetta è sospetto**: tre varianti di `.atom-pill`
   su quattro lo portavano, e su due il kit dichiara `padding: 0`. Il binding «non cambia
   geometria» vale per gli alias dello stesso primitivo, non per un valore che il kit non ha.
+- **Il `module-intro` piano e il `concept-boxed` hanno due paddingi diversi, e in Figma sono
+  lo stesso set**: `main .section.section-module.module-intro:not(.concept-boxed, .concept-photo)
+  .section-wrap` ha **32 sopra e 32 sotto** a ogni larghezza (più il fondo `#f5f5f7`), mentre
+  `.concept-boxed` ha 32/0 sotto lg. Su `.atom-intro-boxed-element` la distinzione la porta
+  `has-img`: `true` è la boxed, `false` è l'intro piana.
+- **Quando si toglie un difetto da un set, il giro è su tutte le varianti, e il numero si
+  scrive.** Il pavimento `BS/container/min-content-width` era stato tolto due volte da
+  `comp-card-simple-reactive` e `comp-card-simple-text`, ogni volta da **una** variante:
+  ne restavano sei e due. A xl quel token vale 356 e vince sulla larghezza di slide legata.
+- **Un residuo che non scala con le righe non è interlinea, è arrotondamento di scatola.**
+  Figma arrotonda l'altezza di ogni TEXT a intero: il costo è ~0,45 per paragrafo e **+2,06
+  per elenco**, e dipende dal **numero di nodi**, non dalla larghezza. Se lo stesso blocco
+  porta lo stesso scarto a 375 e a 1024 mentre le righe raddoppiano, è questo, ed è nominato.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
