@@ -1115,6 +1115,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `body/background/neutral` alla radice dell'intro con un colore di ripiego bianco, lo scatto restava bianco
   benché `resolveForConsumer` desse `#F5F5F7`. Si scrive il paint col colore **già risolto** e poi lo si
   lega; e si controlla il pixel dello scatto, non il binding.
+- **Un TEXT nuovo messo a `FILL` prima di avere il contenuto resta largo 0.** Scritti poi i caratteri, cresce in
+  altezza fino a decine di migliaia di px (una fascia di prosa misurava 26 281). Si scrive il testo, **poi** si
+  mette `FILL`; se è già successo, giro `FIXED` → `resize` alla larghezza del genitore → `FILL`.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

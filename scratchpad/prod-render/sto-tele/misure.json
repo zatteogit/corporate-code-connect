@@ -1,0 +1,314 @@
+[
+ {
+  "nome": "la-nostra-storia",
+  "url": "https://www.posteitaliane.it/it/azienda/la-nostra-storia",
+  "larghezza": 375,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 9637.3281,
+  "header": 0,
+  "main": 8836,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   40,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 406.7031
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1194
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 794.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 997.6563
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 3462.9375
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1811.9219
+   }
+  ]
+ },
+ {
+  "nome": "la-nostra-storia",
+  "url": "https://www.posteitaliane.it/it/azienda/la-nostra-storia",
+  "larghezza": 744,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 8453.375,
+  "header": 0,
+  "main": 7702.6406,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8,
+   40,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 458.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 905.7188
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 797.25
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 734.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 3275.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1362.7344
+   }
+  ]
+ },
+ {
+  "nome": "la-nostra-storia",
+  "url": "https://www.posteitaliane.it/it/azienda/la-nostra-storia",
+  "larghezza": 834,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7974.8281,
+  "header": 0,
+  "main": 7232.8906,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 456.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 718.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 647.5313
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 572.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 3390.125
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1136.0469
+   }
+  ]
+ },
+ {
+  "nome": "la-nostra-storia",
+  "url": "https://www.posteitaliane.it/it/azienda/la-nostra-storia",
+  "larghezza": 1024,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7317.5938,
+  "header": 0,
+  "main": 6774.7969,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 617.4375
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 641.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 471.4688
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 3264.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1014.2969
+   }
+  ]
+ },
+ {
+  "nome": "la-nostra-storia",
+  "url": "https://www.posteitaliane.it/it/azienda/la-nostra-storia",
+  "larghezza": 1280,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7153.4688,
+  "header": 0,
+  "main": 6634.6719,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 592.25
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 694.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 395.9063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 3221.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 963.9219
+   }
+  ]
+ },
+ {
+  "nome": "la-nostra-storia",
+  "url": "https://www.posteitaliane.it/it/azienda/la-nostra-storia",
+  "larghezza": 1920,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7036.0625,
+  "header": 0,
+  "main": 6517.2656,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 555.8438
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 700.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 395.9063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 3160.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 938.7344
+   }
+  ]
+ }
+]

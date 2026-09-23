@@ -601,3 +601,28 @@ estratta dall'HTML con `scratchpad/prod-render/tdm-src/tdm_parse.py` → `tdm-da
   controlli spenti da md. **pagina**.
 - **Foto dell'intro**: nello scatto della sonda resta vuota (la `picture` è 0×0 al momento della misura), ma
   l'`img` è quella della `media.poste.it` ed è stata messa.
+
+---
+
+# La nostra storia (`/it/azienda/la-nostra-storia`)
+
+Intro boxed con foto e briciola «Azienda», tre `section` di prosa a tutta colonna (`col-12`, non `col-lg-10`)
+con elenchi, `h3` e nota, un carosello di tre articoli, e la **timeline** del kit (`.timeline > ul.timeline-tree`)
+con 13 tappe. Contenuti estratti dall'HTML con `scratchpad/prod-render/sto-src/sto_parse.py` → `sto-data.json`.
+
+- **Timeline con le immagini**: il kit la usa con card di testo (`mod-v-steps` / `.atom-v-steps` in Figma); qui
+  ogni tappa ha l'anno come titolo (`h3.h4.fw-medium`), un'**immagine tonda 140×140 a misura naturale** dentro il
+  `p` e una riga di testo. La variante 1:1 di `.atom-v-steps` porta l'immagine a tutta larghezza e dentro
+  un'istanza non si ridimensiona: la timeline è **composta** sulla geometria del kit (metà da 468 con 2/12 e
+  14/0 di padding come le metà di `.atom-v-steps`, pallino 12, linea 2 px al centro da md e a sinistra sotto md,
+  tutto spostato di 12 in su per il `margin-top: -1.75rem` del `card-body`). Da portare in library come variante
+  se torna. **pagina**.
+- **Refusi di contenuto** in produzione: la prima tappa ha l'anno «19862», e il «Progetto Polis» è datato «2003»
+  (l'immagine è `2023-polis`). Riportati come sono.
+- **Carosello degli articoli**: tre card reattive con abstract **16/24** (`body/body-small`, non il 18/25 delle
+  card di «Investitori»), «Leggi l'articolo», e sotto la CTA «Leggi tutti gli articoli» (`btn-sm btn-secondary`,
+  freccia in coda) nella riga dei controlli. Da lg i controlli sono bloccati (tre card in vista) e resta la sola CTA.
+- **Elenchi**: `ul` con i `li` a 4 sopra e sotto e il **quadratino giallo** del kit; in Figma il pallino della
+  lista del TEXT, come negli altri telai. **residuo nominato**.
+- **`h3` «Informazioni»** 24/500/31,2 con `padding-top: 48`, e un capoverso di righe separate da `<br>` (in Figma
+  ` `), con link `#0047BB` sottolineati.

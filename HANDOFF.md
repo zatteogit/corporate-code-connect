@@ -3011,3 +3011,11 @@ carosello). CODA 4.325.
 
 **Prossimo passo**: la nostra storia (`/it/azienda/la-nostra-storia`), poi Polis, Casina Poste — secondo
 `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «La nostra storia» alle sei tele
+
+Tre prose con elenchi, un carosello di articoli e la timeline del kit con 13 tappe illustrate, composta a mano
+perché l'atomo della library non regge l'immagine tonda da 140. Ogni capoverso, voce e tappa torna con le righe
+del browser; gli scarti sono arrotondamento e le frecce del carosello. CODA 4.326.
+
+**Prossimo passo**: Polis (`/it/progetto-polis`), poi Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
