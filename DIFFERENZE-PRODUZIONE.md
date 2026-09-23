@@ -433,3 +433,26 @@ due `ul.list-file` (link XLS). Tutto è kit, tranne:
   sottolineatura, corretti (CODA 4.316).
 - **Residuo nominato**: ogni voce della `list-file` è un TEXT da 25,19 che Figma arrotonda a 26: +0,81 a
   voce, **+1,62** sulla fascia.
+
+---
+
+# Glossario (`/it/education/educazione-finanziaria/glossario`)
+
+Intro `mode-minimal` con sottotitolo · ricerca · alfabeto · le voci della lettera **A** (52: la pagina carica
+tutte le lettere nel DOM e mostra la A). Pagina lunga 14–27 mila px. Le voci sono estratte dall'HTML grezzo
+(renderizzato lato server) con `scratchpad/prod-render/glo-src/glo_parse.py` → `glo-data.json`.
+
+- **Ricerca**: `form-control box-search` con **bordo intero** 1px `#646568`, raggio 30, testo 16, e il bottone
+  tondo `btn-primary` dentro. Il kit ha `.input-search` (solo bordo sotto, raggio 32, testo 20), che è quello
+  di `comp-input-search`: la classe `box-search` nel kit non c'è. In Figma resta `comp-input-search` a misura
+  (50 d'altezza, larghezza `page/glossary/search-width`). **residuo nominato**.
+- **Alfabeto**: 26 `btn-cta btn-sm` tondi da 38 (A `btn-primary`, le altre `btn-tertiary`) in una `nav-tabs`
+  con `gap-2` che **scorre** in orizzontale (1188 di contenuto): in Figma bottoni `.atom-button` portati a
+  38 × 38 in un contenitore con il clip. La riga che si vede sotto nello scatto è la barra di scorrimento
+  del browser, non un bordo. **pagina**.
+- **Voce**: intestazione a sinistra con barretta (`content-heading separator`) e `.card.shadow-none` bianca con
+  raggio 16 (sul fondo `#FDFDFD` si vede appena), `card-body py-2`; testo in un `card-wrap my-3`, gruppi di
+  link («Si parla di … in:», «Puoi anche approfondire:») in `card-wrap` a parte con bottoni `btn-sm btn-link`
+  e icona play o freccia. **pagina**.
+- **Elenchi**: il kit disegna il pallino come un quadrato giallo (`li:before`); in Figma l'elenco è la lista
+  del TEXT, col pallino tondo del colore del testo. Come nei telai del kit. **residuo nominato**.

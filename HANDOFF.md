@@ -2932,3 +2932,12 @@ icone della `list-file` (nere invece di `#0047BB`, anche sul kit). CODA 4.316.
 
 **Prossimo passo**: glossario (`/it/education/educazione-finanziaria/glossario`), poi cerca, comunicati, …
 secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Glossario» alle sei tele
+
+La pagina più lunga finora (52 voci della lettera A, fino a 27 mila px a 375). Le voci non sono trascritte
+a mano: `glo_parse.py` le estrae dall'HTML di produzione e uno script le compone. Ogni voce ha lo stesso
+numero di righe della produzione a ogni tela tranne due. CODA 4.317.
+
+**Prossimo passo**: «Cerca» (`/it/cerca-nel-sito`), poi comunicati (indice e foglia), calendario
+finanziario, … secondo `PIANO-PAGINE-PRODUZIONE.md`.

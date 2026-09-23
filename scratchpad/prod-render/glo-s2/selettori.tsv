@@ -1,0 +1,5 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin
+glossario	1024	main > section:nth-of-type(2) .container > .row > *	0	div	col-12 col-md-8	639.9844	82	192	359.7813	Ricerca nel glossario Avvia ricerca Annulla	0px 12px	24px 0px 0px
+glossario	1024	main > section:nth-of-type(2) .container > .row > *	1	div	col-12	960	55	32	441.7813	A B C D E F G H I J K L M N O P Q R S T U V W X Y Z	0px 12px	24px 0px 0px
+glossario	1024	main > section:nth-of-type(2) .container > .row > * > *	0	form	mb-5 mx-lg-5	551.9844	50	236	359.7813	Ricerca nel glossario Avvia ricerca Annulla	0px	0px 32px 32px
+glossario	1024	main > section:nth-of-type(2) .container > .row > * > *	1	div	default-nav-tabs-container scroll-content-x mode-center	936	55	44	441.7813	A B C D E F G H I J K L M N O P Q R S T U V W X Y Z	0px	0px

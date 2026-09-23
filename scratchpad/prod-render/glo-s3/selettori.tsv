@@ -1,0 +1,38 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin
+glossario	1024	main .tab-content	0	div	tab-content	936	14961.3125	44	529.7813	ABF (Arbitro Bancario Finanziario)È un s	0px	0px
+glossario	1024	main .tab-content > *	0	div	tab-pane fade show active	936	14961.3125	44	529.7813	ABF (Arbitro Bancario Finanziario)È un s	0px	0px
+glossario	1024	main .tab-content > *	1	div	tab-pane fade	0	0	0	0	Bail-INÈ il meccanismo introdotto nel 20	0px	0px
+glossario	1024	main .tab-content > *	2	div	tab-pane fade	0	0	0	0	CAI (Centrale di allarme interbancaria)A	0px	0px
+glossario	1024	main .tab-content > *	3	div	tab-pane fade	0	0	0	0	Danni materiali e direttiI danni materia	0px	0px
+glossario	1024	main .tab-content > *	4	div	tab-pane fade	0	0	0	0	Educazione FinanziariaLa definizione più	0px	0px
+glossario	1024	main .tab-content > *	5	div	tab-pane fade	0	0	0	0	FabbricatoL'intera costruzione edile, co	0px	0px
+glossario	1024	main .tab-content > *	6	div	tab-pane fade	0	0	0	0	Garanzia assicurativaCopertura del risch	0px	0px
+glossario	1024	main .tab-content > *	7	div	tab-pane fade	0	0	0	0	Hedge Funds (o Fondi speculativi)Sono si	0px	0px
+glossario	1024	main .tab-content > *	8	div	tab-pane fade	0	0	0	0	IBAN (International Bank Account Number)	0px	0px
+glossario	1024	main .tab-content > *	9	div	tab-pane fade	0	0	0	0	Junk BondTitolo obbligazionario ad alto 	0px	0px
+glossario	1024	main .tab-content > *	10	div	tab-pane fade	0	0	0	0	KaskoLa garanzia è una copertura assicur	0px	0px
+glossario	1024	main .tab-content > *	11	div	tab-pane fade	0	0	0	0	La mia Pensione ComplementareÈ un docume	0px	0px
+glossario	1024	main .tab-content > * > *	0	div	content	936	14961.3125	44	529.7813	ABF (Arbitro Bancario Finanziario)È un s	0px	0px
+glossario	1024	main .tab-content > * > *	1	div	content	0	0	0	0	Bail-INÈ il meccanismo introdotto nel 20	0px	0px
+glossario	1024	main .tab-content > * > *	2	div	content	0	0	0	0	CAI (Centrale di allarme interbancaria)A	0px	0px
+glossario	1024	main .tab-content > * > *	3	div	content	0	0	0	0	Danni materiali e direttiI danni materia	0px	0px
+glossario	1024	main .tab-content > * > *	4	div	content	0	0	0	0	Educazione FinanziariaLa definizione più	0px	0px
+glossario	1024	main .tab-content > * > *	5	div	content	0	0	0	0	FabbricatoL'intera costruzione edile, co	0px	0px
+glossario	1024	main .tab-content > * > *	6	div	content	0	0	0	0	Garanzia assicurativaCopertura del risch	0px	0px
+glossario	1024	main .tab-content > * > *	7	div	content	0	0	0	0	Hedge Funds (o Fondi speculativi)Sono si	0px	0px
+glossario	1024	main .tab-content > * > *	8	div	content	0	0	0	0	IBAN (International Bank Account Number)	0px	0px
+glossario	1024	main .tab-content > * > *	9	div	content	0	0	0	0	Junk BondTitolo obbligazionario ad alto 	0px	0px
+glossario	1024	main .tab-content > * > *	10	div	content	0	0	0	0	KaskoLa garanzia è una copertura assicur	0px	0px
+glossario	1024	main .tab-content > * > *	11	div	content	0	0	0	0	La mia Pensione ComplementareÈ un docume	0px	0px
+glossario	1024	main .tab-content > * > * > *	0	div	row py-5 g-4	960	14961.3125	32	529.7813	ABF (Arbitro Bancario Finanziario)È un s	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	1	div	row py-5 g-4	0	0	0	0	Bail-INÈ il meccanismo introdotto nel 20	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	2	div	row py-5 g-4	0	0	0	0	CAI (Centrale di allarme interbancaria)A	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	3	div	row py-5 g-4	0	0	0	0	Danni materiali e direttiI danni materia	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	4	div	row py-5 g-4	0	0	0	0	Educazione FinanziariaLa definizione più	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	5	div	row py-5 g-4	0	0	0	0	FabbricatoL'intera costruzione edile, co	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	6	div	row py-5 g-4	0	0	0	0	Garanzia assicurativaCopertura del risch	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	7	div	row py-5 g-4	0	0	0	0	Hedge Funds (o Fondi speculativi)Sono si	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	8	div	row py-5 g-4	0	0	0	0	IBAN (International Bank Account Number)	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	9	div	row py-5 g-4	0	0	0	0	Junk BondTitolo obbligazionario ad alto 	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	10	div	row py-5 g-4	0	0	0	0	KaskoLa garanzia è una copertura assicur	32px 0px	0px -12px
+glossario	1024	main .tab-content > * > * > *	11	div	row py-5 g-4	0	0	0	0	La mia Pensione ComplementareÈ un docume	32px 0px	0px -12px
