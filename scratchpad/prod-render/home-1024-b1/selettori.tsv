@@ -1,0 +1,46 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	display	padding	margin	font-size	line-height
+home	1024	main > section:nth-of-type(2) *	0	div	section-wrap	1024	329.5313	0	602	Chi siamoSin dall’unità della nostra Nazione, la storia di Poste Italiane coincide con quella dell’Italia. Da sempre siamo al fianco del Paese, con la missione di accompagnarlo nello sviluppo, sostene	block	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(2) *	1	div	container	960	329.5313	32	602	Chi siamoSin dall’unità della nostra Nazione, la storia di Poste Italiane coincide con quella dell’Italia. Da sempre siamo al fianco del Paese, con la missione di accompagnarlo nello sviluppo, sostene	block	0px 12px	0px 32px	16px	24px
+home	1024	main > section:nth-of-type(2) *	2	div	row g-4	960	329.5313	32	602	Chi siamoSin dall’unità della nostra Nazione, la storia di Poste Italiane coincide con quella dell’Italia. Da sempre siamo al fianco del Paese, con la missione di accompagnarlo nello sviluppo, sostene	flex	0px	-24px -12px 0px	16px	24px
+home	1024	main > section:nth-of-type(2) *	3	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	626	Chi siamo	block	0px 12px	24px 0px 0px 79.9844px	16px	24px
+home	1024	main > section:nth-of-type(2) *	4	div	content-heading separator text-center	776	60.4063	123.9844	626	Chi siamo	block	24px 0px 0px	0px	16px	24px
+home	1024	main > section:nth-of-type(2) *	5	h2	heading fw-medium	776	36.4063	123.9844	650	Chi siamo	block	0px	0px	28px	36.4px
+home	1024	main > section:nth-of-type(2) *	6	div	col-12 col-lg-10 offset-lg-1	800	221.125	111.9844	710.4063	Sin dall’unità della nostra Nazione, la storia di Poste Italiane coincide con quella dell’Italia. Da sempre siamo al fianco del Paese, con la missione di accompagnarlo nello sviluppo, sostenendone il 	block	0px 12px	24px 0px 0px 79.9844px	16px	24px
+home	1024	main > section:nth-of-type(2) *	7	div	content	776	221.125	123.9844	710.4063	Sin dall’unità della nostra Nazione, la storia di Poste Italiane coincide con quella dell’Italia. Da sempre siamo al fianco del Paese, con la missione di accompagnarlo nello sviluppo, sostenendone il 	block	0px	0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	8	p		776	151.125	123.9844	710.4063	Sin dall’unità della nostra Nazione, la storia di Poste Italiane coincide con quella dell’Italia. Da sempre siamo al fianco del Paese, con la missione di accompagnarlo nello sviluppo, sostenendone il 	block	0px	0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	9	br		0	21	716.1719	762.7813		inline	0px	0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	10	div	collapse	0	0	0	0	Quotata alla Borsa di Milano dal 2015, Poste Italiane ha un flottante di circa il 35%; il 65% circa delle azioni è poi ripartito tra il Ministero dell’Economia e delle Finanze, che ne detiene una quot	none	0px	0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	11	p		0	0	0	0	Quotata alla Borsa di Milano dal 2015, Poste Italiane ha un flottante di circa il 35%; il 65% circa delle azioni è poi ripartito tra il Ministero dell’Economia e delle Finanze, che ne detiene una quot	block	0px	24px 0px 0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	12	p		0	0	0	0	Da maggio 2023 Silvia Maria Rovere è Presidente. Da aprile 2017 Matteo Del Fante è Amministratore Delegato. Da febbraio 2024 Giuseppe Lasco è Direttore Generale.	block	0px	24px 0px 0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	13	p		0	0	0	0	Poste Italiane è tra le più grandi reti di distribuzione di servizi in Italia. Le sue attività comprendono il settore della logistica, il recapito di corrispondenza e pacchi, i servizi finanziari e as	block	0px	24px 0px 0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	14	p		0	0	0	0	É parte integrante del sistema economico, sociale e produttivo del Paese, in quanto realtà unica in Italia per dimensioni, riconoscibilità e capillarità. Le attività dell’Azienda generano quindi impat	block	0px	24px 0px 0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	15	div	d-block btn-container mt-3 mt-lg-4 text-center	776	46	123.9844	885.5313	mostra tutto mostra tutto	block	0px	24px 0px 0px	18px	25.2px
+home	1024	main > section:nth-of-type(2) *	16	button	btn btn-icon btn-link collapsed	147.8906	46	438.0313	885.5313	mostra tutto mostra tutto	inline-flex	6px 0px	0px	20px	30px
+home	1024	main > section:nth-of-type(2) *	17	span	icon	24	24	438.0313	896.5313	mostra tutto	block	0px	0px	20px	30px
+home	1024	main > section:nth-of-type(2) *	18	svg	[object SVGAnimatedString]	24	24	438.0313	896.5313	mostra tutto	inline	0px	0px	20px	30px
+home	1024	main > section:nth-of-type(2) *	19	title	[object SVGAnimatedString]	0	0	0	0	mostra tutto	inline	0px	0px	20px	30px
+home	1024	main > section:nth-of-type(2) *	20	use	[object SVGAnimatedString]	11.2125	6.6885	444.0313	905.5313		inline	0px	0px	20px	30px
+home	1024	main > section:nth-of-type(2) *	21	span	label-show-more	119.8906	30	466.0313	893.5313	mostra tutto	block	0px	0px	20px	30px
+home	1024	main > section:nth-of-type(8) .module-wrap *	0	div	module	376	336	44	4235.1094	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci	flex	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	1	div	row	398.5313	140.5938	32	4332.8125	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci	flex	0px	0px -12px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	2	div	col-12	398.5313	140.5938	32	4332.8125	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci	block	0px 12px	0px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	3	div	module-heading px-3	374.5313	78.5938	44	4332.8125	Assemblea degli AzionistiRoma, 23 luglio 2026	block	0px 16px	0px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	4	h2	heading fw-medium	342.5313	36.4063	60	4332.8125	Assemblea degli Azionisti	block	0px	0px 0px 8px	28px	36.4px
+home	1024	main > section:nth-of-type(8) .module-wrap *	5	p		342.5313	36.4063	60	4332.8125	Assemblea degli Azionisti	block	0px	0px	28px	36.4px
+home	1024	main > section:nth-of-type(8) .module-wrap *	6	div	content mt-3	342.5313	26.1875	60	4385.2188	Roma, 23 luglio 2026	block	0px	16px 0px 0px	18px	25.2px
+home	1024	main > section:nth-of-type(8) .module-wrap *	7	span	fs-9 fw-medium	201.8125	24	60	4386.2188	Roma, 23 luglio 2026	inline	0px	0px	20px	26px
+home	1024	main > section:nth-of-type(8) .module-wrap *	8	div	btn-container mt-4 px-3	374.5313	38	44	4435.4063	Approfondisci	flex	0px 16px	24px 0px 0px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	9	a	btn btn-sm btn-icon btn-primary	164.9219	38	60	4435.4063	Approfondisci	flex	6px 12px	0px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	10	span	icon	24	24	74	4442.4063		block	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	11	svg	[object SVGAnimatedString]	24	24	74	4442.4063		inline	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(8) .module-wrap *	12	use	[object SVGAnimatedString]	15.375	14.9126	78	4447.4063		inline	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(1) .module-wrap *	0	div	module	376	379.9375	44	172	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.Scopri di più	block	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(1) .module-wrap *	1	div	row	400	379.9375	32	172	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.Scopri di più	flex	0px	0px -12px	16px	24px
+home	1024	main > section:nth-of-type(1) .module-wrap *	2	div	col-12	400	379.9375	32	172	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.Scopri di più	block	0px 12px	0px	16px	24px
+home	1024	main > section:nth-of-type(1) .module-wrap *	3	div	module-heading	376	317.9375	44	172	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.	block	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(1) .module-wrap *	4	h1	heading h2	376	249.5625	44	172	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)	block	0px	0px 0px 8px	32px	41.6px
+home	1024	main > section:nth-of-type(1) .module-wrap *	5	div	content mt-3	376	52.375	44	437.5625	L'OPAS è riaperta ed è ancora più vantaggiosa.	block	0px	16px 0px 0px	18px	25.2px
+home	1024	main > section:nth-of-type(1) .module-wrap *	6	span	fs-9 fw-medium	316.9219	50.1875	44	438.5625	L'OPAS è riaperta ed è ancora più vantaggiosa.	inline	0px	0px	20px	26px
+home	1024	main > section:nth-of-type(1) .module-wrap *	7	div	btn-container mt-4	376	38	44	513.9375	Scopri di più	flex	0px	24px 0px 0px	16px	24px
+home	1024	main > section:nth-of-type(1) .module-wrap *	8	span	d-block	123.9688	38	44	513.9375	Scopri di più	block	0px	0px	16px	24px
+home	1024	main > section:nth-of-type(1) .module-wrap *	9	a	btn btn-sm btn-primary	123.9688	38	44	513.9375	Scopri di più	inline-block	6px 12px	0px	16px	24px

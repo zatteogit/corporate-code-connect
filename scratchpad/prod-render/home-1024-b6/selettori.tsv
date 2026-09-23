@@ -1,0 +1,24 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	display	font-size	font-weight	line-height
+home	1024	main > section:nth-of-type(7) > *	0	div	section-wrap	1024	601.4063	0	3553.7031	Comunicati Stampa18 Set 2026 19:15 Price	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .container > *	0	div	row g-4	960	601.4063	32	3553.7031	Comunicati Stampa18 Set 2026 19:15 Price	0px	-24px -12px 0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(7) .row > *	0	div	col-12 col-lg-12	960	60.4063	32	3577.7031	Comunicati Stampa	0px 12px	24px 0px 0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .row > *	1	div	col-12 col-lg-12	960	493	32	3662.1094	18 Set 2026 19:15 Price sensitivePoste I	0px 12px	24px 0px 0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper	0	div	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden	984	467	20	3638.1094	18 Set 2026 19:15 Price sensitivePoste I	24px	-24px -24px 4px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper + *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-content-between row-gap-4 position-relativ	936	46	44	4109.1094	Vai ai comunicati Slide precendente Slid	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	0	div	card equalizeHeightCard-moduli-it-lista-comunicati-homepage	296	419	44	3662.1094	18 Set 2026 19:15 Price sensitivePoste I	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	1	div	card-body	296	319	44	3662.1094	18 Set 2026 19:15 Price sensitivePoste I	16px 16px 8px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	2	div	card-wrap mb-3 d-flex	264	44.7813	60	3678.1094	18 Set 2026 19:15 Price sensitive	0px	0px 0px 16px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	3	span	card-date	124.8594	44.7813	60	3678.1094	18 Set 2026 19:15	0px	0px	block	16px	400	22.4px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	4	span	tag tag-dot	127.1406	44.7813	196.8594	3678.1094	Price sensitive	0px 0px 0px 14px	0px 0px 0px 12px	flex	16px	600	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	5	div	card-wrap	264	208	60	3738.8906	Poste Italiane S.p.A. comunica la variaz	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	6	h3	card-title h4 fw-medium	264	208	60	3738.8906	Poste Italiane S.p.A. comunica la variaz	0px	0px	block	20px	500	26px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	7	div	card-footer	296	100	44	3981.1094	Scopri di più Scarica PDF	8px 16px 16px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	8	div	card-wrap	264	76	60	3989.1094	Scopri di più Scarica PDF	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	9	div	d-flex flex-column	264	76	60	3989.1094	Scopri di più Scarica PDF	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	10	div	d-flex	264	38	60	3989.1094	Scopri di più	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	11	a	btn btn-sm btn-icon btn-link	123.9688	38	60	3989.1094	Scopri di più	6px 0px	0px	flex	16px	600	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	12	span	icon	24	24	60	3996.1094		0px	0px	block	16px	600	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	13	div	d-flex flex-wrap gap-2 justify-content-between align-items-center	264	38	60	4027.1094	Scarica PDF	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	14	a	btn btn-sm btn-icon btn-link	85.7813	38	60	4027.1094	Scarica	6px 0px	0px	flex	16px	600	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	15	span	icon	24	24	60	4034.1094		0px	0px	block	16px	600	24px
+home	1024	main > section:nth-of-type(7) .swiper-slide:first-child *:not(svg):not(use):not(path)	16	span	text-secondary fw-semibold	31.2656	24	292.7344	4034.1094	PDF	0px	0px	block	16px	600	24px

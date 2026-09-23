@@ -2740,3 +2740,42 @@ far tornare l'altezza di un iframe. Residuo nominato.
 
 **Prossimo passo sulla Home**: le altre dieci fasce di `home @1024`, misurandole con la sonda
 nuova una per una; poi le altre cinque tele, che sono ancora cloni di `index`.
+
+## 23/09 — la Home di produzione a 1024
+
+Tolte le cinque copie di `index` dalla sezione «Produzione» (rilievo dell'utente: «continuo a
+vedere le stesse cose»). Resta `home @1024`, ora composta davvero: 11 fasce, testi e foto di
+posteitaliane.it, componenti della library.
+
+| fascia (più lo stacco dopo) | produzione | Figma | Δ |
+|---|---|---|---|
+| 00 intro fotografica | 494,00 | 494,00 | 0 |
+| 01 chi siamo | 425,53 | 426,00 | +0,47 |
+| 02 PST | 832,16 | 627,26 | **−204,90** |
+| 03 highlights | 451,61 | 451,00 | −0,61 |
+| 04 calendario finanziario | 816,41 | 820,00 | +3,59 |
+| 05 bilanci e relazioni | 402,00 | 402,00 | 0 |
+| 06 comunicati stampa | 673,41 | 668,00 | −5,41 |
+| 07 assemblea | 400,00 | 400,00 | 0 |
+| 08 swiper-fascia | 489,00 | 488,50 | −0,50 |
+| 09 section-visual | 296,00 | 296,00 | 0 |
+| 10 in evidenza | 495,41 | 497,50 | +2,09 |
+| piede | 386,80 | 387,00 | +0,20 |
+
+Il −204,90 è il widget di borsa (un iframe di terzi da 663,56 contro la `.atom-PST-card` da
+433,26). Gli altri residui sono tutti della produzione più avanti del kit, nominati in CODA 4.298.
+
+Tre difetti di componente trovati componendo, tutti invisibili sulle pagine del kit:
+
+- **43 troncamenti `maxLines`** in dieci set (CODA 4.299): nessun `line-clamp` nel kit, titoli
+  fino a 9 righe in produzione. I 54 telai del kit non si sono mossi.
+- **la variante `light` dell'intro fotografica** (CODA 4.300): colonna 264 invece di 376,
+  testo e pannello spostati di 12. Nessuna pagina del kit la usa.
+- le **icone dei bottoni** scambiate con `icon-type` ereditavano il nero dell'illustrazione:
+  16 vettori ricolorati sulla Home col colore della variante.
+
+Verifica visiva fatta: scatto del frame contro gli scatti della produzione. Ha trovato quel che
+le altezze non vedevano (la fascia «Bilanci» in tema scuro, l'intro spostata di 12, il piede
+con due righe in più, la data della timeline regular).
+
+**Prossimo passo**: le altre cinque tele della Home (375 · 744 · 834 · 1280 · 1920).

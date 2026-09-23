@@ -62,6 +62,8 @@ const ATTESA = Number(arg('attesa', 4000))   // ms in piu' per il contenuto mont
 const SELETTORI = arg('selettori', '') ? arg('selettori', '').split(',').map(s => s.trim()).filter(Boolean) : []
 const STILI = arg('stili', '') ? arg('stili', '').split(',').map(s => s.trim()).filter(Boolean) : []
 const MAX = Number(arg('max', 6))
+const TESTO = Number(arg('testo', 160))   // caratteri di testo per riga del TSV
+const ATTR = arg('attr', '') ? arg('attr', '').split(',').map(s => s.trim()).filter(Boolean) : []   // attributi del DOM (src, currentSrc, data-pi-overlay…)
 mkdirSync(OUT, { recursive: true })
 
 const MAPPA = join(ROOT, 'scratchpad', 'pagine-produzione.tsv')
@@ -145,7 +147,7 @@ try {
           }
         })
         if (SELETTORI.length) {
-          const righe = await pg.evaluate(({ sel, stili, max }) => {
+          const righe = await pg.evaluate(({ sel, stili, max, testo, attr }) => {
             const out = []
             for (const s of sel) {
               const m = /^(.*?)::(before|after)$/.exec(s)
@@ -165,13 +167,14 @@ try {
                   cls: (n.className || '').toString().replace(/\s+/g, ' ').trim().slice(0, 120),
                   w: Math.round(w * 10000) / 10000, h: Math.round(h * 10000) / 10000,
                   x: Math.round(x * 10000) / 10000, y: Math.round(y * 10000) / 10000,
-                  testo: m ? '' : (n.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 160) }
+                  testo: m ? '' : (n.textContent || '').replace(/\s+/g, ' ').trim().slice(0, testo) }
                 for (const k of stili) r[k] = cs.getPropertyValue(k)
+                for (const a of attr) r['@' + a] = a === 'currentSrc' ? (n.currentSrc || '') : (n.getAttribute(a) || '')
                 out.push(r)
               })
             }
             return out
-          }, { sel: SELETTORI, stili: STILI, max: MAX })
+          }, { sel: SELETTORI, stili: STILI, max: MAX, testo: TESTO, attr: ATTR })
           for (const r of righe) selRighe.push({ pagina: nome, larghezza: L, ...r })
         }
         if (!SOLO_MISURE) await pg.screenshot({ path: png, fullPage: true, clip: { x: 0, y: 0, width: L, height: misure.doc } })
@@ -188,7 +191,7 @@ try {
 
 writeFileSync(join(OUT, 'misure.json'), JSON.stringify(esito, null, 1))
 if (selRighe.length) {
-  const cols = ['pagina', 'larghezza', 'sel', 'i', 'tag', 'cls', 'w', 'h', 'x', 'y', 'testo', ...STILI]
+  const cols = ['pagina', 'larghezza', 'sel', 'i', 'tag', 'cls', 'w', 'h', 'x', 'y', 'testo', ...STILI, ...ATTR.map(a => '@' + a)]
   const tsv = [cols.join('\t'), ...selRighe.map(r => cols.map(c => (r[c] === undefined ? '' : String(r[c]).replace(/[\t\n]/g, ' '))).join('\t'))].join('\n')
   writeFileSync(join(OUT, 'selettori.tsv'), tsv + '\n')
   console.error(`${selRighe.length} righe di selettori → ${join(OUT, 'selettori.tsv')}`)

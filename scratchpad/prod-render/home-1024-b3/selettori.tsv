@@ -1,0 +1,13 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	display
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	0	div	container	960	379.6094	32	1859.6875	Highlights 2025€ 13,1 mldRicavi totali€ 	0px 12px	0px 32px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	1	div	row g-4	960	379.6094	32	1859.6875	Highlights 2025€ 13,1 mldRicavi totali€ 	0px	-24px -12px 0px	flex
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	2	div	col-12	960	84.4063	32	1883.6875	Highlights 2025	0px 12px	24px 0px 0px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	3	div	content-heading separator text-center mb-4	936	60.4063	44	1883.6875	Highlights 2025	24px 0px 0px	0px 0px 24px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	4	div	col-12	960	247.2031	32	1992.0938	€ 13,1 mldRicavi totali€ 3,2 mldEBIT Adj	0px 12px	24px 0px 0px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	5	div	row	960	247.2031	32	1992.0938	€ 13,1 mldRicavi totali€ 3,2 mldEBIT Adj	0px	0px -12px	flex
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	6	div	col-12 col-md-6 col-lg-4 my-3	319.9844	215.2031	32	2008.0938	€ 13,1 mldRicavi totali	0px 12px	16px 0px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	7	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	295.9844	215.2031	44	2008.0938	€ 13,1 mldRicavi totali	0px	0px	flex
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	8	div	card-body equalizeHeightCard-body-moduli-it-fascia-card-icone-homepage-sito text-center	295.9844	215.2031	44	2008.0938	€ 13,1 mldRicavi totali	16px	0px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	9	div	picture-wrap mb-3	263.9844	96	60	2024.0938		0px	0px 0px 16px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	10	div	card-wrap	263.9844	31.2031	60	2136.0938	€ 13,1 mld	0px	0px	block
+home	1024	main > section:nth-of-type(4) .section-wrap *:not(svg):not(use):not(img):not(span):not(p):not(h2):not(h3)	11	div	card-wrap mt-3 <nil>	263.9844	24	60	2183.2969	Ricavi totali	0px	16px 0px 0px	block

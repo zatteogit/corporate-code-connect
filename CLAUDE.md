@@ -1044,6 +1044,24 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (800×500, `img-fluid`, `opacity: .1`) centrato fra due `<br />` dentro `.content.content-pills`
   (`padding: 16px 24px`). Reso **303 · 468 · 648 · 800 · 800 · 800**, altezza = larghezza / 1,6.
   Il `<br />` di prosa vale **25,1875**.
+- **Una variante che nessuna pagina del kit usa non è mai stata collaudata.** L'intro `light`
+  aveva la colonna a 264 invece di 376 e il testo spostato di 12, e dentro la scatola fissa da
+  470 nessuna altezza lo diceva. Quando una pagina nuova usa una variante per la prima volta,
+  si confronta la sua geometria con una **gemella già collaudata** dello stesso set, prima di
+  comporci sopra.
+- **Con `SPACE_BETWEEN` un contenitore in `HUG` perde lo stacco minimo**: la card più alta
+  passava da 422 a 390 perché i suoi due gap da 16 sparivano. Per pareggiare le altezze come
+  il kit (il corpo cresce e i link restano in fondo) si lascia `MIN`, si mette a `FILL` la card
+  **e il corpo**, e il `FILL` deve passare per **ogni** frame intermedio: nella card reattiva il
+  corpo sta dentro `row`, che se resta in `HUG` fa ricadere il corpo sull'altezza della main
+  (347).
+- **La produzione dà `margin-bottom: 1rem` al `.card-title`**, il kit v1.2.2 no. Quando il titolo
+  chiude il corpo della card (niente abstract) in produzione restano 16 in più: sulle pagine di
+  produzione si portano come `paddingBottom: 16` del `body` dell'istanza, non sul componente.
+- **Il colore che la produzione mette su una fascia si legge dagli attributi, non dallo scatto**:
+  `data-pi-overlay` e `data-bs-theme` (`prod.mjs --attr=data-pi-overlay,data-bs-theme`). Una fascia
+  clonata da un'altra pagina si porta dietro il modo di `Theme` appuntato: «Bilanci e relazioni»
+  era blu scuro con le card bianche su bianco.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1242,3 +1260,4 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine= --selettori= [--stili=] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti). Un selettore che finisce in `::before`/`::after` misura lo pseudo-elemento |
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |
+| `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo=]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |

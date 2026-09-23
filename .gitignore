@@ -52,3 +52,7 @@ scratchpad/figma-render/
 # Dump grezzo della REST (256 kB, si rigenera con tools/figma/variabili.mjs)
 scratchpad/figma/variabili-locali.json
 html kit/__*.html
+
+# foto della produzione (asset di posteitaliane.it): si riscaricano da urls.txt
+scratchpad/prod-render/home-foto/*.bin
+scratchpad/prod-render/home-foto/*.jpg

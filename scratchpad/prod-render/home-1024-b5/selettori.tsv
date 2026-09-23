@@ -1,0 +1,41 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	display	font-size	font-weight	border-left-width	background-color	box-shadow	border-radius
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	0	div	section-wrap	1024	330	0	3151.7031	Bilanci e relazioniI bilanci e i documen	0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	1	div	container	960	330	32	3151.7031	Bilanci e relazioniI bilanci e i documen	0px 12px	0px 32px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	2	div	row g-4	960	330	32	3151.7031	Bilanci e relazioniI bilanci e i documen	0px	-24px -12px 0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	3	div	col-12 col-lg-6 d-flex flex-column justify-content-center	480	306	32	3175.7031	Bilanci e relazioniI bilanci e i documen	0px 12px	24px 0px 0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	4	div	row g-4	480	240.7813	32	3196.3125	Bilanci e relazioniI bilanci e i documen	0px	-24px -12px 0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	5	div	col-12	480	64.4063	32	3220.3125	Bilanci e relazioni	0px 12px	24px 0px 0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	6	div	content-heading separator	456	64.4063	44	3220.3125	Bilanci e relazioni	24px 0px 0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	7	span	caption	456	0	44	3244.3125		0px	0px 0px 4px	block	16px	600	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	8	h2	heading fw-medium	456	36.4063	44	3248.3125	Bilanci e relazioni	0px	0px	block	28px	500	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	9	div	col-12	480	66.375	32	3308.7188	I bilanci e i documenti relativi alle Re	0px 12px	24px 0px 0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	10	div	content content-evidence	456	66.375	44	3308.7188	I bilanci e i documenti relativi alle Re	8px 16px	0px	block	18px	400	2px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	11	p		422	50.375	62	3316.7188	I bilanci e i documenti relativi alle Re	0px	0px	block	18px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	12	div	col-12	480	38	32	3399.0938	Consulta l'archivio	0px 12px	24px 0px 0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	13	div	btn-container	456	38	44	3399.0938	Consulta l'archivio	0px	0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	14	a	btn btn-sm btn-primary-accent btn-icon	198.4063	38	44	3399.0938	Consulta l'archivio	6px 12px	0px	flex	16px	600	2px	rgb(238, 220, 0)	none	32px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	15	span	icon	24	24	58	3406.0938		0px	0px	block	16px	600	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	16	div	col-12 col-lg-6 d-flex flex-column justify-content-center	480	306	512	3175.7031	Relazione Finanziaria Semestrale al 30 g	0px 12px	24px 0px 0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	17	div	row g-4	480	330	512	3151.7031	Relazione Finanziaria Semestrale al 30 g	0px	-24px -12px 0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	18	div	col-12	480	154	512	3175.7031	Relazione Finanziaria Semestrale al 30 g	0px 12px	24px 0px 0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	19	div	card	456	154	524	3175.7031	Relazione Finanziaria Semestrale al 30 g	0px	0px	flex	16px	400	0px	rgb(255, 255, 255)	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	16px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	20	div	card-body	456	92	524	3175.7031	Relazione Finanziaria Semestrale al 30 g	16px 16px 8px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	21	div	card-wrap	424	52	540	3191.7031	Relazione Finanziaria Semestrale al 30 g	0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	22	h3	card-title h4 fw-medium	424	52	540	3191.7031	Relazione Finanziaria Semestrale al 30 g	0px	0px 0px 16px	block	20px	500	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	23	div	card-wrap	424	0	540	3259.7031		0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	24	div	card-footer	456	62	524	3267.7031	Scarica	8px 16px 16px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px 0px 16px 16px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	25	div	card-wrap	424	38	540	3275.7031	Scarica	0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	26	div	d-flex flex-column gap-2	424	38	540	3275.7031	Scarica	0px	0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	27	div	d-flex flex-wrap gap-2 justify-content-between align-items-center	424	38	540	3275.7031	Scarica	0px	0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	28	a	btn btn-sm btn-link btn-icon	85.7813	38	540	3275.7031	Scarica	6px 0px	0px	flex	16px	600	0px	rgba(0, 0, 0, 0)	none	32px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	29	span	icon	24	24	540	3282.7031		0px	0px	block	16px	600	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	30	div	col-12	480	128	512	3353.7031	Relazione Finanziaria Annuale 2025 (PDF)	0px 12px	24px 0px 0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	31	div	card	456	128	524	3353.7031	Relazione Finanziaria Annuale 2025 (PDF)	0px	0px	flex	16px	400	0px	rgb(255, 255, 255)	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	16px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	32	div	card-body	456	66	524	3353.7031	Relazione Finanziaria Annuale 2025 (PDF)	16px 16px 8px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	33	div	card-wrap	424	26	540	3369.7031	Relazione Finanziaria Annuale 2025 (PDF)	0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	34	h3	card-title h4 fw-medium	424	26	540	3369.7031	Relazione Finanziaria Annuale 2025 (PDF)	0px	0px 0px 16px	block	20px	500	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	35	div	card-wrap	424	0	540	3411.7031		0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	36	div	card-footer	456	62	524	3419.7031	Scarica	8px 16px 16px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px 0px 16px 16px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	37	div	card-wrap	424	38	540	3427.7031	Scarica	0px	0px	block	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	38	div	d-flex flex-column gap-2	424	38	540	3427.7031	Scarica	0px	0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
+home	1024	main > section:nth-of-type(6) *:not(svg):not(use):not(path)	39	div	d-flex flex-wrap gap-2 justify-content-between align-items-center	424	38	540	3427.7031	Scarica	0px	0px	flex	16px	400	0px	rgba(0, 0, 0, 0)	none	0px
