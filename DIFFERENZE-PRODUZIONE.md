@@ -570,3 +570,15 @@ l'intro è 8/24 come nei comunicati (la sezione è uno `swiper-container`).
 
 - **Card** con data e titolo; CTA «Scarica» (`017a-file-download-m`) e «Ascolta» (`058a-volume-up-m`, il file
   audio della conference call). Due card hanno solo «Scarica». **pagina**.
+
+---
+
+# Risultati e Bilanci (`/it/investitori/bilanci-e-relazioni`)
+
+Stesso widget di «Presentazioni»: briciola «Investitori», sottotitolo, ricerca «Cerca anno», tre gruppi per
+anno (2026: 2 · 2025: 6 · 2024: 2), paginazione a cinque pagine (tre a xs).
+
+- **Card senza data**: il `card-wrap mb-3` della data resta nel DOM anche vuoto, quindi il titolo parte a
+  **32** dal bordo (16 + 16) e sotto ci sono solo gli 8 del `card-body`. In Figma `has-meta` spento e
+  `paddingTop` 16 sul `body` dell'istanza. Una sola CTA: «File pdf» e «File code» con
+  `076a-description-m`, «File archivio» con `022a-folder-open-m`. **pagina**.

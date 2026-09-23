@@ -2995,3 +2995,10 @@ CODA 4.323.
 
 **Prossimo passo**: bilanci e relazioni (`/it/investitori/bilanci-e-relazioni`), poi trend di mercato, la
 nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Risultati e Bilanci» alle sei tele
+
+Quinta pagina del widget: card senza data con una CTA di file. Entro 2,2 a ogni tela. CODA 4.324.
+
+**Prossimo passo**: trend di mercato (`/it/investitori/bilanci-e-relazioni/trend-di-mercato`), poi la
+nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.

@@ -1,0 +1,170 @@
+[
+ {
+  "nome": "bilanci-e-relazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3625.0313,
+  "header": 0,
+  "main": 2823.7031,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 396.4844
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2419.2188
+   }
+  ]
+ },
+ {
+  "nome": "bilanci-e-relazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3480.9219,
+  "header": 0,
+  "main": 2730.1875,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 458.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2263.2188
+   }
+  ]
+ },
+ {
+  "nome": "bilanci-e-relazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3355.9375,
+  "header": 0,
+  "main": 2614,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 456.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2133.2188
+   }
+  ]
+ },
+ {
+  "nome": "bilanci-e-relazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3154.0156,
+  "header": 0,
+  "main": 2611.2188,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2133.2188
+   }
+  ]
+ },
+ {
+  "nome": "bilanci-e-relazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni",
+  "larghezza": 1280,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3130.0156,
+  "header": 0,
+  "main": 2611.2188,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2133.2188
+   }
+  ]
+ },
+ {
+  "nome": "bilanci-e-relazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni",
+  "larghezza": 1920,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3130.0156,
+  "header": 0,
+  "main": 2611.2188,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2133.2188
+   }
+  ]
+ }
+]
