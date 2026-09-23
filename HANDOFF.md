@@ -2713,3 +2713,30 @@ dovesse tornare a mostrare il widget invece del segnaposto, è una sostituzione 
 
 Il massimo residuo è `foglia-customerexp` (+16…+18 a ogni tela), che è l'arrotondamento della
 scatola dei TEXT e non un difetto (CODA 4.295). Il secondo è `index @375` a −5,25.
+
+### 23/09, fine giornata — la sonda di produzione misura anche i selettori, e la fascia PST
+
+`prod.mjs` ora accetta `--selettori=`, `--stili=` e `--max=`: è la sonda di
+`misura_elementi.mjs` puntata sul sito vero, e serviva perché metà delle fasce della Home le
+monta il JavaScript, quindi il sorgente non le contiene. Esce in
+`scratchpad/prod-render/selettori.tsv`.
+
+Prima misura: la fascia 3 della Home (quella del titolo PST).
+
+| pezzo | produzione @1024 |
+|---|---|
+| `.content.content-pills` | 936 × 746,16, `padding: 16px 24px`, `margin-bottom: 24` |
+| `h2.heading.fw-medium.text-center` | «Poste Italiane - PST», 36,41 |
+| `iframe.resizableIFrame` | 888 × **663,56** |
+| `.content.text-center` (CTA «Approfondisci») | 38 |
+| **fascia** | **808,16** |
+
+Composta con `mod-infografica`, che è esattamente quei tre pezzi (intestazione, `.atom-PST-card`,
+`.atom-button`), con l'intestazione senza caption e senza barretta per rendere l'`h2` nudo.
+
+⚠ Resta **−204,9**: il widget di produzione è un iframe di terzi alto 663,56, mentre la
+`.atom-PST-card` della library — che ne è il modello — misura 433,26. Non si stira una card per
+far tornare l'altezza di un iframe. Residuo nominato.
+
+**Prossimo passo sulla Home**: le altre dieci fasce di `home @1024`, misurandole con la sonda
+nuova una per una; poi le altre cinque tele, che sono ancora cloni di `index`.

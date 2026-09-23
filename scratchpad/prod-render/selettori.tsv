@@ -1,0 +1,8 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin
+home	1024	main > section:nth-of-type(3) .row > *	0	div	col-12 col-lg-12	960	808.1563	32	1027.5313	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect	0px 12px	0px
+home	1024	main > section:nth-of-type(3) .row > * > *	0	div	content content-pills	936	746.1563	44	1027.5313	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect	16px 24px	0px 0px 24px
+home	1024	main > section:nth-of-type(3) .row > * > *	1	div	content text-center	936	38	44	1797.6875	Approfondisci	0px	0px
+home	1024	main > section:nth-of-type(3) iframe	0	iframe	resizableIFrame	888	663.5625	68	1087.9375		0px	0px
+home	1024	main > section:nth-of-type(3) .content-heading										
+home	1024	main > section:nth-of-type(3) [class*=pst]										
+home	1024	main > section:nth-of-type(3) div[id]										

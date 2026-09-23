@@ -16,6 +16,8 @@
 //   node tools/gate/prod.mjs --pagine=home --larghezze=375,1024
 //   node tools/gate/prod.mjs --pagine=home --solo-misure
 //   node tools/gate/prod.mjs --url=https://... --nome=prova
+//   node tools/gate/prod.mjs --pagine=home --larghezze=1024 --solo-misure \
+//        --selettori='main > section:nth-of-type(3) *' --stili=font-size --max=40
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { execSync } from 'node:child_process'
@@ -49,6 +51,17 @@ const LARG = arg('larghezze', '375,744,834,1024,1280,1920').split(',').map(Numbe
 const SOLO_MISURE = process.argv.includes('--solo-misure')
 const RIFAI = process.argv.includes('--rifai')
 const ATTESA = Number(arg('attesa', 4000))   // ms in piu' per il contenuto montato dal JS
+// SONDA DI SELETTORI SULLA PRODUZIONE. `misura_elementi.mjs` misura il kit servito
+// da file; qui serve la stessa cosa sul sito vero, perche' meta' delle fasce le
+// monta il JavaScript e il sorgente non le contiene. Stesso tetto per selettore
+// (`--max`), stessa regola: un selettore che finisce in `::before`/`::after`
+// misura lo pseudo-elemento ricomponendo la scatola dal calcolato.
+// ⚠ Per uno pseudo `position: absolute` la `x` cosi' ricomposta e' quella del
+// genitore LETTERALE, non del blocco contenitore (CODA 4.279): si controlla chi
+// e' `position: relative` prima di fidarsi.
+const SELETTORI = arg('selettori', '') ? arg('selettori', '').split(',').map(s => s.trim()).filter(Boolean) : []
+const STILI = arg('stili', '') ? arg('stili', '').split(',').map(s => s.trim()).filter(Boolean) : []
+const MAX = Number(arg('max', 6))
 mkdirSync(OUT, { recursive: true })
 
 const MAPPA = join(ROOT, 'scratchpad', 'pagine-produzione.tsv')
@@ -64,6 +77,7 @@ if (!pagine.length) { console.error('nessuna pagina: controlla --pagine'); proce
 const { chromium } = await import('playwright-core')
 const b = await chromium.launch({ executablePath: trovaChromium(), args: bandiereCa() })
 const esito = []
+const selRighe = []
 try {
   for (const [nome, url] of pagine) {
     for (const L of LARG) {
@@ -130,6 +144,36 @@ try {
               cls: (n.className || '').toString().replace(/\s+/g, ' ').trim().slice(0, 140), h: r(n) })),
           }
         })
+        if (SELETTORI.length) {
+          const righe = await pg.evaluate(({ sel, stili, max }) => {
+            const out = []
+            for (const s of sel) {
+              const m = /^(.*?)::(before|after)$/.exec(s)
+              const base = m ? m[1] : s
+              const nodi = [...document.querySelectorAll(base)].slice(0, max)
+              if (!nodi.length) { out.push({ sel: s, i: '', vuoto: true }); continue }
+              nodi.forEach((n, i) => {
+                const cs = getComputedStyle(n, m ? '::' + m[2] : null)
+                const box = n.getBoundingClientRect()
+                const num = v => parseFloat(v) || 0
+                // per uno pseudo la scatola si ricompone dal calcolato
+                const w = m ? num(cs.width) + num(cs.paddingLeft) + num(cs.paddingRight) + num(cs.borderLeftWidth) + num(cs.borderRightWidth) : box.width
+                const h = m ? num(cs.height) + num(cs.paddingTop) + num(cs.paddingBottom) + num(cs.borderTopWidth) + num(cs.borderBottomWidth) : box.height
+                const x = m ? box.left + num(cs.left) : box.left
+                const y = m ? box.top + window.scrollY + num(cs.top) : box.top + window.scrollY
+                const r = { sel: s, i, tag: n.tagName.toLowerCase(),
+                  cls: (n.className || '').toString().replace(/\s+/g, ' ').trim().slice(0, 120),
+                  w: Math.round(w * 10000) / 10000, h: Math.round(h * 10000) / 10000,
+                  x: Math.round(x * 10000) / 10000, y: Math.round(y * 10000) / 10000,
+                  testo: m ? '' : (n.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 160) }
+                for (const k of stili) r[k] = cs.getPropertyValue(k)
+                out.push(r)
+              })
+            }
+            return out
+          }, { sel: SELETTORI, stili: STILI, max: MAX })
+          for (const r of righe) selRighe.push({ pagina: nome, larghezza: L, ...r })
+        }
         if (!SOLO_MISURE) await pg.screenshot({ path: png, fullPage: true, clip: { x: 0, y: 0, width: L, height: misure.doc } })
         esito.push({ nome, url, larghezza: L, fermato, bannerTolti, immaginiAZero: zero.length, ...misure })
         process.stderr.write(`${nome} @${L} h=${misure.doc} fasce=${misure.fasce.length} (${fermato})\n`)
@@ -143,6 +187,12 @@ try {
 } finally { await b.close() }
 
 writeFileSync(join(OUT, 'misure.json'), JSON.stringify(esito, null, 1))
+if (selRighe.length) {
+  const cols = ['pagina', 'larghezza', 'sel', 'i', 'tag', 'cls', 'w', 'h', 'x', 'y', 'testo', ...STILI]
+  const tsv = [cols.join('\t'), ...selRighe.map(r => cols.map(c => (r[c] === undefined ? '' : String(r[c]).replace(/[\t\n]/g, ' '))).join('\t'))].join('\n')
+  writeFileSync(join(OUT, 'selettori.tsv'), tsv + '\n')
+  console.error(`${selRighe.length} righe di selettori → ${join(OUT, 'selettori.tsv')}`)
+}
 const err = esito.filter(e => e.errore)
 console.error(`\n${esito.length} misure, ${err.length} errori → ${join(OUT, 'misure.json')}`)
 if (err.length) process.exit(1)
