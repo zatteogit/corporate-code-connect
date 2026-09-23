@@ -1,0 +1,314 @@
+[
+ {
+  "nome": "trend-di-mercato",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni/trend-di-mercato",
+  "larghezza": 375,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 17157.3438,
+  "header": 0,
+  "main": 16356.0156,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   40,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 396.4844
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 3046.6563
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 4076.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 4276.9063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 3855.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 535.9688
+   }
+  ]
+ },
+ {
+  "nome": "trend-di-mercato",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni/trend-di-mercato",
+  "larghezza": 744,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 12662.7656,
+  "header": 0,
+  "main": 11912.0313,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8,
+   40,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 458.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 2103.5
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2917.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 3042.7188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2596.0313
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 624.8438
+   }
+  ]
+ },
+ {
+  "nome": "trend-di-mercato",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni/trend-di-mercato",
+  "larghezza": 834,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 10141.875,
+  "header": 0,
+  "main": 9399.9375,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 482.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 1588.5313
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2212.7188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2387.8438
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1966.3438
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 449.5313
+   }
+  ]
+ },
+ {
+  "nome": "trend-di-mercato",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni/trend-di-mercato",
+  "larghezza": 1024,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 9236.7656,
+  "header": 0,
+  "main": 8693.9688,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 1462.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2036.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2161.1563
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1840.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 427.4063
+   }
+  ]
+ },
+ {
+  "nome": "trend-di-mercato",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni/trend-di-mercato",
+  "larghezza": 1280,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 8338.2031,
+  "header": 0,
+  "main": 7819.4063,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 1261.0938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1809.7188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1909.2813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1588.5313
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 484.7813
+   }
+  ]
+ },
+ {
+  "nome": "trend-di-mercato",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni/trend-di-mercato",
+  "larghezza": 1920,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7616.3594,
+  "header": 0,
+  "main": 7097.5625,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 1084.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1633.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1707.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1387.0313
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 518.5625
+   }
+  ]
+ }
+]

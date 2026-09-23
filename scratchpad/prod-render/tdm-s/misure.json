@@ -1,0 +1,54 @@
+[
+ {
+  "nome": "trend-di-mercato",
+  "url": "https://www.posteitaliane.it/it/investitori/bilanci-e-relazioni/trend-di-mercato",
+  "larghezza": 1024,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 9236.7656,
+  "header": 0,
+  "main": 8693.9688,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 1462.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2036.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2161.1563
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1840.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 427.4063
+   }
+  ]
+ }
+]

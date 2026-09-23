@@ -3002,3 +3002,12 @@ Quinta pagina del widget: card senza data con una CTA di file. Entro 2,2 a ogni 
 
 **Prossimo passo**: trend di mercato (`/it/investitori/bilanci-e-relazioni/trend-di-mercato`), poi la
 nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Trend di mercato» alle sei tele
+
+Pagina di prosa (fino a 16 mila px a 375): quattro sezioni estratte dall'HTML e il carosello di «Investitori»
+con due card. Ogni capoverso torna con le righe del browser; scarto massimo di pagina −10 a 375 (le frecce del
+carosello). CODA 4.325.
+
+**Prossimo passo**: la nostra storia (`/it/azienda/la-nostra-storia`), poi Polis, Casina Poste — secondo
+`PIANO-PAGINE-PRODUZIONE.md`.

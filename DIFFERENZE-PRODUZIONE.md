@@ -582,3 +582,22 @@ anno (2026: 2 · 2025: 6 · 2024: 2), paginazione a cinque pagine (tre a xs).
   **32** dal bordo (16 + 16) e sotto ci sono solo gli 8 del `card-body`. In Figma `has-meta` spento e
   `paddingTop` 16 sul `body` dell'istanza. Una sola CTA: «File pdf» e «File code» con
   `076a-description-m`, «File archivio» con `022a-folder-open-m`. **pagina**.
+
+---
+
+# Trend di mercato (`/it/investitori/bilanci-e-relazioni/trend-di-mercato`)
+
+Intro boxed con foto e briciola **a due livelli** («Investitori • Bilanci e relazioni»), quattro `section-context`
+di prosa (intestazione centrata con barretta, colonna `col-lg-10 offset-lg-1`, capoversi con grassetti, `h4`
+di sottosezione) e il carosello «Per saperne di più» con **due** card. Pagina lunga (7 000 … 16 000 px). Prosa
+estratta dall'HTML con `scratchpad/prod-render/tdm-src/tdm_parse.py` → `tdm-data.json`.
+
+- **`h4` di sottosezione**: 20/500/26 `#1A1C1E`, `margin-bottom: 24`; quando non è il primo della `.content`
+  porta `padding-top: 48`. In Figma un TEXT in un frame con 24 in cima (più i 24 di gap). **pagina**.
+- **Stacchi**: 8/24 dopo l'intro, 40/72 fra le sezioni (`page/section-gap-double-before-track`: la `row g-4`
+  della sezione dopo si mangia 24 dei 64/96).
+- **Carosello con due card**: da md le due card stanno **centrate** sulla traccia e i controlli spariscono
+  (a 834 `slidesPerView` 2 basta). In Figma la banda di «Investitori» con la terza card tolta, fila centrata e
+  controlli spenti da md. **pagina**.
+- **Foto dell'intro**: nello scatto della sonda resta vuota (la `picture` è 0×0 al momento della misura), ma
+  l'`img` è quella della `media.poste.it` ed è stata messa.
