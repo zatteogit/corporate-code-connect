@@ -993,6 +993,21 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   e `concept-boxed mode-minimal` lì non ci sono. Si misura con `tools/gate/prod.mjs`, che ha
   lo stesso protocollo di `scatta_pagine.mjs`. Metà delle pagine monta il corpo col
   **JavaScript**: lì il sorgente non dice niente e vale solo il DOM renderizzato.
+- **Un divario di pagina si scompone prima di inseguirlo: header · main · gap · footer.** Col
+  totale in mano non si sa dove guardare; con le quattro parti separate, il 20/09 `Δhead` e
+  `Δgap` erano **zero su tutti e 54** e il divario stava tutto in `main` e — sotto md — nel
+  footer. Da lì in poi la caccia è a un componente, non a una pagina.
+- **⚠ Un padding o un gap sbagliato non si vede sulla main: si vede sull'istanza.** Il
+  `paddingTop: 8` sopra il titolo di `comp-intestazione-fascia` e l'`itemSpacing: 8` alla sua
+  radice erano **legati a `BS/spacer/2`** e la main li leggeva **0**, perché risolve sul
+  proprio modo; le istanze dentro i telai li rendevano **8**, e l'intestazione faceva 92 contro
+  gli 84,41 del `.content-heading` del kit. Si censisce il valore **sulle istanze**
+  (`conta[String(n.itemSpacing)]`), non sulla variante: 155 su 215 lo portavano.
+- **Due difetti da 8 in due componenti condivisi valgono più di dieci correzioni di pagina.**
+  Il gutter della WRAP del footer (32 invece dei 24 del `.row g-4`) e i due 8 dell'intestazione
+  hanno portato i telai entro 20 da 13 a 26 su 54, e il massimo da 302 a 238. Prima di
+  correggere una fascia, guardare se lo stesso numero torna su pagine diverse: se torna, il
+  difetto è nel componente.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

@@ -2580,3 +2580,32 @@ di 311 a xs e sm).
 
 Il numero è vero, non è latch: riletto due volte a 1,2 s di distanza è identico, e il rastrello
 non lo muove. Va rifatto il giro, pagina per pagina, contro `kit-altezze.tsv`. CODA 4.288.
+
+## 20/09 — Il giro rifatto contro il kit
+
+Rifatto il collaudo col termine di paragone giusto, e **scomposto** in header · main · gap ·
+footer. È la mossa che ha sbloccato tutto: `Δhead` e `Δgap` sono **zero su tutti e 54** — il
+lavoro sul ritmo del giro precedente regge — e il divario stava in `main` e, sotto md, nel
+footer.
+
+Da lì la caccia è diventata a componenti, non a pagine. Tre difetti, tutti condivisi:
+
+| difetto | dove | costava |
+|---|---|---|
+| gutter verticale della WRAP legato a `BS/spacer/5` (32) invece dei 24 del `.row g-4` | `comp-footer-main` | +8,41 su 12 telai |
+| `paddingTop: 8` sopra il titolo, legato a `BS/spacer/2` | `comp-intestazione-fascia` | +8 per intestazione |
+| `itemSpacing: 8` fra barretta e testo, legato a `BS/spacer/2` | `comp-intestazione-fascia` | +8 per intestazione, su 155 istanze di 215 |
+
+⚠ **Nessuno dei tre si vedeva sulla main**, che li legge a 0 risolvendo sul proprio modo: si
+vedono solo sull'istanza dentro il telaio. Il censimento giusto conta il valore **sulle
+istanze**.
+
+Esito: telai entro 20 dal kit da **13** a **26** su 54, entro 10 da 5 a **17**, massimo da
+**302** a **238,88** — e quel massimo è ora il caso noto di `mod-infografica`.
+
+### Cosa resta, nominato
+
+`sub-investitori` mod-infografica (±238, noto) · l'intro `concept-boxed` a 744 e 834 (+31/+32,
+il rapporto bloccato di CODA 4.57) · `menu` e `foglia-manager` a 744/834 (+40) ·
+`foglia-educazione-finanziaria` (+30) · `comunicati`, che in Figma ha **quattro** fasce dove il
+kit ne ha tre. Il resto è sotto i 20.
