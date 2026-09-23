@@ -1,0 +1,42 @@
+[
+ {
+  "nome": "media",
+  "url": "https://www.posteitaliane.it/it/media",
+  "larghezza": 1024,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2390.875,
+  "header": 0,
+  "main": 1896.0781,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   48,
+   0
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 601.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-primary-light",
+    "h": 352.6719
+   }
+  ]
+ }
+]

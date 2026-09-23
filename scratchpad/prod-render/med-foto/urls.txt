@@ -1,0 +1,6 @@
+intro-l https://www.media.poste.it/2f41cdf2-bfa3-4cb8-b522-f99439a317d5/lg/webp/corpmoduleintrophoto-l-mediahome@2x
+intro-m https://www.media.poste.it/2f41cdf2-bfa3-4cb8-b522-f99439a317d5/md/webp/corpmoduleintrophoto-m-mediahome@2x
+intro-s https://www.media.poste.it/2f41cdf2-bfa3-4cb8-b522-f99439a317d5/sm/webp/corpmoduleintrophoto-s-mediahome@2x
+visual-tgposte https://www.media.poste.it/731a8443-85af-43c6-b7ed-dcaf40514ff1/lg/webp/corpvisualmulti-tgposte@2x
+visual-diconodinoi https://www.media.poste.it/b46b7658-a579-4330-add4-4ec4732a13d2/lg/webp/corpvisualmulti-diconodinoi@2x
+mediagallery https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x

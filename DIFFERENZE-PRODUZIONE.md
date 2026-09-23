@@ -315,3 +315,24 @@ della Home) · «Documenti».
   (`comp-card/surface/default`, `corner/smooth`, `card-shadow`) con righe icona + TEXT sugli stessi
   colori del bottone link, e due token per la larghezza e il padding delle voci
   (`page/list-arrow/item-width`, `page/list-arrow/item-padding-y`). **pagina**.
+
+---
+
+# Media (`/it/media`)
+
+Quattro fasce: intro · comunicati stampa (lo stesso carosello di «Investitori», titolo «Comunicati Stampa»)
+· `section-visual` a due riquadri («TG Poste», «Dicono di noi») · split «Media Galley» su fondo.
+
+- **Comunicati**: stesse card, ma la fila da pareggiare è un'altra, quindi l'altezza cambia: 419 a lg, 346
+  a xl, 320 a xxl (Investitori: 471 · 372 · 320). **pagina**.
+- **`section-visual`**: `visual mode-multi` a due `visual-object` col velo scuro, titolo 28/600 bianco e
+  CTA `btn-primary` (in tema scuro: fondo bianco) con la freccia **a destra**. Da md due riquadri
+  affiancati da 400, sotto md impilati. In Figma `mod-visual-minimal type=double`.
+  Il confronto ha fatto emergere un difetto del **componente** rispetto al kit: il `.visual-body` ha 24 sotto
+  **più** i 16 del `mb-3` del `.btn-container`, e `.atom-visual-multiple-element` ne aveva 16 in tutto
+  (il titolo stava 24 più in basso; l'altezza del riquadro è fissa, quindi il collaudo non lo vedeva).
+  **componente**.
+- **Split «Media Galley»**: `section-bg bg-primary-light` (fondo `#EEF0FF`, classe che nel kit non c'è) con 48
+  di padding (32 sotto md), immagine a sinistra da lg, CTA `btn-primary-accent` **senza icona**. Il titolo è
+  «Media Galley» (sic) in produzione. Essendo l'ultima fascia con un fondo, fra lei e il footer non c'è stacco:
+  in Figma `main` senza `paddingBottom`. **pagina**.

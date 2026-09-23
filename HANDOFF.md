@@ -2883,5 +2883,13 @@ gli stessi script. Tutte le fasce entro 1,2 px, −8 sotto lg per le frecce. COD
 Assemblata dalle fasce già composte (Sostenibilità, Home, Carriere) più una card «Documenti» nuova.
 Tutte le fasce entro 1,2 px, −8 sotto md per le frecce. CODA 4.311.
 
-**Prossimo passo**: «Media» (`/it/media`).
+**Prossimo passo**: «Media» (`/it/media`) — fatta, v. sotto.
+
+## 23/09 — «Media» alle sei tele
+
+Quattro fasce, tutte da telai già composti; un difetto di componente trovato e corretto
+(`.atom-visual-multiple-element`, 24 in meno sotto il testo). CODA 4.312.
+
+**Prossimo passo**: le pagine applicative e le foglie di `PIANO-PAGINE-PRODUZIONE.md` (manager, codice
+etico, database finanziario, …): metà montano il corpo col JavaScript, quindi si misura solo il DOM.
 

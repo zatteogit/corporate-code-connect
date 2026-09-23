@@ -1,0 +1,16 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	background-image	@currentSrc
+media	375	main > section:nth-of-type(3) .visual-object	0	div	visual-object visual-overlay	375	400	0	1119.1875	TG Poste S	url("https://www.media.poste.it/731a8443-85af-43c6-b7ed-dcaf40514ff1/lg/webp/corpvisualmulti-tgposte@2x")	
+media	375	main > section:nth-of-type(3) .visual-object	1	div	visual-object visual-overlay	375	400	0	1519.1875	Dicono di 	url("https://www.media.poste.it/b46b7658-a579-4330-add4-4ec4732a13d2/lg/webp/corpvisualmulti-diconodinoi@2x")	
+media	375	main > section:first-of-type img	0	img		768	220	-196.5	264.7813		none	https://www.media.poste.it/2f41cdf2-bfa3-4cb8-b522-f99439a317d5/sm/webp/corpmoduleintrophoto-s-mediahome@2x
+media	375	main > section:nth-of-type(4) img	0	img	img-fluid rounded-3	0	0	0	0		none	https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x
+media	375	main > section:nth-of-type(4) img	1	img	img-fluid rounded-3	351	197.5625	12	2039.5938		none	https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x
+media	834	main > section:nth-of-type(3) .visual-object	0	div	visual-object visual-overlay	417	400	0	1204.4063	TG Poste S	url("https://www.media.poste.it/731a8443-85af-43c6-b7ed-dcaf40514ff1/lg/webp/corpvisualmulti-tgposte@2x")	
+media	834	main > section:nth-of-type(3) .visual-object	1	div	visual-object visual-overlay	417	400	417	1204.4063	Dicono di 	url("https://www.media.poste.it/b46b7658-a579-4330-add4-4ec4732a13d2/lg/webp/corpvisualmulti-diconodinoi@2x")	
+media	834	main > section:first-of-type img	0	img		991	470	-78.5	108		none	https://www.media.poste.it/2f41cdf2-bfa3-4cb8-b522-f99439a317d5/md/webp/corpmoduleintrophoto-m-mediahome@2x
+media	834	main > section:nth-of-type(4) img	0	img	img-fluid rounded-3	0	0	0	0		none	https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x
+media	834	main > section:nth-of-type(4) img	1	img	img-fluid rounded-3	696	391.7656	69	1740.8125		none	https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x
+media	1024	main > section:nth-of-type(3) .visual-object	0	div	visual-object visual-overlay	512	400	0	1251.4063	TG Poste S	url("https://www.media.poste.it/731a8443-85af-43c6-b7ed-dcaf40514ff1/lg/webp/corpvisualmulti-tgposte@2x")	
+media	1024	main > section:nth-of-type(3) .visual-object	1	div	visual-object visual-overlay	512	400	512	1251.4063	Dicono di 	url("https://www.media.poste.it/b46b7658-a579-4330-add4-4ec4732a13d2/lg/webp/corpvisualmulti-diconodinoi@2x")	
+media	1024	main > section:first-of-type img	0	img		2000	470	-488	108		none	https://www.media.poste.it/2f41cdf2-bfa3-4cb8-b522-f99439a317d5/lg/webp/corpmoduleintrophoto-l-mediahome@2x
+media	1024	main > section:nth-of-type(4) img	0	img	img-fluid rounded-3	456	256.6719	44	1699.4063		none	https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x
+media	1024	main > section:nth-of-type(4) img	1	img	img-fluid rounded-3	0	0	0	0		none	https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x
