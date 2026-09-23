@@ -1,0 +1,5 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@currentSrc
+carriere	375	main > section:nth-of-type(4) img	0	img		768	300	-196.5	2097.9063		https://www.media.poste.it/5ae6b357-ab90-47d3-8085-81d966f1196b/sm/webp/corpmoduledisplay-s-personediposte@2x
+carriere	375	main > section:first-of-type img	0	img		768	220	-196.5	277.2188		https://www.media.poste.it/9ec0a808-1e57-48bb-8a56-c8fa09d3b15c/sm/webp/corpmoduleintrophoto-s-carriere@2x
+carriere	834	main > section:nth-of-type(4) img	0	img		991	400	-78.5	1804.6563		https://www.media.poste.it/5ae6b357-ab90-47d3-8085-81d966f1196b/md/webp/corpmoduledisplay-m-personediposte@2x
+carriere	834	main > section:first-of-type img	0	img		991	470	-78.5	108		https://www.media.poste.it/9ec0a808-1e57-48bb-8a56-c8fa09d3b15c/md/webp/corpmoduleintrophoto-m-carriere@2x

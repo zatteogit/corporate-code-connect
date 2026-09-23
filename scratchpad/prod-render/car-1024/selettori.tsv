@@ -1,0 +1,43 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@currentSrc
+carriere	1024	main > section .content-heading	0	div	content-heading separator text-center	776	60.4063	123.9844	1158	I nostri riconoscimenti	
+carriere	1024	main > section .content-heading	1	div	content-heading separator text-center	776	60.4063	123.9844	2197.4063	Lavora con noi	
+carriere	1024	main > section .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	824	508	99.9844	602	Perché scegliere PosteIn Poste Italiane le persone sono al centro del modello di business. Entrare nel Gruppo significa lavorare in un’azienda solida, inclusiva, capace di investire su competenze, for	
+carriere	1024	main > section .swiper	1	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	824	483	99.9844	1218.4063	Top Employer 2026Poste Italiane ottiene la certificazione "Top Employer" per il sesto anno consecutivo. Scopri di piùTop Companies di LinkedinPoste Italiane è tra le 25 aziende che offrono le migliori	
+carriere	1024	main > section .swiper	2	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	824	435	99.9844	2257.8125	Posizioni aperteConsulta le posizioni aperte in azienda. Scopri di piùCandidatura spontaneaTi interessa lavorare con noi? Inviaci il tuo curriculum con una candidatura spontanea. Scopri di piùCome can	
+carriere	1024	main > section .card	0	div	card equalizeHeightCard-moduli-it-carriere-fascia-cards-2	376	460	123.9844	626	Perché scegliere PosteIn Poste Italiane le persone sono al centro del modello di business. Entrare nel Gruppo significa lavorare in un’azienda solida, inclusiva, capace di investire su competenze, for	
+carriere	1024	main > section .card	1	div	card equalizeHeightCard-moduli-it-carriere-fascia-cards-2	376	460	523.9844	626	Valorizziamo le personeDiamo valore alle nostre persone e le accompagniamo nel loro percorso di crescita attraverso la formazione e lo sviluppo dei loro talenti. Scopri di più	
+carriere	1024	main > section .card	2	div	card equalizeHeightCard-moduli-it-carriere-fascia-cards-1	242.6563	435	123.9844	1242.4063	Top Employer 2026Poste Italiane ottiene la certificazione "Top Employer" per il sesto anno consecutivo. Scopri di più	
+carriere	1024	main > section .card	3	div	card equalizeHeightCard-moduli-it-carriere-fascia-cards-1	242.6563	435	390.6406	1242.4063	Top Companies di LinkedinPoste Italiane è tra le 25 aziende che offrono le migliori opportunità di carriera in Italia. Scopri di più	
+carriere	1024	main > section .card	4	div	card equalizeHeightCard-moduli-it-carriere-fascia-cards-1	242.6563	435	657.2969	1242.4063	DFC - Dyslexia Friendly CompanyPoste Italiane ottiene il riconoscimento per l’inserimento lavorativo e la valorizzazione delle competenze delle persone con DSA. Scopri di più	
+carriere	1024	main > section .card	5	div	card equalizeHeightCard-moduli-it-carriere-fascia-card-3	242.6563	387	123.9844	2281.8125	Posizioni aperteConsulta le posizioni aperte in azienda. Scopri di più	
+carriere	1024	main > section .card	6	div	card equalizeHeightCard-moduli-it-carriere-fascia-card-3	242.6563	387	390.6406	2281.8125	Candidatura spontaneaTi interessa lavorare con noi? Inviaci il tuo curriculum con una candidatura spontanea. Scopri di più	
+carriere	1024	main > section .card	7	div	card equalizeHeightCard-moduli-it-carriere-fascia-card-3	242.6563	387	657.2969	2281.8125	Come candidartiLe nostre opportunità per professionisti con esperienza. Scopri di più	
+carriere	1024	main > section .card-title	0	h3	card-title h4 fw-medium text-start	344	26	139.9844	853.6406	Perché scegliere Poste	
+carriere	1024	main > section .card-title	1	h3	card-title h4 fw-medium text-start	344	26	539.9844	853.6406	Valorizziamo le persone	
+carriere	1024	main > section .card-title	2	h3	card-title h4 fw-medium text-start	210.6563	26	139.9844	1394.9844	Top Employer 2026	
+carriere	1024	main > section .card-title	3	h3	card-title h4 fw-medium text-start	210.6563	52	406.6406	1394.9844	Top Companies di Linkedin	
+carriere	1024	main > section .card-title	4	h3	card-title h4 fw-medium text-start	210.6563	52	673.2969	1394.9844	DFC - Dyslexia Friendly Company	
+carriere	1024	main > section .card-title	5	h3	card-title h4 fw-medium text-start	210.6563	26	139.9844	2434.3906	Posizioni aperte	
+carriere	1024	main > section .card-title	6	h3	card-title h4 fw-medium text-start	210.6563	52	406.6406	2434.3906	Candidatura spontanea	
+carriere	1024	main > section .card-title	7	h3	card-title h4 fw-medium text-start	210.6563	26	673.2969	2434.3906	Come candidarti	
+carriere	1024	main > section .card-text									
+carriere	1024	main > section .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	776	0	123.9844	1110	Slide precendente Slide successiva	
+carriere	1024	main > section .swiper ~ *	1	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	776	0	123.9844	1701.4063	Slide precendente Slide successiva	
+carriere	1024	main > section .swiper ~ *	2	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	776	0	123.9844	2692.8125	Slide precendente Slide successiva	
+carriere	1024	main > section:first-of-type h1	0	h1	heading h2	376	124.7813	44	172	I risultati migliori si raggiungono con le persone	
+carriere	1024	main > section:first-of-type .content									
+carriere	1024	main > section:first-of-type .btn									
+carriere	1024	main > section:nth-of-type(4) h2	0	h2	heading fw-medium	344	0	60	1835.8281		
+carriere	1024	main > section:nth-of-type(4) h2	1	h2	carousel-text-heading	344	36.4063	60	1843.8281	Persone di Poste	
+carriere	1024	main > section:nth-of-type(4) .content	0	div	content mt-3	344	104.75	60	1896.2344	Entra a far parte della squadra di Poste Italiane. Creatività, intraprendenza, passione e curiosità le qualità vincenti.	
+carriere	1024	main > section:nth-of-type(4) .btn	0	a	btn btn-sm btn-icon btn-primary	167.0625	38	60	2024.9844	Guarda i video	
+carriere	1024	main img	0	img		2000	470	-488	108		https://www.media.poste.it/9ec0a808-1e57-48bb-8a56-c8fa09d3b15c/lg/webp/corpmoduleintrophoto-l-carriere@2x
+carriere	1024	main img	1	img	img-fluid	375.9844	211.6406	123.9844	626		https://www.media.poste.it/73358dad-55d5-483a-93ef-72ae88ad0965/lg/webp/corpcardsimplereactive-perchescegliereposte@2x
+carriere	1024	main img	2	img	img-fluid	375.9844	211.6406	523.9844	626		https://www.media.poste.it/18e33238-7fbd-4018-9da0-c7dabef7f787/lg/webp/corpcardsimplereactive-valorizziamolepersone@2x
+carriere	1024	main img	3	img	img-fluid	242.625	136.5781	123.9844	1242.4063		https://www.media.poste.it/ca85210a-2ce7-4130-9e77-07e214ecbcb0/lg/webp/corpcardsimplereactive-topemployer@2x
+carriere	1024	main img	4	img	img-fluid	242.625	136.5781	390.6406	1242.4063		https://www.media.poste.it/9e60e3f2-6351-45b9-88ed-0029455db616/lg/webp/corpcardsimplereactive-topemployer2026@2x
+carriere	1024	main img	5	img	img-fluid	242.625	136.5781	657.2969	1242.4063		https://www.media.poste.it/7d8ffcee-0dc4-44b2-a3fe-280215fc9cc5/lg/webp/corpcardsimplereactive-dislexiafiendly-company@2x
+carriere	1024	main img	6	img		2000	400	-488	1749.4063		https://www.media.poste.it/5ae6b357-ab90-47d3-8085-81d966f1196b/lg/webp/corpmoduledisplay-l-personediposte@2x
+carriere	1024	main img	7	img	img-fluid	242.625	136.5781	123.9844	2281.8125		https://www.media.poste.it/6326559c-9c03-4a01-8060-6922b736f787/lg/webp/corpcardsimplereactive-posizioniaperte@2x
+carriere	1024	main img	8	img	img-fluid	242.625	136.5781	390.6406	2281.8125		https://www.media.poste.it/bd0f65a2-d854-4680-a6b5-7e299ac7151b/lg/webp/corpcardsimplereactive-candidaturaspontanea@2x
+carriere	1024	main img	9	img	img-fluid	242.625	136.5781	657.2969	2281.8125		https://www.media.poste.it/12e82c4d-9931-403f-86b7-43666b12ca9f/lg/webp/corpcardsimplereactive-lavoraconnoi-comecandidarti@2x

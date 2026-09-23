@@ -206,3 +206,41 @@ Intro, calendario e footer sono quelli della Home: valgono le voci sopra.
   senza abstract, niente controlli da lg.
 - Le foto sono in un solo formato (`/lg/`): le varianti `/md/` e `/sm/` rispondono 403, quindi qui non
   c'è art direction.
+
+---
+
+# Carriere (`/it/carriere`)
+
+Cinque fasce: intro fotografica · carosello a fascia a due card («Perché scegliere Poste») ·
+«I nostri riconoscimenti» · fascia foto «Persone di Poste» · «Lavora con noi». I tre caroselli sono
+`section-context swiper-fascia` (`col-lg-10 offset-lg-1`), la stessa forma della Home.
+
+## Intro
+
+- Solo il titolo: niente sottotitolo e niente CTA. Il titolo mantiene il suo `margin-bottom: 8`
+  anche senza niente sotto; a 375 e 744, dove l'intro è impilata e alta quanto il contenuto, sono 8 in
+  più. **pagina** (`paddingBottom` 8 sull'istanza di `.atom-main-headings`).
+- Foto art-directed come sulla Home (`-s` · `-m` · `-l`).
+
+## Caroselli a fascia
+
+- Carosello a **due** card: slide 351 · 516 · 336 · 376 · 451 · 526, la stessa geometria dei bilanci di
+  «Investitori» (token `…/track-lg-10/1-1-2-2`).
+- Card reattive **con** abstract, e il paragrafo è **16/24**. Nel kit (e nel componente) è 18/140 %:
+  qui la differenza costa una riga su quasi ogni card, quindi il paragrafo prende `body/body-small`.
+  **pagina**. (Sulla Home la stessa differenza era rimasta un residuo.)
+- Da md in su le card sono **pareggiate** e l'altezza la detta la card più alta, anche se è fuori vista:
+  a 834 la terza card dei riconoscimenti resta nella fila a opacità 0. Sotto md niente pareggio.
+- Il lato della freccia nel «Scopri di più» cambia card per card (`flex-row-reverse` su alcune):
+  seconda card del primo carosello a sinistra, terza card di «Lavora con noi» a destra. **pagina**.
+- Lo stacco fra due `section-context` di fila, quando la seconda ha la traccia, è 40 sotto md e 24 da md.
+  Token nuovo `page/section-gap-before-context-track`.
+
+## «Persone di Poste» (`module-display concept-photo module-overlay`)
+
+- Stessa geometria dell'Assemblea della Home, ma col velo **chiaro**: pannello bianco a opacità 0,7
+  (il `::before`) invece del giallo, titolo `#1A1C1E`, testo `#46474A`. Sotto md il blocco del testo
+  non ha nessun fondo.
+- Il titolo è un `h2.carousel-text-heading` **Bold 700** (28/36,4), preceduto da un `h2.heading` vuoto
+  che porta solo i suoi 8 di margine. In Figma: `heading/heading-2` e 8 di `paddingTop` sul blocco.
+- CTA «Guarda i video» (`btn-primary btn-sm`) con `043a-video-library-m` a sinistra.

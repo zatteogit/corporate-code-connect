@@ -1,0 +1,14 @@
+intro-l.jpg 7079373cd4f0e0039411f1a847ae584e971f30be 18109:45
+intro-m.jpg 9504faf62b6b6c69cdf2f082f22b86d8fc21ff4a 18109:46
+intro-s.jpg 550f5001df47fe575560cd122cc3dea357d74888 18109:47
+display-l.jpg 76375ab58faaa55c8096a51c03e48c3c1d773b72 18109:48
+display-m.jpg dbb40c5d8a0ddea275e78e0209b8ebffdb394d4a 18109:49
+display-s.jpg 48b0fda885bcef0671dba27a3d8f25af928b4bbf 18109:50
+c1-perchescegliereposte.jpg 84671c521746c5443769a3ac6603c8fcaa99982a 18109:51
+c2-valorizziamolepersone.jpg fc3735a01948efc571cb44977ad24e85a0a9fffd 18109:52
+c3-topemployer.jpg 169f626885bb10a1ee1c53ec4678b3f7b3e7388e 18109:53
+c4-topcompanies.jpg d60df2ea33b0fa9ff6918b7c431b123a233be1d6 18109:54
+c5-dyslexia.jpg 825fa3c3a44dfa7b7ac12eef56b2d8379cdacbf0 18109:55
+c6-posizioniaperte.jpg 7a01d09ade918d3e3cba3c40a04b92caff1ae7ab 18109:56
+c7-candidaturaspontanea.jpg 4eb6b9fe8b89ba34c564dcd001ed93e9f54d7840 18109:57
+c8-comecandidarti.jpg 9f9b138b7fc255d3160794345e4f2eab8282d5a7 18109:58

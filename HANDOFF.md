@@ -2862,3 +2862,12 @@ traccia piena), due token nuovi. Tutte le fasce entro i residui già nominati (w
 38/46, calendario ±4), CODA 4.308; le differenze dalla Home e dal kit in `DIFFERENZE-PRODUZIONE.md`.
 
 **Prossimo passo**: la pagina successiva di `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Carriere» alle sei tele
+
+Il metodo più rapido finora: ogni tela è un clone della Home della stessa tela, ridotto alle fasce
+che servono (tutte forme che la Home ha già: intro, caroselli a fascia, fascia foto), e poi riempito
+con lo stesso script. Scarti entro 1 px da md in su, −8 sotto md (frecce 38/46). CODA 4.309.
+
+**Prossimo passo**: «Sostenibilità» (`/it/sostenibilita`).
+
