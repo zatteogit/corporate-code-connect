@@ -13,6 +13,8 @@ il suo `CLAUDE.md` è l'archivio delle lezioni, da leggere quando una trappola s
 - **Token Figma**: mai su file tracciato. Si passa in ambiente (`FIGMA_TOKEN`) alla
   singola chiamata; un `.env` locale è già escluso dal `.gitignore`.
 - **Diario del lavoro**: `HANDOFF.md`. Difetti del kit da segnalare: `SEGNALAZIONI-KIT.md`.
+  Differenze della produzione (posteitaliane.it) rispetto al kit: `DIFFERENZE-PRODUZIONE.md`
+  (si aggiorna a ogni pagina di produzione composta).
 
 ## Avvio in una sessione nuova (anche cloud)
 
