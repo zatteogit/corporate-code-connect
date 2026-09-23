@@ -455,3 +455,17 @@ In più il markup porta la classe `icon-round-xs-trasparent`, che in `core.css` 
 regola. Se il cerchio è voluto da md in su, la regola di riga 18766 va scritta con lo stesso
 selettore di riga 16840; se non è voluto, va tolta insieme alla classe. La library segue il DOM
 (icona nuda).
+
+## `section-spit` nelle pagine, `section-split` nella vetrina
+
+**Dove**: `dist/pages/index.shtml:180`, `foglia-customerexp.shtml:61`, `sub-sostenibilita.shtml:136` scrivono
+`section-spit`; la vetrina `docs/ui-content.shtml` e i frammenti `code-html-ui-content-evidence-dark.html` /
+`-light.html` scrivono `section-split`, e il changelog dice «Aggiunta classe ".section-spit"». Nessuna delle due ha
+regole in `core.css`, quindi oggi non cambia la resa. La produzione usa `section-split`. Va scelto un nome solo
+(presumibilmente `section-split`) e corretto il resto.
+
+## «Slide precendente» nelle etichette delle frecce
+
+**Dove**: 12 include di `dist/includes/object/` (per esempio `carousel-swiper-05b.html`, `swiper-gallery-01.html`).
+L'`aria-label` della freccia sinistra dice «Slide precendente»: lo legge lo screen reader. Il refuso è passato
+in produzione (misurato su Polis e Casina Poste).

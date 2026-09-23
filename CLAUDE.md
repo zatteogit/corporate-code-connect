@@ -33,6 +33,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
+- **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09). Una differenza della produzione non
+  entra nella library: si registra in `DIFFERENZE-PRODUZIONE.md` e si segnala in
+  `SEGNALAZIONI-PRODUZIONE.md`. Nei telai «… - Produzione» un override che segue la produzione è una
+  riproduzione, non un modello.
 - **Il criterio è la fedeltà di resa al kit.** Tolleranza sulle conversioni rem→px, ma un
   residuo si chiude quando è *nominato*, non quando è piccolo.
 - **Bidirezionale**: ciò che è nel kit e non in Figma si crea; ciò che è in Figma e non nel
@@ -990,9 +994,11 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   disegno, non nella valutazione. Il rastrello serve anche a questo: a togliere di mezzo
   l'ipotesi comoda.
 - **La produzione (`posteitaliane.it`) è il kit, servito da un altro host** — stessa
-  `core.min.css`, stesso `sprite.svg`, stesse classi — ma è **più avanti** del pacchetto in
-  `html kit/` (v1.2.2): `section-split`, `swiper-card`, `swiper-fascia`, `bg-primary-light`
-  e `concept-boxed mode-minimal` lì non ci sono. Si misura con `tools/gate/prod.mjs`, che ha
+  `core.min.css`, stesso `sprite.svg`, stesse classi — ma usa forme che il pacchetto in
+  `html kit/` (v1.2.2) non ha: `swiper-card`, `swiper-fascia`, `card-text-ellipsis`, `box-search`,
+  `list-arrow`, `custom-pagination`. ⚠ `bg-primary-light`, `section-split` e `mode-minimal` invece **ci
+  sono** (le avevo date per assenti cercando solo nelle pagine: vanno cercate anche in `core.css`, nel
+  changelog e nelle vetrine `docs/`). Si misura con `tools/gate/prod.mjs`, che ha
   lo stesso protocollo di `scatta_pagine.mjs`. Metà delle pagine monta il corpo col
   **JavaScript**: lì il sorgente non dice niente e vale solo il DOM renderizzato.
 - **Un divario di pagina si scompone prima di inseguirlo: header · main · gap · footer.** Col

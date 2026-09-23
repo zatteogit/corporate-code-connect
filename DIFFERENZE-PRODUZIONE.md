@@ -21,9 +21,14 @@ sappiamo: dove una voce sembra un difetto lo dico, ma resta un'ipotesi.
 
 ## In generale
 
-- **La produzione è più avanti del pacchetto.** Usa classi che nella v1.2.2 non esistono:
-  `section-split` (il kit ha `section-spit`), `swiper-card`, `swiper-fascia`, `bg-primary-light`,
-  `concept-boxed mode-minimal`. Stessa `core.min.css` e stesso `sprite.svg` per il resto.
+- **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09). Le differenze da portare a chi mantiene
+  la produzione sono raccolte in `SEGNALAZIONI-PRODUZIONE.md`; questo file resta il registro pagina per pagina.
+- **La produzione usa forme che nella v1.2.2 non esistono**: `swiper-card`, `swiper-fascia` (con `swiper-grid` e
+  `data-slides-per-view-*`), `card-text-ellipsis`, `box-search`, `list-arrow`, `custom-pagination`,
+  `text-bg-gray`. Stessa `core.min.css` e stesso `sprite.svg` per il resto.
+  ⚠ Corretto il 23/09: `bg-primary-light` **c'è** nel kit (`core.css:16332`, «predisposta» nel changelog),
+  `concept-boxed mode-minimal` c'è (`foglia-manager`, `menu`), e `section-split` è nella vetrina del kit
+  (`ui-content`), mentre le pagine del kit scrivono `section-spit` (refuso del kit).
 - **Metà delle pagine monta il corpo col JavaScript**: per quelle pagine il sorgente HTML non
   basta e vale solo il DOM renderizzato.
 - **Le foto sono vere** (da `media.poste.it`), mentre il kit usa `picsum.photos`. In Figma stanno
@@ -157,7 +162,7 @@ Intro, calendario e footer sono quelli della Home: valgono le voci sopra.
 
 ## Risultati (`section-split`)
 
-- Classe della produzione, assente dal kit (il kit ha `section-spit`). Due colonne da lg: a sinistra
+- Classe che il kit usa nella vetrina `ui-content`; le pagine del kit scrivono `section-spit`. Due colonne da lg: a sinistra
   titolo e `.content-evidence`, **centrati in verticale** (`justify-content-center`); a destra due card.
 - I bottoni delle card sono `btn-secondary btn-sm` con l'icona **a destra** (`flex-row-reverse`):
   «Scarica» con `017a-file-download-m`, «Ascolta» con `056a-play-arrow-m`. Sulla Home le card
@@ -332,7 +337,7 @@ Quattro fasce: intro · comunicati stampa (lo stesso carosello di «Investitori�
   **più** i 16 del `mb-3` del `.btn-container`, e `.atom-visual-multiple-element` ne aveva 16 in tutto
   (il titolo stava 24 più in basso; l'altezza del riquadro è fissa, quindi il collaudo non lo vedeva).
   **componente**.
-- **Split «Media Galley»**: `section-bg bg-primary-light` (fondo `#EEF0FF`, classe che nel kit non c'è) con 48
+- **Split «Media Galley»**: `section-bg bg-primary-light` (fondo `#EEF0FF`, classe del kit che nessuna pagina del kit usa) con 48
   di padding (32 sotto md), immagine a sinistra da lg, CTA `btn-primary-accent` **senza icona**. Il titolo è
   «Media Galley» (sic) in produzione. Essendo l'ultima fascia con un fondo, fra lei e il footer non c'è stacco:
   in Figma `main` senza `paddingBottom`. **pagina**.

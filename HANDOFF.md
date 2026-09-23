@@ -3041,3 +3041,25 @@ caroselli). CODA 4.328.
 **Prossimo passo**: il piano delle pagine di produzione è chiuso (`PIANO-PAGINE-PRODUZIONE.md`). Restano i
 residui nominati — frecce del carosello 38/46, pittogrammi di `media.poste.it`, ordine delle icone social del
 footer — e la decisione dell'utente su cosa portare in library (timeline con immagine, card-icon con nota).
+
+## 23/09 — Fra produzione e kit vince il kit
+
+Decisione dell'utente. Le differenze della produzione sono ora in `SEGNALAZIONI-PRODUZIONE.md`, divise in
+scostamenti da una regola del kit (15), forme che il kit non ha (12), difetti di resa e di markup, errori di
+contenuto. Rileggendo il registro sono uscite tre affermazioni false: `bg-primary-light`, `section-split` e
+`mode-minimal` c'erano già nel kit (in `core.css`, nel changelog e nelle vetrine; le avevo cercate solo nelle
+pagine). Corrette in `DIFFERENZE-PRODUZIONE.md` e `CLAUDE.md`. Al kit vanno due segnalazioni nuove
+(`section-spit`/`section-split`, «Slide precendente»).
+
+**Cosa comporta per Figma**
+- **Componenti**: niente da rifare. Ho ripassato le correzioni di componente fatte durante le pagine (CODA
+  4.286–4.328): erano tutte ancorate al CSS del kit, nessuna segue la produzione.
+- **Token nati da forme che il kit non ha**, nella collection `Responsive`:
+  `mod-cardset/carousel/slide-width/track-lg-10/*` (tre profili) e `…/track-full/1-3-3-3`,
+  `page/manager-grid/*`, `page/list-arrow/*`, `page/search-filters/*`, `page/glossary/search-width`,
+  `page/body-column/lg-8-offset-2-nested-text`. Servono solo ai telai di produzione: da tenere finché ci sono i
+  telai, da togliere se si allineano al kit.
+- **Telai «… - Produzione»**: dove la produzione si scosta da una regola del kit, oggi riproducono la
+  produzione (testo delle card a 16/24, 16 sotto il titolo, card pareggiate, data a 22,4, «PDF» acceso, card con
+  ombra nei comunicati, briciola nella colonna, header e footer di produzione…). Le frecce sono già a 38 come nel
+  kit. Da decidere con l'utente se restano una riproduzione della produzione o si portano al kit.
