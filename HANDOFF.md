@@ -2823,3 +2823,14 @@ alta ora è quella della produzione («I nostri siti», PST, globo). Collaudo de
 sbagliata a 834, 1280 e 1920), poi `home @744` (già clonata, in lavorazione: intro impilata fatta)
 e `home @375`.
 
+## 23/09 — l'assemblea e le foto art-directed
+
+La fascia «Assemblea» è rifatta in auto-layout (container + `col-md-5 col-xxl-4` sui token
+dell'intro, pannello `ABSOLUTE` largo colonna + 24) e torna al pixel con la produzione a 834, 1280
+e 1920; a 744 è impilata (giallo al vivo, poi foto alta 300). Scoperto che la produzione usa
+l'art direction (`-s`/`-m`/`-l` per breakpoint): caricate le varianti di intro e assemblea e
+messe su 744 e 834. CODA 4.305, appunti in `DIFFERENZE-PRODUZIONE.md`.
+
+**Prossimo passo**: il resto di `home @744` (swiper-fascia a una slide con i controlli, «In
+evidenza», footer impilato, verificare le altre foto art-directed), poi `home @375`.
+

@@ -9,3 +9,7 @@ https://www.media.poste.it/13c2836f-9e8d-484c-937c-a09f9f883490/lg/webp/corpcard
 https://www.media.poste.it/a928a85f-435f-4f35-ac1b-046271153c3d/lg/webp/corpcardsimplereactive-ilnostroapproccioallasostenibilita@2x
 https://www.media.poste.it/523527a7-61e2-472b-9c01-45d89ae0573f/lg/webp/corpcardsimplereactive-concorsopremiotgposte2026@2x
 https://www.media.poste.it/05913155-3198-4a6f-bab6-4e8131889e19/lg/webp/corpcardsimplereactive-casinaposte@2x
+https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/sm/webp/corpmoduledisplay-s-assembleaazionisti@2x
+https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/md/webp/corpmoduledisplay-m-assembleaazionisti@2x
+https://www.media.poste.it/4adfcf9e-1917-4563-871c-79c91eafd660/sm/webp/corpmoduleintrophoto-s-fase_05@2x
+https://www.media.poste.it/4adfcf9e-1917-4563-871c-79c91eafd660/md/webp/corpmoduleintrophoto-m-fase_05@2x

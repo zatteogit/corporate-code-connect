@@ -28,6 +28,10 @@ sappiamo: dove una voce sembra un difetto lo dico, ma resta un'ipotesi.
   basta e vale solo il DOM renderizzato.
 - **Le foto sono vere** (da `media.poste.it`), mentre il kit usa `picsum.photos`. In Figma stanno
   su «Image assets», sezione «produzione — home».
+- **Le foto sono art-directed**: il `<picture>` carica un file diverso per fascia di larghezza —
+  `-s` a xs e sm, `-m` a md, `-l` da lg (misurato su intro e assemblea della Home). La scatola
+  dell'immagine è centrata e in `cover`, quindi in Figma si mette il file giusto su ogni tela.
+  Il kit usa un'immagine sola.
 
 ## Header
 
@@ -117,7 +121,8 @@ dichiara una regola morta (v. `SEGNALAZIONI-KIT.md`).
 
 - Stessa geometria del kit (`col-md-5 col-xxl-4`, pannello giallo largo colonna + 24).
 - Sotto md è impilata: blocco giallo al vivo (32 · testo · 32), poi foto al vivo alta 300.
-- In Figma la fascia è ancora da rifare sulle tele diverse da 1024: v. `CODA.md` 4.304.
+- In Figma è una fascia in auto-layout legata agli stessi token dell'intro, impilata a 744 (v.
+  `CODA.md` 4.305).
 
 ## Footer
 

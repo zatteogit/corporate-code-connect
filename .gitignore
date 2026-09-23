@@ -59,3 +59,4 @@ scratchpad/prod-render/home-foto/*.jpg
 # scatti della produzione: si rifanno con prod.mjs
 scratchpad/prod-render/**/*.png
 scratchpad/prod-render/*.png
+scratchpad/prod-render/home-foto/*.webp
