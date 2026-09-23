@@ -1,0 +1,36 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-comunicati	360	light	0	.content-heading .caption	0	caption	263.7188	20	12	260.4063	
+foglia-comunicati	360	light	0	.content-heading .caption	1	caption	336	20	12	5717.6406	
+foglia-comunicati	360	light	0	.content-heading .btn	0	btn btn-icon btn-link btn-sm me-3	101.2813	38	12	494.4375	
+foglia-comunicati	360	light	0	.content-heading .btn	1	btn btn-icon btn-link btn-sm	138.9063	38	129.2813	494.4375	
+foglia-comunicati	360	light	0	.content-heading h1	0	heading h2 fw-medium	336	182.0313	12	292.4063	
+foglia-comunicati	414	light	0	.content-heading .caption	0	caption	263.7188	20	12	260.4063	
+foglia-comunicati	414	light	0	.content-heading .caption	1	caption	390	20	12	5308.0469	
+foglia-comunicati	414	light	0	.content-heading .btn	0	btn btn-icon btn-link btn-sm me-3	101.2813	38	12	458.0313	
+foglia-comunicati	414	light	0	.content-heading .btn	1	btn btn-icon btn-link btn-sm	138.9063	38	129.2813	458.0313	
+foglia-comunicati	414	light	0	.content-heading h1	0	heading h2 fw-medium	390	145.625	12	292.4063	
+foglia-comunicati	744	light	0	.content-heading .caption	0	caption	263.7188	20	114	316.4063	
+foglia-comunicati	744	light	0	.content-heading .caption	1	caption	516	20	114	4581.9688	
+foglia-comunicati	744	light	0	.content-heading .btn	0	btn btn-icon btn-link btn-sm me-3	101.2813	38	114	477.625	
+foglia-comunicati	744	light	0	.content-heading .btn	1	btn btn-icon btn-link btn-sm	138.9063	38	231.2813	477.625	
+foglia-comunicati	744	light	0	.content-heading h1	0	heading h2 fw-medium	516	109.2188	114	348.4063	
+foglia-comunicati	834	light	0	.content-heading .caption	0	caption	263.7188	20	69	349.5938	
+foglia-comunicati	834	light	0	.content-heading .caption	1	caption	696	20	69	4003.8125	
+foglia-comunicati	834	light	0	.content-heading .btn	0	btn btn-icon btn-link btn-sm me-3	101.2813	38	508.8125	341.5938	
+foglia-comunicati	834	light	0	.content-heading .btn	1	btn btn-icon btn-link btn-sm	138.9063	38	626.0938	341.5938	
+foglia-comunicati	834	light	0	.content-heading h1	0	heading h2 fw-medium	696	72.8125	69	395.5938	
+foglia-comunicati	1024	light	0	.content-heading .caption	0	caption	263.7188	20	44	349.5938	
+foglia-comunicati	1024	light	0	.content-heading .caption	1	caption	936	20	44	3552.1406	
+foglia-comunicati	1024	light	0	.content-heading .btn	0	btn btn-icon btn-link btn-sm me-3	101.2813	38	723.8125	341.5938	
+foglia-comunicati	1024	light	0	.content-heading .btn	1	btn btn-icon btn-link btn-sm	138.9063	38	841.0938	341.5938	
+foglia-comunicati	1024	light	0	.content-heading h1	0	heading h2 fw-medium	936	72.8125	44	395.5938	
+foglia-comunicati	1368	light	0	.content-heading .caption	0	caption	263.7188	20	221	349.5938	
+foglia-comunicati	1368	light	0	.content-heading .caption	1	caption	1116	20	126	3552.1406	
+foglia-comunicati	1368	light	0	.content-heading .btn	0	btn btn-icon btn-link btn-sm me-3	101.2813	38	890.8125	341.5938	
+foglia-comunicati	1368	light	0	.content-heading .btn	1	btn btn-icon btn-link btn-sm	138.9063	38	1008.0938	341.5938	
+foglia-comunicati	1368	light	0	.content-heading h1	0	heading h2 fw-medium	926	72.8125	221	395.5938	
+foglia-comunicati	1728	light	0	.content-heading .caption	0	caption	263.7188	20	326	349.5938	
+foglia-comunicati	1728	light	0	.content-heading .caption	1	caption	1296	20	216	3505.2656	
+foglia-comunicati	1728	light	0	.content-heading .btn	0	btn btn-icon btn-link btn-sm me-3	101.2813	38	1145.8125	341.5938	
+foglia-comunicati	1728	light	0	.content-heading .btn	1	btn btn-icon btn-link btn-sm	138.9063	38	1263.0938	341.5938	
+foglia-comunicati	1728	light	0	.content-heading h1	0	heading h2 fw-medium	1076	72.8125	326	395.5938	
