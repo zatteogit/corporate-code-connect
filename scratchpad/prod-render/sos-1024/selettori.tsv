@@ -1,0 +1,72 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@currentSrc	@data-pi-overlay
+sostenibilita	1024	main > section .content-heading	0	div	content-heading separator text-center	936	60.4063	44	626	Highlight 2025		
+sostenibilita	1024	main > section .content-heading	1	div	content-heading separator text-center	936	60.4063	44	1493.6094	Guidiamo la transizione sostenibile dell’Italia		
+sostenibilita	1024	main > section .content-heading	2	div	content-heading separator	456	100.8125	524	3216.2656	Polis: per connettere persone, territori e servizi		
+sostenibilita	1024	main > section .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	984	311.2031	20	686.4063	14 mld €Effetto diretto, indiretto e indotto sul PIL italiano182 KOccupati come effetto diretto, indiretto e indotto nel Paese7 mld €Reddito da lavoro come effe		
+sostenibilita	1024	main > section .swiper	1	div	swiper card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	984	513	20	2046.2656	Valorizziamo le personePromuoviamo benessere, sviluppo e inclusione in un ambiente di lavoro che valorizza ogni talento e accompagna la crescita professionale c		
+sostenibilita	1024	main > section .swiper	2	div	swiper card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	984	537	20	2583.2656	Innoviamo al servizio dei cittadini e delle impreseInnoviamo trasformando tecnologie complesse in soluzioni accessibili e costruendo una piattaforma integrata d		
+sostenibilita	1024	main > section .card	0	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-cards-highlights-sostenibilita	296	263	44	710.4063	14 mld €Effetto diretto, indiretto e indotto sul PIL italiano		
+sostenibilita	1024	main > section .card	1	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-cards-highlights-sostenibilita	296	263	364	710.4063	182 KOccupati come effetto diretto, indiretto e indotto nel Paese		
+sostenibilita	1024	main > section .card	2	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-cards-highlights-sostenibilita	296	263.2031	684	710.4063	7 mld €Reddito da lavoro come effetto diretto, indiretto e indotto nel Paese		
+sostenibilita	1024	main > section .card	3	div	card equalizeHeightCard-moduli-it-sostenibilita-fascia-cards-1	296	465	44	2070.2656	Valorizziamo le personePromuoviamo benessere, sviluppo e inclusione in un ambiente di lavoro che valorizza ogni talento e accompagna la crescita professionale c		
+sostenibilita	1024	main > section .card	4	div	card equalizeHeightCard-moduli-it-sostenibilita-fascia-cards-1	296	465	364	2070.2656	Assicuriamo la coesione del territorio italianoCon la nostra presenza capillare sul territorio, rafforziamo la coesione sociale ed economica del Paese, offrendo		
+sostenibilita	1024	main > section .card	5	div	card equalizeHeightCard-moduli-it-sostenibilita-fascia-cards-1	296	465	684	2070.2656	Contrastiamo il cambiamento climaticoRinnoviamo la nostra flotta di veicoli, una delle più grandi d'Italia, e i nostri immobili. Investiamo in energie rinnovabi		
+sostenibilita	1024	main > section .card	6	div	card equalizeHeightCard-moduli-it-sostenibilita-fascia-cards-2	296	489	44	2607.2656	Innoviamo al servizio dei cittadini e delle impreseInnoviamo trasformando tecnologie complesse in soluzioni accessibili e costruendo una piattaforma integrata d		
+sostenibilita	1024	main > section .card	7	div	card equalizeHeightCard-moduli-it-sostenibilita-fascia-cards-2	296	489	364	2607.2656	Agiamo con etica e trasparenzaPromuoviamo una governance sostenibile, basata su politiche rigorose, sistemi di controllo certificati ed etica aziendale. Le nost		
+sostenibilita	1024	main > section .card	8	div	card equalizeHeightCard-moduli-it-sostenibilita-fascia-cards-2	296	489	684	2607.2656	Policy e performanceGestiamo la sostenibilità attraverso un sistema di policy, in linea con gli standard internazionali, e obiettivi misurabili per generare imp		
+sostenibilita	1024	main > section .card-title	0	span	card-title h3 fw-semibold text-center	98.6719	29	142.6563	839.4063	14 mld €		
+sostenibilita	1024	main > section .card-title	1	span	card-title h3 fw-semibold text-center	64.1719	29	479.9063	839.4063	182 K		
+sostenibilita	1024	main > section .card-title	2	span	card-title h3 fw-semibold text-center	85.2344	29	789.375	839.4063	7 mld €		
+sostenibilita	1024	main > section .card-title	3	h3	card-title h4 fw-medium text-start	264	26	60	2252.875	Valorizziamo le persone		
+sostenibilita	1024	main > section .card-title	4	h3	card-title h4 fw-medium text-start	264	52	380	2252.875	Assicuriamo la coesione del territorio italiano		
+sostenibilita	1024	main > section .card-title	5	h3	card-title h4 fw-medium text-start	264	52	700	2252.875	Contrastiamo il cambiamento climatico		
+sostenibilita	1024	main > section .card-title	6	h3	card-title h4 fw-medium text-start	264	52	60	2789.875	Innoviamo al servizio dei cittadini e delle imprese		
+sostenibilita	1024	main > section .card-title	7	h3	card-title h4 fw-medium text-start	264	52	380	2789.875	Agiamo con etica e trasparenza		
+sostenibilita	1024	main > section .card-title	8	h3	card-title h4 fw-medium text-start	264	26	700	2789.875	Policy e performance		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	0	p		264	48	60	885.6094	Effetto diretto, indiretto e indotto sul PIL italiano		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	1	p		264	48	380	885.6094	Occupati come effetto diretto, indiretto e indotto nel Paese		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	2	p		264	72	700	885.6094	Reddito da lavoro come effetto diretto, indiretto e indotto nel Paese		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	3	p		264	168	60	2294.875	Promuoviamo benessere, sviluppo e inclusione in un ambiente di lavoro che valorizza ogni talento e accompagna la crescita professionale con ascolto, formazione 		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	4	p		264	120	380	2320.875	Con la nostra presenza capillare sul territorio, rafforziamo la coesione sociale ed economica del Paese, offrendo servizi accessibili e sostenendo le comunita l		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	5	p		264	144	700	2320.875	Rinnoviamo la nostra flotta di veicoli, una delle più grandi d'Italia, e i nostri immobili. Investiamo in energie rinnovabili e promuoviamo soluzioni ispirate a		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	6	p		264	144	60	2857.875	Innoviamo trasformando tecnologie complesse in soluzioni accessibili e costruendo una piattaforma integrata di servizi fisici e digitali che connette cittadini,		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	7	p		264	168	380	2857.875	Promuoviamo una governance sostenibile, basata su politiche rigorose, sistemi di controllo certificati ed etica aziendale. Le nostre società finanziarie integra		
+sostenibilita	1024	main > section .card-body > .card-wrap > p	8	p		264	168	700	2831.875	Gestiamo la sostenibilità attraverso un sistema di policy, in linea con gli standard internazionali, e obiettivi misurabili per generare impatti positivi in amb		
+sostenibilita	1024	main > section .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	936	0	44	997.6094	Slide precendente Slide successiva		
+sostenibilita	1024	main > section .swiper ~ *	1	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	936	0	44	2559.2656	Slide precendente Slide successiva		
+sostenibilita	1024	main > section .swiper ~ *	2	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	936	0	44	3120.2656	Slide precendente Slide successiva		
+sostenibilita	1024	main > section:first-of-type h1	0	h1	heading h2	376	41.5938	44	172	Sostenibilità		
+sostenibilita	1024	main > section:first-of-type .content	0	div	content mt-3	376	52.375	44	229.5938	Crescere insieme al Paese, in modo responsabile		
+sostenibilita	1024	main > section:nth-of-type(3) h2	0	h2	heading fw-medium	344	0	60	1170.2031			
+sostenibilita	1024	main > section:nth-of-type(3) h2	1	h2	heading fw-normal	344	72.8125	60	1178.2031	Il nostro approccio alla sostenibilità		
+sostenibilita	1024	main > section:nth-of-type(3) .content										
+sostenibilita	1024	main > section:nth-of-type(3) .btn	0	a	btn btn-sm btn-icon btn-primary	151.9688	38	60	1283.0156	Scopri di più		
+sostenibilita	1024	main > section:nth-of-type(4) .row > *	0	div	col-12 col-lg-12	960	60.4063	32	1493.6094	Guidiamo la transizione sostenibile dell’Italia		
+sostenibilita	1024	main > section:nth-of-type(4) .row > *	1	div	col-12 col-lg-12	960	444.25	32	1578.0156	Siamo una realtà unica in Italia per dimensioni, storia, vicinanza ai cittadini e importanza strategica. In un contesto caratterizzato da profonde trasformazion		
+sostenibilita	1024	main > section:nth-of-type(4) .row > *	2	div	col-12 col-lg-8 offset-lg-2	623.9844	350.25	199.9844	1578.0156	Siamo una realtà unica in Italia per dimensioni, storia, vicinanza ai cittadini e importanza strategica. In un contesto caratterizzato da profonde trasformazion		
+sostenibilita	1024	main > section:nth-of-type(4) .row > *	3	div	col-12 text-center	623.9844	125.9375	199.9844	1578.0156	Siamo una realtà unica in Italia per dimensioni, storia, vicinanza ai cittadini e importanza strategica. In un contesto caratterizzato da profonde trasformazion		
+sostenibilita	1024	main > section:nth-of-type(4) .row > *	4	div	content	623.9844	200.3125	199.9844	1727.9531	La nostra strategia di sostenibilità, pienamente integrata nel Piano Strategico 2024-2028, concretizza la nostra visione.Come maggior datore di lavoro in Italia		
+sostenibilita	1024	main > section:nth-of-type(4) .row > *	5	div	col-12 col-lg-8 offset-lg-2	0	0	0	0	Lo facciamo anche attraverso la nostra presenza capillare sul territorio, garantendo l’accesso a servizi essenziali anche nei piccoli centri e nelle aree intern		
+sostenibilita	1024	main > section:nth-of-type(4) .row > *	6	div	col-12 text-center	0	0	0	0	Lo facciamo anche attraverso la nostra presenza capillare sul territorio, garantendo l’accesso a servizi essenziali anche nei piccoli centri e nelle aree intern		
+sostenibilita	1024	main > section:nth-of-type(4) h2	0	h2	heading fw-medium	936	36.4063	44	1517.6094	Guidiamo la transizione sostenibile dell’Italia		
+sostenibilita	1024	main > section:nth-of-type(4) h3										
+sostenibilita	1024	main > section:nth-of-type(7) .row > *	0	div	col-12 col-lg-6 d-none d-lg-flex flex-column justify-content-center	480	303.5625	32	3216.2656			
+sostenibilita	1024	main > section:nth-of-type(7) .row > *	1	div	col-12 col-lg-6 d-flex flex-column justify-content-center	480	303.5625	512	3216.2656	Polis: per connettere persone, territori e serviziCon il Progetto Polis ci impegniamo a promuovere la coesione economica, sociale e territoriale del Paese e a c		
+sostenibilita	1024	main > section:nth-of-type(7) .row > *	2	div	col-12	480	100.8125	512	3216.2656	Polis: per connettere persone, territori e servizi		
+sostenibilita	1024	main > section:nth-of-type(7) .row > *	3	div	col-12 d-lg-none	0	0	0	0			
+sostenibilita	1024	main > section:nth-of-type(7) .row > *	4	div	col-12	480	116.75	512	3341.0781	Con il Progetto Polis ci impegniamo a promuovere la coesione economica, sociale e territoriale del Paese e a colmare il digital divide nei piccoli centri e nell		
+sostenibilita	1024	main > section:nth-of-type(7) .row > *	5	div	col-12	480	38	512	3481.8281	Scopri di più		
+sostenibilita	1024	main > section:nth-of-type(7) h2	0	h2	heading fw-medium	456	72.8125	524	3244.2656	Polis: per connettere persone, territori e servizi		
+sostenibilita	1024	main > section:nth-of-type(7) .btn	0	a	btn btn-sm btn-primary-accent btn-icon	151.9688	38	524	3481.8281	Scopri di più		
+sostenibilita	1024	main img	0	img		2000	470	-488	108		https://www.media.poste.it/1f7309e7-7d41-4e4d-a9b9-93ac4095af31/lg/webp/corpmoduleintrophoto-l-sostenibilitafilealto@2x	
+sostenibilita	1024	main img	1	img	icon icon-xl	96	96	144	726.4063		https://www.media.poste.it/f8c6337e-2e7c-40c8-bd84-92a53bf313af/lg/svg/ico-effetto-pil@1x	
+sostenibilita	1024	main img	2	img	icon icon-xl	96	96	464	726.4063		https://www.media.poste.it/4b7b68d5-be89-435b-89dd-e930477137df/lg/svg/ico-occupati@1x	
+sostenibilita	1024	main img	3	img	icon icon-xl	96	96	784	726.4063		https://www.media.poste.it/6276c84b-a52b-468a-aa60-90ac885d99b4/lg/svg/ico-reddito-lavoro@1x	
+sostenibilita	1024	main img	4	img		2000	400	-488	1045.6094		https://www.media.poste.it/4af6f7a4-ddcd-4e14-9e31-175073c2ab5c/lg/webp/corpmoduledisplay-l-approcciosostenibilita@2x	
+sostenibilita	1024	main img	5	img	img-fluid	295.9844	166.6094	44	2070.2656		https://www.media.poste.it/ba4580bf-861d-4eac-8487-c1356a906367/lg/webp/corpcardsimplereactive-valorizziamolepersone@2x	
+sostenibilita	1024	main img	6	img	img-fluid	295.9844	166.6094	364	2070.2656		https://www.media.poste.it/95d4dba6-8bc5-4819-ace2-30264fbe2fe8/lg/webp/corpcardsimplereactive-assicurarecoesioneterritorioitaliano@2x	
+sostenibilita	1024	main img	7	img	img-fluid	295.9844	166.6094	684	2070.2656		https://www.media.poste.it/9ae5dfe7-bce9-44cf-b66d-4238cdeb6b63/lg/webp/corpcardsimplereactive-agireconeticaetrasparenza@2x	
+sostenibilita	1024	main img	8	img	img-fluid	295.9844	166.6094	44	2607.2656		https://www.media.poste.it/a3ca4939-6118-4e25-ad7d-9fe19763c381/lg/webp/corpcardsimplereactive-innovazioni@2x	
+sostenibilita	1024	main img	9	img	img-fluid	295.9844	166.6094	364	2607.2656		https://www.media.poste.it/8a1693f0-dee6-4c67-938f-9206ad65f43f/lg/webp/corpcardsimplereactive-contrastareilcambiamentoclimatico@2x	
+sostenibilita	1024	main img	10	img	img-fluid	295.9844	166.6094	684	2607.2656		https://www.media.poste.it/32ec19e7-a7a6-4984-ac5c-f1866a4d4f78/lg/webp/corpcardsimplereactive-policyeperformance@2x	
+sostenibilita	1024	main img	11	img	img-fluid rounded-3	456	234.5469	44	3250.7656		https://www.media.poste.it/ea540214-166f-493b-9f03-d695d9b7a50e/lg/webp/corpcontentevidence-polis@2x	

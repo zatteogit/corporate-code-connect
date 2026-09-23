@@ -244,3 +244,47 @@ Cinque fasce: intro fotografica · carosello a fascia a due card («Perché sceg
 - Il titolo è un `h2.carousel-text-heading` **Bold 700** (28/36,4), preceduto da un `h2.heading` vuoto
   che porta solo i suoi 8 di margine. In Figma: `heading/heading-2` e 8 di `paddingTop` sul blocco.
 - CTA «Guarda i video» (`btn-primary btn-sm`) con `043a-video-library-m` a sinistra.
+
+---
+
+# Sostenibilità (`/it/sostenibilita`)
+
+Sette fasce: intro · «Highlight 2025» · fascia foto «Il nostro approccio alla sostenibilità» · testo
+«Guidiamo la transizione sostenibile dell'Italia» · due caroselli di card reattive · split «Polis».
+
+## Highlight 2025
+
+- Tre `card-icon` in una fila con la traccia (`swiper bg-track`), niente controlli da lg. Il paragrafo
+  va a capo in modo diverso per card: pareggiate da md col JavaScript. Pittogrammi SVG di
+  `media.poste.it`, assenti dalla library esterna: segnaposto. **residuo**.
+
+## «Il nostro approccio alla sostenibilità»
+
+- Fascia foto col velo **giallo** (`data-pi-overlay=primary-accent`), come l'Assemblea della Home, ma
+  senza testo sotto il titolo. Il titolo è `h2.heading.fw-normal` (**400**) con «sostenibilità» in
+  `strong` (600), preceduto dall'`h2` vuoto da 8. In Figma il TEXT è a due pesi (stile staccato).
+- Sotto md lo stacco titolo → bottone è 24, da md 32 (il margine dell'`h2` si somma al `mt-4`).
+  **pagina**.
+
+## «Guidiamo la transizione sostenibile»
+
+- Titolo a tutta riga, testo in una `col-lg-8 offset-lg-2` **annidata** dentro una `.content` a tutta
+  riga: 327 · 492 · 672 · 600 · 720 · 840 di testo (token nuovo
+  `page/body-column/lg-8-offset-2-nested-text`). Tre paragrafi centrati con un pezzo in `strong` (600),
+  poi una `section` a scomparsa e il bottone «mostra tutto»: lo stacco prima del bottone è il
+  `margin-bottom` della `section`, 32 sotto md e 48 da md (`page/section-gap`).
+
+## I due caroselli di card reattive
+
+- Senza titolo e **senza traccia dipinta** (`swiper card-set`, niente `bg-track`). Tre card per vista
+  da lg, pareggiate da md.
+- ⚠ Le foto sono **scambiate** fra due card: «Contrastiamo il cambiamento climatico» mostra la foto
+  `agireconeticaetrasparenza` e «Agiamo con etica e trasparenza» quella
+  `contrastareilcambiamentoclimatico`. Sembra un errore di redazione; in Figma è riprodotto com'è.
+- I testi della produzione hanno «parita» e «comunita» senza accento: riprodotti com'è.
+
+## «Polis» (`section-split`, senza fondo)
+
+- Immagine a sinistra (`col-lg-6 d-none d-lg-flex`, raggio 16, centrata in verticale) e testo a destra:
+  titolo, `.content-evidence`, CTA `btn-primary-accent`. Sotto lg l'immagine passa **dentro** la colonna
+  del testo, fra titolo e paragrafo (`col-12 d-lg-none`).

@@ -1,0 +1,13 @@
+intro-l https://www.media.poste.it/1f7309e7-7d41-4e4d-a9b9-93ac4095af31/lg/webp/corpmoduleintrophoto-l-sostenibilitafilealto@2x
+intro-m https://www.media.poste.it/1f7309e7-7d41-4e4d-a9b9-93ac4095af31/md/webp/corpmoduleintrophoto-m-sostenibilitafilealto@2x
+intro-s https://www.media.poste.it/1f7309e7-7d41-4e4d-a9b9-93ac4095af31/sm/webp/corpmoduleintrophoto-s-sostenibilitafile@2x
+display-l https://www.media.poste.it/4af6f7a4-ddcd-4e14-9e31-175073c2ab5c/lg/webp/corpmoduledisplay-l-approcciosostenibilita@2x
+display-m https://www.media.poste.it/4af6f7a4-ddcd-4e14-9e31-175073c2ab5c/md/webp/corpmoduledisplay-m-approcciosostenibilita@2x
+display-s https://www.media.poste.it/4af6f7a4-ddcd-4e14-9e31-175073c2ab5c/sm/webp/corpmoduledisplay-s-approcciosostenibilita@2x
+c1-valorizziamolepersone https://www.media.poste.it/ba4580bf-861d-4eac-8487-c1356a906367/lg/webp/corpcardsimplereactive-valorizziamolepersone@2x
+c2-coesione https://www.media.poste.it/95d4dba6-8bc5-4819-ace2-30264fbe2fe8/lg/webp/corpcardsimplereactive-assicurarecoesioneterritorioitaliano@2x
+c3-clima https://www.media.poste.it/8a1693f0-dee6-4c67-938f-9206ad65f43f/lg/webp/corpcardsimplereactive-contrastareilcambiamentoclimatico@2x
+c4-innovazioni https://www.media.poste.it/a3ca4939-6118-4e25-ad7d-9fe19763c381/lg/webp/corpcardsimplereactive-innovazioni@2x
+c5-etica https://www.media.poste.it/9ae5dfe7-bce9-44cf-b66d-4238cdeb6b63/lg/webp/corpcardsimplereactive-agireconeticaetrasparenza@2x
+c6-policy https://www.media.poste.it/32ec19e7-a7a6-4984-ac5c-f1866a4d4f78/lg/webp/corpcardsimplereactive-policyeperformance@2x
+polis https://www.media.poste.it/ea540214-166f-493b-9f03-d695d9b7a50e/lg/webp/corpcontentevidence-polis@2x
