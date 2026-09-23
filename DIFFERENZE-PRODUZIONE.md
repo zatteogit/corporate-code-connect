@@ -336,3 +336,34 @@ Quattro fasce: intro · comunicati stampa (lo stesso carosello di «Investitori�
   di padding (32 sotto md), immagine a sinistra da lg, CTA `btn-primary-accent` **senza icona**. Il titolo è
   «Media Galley» (sic) in produzione. Essendo l'ultima fascia con un fondo, fra lei e il footer non c'è stacco:
   in Figma `main` senza `paddingBottom`. **pagina**.
+
+---
+
+# I nostri manager (`/it/azienda/chi-siamo/i-nostri-manager`)
+
+Tre fasce: intro `concept-boxed mode-minimal` (solo titolo e briciole) · i tre vertici · i 24 manager.
+Ogni fascia di card è una `col-10 col-md-12 col-lg-10` con dentro una riga di `col-12 col-md-4 my-3`:
+**una card per riga fino a sm, tre da md**. Larghezze di card 288,5 · 426 · 216 · 242,66 · 292,66 ·
+342,66 (token `page/manager-grid/card-width` e `…/width`).
+
+- **La card è una reattiva col titolo-CTA** (`card-title` che contiene un `btn-link stretched-link`, foto
+  4:3, ruolo in un `p`). Il kit v1.2.2 non ha questa forma: le due card reattive del kit hanno il link nel
+  `.card-footer`. In Figma è la variante `CTA-position=title` di `comp-card-simple-reactive`. **pagina**.
+- **Il nome va a capo dentro un bottone alto 46.** Il link porta `white-space-normal` (classe che nel kit
+  non esiste) e `.btn { height: 2.875rem }` resta dichiarata: un nome che non entra va su due righe
+  centrate (60) che **sbordano** dal bottone, sopra e sotto. Succede a 14 nomi su 27 a 834 e a 2 a 1024
+  («Silvia Maria Rovere», «Francesca Giannone»). In Figma si riproduce per istanza: bottone, etichetta e
+  TEXT a `FILL`, testo in `HEIGHT` e centrato, solo dove il bottone naturale supera la colonna. Misurato
+  il bottone di ogni card in produzione (`prod.mjs --selettori='main .card h3 a'`): Figma manda a capo
+  **gli stessi 14** a 834; a 1024 misura «Andreana Esposito» ~0,3 più larga del browser (210,375 contro
+  210,66 disponibili) e la lascia su una riga a mano. **pagina**, e un difetto di produzione: un titolo a
+  due righe in una scatola a una.
+- **Il ruolo non è un `.card-text`**: è un `p` senza classe, quindi prende il colore del `.card` di
+  Bootstrap (`var(--bs-body-color)` = `#212529`) e non il `#46474A` del kit. In Figma
+  `comp-card/text/darker` (`#1A1C1E`): la library non adotta i colori di serie di Bootstrap (stessa scelta
+  del form). Il corpo è 16/24 come nelle altre pagine di produzione (`body/body-small`). **pagina**.
+- **Pareggio per sezione da md**: 290/338 a 834, 286/334 a 1024, 323,5/371,5 a 1280, 361/385 a 1920
+  (vertici/manager). Sotto md ogni card ha la sua altezza. In Figma le card sono in una `WRAP`, dove il
+  `FILL` verticale non funziona: altezza `FIXED` al massimo naturale della sezione. **pagina**.
+- L'intro è la `mode-minimal` del kit (`foglia-manager`, `menu`) e ha dato due difetti di **componente**,
+  non di produzione: il fondo `#f5f5f7` da lg e la briciola radice in maiuscolo (v. CODA 4.313).

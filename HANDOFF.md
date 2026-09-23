@@ -2893,3 +2893,14 @@ Quattro fasce, tutte da telai già composti; un difetto di componente trovato e 
 **Prossimo passo**: le pagine applicative e le foglie di `PIANO-PAGINE-PRODUZIONE.md` (manager, codice
 etico, database finanziario, …): metà montano il corpo col JavaScript, quindi si misura solo il DOM.
 
+
+## 23/09 — «I nostri manager» alle sei tele
+
+Prima pagina applicativa: intro minimale e due griglie di card reattive col titolo-CTA (3 + 24).
+Tutte le fasce entro mezzo pixel. La pagina ha fatto emergere tre difetti di componente, corretti:
+il `paddingTop` delle varianti `CTA-position=title` della card reattiva (16 invece di 10), il fondo
+spento dell'intro `mode-minimal` da lg e la radice della briciola non maiuscola (stile nuovo
+`body/body-small-strong-uppercase`). CODA 4.313.
+
+**Prossimo passo**: la scheda di un manager (`laura-furlan`), poi codice etico, database finanziario, …
+secondo `PIANO-PAGINE-PRODUZIONE.md`.

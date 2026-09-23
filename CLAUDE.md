@@ -1073,6 +1073,21 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Uno scarto di una riga sistematico sulla stessa card non è rendering: leggere l'HTML grezzo.** Su
   `/it/governance` due paragrafi erano una riga più corti in Figma a **ogni** tela: nel sorgente finiscono
   con `<br>&nbsp;`. Si riproduce con `\u2028` più uno spazio non separabile in coda.
+- **⚠ Con `skipInvisibleInstanceChildren = false` il primo nodo che `findOne` trova può essere quello
+  nascosto.** Rilegando il colore delle frecce dei titoli-CTA ho preso il `VECTOR` dell'icona *iniziale*
+  (spenta) e non quello della finale: 162 scritture andate a buon fine, e il conteggio fatto con lo stesso
+  predicato diceva «tutto a posto». Lo ha visto solo lo scatto. Si scrive su **tutti** i nodi del tipo
+  (`findAll`) oppure si filtra su `visible`, e la verifica si fa con un predicato **diverso** da quello
+  della scrittura (qui: il colore dei vettori visibili).
+- **Un valore letto sulla main non è quello che rendono le istanze, se c'è un binding.** Le varianti
+  `CTA-position=title` della card reattiva leggevano `paddingTop: 10` e portavano un binding a
+  `BS/spacer/3` (16): le istanze rendevano 16. Prima di dare per buona una main, si legge
+  `boundVariables` accanto al valore.
+- **Un titolo-CTA che va a capo si fa per istanza, a `FILL`**: bottone, etichetta e TEXT a `FILL`, testo
+  in `HEIGHT` e centrato. Il bottone resta 46 e il testo a due righe (60) sborda come nel browser. Si
+  applica **solo** dove il bottone naturale supera la colonna, e la lista si confronta con la produzione
+  (`prod.mjs --selettori='… h3 a'`: il bottone largo quanto la colonna è quello andato a capo), perché
+  Figma misura il testo ~0,3 più largo e al limite sbaglia.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
