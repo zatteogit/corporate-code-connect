@@ -1,0 +1,352 @@
+[
+ {
+  "i": 0,
+  "cls": "section section-module module-intro concept-photo module-overlay",
+  "h": 470,
+  "caption": [],
+  "titoli": [
+   "Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)"
+  ],
+  "cta": [
+   "Scopri di più"
+  ],
+  "nCard": 0,
+  "card": [],
+  "swiper": 0,
+  "slide": 0,
+  "img": [
+   "corpmoduleintrophoto-l-fase_05@2x"
+  ]
+ },
+ {
+  "i": 1,
+  "cls": "section",
+  "h": 329.53,
+  "caption": [],
+  "titoli": [
+   "Chi siamo"
+  ],
+  "cta": [
+   "mostra tutto"
+  ],
+  "nCard": 0,
+  "card": [],
+  "swiper": 0,
+  "slide": 0,
+  "img": []
+ },
+ {
+  "i": 2,
+  "cls": "section position-relative",
+  "h": 808.16,
+  "caption": [],
+  "titoli": [
+   "Poste Italiane - PST"
+  ],
+  "cta": [
+   "Approfondisci"
+  ],
+  "nCard": 0,
+  "card": [],
+  "swiper": 0,
+  "slide": 0,
+  "img": []
+ },
+ {
+  "i": 3,
+  "cls": "section",
+  "h": 379.61,
+  "caption": [],
+  "titoli": [
+   "Highlights 2025"
+  ],
+  "cta": [],
+  "nCard": 3,
+  "card": [
+   {
+    "cls": "card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-i",
+    "tit": "€ 13,1 mld",
+    "w": 296,
+    "h": 215
+   },
+   {
+    "cls": "card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-i",
+    "tit": "€ 3,2 mld",
+    "w": 296,
+    "h": 215
+   },
+   {
+    "cls": "card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-i",
+    "tit": "€ 2,2 mld",
+    "w": 296,
+    "h": 215
+   }
+  ],
+  "swiper": 0,
+  "slide": 0,
+  "img": [
+   "ico-ricavi-totali@1x",
+   "ico-ebit@1x",
+   "ico-utile-netto@1x"
+  ]
+ },
+ {
+  "i": 4,
+  "cls": "section position-relative",
+  "h": 768.41,
+  "caption": [],
+  "titoli": [
+   "Calendario finanziario",
+   "Approvazione del resoconto intermedio di gestione al 30 settembre 2026",
+   "Presentazione dei risultati di Gruppo Q3 & 9M-26",
+   "Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novembre 2026"
+  ],
+  "cta": [
+   "Scopri di più",
+   "Scopri di più",
+   "Scopri di più",
+   "Mostra tutti gli eventi"
+  ],
+  "nCard": 3,
+  "card": [
+   {
+    "cls": "card w-100 shadow-none",
+    "tit": "Approvazione del resoconto intermedio di gestione al 30 settembre 2026",
+    "w": 454,
+    "h": 150
+   },
+   {
+    "cls": "card w-100 shadow-none",
+    "tit": "Presentazione dei risultati di Gruppo Q3 & 9M-26",
+    "w": 454,
+    "h": 150
+   },
+   {
+    "cls": "card w-100 shadow-none",
+    "tit": "Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novembre 2026",
+    "w": 454,
+    "h": 202
+   }
+  ],
+  "swiper": 0,
+  "slide": 0,
+  "img": []
+ },
+ {
+  "i": 5,
+  "cls": "section section-bg section-split bg-neutral",
+  "h": 402,
+  "caption": [],
+  "titoli": [
+   "Bilanci e relazioni",
+   "Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF)",
+   "Relazione Finanziaria Annuale 2025 (PDF)"
+  ],
+  "cta": [
+   "Consulta l'archivio",
+   "Scarica",
+   "Scarica"
+  ],
+  "nCard": 2,
+  "card": [
+   {
+    "cls": "card",
+    "tit": "Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF)",
+    "w": 456,
+    "h": 154
+   },
+   {
+    "cls": "card",
+    "tit": "Relazione Finanziaria Annuale 2025 (PDF)",
+    "w": 456,
+    "h": 128
+   }
+  ],
+  "swiper": 0,
+  "slide": 0,
+  "img": []
+ },
+ {
+  "i": 6,
+  "cls": "section swiper-container swiper-card position-relative",
+  "h": 601.41,
+  "caption": [],
+  "titoli": [
+   "Comunicati Stampa",
+   "Poste Italiane S.p.A. comunica la variazione del capitale sociale a seguito dell’esecuzione dell’aumento di capitale al servizio dell’offerta e della conseguente emissione di nuove azioni Poste",
+   "Risultati definitivi dell’Offerta",
+   "Risultati provvisori dell'Offerta: Poste Italiane S.p.A. conclude il periodo di adesione all'offerta sulle azioni ordinarie di Telecom Italia S.p.A. raggiungendo il 66,627% del capitale sociale di Telecom Italia S.p.A.",
+   "Incremento del corrispettivo dell’Offerta Pubblica di Acquisto e Scambio volontaria totalitaria promossa da Poste Italiane S.p.A. sulle azioni ordinarie di Telecom Italia S.p.A. e rinuncia alla condizione soglia",
+   "Poste Italiane: informativa sull’acquisto di azioni proprie nel periodo 25 agosto - 31 agosto 2026 e chiusura di una prima tranche del programma di acquisto di azioni proprie"
+  ],
+  "cta": [
+   "Scopri di più",
+   "Scarica",
+   "Scopri di più",
+   "Scarica",
+   "Scopri di più",
+   "Scarica",
+   "Scopri di più",
+   "Scarica"
+  ],
+  "nCard": 6,
+  "card": [
+   {
+    "cls": "card equalizeHeightCard-moduli-it-lista-comunicati-homepage",
+    "tit": "Poste Italiane S.p.A. comunica la variazione del capitale sociale a seguito dell’esecuzione dell’aumento di capitale al servizio dell’offerta e della conseguente emissione di nuove azioni Poste",
+    "w": 296,
+    "h": 419
+   },
+   {
+    "cls": "card equalizeHeightCard-moduli-it-lista-comunicati-homepage",
+    "tit": "Risultati definitivi dell’Offerta",
+    "w": 296,
+    "h": 419
+   },
+   {
+    "cls": "card equalizeHeightCard-moduli-it-lista-comunicati-homepage",
+    "tit": "Risultati provvisori dell'Offerta: Poste Italiane S.p.A. conclude il periodo di adesione all'offerta sulle azioni ordinarie di Telecom Italia S.p.A. raggiungendo il 66,627% del capitale sociale di Telecom Italia S.p.A.",
+    "w": 296,
+    "h": 419
+   },
+   {
+    "cls": "card equalizeHeightCard-moduli-it-lista-comunicati-homepage",
+    "tit": "Incremento del corrispettivo dell’Offerta Pubblica di Acquisto e Scambio volontaria totalitaria promossa da Poste Italiane S.p.A. sulle azioni ordinarie di Telecom Italia S.p.A. e rinuncia alla condizione soglia",
+    "w": 296,
+    "h": 419
+   }
+  ],
+  "swiper": 1,
+  "slide": 6,
+  "img": []
+ },
+ {
+  "i": 7,
+  "cls": "section section-module module-display concept-photo module-overlay",
+  "h": 400,
+  "caption": [],
+  "titoli": [
+   "Assemblea degli Azionisti"
+  ],
+  "cta": [
+   "Approfondisci"
+  ],
+  "nCard": 0,
+  "card": [],
+  "swiper": 0,
+  "slide": 0,
+  "img": [
+   "corpmoduledisplay-l-assembleaazionisti@2x"
+  ]
+ },
+ {
+  "i": 8,
+  "cls": "section swiper-container swiper-fascia position-relative",
+  "h": 417,
+  "caption": [],
+  "titoli": [
+   "Piano Strategico 2024-2028: \"The Connecting Platform\"",
+   "Progetto Polis",
+   "Avviso di gara per la vendita di un immobile a Teramo in via Pannella/via Gasbarrini"
+  ],
+  "cta": [
+   "Scopri di più",
+   "Scopri di più",
+   "Scopri di più",
+   "Slide precendente",
+   "Slide successiva"
+  ],
+  "nCard": 3,
+  "card": [
+   {
+    "cls": "card equalizeHeightCard-moduli-it-home-page-fascia-cards",
+    "tit": "Piano Strategico 2024-2028: \"The Connecting Platform\"",
+    "w": 243,
+    "h": 369
+   },
+   {
+    "cls": "card equalizeHeightCard-moduli-it-home-page-fascia-cards",
+    "tit": "Progetto Polis",
+    "w": 243,
+    "h": 369
+   },
+   {
+    "cls": "card equalizeHeightCard-moduli-it-home-page-fascia-cards",
+    "tit": "Avviso di gara per la vendita di un immobile a Teramo in via Pannella/via Gasbarrini",
+    "w": 243,
+    "h": 369
+   }
+  ],
+  "swiper": 1,
+  "slide": 3,
+  "img": [
+   "corpcardsimplereactive-pianostrategico2428@2x",
+   "cardsimplereactive-polis@2x",
+   "corpcardsimplereactive-egi@2x"
+  ]
+ },
+ {
+  "i": 9,
+  "cls": "section section-visual",
+  "h": 272,
+  "caption": [],
+  "titoli": [
+   "Entra a far parte della squadra di Poste Italiane"
+  ],
+  "cta": [
+   "Scopri di più"
+  ],
+  "nCard": 0,
+  "card": [],
+  "swiper": 0,
+  "slide": 0,
+  "img": []
+ },
+ {
+  "i": 10,
+  "cls": "section swiper-container swiper-fascia position-relative",
+  "h": 495.41,
+  "caption": [],
+  "titoli": [
+   "In evidenza",
+   "Il nostro approccio alla sostenibilità",
+   "TGPoste premia il tuo talento",
+   "Casina Poste e Parco Fluviale"
+  ],
+  "cta": [
+   "Scopri di più",
+   "Scopri di più",
+   "Scopri di più",
+   "Slide precendente",
+   "Slide successiva"
+  ],
+  "nCard": 3,
+  "card": [
+   {
+    "cls": "card equalizeHeightCard-moduli-it-fascia-cards-chiusura-hp",
+    "tit": "Il nostro approccio alla sostenibilità",
+    "w": 243,
+    "h": 363
+   },
+   {
+    "cls": "card equalizeHeightCard-moduli-it-fascia-cards-chiusura-hp",
+    "tit": "TGPoste premia il tuo talento",
+    "w": 243,
+    "h": 363
+   },
+   {
+    "cls": "card equalizeHeightCard-moduli-it-fascia-cards-chiusura-hp",
+    "tit": "Casina Poste e Parco Fluviale",
+    "w": 243,
+    "h": 363
+   }
+  ],
+  "swiper": 1,
+  "slide": 3,
+  "img": [
+   "corpcardsimplereactive-ilnostroapproccioallasosten",
+   "corpcardsimplereactive-concorsopremiotgposte2026@2",
+   "corpcardsimplereactive-casinaposte@2x"
+  ]
+ }
+]

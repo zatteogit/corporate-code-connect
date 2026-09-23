@@ -2550,3 +2550,33 @@ ma gli intrusi erano **quattro**, perché avevo messo anche i tre atomi dell'int
 tengono solo `mod-*`.
 
 Page vive: **Action · Display · Input · Navigation**, più Content sections per le fasce.
+
+## 20/09 — Le pagine di produzione, e un collaudo che non valeva
+
+**Censite e ritrovate.** «Pagine di esempio» del main tiene 17 sezioni; 16 sono pagine vere e
+una è la pagina di esempio del kit già fatta. Tutte mappate su `posteitaliane.it` e verificate.
+Il sito **è** il kit, ma più avanti della v1.2.2 che abbiamo — quattro classi che nel pacchetto
+non ci sono. Metà delle pagine monta il corpo col JavaScript. Dettaglio in
+`PIANO-PAGINE-PRODUZIONE.md`.
+
+**La sonda.** `tools/gate/prod.mjs`, stesso protocollo di `scatta_pagine.mjs` su URL veri. Tre
+trappole, tutte nel codice: Chromium non vede la CA del proxy (si appunta la chiave pubblica,
+non si spegne la verifica), `networkidle` non scatta mai sul sito vero, e il banner dei cookie
+è `fixed` — non entra nelle altezze ma copre gli scatti, e si toglie dal DOM invece di
+cliccarlo, perché una sonda non deve avere effetti fuori dal proprio container.
+
+**La Home, scheletro a 1024.** Undici fasce; dieci vengono da componenti che la library ha già,
+e l'unica che manca è il widget del titolo PST, che è di terzi. Il ritmo misurato in produzione
+è **esattamente** la serie di token del giro precedente: nessun numero nuovo. Lo scheletro
+chiude a 6287,75 contro i 6318,31 della produzione, prima del lavoro sul contenuto.
+
+### ⚠ E una correzione che conta
+
+Il collaudo delle altezze che ho dichiarato il 19/09 — quattro volte «zero movimento» — **non
+era valido**. Confrontavo Figma con una tabella di riferimento che avevo riempito io coi valori
+letti nello stesso giro, e per due righe ci avevo perfino messo i valori nuovi. Contro il kit,
+che è il termine di paragone giusto, i 54 telai sono più alti di **8…112** (e `sub-investitori`
+di 311 a xs e sm).
+
+Il numero è vero, non è latch: riletto due volte a 1,2 s di distanza è identico, e il rastrello
+non lo muove. Va rifatto il giro, pagina per pagina, contro `kit-altezze.tsv`. CODA 4.288.

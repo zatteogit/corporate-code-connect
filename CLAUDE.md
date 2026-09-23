@@ -976,6 +976,23 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   è stato accettato e ignorato, e sei telai sono calati di 32/48 senza che niente lo dicesse.
   Prima di affidare una misura a un padding si legge `layoutMode` (e `layoutSizingVertical`:
   su un `FIXED` il padding stringe il contenuto invece di crescere).
+- **⚠ Il collaudo delle altezze si fa contro `kit-altezze.tsv`, mai contro un'istantanea
+  presa nello stesso giro.** Il 19/09 ho verificato quattro lotti di scritture contro una
+  tabella di riferimento che avevo riempito **io** coi valori letti poco prima, e per due
+  righe ci ho perfino messo dentro i valori nuovi: quattro «zero movimento» di fila, tutti
+  privi di valore. Contro il kit i 54 telai erano fuori di **8…112** (e `sub-investitori`
+  di 311 a xs e sm). Un confronto fra una misura e se stessa non è un collaudo: il termine
+  di paragone deve venire da **fuori**, cioè dal DOM del kit.
+- **Non ogni scarto è latch: il rastrello lo dimostra.** Se dopo il rastrello il numero non
+  si muove, e riletto due volte a distanza è identico, allora è **vero** e il difetto è nel
+  disegno, non nella valutazione. Il rastrello serve anche a questo: a togliere di mezzo
+  l'ipotesi comoda.
+- **La produzione (`posteitaliane.it`) è il kit, servito da un altro host** — stessa
+  `core.min.css`, stesso `sprite.svg`, stesse classi — ma è **più avanti** del pacchetto in
+  `html kit/` (v1.2.2): `section-split`, `swiper-card`, `swiper-fascia`, `bg-primary-light`
+  e `concept-boxed mode-minimal` lì non ci sono. Si misura con `tools/gate/prod.mjs`, che ha
+  lo stesso protocollo di `scatta_pagine.mjs`. Metà delle pagine monta il corpo col
+  **JavaScript**: lì il sorgente non dice niente e vale solo il DOM renderizzato.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
