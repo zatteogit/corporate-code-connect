@@ -1,0 +1,11 @@
+intro-s	https://www.media.poste.it/193a37e9-a51a-436e-be69-802d02a9d50f/sm/webp/corpmoduleintrophoto-s-homecasinaposte@2x
+intro-m	https://www.media.poste.it/193a37e9-a51a-436e-be69-802d02a9d50f/md/webp/corpmoduleintrophoto-m-homecasinapostealto@2x
+intro-l	https://www.media.poste.it/193a37e9-a51a-436e-be69-802d02a9d50f/lg/webp/corpmoduleintrophoto-l-homecasinapostealto@2x
+card-0	https://www.media.poste.it/f553182c-fea8-47a4-ad0e-b39d517ccf62/lg/webp/corpcardsimplereactive-attivitasportive@2x
+card-1	https://www.media.poste.it/a5496a3e-f0c9-4c53-a49d-c0792d898453/lg/webp/corpcardsimplereactive-ristorazione@2x
+card-2	https://www.media.poste.it/bba09c42-aa14-4304-830d-5bea16465344/lg/webp/corpcardsimplereactive-ilcircolo@2x
+card-3	https://www.media.poste.it/5645e2bf-e183-4d89-b8b6-b6e6ace9a8da/lg/webp/corpcardsimplereactive-irelaxbenessere@2x
+card-4	https://www.media.poste.it/f29c8ad1-733d-44c0-b59e-e4c64472d200/lg/webp/corpcardsimplereactive-restauro@2x
+vis-0	https://www.media.poste.it/0f9a6642-3334-4b36-911f-29bb985a99de/lg/webp/corpvisualmulti-ilnostrocircolo@2x
+vis-1	https://www.media.poste.it/545e0a6d-7dbb-4b91-884e-0af06b2e0209/lg/webp/corpvisualmulti-centroestivo@2x
+split	https://www.media.poste.it/6fa7d330-2753-4028-acb6-18e6226e1856/lg/webp/corpcontentevidence-casinaparcofluvialeingresso@2x

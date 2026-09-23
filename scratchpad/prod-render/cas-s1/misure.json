@@ -1,0 +1,106 @@
+[
+ {
+  "nome": "casina-poste",
+  "url": "https://www.posteitaliane.it/it/azienda/casina-poste",
+  "larghezza": 375,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4463.8906,
+  "header": 0,
+  "main": 3662.5625,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   40,
+   32,
+   8,
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 487.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 425.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 475.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual section-context",
+    "h": 800
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 583.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg section-split bg-neutral",
+    "h": 770.0313
+   }
+  ]
+ },
+ {
+  "nome": "casina-poste",
+  "url": "https://www.posteitaliane.it/it/azienda/casina-poste",
+  "larghezza": 1024,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3290.8281,
+  "header": 0,
+  "main": 2748.0313,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24,
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 199.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 412
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual section-context",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 501.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg section-split bg-neutral",
+    "h": 597.5
+   }
+  ]
+ }
+]

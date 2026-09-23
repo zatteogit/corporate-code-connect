@@ -1133,6 +1133,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   delle card di «Polis» ne hanno: `\u00a0\u2028` in testa al TEXT, e la nota dopo un `\u2028` con lo stile a
   range (14/400/21). È la stessa regola dell'HTML grezzo: una card una riga più bassa a ogni tela si guarda nel
   sorgente, non nella metrica.
+- **Una foto che il CSS non dichiara `cover` non si riempie con `FILL`.** Sotto md l'intro fotografica della
+  produzione mette l'`img` a **misura naturale** (768×300), assoluta e centrata, e la scatola da 220 la
+  ritaglia: si vede la fascia centrale, non la foto ridotta. In Figma `scaleMode: 'CROP'` con
+  `imageTransform = [[W/768, 0, sinistra/768], [0, 220/300, 40/300]]`, dove `sinistra` è quanto l'`img` esce a
+  sinistra della tela (dal DOM). Prima di scegliere il modo di riempimento si leggono `object-fit`, `position`,
+  `width` e `left` dell'`img`.
+- **Il `slidesPerView` della produzione ha un quarto profilo**: **1·3·3·3** («In evidenza» di «Casina Poste»,
+  `data-slides-per-view-md=3`), con 216 a 834 invece dei 336 del profilo 1·2·3·3. Il profilo si legge dagli
+  attributi `data-slides-per-view-*` della `section`, non dalla fascia da cui si clona.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

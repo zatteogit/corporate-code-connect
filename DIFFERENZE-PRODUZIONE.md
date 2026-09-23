@@ -662,3 +662,31 @@ d'impatto, e «L'evento di presentazione» (tre card con CTA «Leggi le ultime n
   **residuo**.
 - **Frecce del carosello** 38 contro 46 della produzione: −8 per fascia sotto lg (tre fasce a 375 e 744, due a
   834). **residuo nominato**.
+
+---
+
+# Casina Poste (`/it/azienda/casina-poste`)
+
+Sei fasce: intro fotografica col velo **chiaro** (`module-intro concept-photo module-overlay`, 470 a ogni
+tela da md) · prosa a tutta riga (`col-12 col-lg-12`) · carosello di due card (`col-lg-10 offset-lg-1`,
+2 per vista da md) · `section-visual` `mode-multi` a due riquadri · carosello «In evidenza» di tre card ·
+`section-split bg-neutral` «Contatti». Composta clonando i telai di «Polis» (header, prosa, due card), della
+Home (intro, «In evidenza») e di «Media» (visual, split) della stessa tela.
+
+- **Foto dell'intro sotto md**: non è `cover`. È l'`img` a **misura naturale** (768×300, la `@2x` da 1536×600),
+  `position: absolute` centrata e ritagliata dalla scatola da 220: si vede la fascia centrale della foto, non
+  la foto ridotta. In Figma `scaleMode: CROP` con la trasformazione calcolata (375: 48,8 % della larghezza a
+  partire dal 25,6 %; 744: 96,9 % dall'1,6 %; in verticale il 73,3 % dal 13,3 %). Da md è `cover`. **pagina**.
+- **«In evidenza» con tre slide da md** (`data-slides-per-view-md=3`): a 834 le card sono larghe **216**, non
+  336. Profilo nuovo, token `mod-cardset/carousel/slide-width/track-full/1-3-3-3` (351 · 516 · 216 · 296 ·
+  356 · 416). Da md tre card in tre slide: niente controlli. **token**.
+- **Abstract delle card** 16/24 (`body/body-small`) in entrambi i caroselli, come in «La nostra storia».
+- **CTA**: «Guarda il video» con `043a-video-library-m` in testa; nel visual «Guarda la mediagallery» e «Scopri
+  di più» con la **freccia in testa** (su «Media» la freccia era in coda); «Seguici su Instagram»
+  `btn-primary-accent` con la freccia in testa. **pagina**.
+- **Contatti**: `.content-evidence` col filetto sinistro `#03338F` da 2 e `padding: 8px 8px 8px 16px`, righe
+  separate da `<br>` (in Figma ` `), link sottolineati `#0047BB`, un `h3.heading.fw-medium.h2` «Orari»
+  28/500/36,4 `#03338F` con 48 sopra e 24 sotto. Immagine **1392:716** (non 16:9), a sinistra da lg e sotto
+  il titolo sotto lg. Fondo `#F5F5F7` (su «Media» era `bg-primary-light`). **pagina**.
+- **Frecce del carosello** 38 contro 46: −8 per carosello sotto md (due caroselli). **residuo nominato**.
+- **Icone social del footer** nell'ordine della Home di produzione: residuo già nominato sopra.

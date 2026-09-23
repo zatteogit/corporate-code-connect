@@ -3029,3 +3029,15 @@ dell'intestazione spenta compensavano un `FILL` messo sulla card sbagliata: due 
 e 1024. Scarti di `main` entro ±2 da lg, −24 sotto (le frecce). CODA 4.327.
 
 **Prossimo passo**: Casina Poste (`/it/azienda/casina-poste`), l'ultima pagina di `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Casina Poste» alle sei tele
+
+Ultima pagina del piano. Sei fasce composte da telai già collaudati (Polis, Home, Media) e riempite coi
+contenuti di produzione. Tre scarti da capire, tutti chiusi: il carosello «In evidenza» ha tre slide da md
+(token nuovo `track-full/1-3-3-3`), l'immagine dei contatti è 1392:716 e non 16:9, e la foto dell'intro sotto
+md è un `img` a misura naturale, non un `cover`. Scarti di `main` entro ±1 da md, −17 sotto (le frecce di due
+caroselli). CODA 4.328.
+
+**Prossimo passo**: il piano delle pagine di produzione è chiuso (`PIANO-PAGINE-PRODUZIONE.md`). Restano i
+residui nominati — frecce del carosello 38/46, pittogrammi di `media.poste.it`, ordine delle icone social del
+footer — e la decisione dell'utente su cosa portare in library (timeline con immagine, card-icon con nota).
