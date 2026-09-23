@@ -428,7 +428,8 @@ due `ul.list-file` (link XLS). Tutto è kit, tranne:
 - **Titolo senza sottotitolo**: il `margin-bottom: 8` dell'`h2` resta dentro la colonna (con il
   sottotitolo collassava col suo `mt-3`). Sotto lg la colonna porta 8 sotto il titolo, come nelle pagine
   dei manager. **pagina**.
-- **Link della `list-file` sottolineati** (`#0047BB`, `text-decoration: underline`); nella `list-file` del
-  kit (`foglia-customerexp`) il link è composto senza sottolineatura. **pagina**, da verificare sul kit.
+- ~~Link della `list-file` sottolineati~~: **non è una differenza**. Il kit rende lo stesso (`underline`,
+  `#0047BB`, misurato su `foglia-customerexp`); erano i 12 link dei telai del kit a essere composti senza
+  sottolineatura, corretti (CODA 4.316).
 - **Residuo nominato**: ogni voce della `list-file` è un TEXT da 25,19 che Figma arrotonda a 26: +0,81 a
   voce, **+1,62** sulla fascia.
