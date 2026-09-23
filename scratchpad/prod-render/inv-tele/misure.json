@@ -1,0 +1,386 @@
+[
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 375,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 6096.9063,
+  "header": 0,
+  "main": 5295.5781,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   32,
+   8,
+   32,
+   8,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 570.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 834.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 656.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 595.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 604.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 846.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 425.6094
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 561.9688
+   }
+  ]
+ },
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 744,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5805.9688,
+  "header": 0,
+  "main": 5055.2344,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   32,
+   8,
+   32,
+   8,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 533.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 834.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 538.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 559.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 574.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 742.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 421.6094
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 650.8438
+   }
+  ]
+ },
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 834,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5878.8594,
+  "header": 0,
+  "main": 5136.9219,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   48,
+   24,
+   48,
+   24,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 834.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 554.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 566
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 582.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 846.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 397.6094
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 525.5313
+   }
+  ]
+ },
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 1024,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5790.5938,
+  "header": 0,
+  "main": 5247.7969,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   48,
+   24,
+   48,
+   24,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 808.1563
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 653.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 376
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 506.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 768.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 826.0156
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 479.4063
+   }
+  ]
+ },
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 1280,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5623,
+  "header": 0,
+  "main": 5104.2031,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   48,
+   24,
+   48,
+   24,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 638.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 598.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 376
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 550.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 750.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 850.0156
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 510.7813
+   }
+  ]
+ },
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 1920,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5578.7813,
+  "header": 0,
+  "main": 5059.9844,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   48,
+   24,
+   48,
+   24,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 638.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 546.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 376
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 550.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 724.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 850.0156
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 544.5625
+   }
+  ]
+ }
+]

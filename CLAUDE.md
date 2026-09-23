@@ -1064,6 +1064,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `data-pi-overlay` e `data-bs-theme` (`prod.mjs --attr=data-pi-overlay,data-bs-theme`). Una fascia
   clonata da un'altra pagina si porta dietro il modo di `Theme` appuntato: «Bilanci e relazioni»
   era blu scuro con le card bianche su bianco.
+- **Un'immagine caricata in WebP entra nel file ma non si vede**: `upload_assets` risponde con un
+  `imageHash` e il fill si scrive, ma la tela e lo scatto restano vuoti. Si converte in JPG prima di
+  caricare (le foto di `media.poste.it` arrivano in WebP).
+- **Il pareggio delle card della produzione prende il massimo su tutte le slide**, anche quelle fuori
+  vista: l'altezza non si ricava dalle card visibili, si legge per tela (`prod.mjs`). Sotto md il
+  pareggio è spento, ma la traccia resta alta quanto la card più alta della fila.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

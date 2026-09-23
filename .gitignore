@@ -60,3 +60,5 @@ scratchpad/prod-render/home-foto/*.jpg
 scratchpad/prod-render/**/*.png
 scratchpad/prod-render/*.png
 scratchpad/prod-render/home-foto/*.webp
+scratchpad/prod-render/inv-foto/*.jpg
+scratchpad/prod-render/inv-foto/*.webp

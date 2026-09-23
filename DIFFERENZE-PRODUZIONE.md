@@ -139,3 +139,70 @@ dichiara una regola morta (v. `SEGNALAZIONI-KIT.md`).
 | Link in fondo | 14/21, sottolineati | 16/24 | pagina |
 | Stacco badge → testi, sotto lg | 16 (`mb-3`) | 24 (`row g-4`) | pagina |
 | Badge dei partner | tre: due Webranking e Top Employer | due immagini nel markup: `webranking-badge` e `top-employer-badge` | pagina |
+
+---
+
+# Investitori (`/it/investitori`)
+
+Otto fasce: intro fotografica · widget PST · comunicati price sensitive · risultati (`section-split`) ·
+bilanci e relazioni (`swiper-tab`) · calendario finanziario · highlight 2025 · per saperne di più.
+Intro, calendario e footer sono quelli della Home: valgono le voci sopra.
+
+## Widget PST
+
+- Qui il widget ha un titolo sopra l'iframe («Poste Italiane - PST», `h2` 28/500 centrato, `mb` 8) e
+  una CTA sotto, «Approfondisci» (`btn-secondary btn-sm`, freccia a sinistra, 24 di stacco).
+  Sulla Home non ci sono. In Figma: TEXT e `.atom-button` aggiunti nella colonna. **pagina**.
+- L'iframe è alto 689,97 sotto lg, 663,56 a lg e 493,59 da xl. **residuo**, come sulla Home.
+
+## Risultati (`section-split`)
+
+- Classe della produzione, assente dal kit (il kit ha `section-spit`). Due colonne da lg: a sinistra
+  titolo e `.content-evidence`, **centrati in verticale** (`justify-content-center`); a destra due card.
+- I bottoni delle card sono `btn-secondary btn-sm` con l'icona **a destra** (`flex-row-reverse`):
+  «Scarica» con `017a-file-download-m`, «Ascolta» con `056a-play-arrow-m`. Sulla Home le card
+  simili hanno un `btn-link` con l'icona a sinistra. **pagina**.
+- Il `.card-title` qui ha `margin-bottom: 16` (sulle card dei comunicati è 0). **pagina**.
+
+## Bilanci e relazioni (`swiper-tab`)
+
+- Carosello a slide **verticali**: ogni slide è una colonna di due card. Due slide per vista da md,
+  una sotto md. Traccia `bg-track-over`: parte dal bordo alto della `.swiper` (niente rientro di 40
+  in cima) e rientra di 40 in fondo.
+- È `col-lg-10 offset-lg-1` **solo da lg** (traccia 824 · 974 · 1124); sotto lg è a tutta riga.
+  In Figma: token `mod-cardset/carousel/slide-width/track-lg-10/1-1-2-2` (351 · 516 · 336 · 376 · 451 · 526).
+- Il titolo ha `mb-4 mb-lg-0`: 24 in più fra titolo e traccia **sotto lg**. **pagina** (`paddingBottom` 24
+  sull'istanza di `comp-intestazione-fascia` a 375, 744 e 834).
+- Il corpo della card ha un `card-wrap mb-3` **vuoto** sopra il titolo: il titolo parte a 32 dal bordo
+  invece di 16. **pagina** (`paddingTop` 16 sul `body`).
+- Da md in su le card sono **pareggiate** col JavaScript (154 da lg, 180 a md); sotto md no. In Figma
+  altezza `FIXED` da md in su, `HUG` sotto. **pagina**.
+- Controlli: solo la CTA «Approfondisci» (`btn-primary`) da md; sotto md CTA più frecce, come gli
+  altri caroselli.
+
+## Card dei comunicati price sensitive
+
+- Stessa card della Home. Il pareggio col JavaScript prende il massimo su **tutte** le 14 slide,
+  quindi l'altezza non si deduce dalle tre in vista: 471 a lg, 372 a md e xl, 320 a xxl. Sotto md
+  niente pareggio, ma la traccia è alta quanto la card più alta della fila (294 a 744, 372 a 375).
+  In Figma: una card `FIXED` a quell'altezza, le altre in `FILL`. **pagina**.
+- A md e da xl la seconda card è larga quanto il contenuto (308,38), come sulla Home. In Figma resta
+  larga quanto la slide, come si è deciso per la Home.
+- La data va a capo in due righe da 22,4 (44,78); in Figma la riga è 24. Non cambia l'altezza della
+  card, che è pareggiata. **residuo**.
+
+## Highlight 2025
+
+- Da lg è una **griglia** 3×3 dentro la traccia (`swiper-grid`, nessun controllo); sotto lg è un
+  carosello a una riga con le frecce (due slide per vista a md, una sotto md).
+- La card è la `card-icon` degli highlight della Home, con `max-width: 378` (a 744 è 378 dentro una
+  slide da 516, centrata).
+- In Figma: da lg la `.swiper` è un `WRAP` largo quanto la traccia; sotto lg `NO_WRAP` con clip e le
+  slide fuori vista nascoste. I pittogrammi restano segnaposto. **residuo**.
+
+## Per saperne di più
+
+- Carosello a traccia piena (non `col-lg-10` come lo `swiper-fascia` della Home), tre card reattive
+  senza abstract, niente controlli da lg.
+- Le foto sono in un solo formato (`/lg/`): le varianti `/md/` e `/sm/` rispondono 403, quindi qui non
+  c'è art direction.

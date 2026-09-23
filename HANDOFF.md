@@ -2852,3 +2852,13 @@ col nero della library di illustrazioni). CODA 4.307.
 **Prossimo passo**: «Investitori» (`/it/investitori`), con lo stesso metodo — misura della
 produzione alle sei tele, composizione a 1024, poi le altre tele.
 
+
+## 23/09 — «Investitori» alle sei tele
+
+Composta con lo stesso metodo della Home: misura della produzione, 1024 per primo, poi le altre tele
+clonate dalla più vicina, con intro e footer presi dalla Home della stessa tela. Tre fasce nuove
+(bilanci a slide verticali, highlight a griglia 3×3 da lg e carosello sotto, «Per saperne di più» a
+traccia piena), due token nuovi. Tutte le fasce entro i residui già nominati (widget PST, frecce
+38/46, calendario ±4), CODA 4.308; le differenze dalla Home e dal kit in `DIFFERENZE-PRODUZIONE.md`.
+
+**Prossimo passo**: la pagina successiva di `PIANO-PAGINE-PRODUZIONE.md`.
