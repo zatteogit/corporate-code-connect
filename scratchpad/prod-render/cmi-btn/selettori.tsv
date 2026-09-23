@@ -1,0 +1,7 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+comunicati-indice	744	main > section:nth-of-type(2) a.btn	0	a	btn btn-sm btn-secondary btn-icon flex-row-reverse	371.75	38	186.125	774	Vai ai Documenti e ai Comunicati Stampa
+comunicati-indice	744	main > section:nth-of-type(3) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	516	50	114	876	
+comunicati-indice	834	main > section:nth-of-type(2) a.btn	0	a	btn btn-sm btn-secondary btn-icon flex-row-reverse	371.75	38	231.125	789.5938	Vai ai Documenti e ai Comunicati Stampa
+comunicati-indice	834	main > section:nth-of-type(3) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	696	50	69	923.5938	
+comunicati-indice	1280	main > section:nth-of-type(2) a.btn	0	a	btn btn-sm btn-secondary btn-icon flex-row-reverse	371.75	38	177	754.8125	Vai ai Documenti e ai Comunicati Stampa
+comunicati-indice	1280	main > section:nth-of-type(3) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	926	50	177	888.8125	

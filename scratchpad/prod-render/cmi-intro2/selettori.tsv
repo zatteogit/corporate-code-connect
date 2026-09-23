@@ -1,0 +1,13 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+comunicati-indice	375	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	0	div	container	375	338.2969	0	128	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	1	div	row	375	338.2969	0	128	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	2	div	col-lg-4	375	104.7813	0	128	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	3	div	module-wrap	351	104.7813	12	128	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	4	div	module	351	104.7813	12	128	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	5	div	row	375	0	0	128	Media
+comunicati-indice	834	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	0	div	container	720	456.7813	57	140	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	834	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	1	div	row	720	456.7813	57	140	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	834	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	2	div	col-lg-4	720	83.7813	57	140	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	834	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	3	div	module-wrap	696	83.7813	69	140	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	834	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	4	div	module	696	83.7813	69	140	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	834	main > section:nth-of-type(1) .section-wrap *:not(path):not(svg):not(use):not(source)	5	div	row	720	0	57	140	Media

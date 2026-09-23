@@ -1,0 +1,15 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	0	div	row	375	0	0	128	Media
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	1	div	col-12	375	0	0	128	Media
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	2	nav		351	0	12	128	Media
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	3	ol	breadcrumb d-none d-lg-block breadcrumb-lg-trim-a	0	0	0	0	Media
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	4	li		0	0	0	0	Media
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	5	a		0	0	0	0	Media
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	6	span	icon	0	0	0	0	
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	7	span		0	0	0	0	Media
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	8	div	row	375	104.7813	0	128	Comunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	9	div	col-12	375	104.7813	0	128	Comunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	10	div	module-heading	351	104.7813	12	128	Comunicati StampaLe comunicazioni ufficiali di Poste Italiane
+comunicati-indice	375	main > section:nth-of-type(1) .module *:not(path):not(svg):not(use)	11	h2	heading	351	36.4063	12	128	Comunicati Stampa
+comunicati-indice	375	main > section:nth-of-type(1) picture	0	picture		374.9844	20	0	353.9063	
+comunicati-indice	375	main > section:nth-of-type(1) .section-wrap	0	div	section-wrap	375	370.2969	0	96	MediaComunicati StampaLe comunicazioni ufficiali di Poste Italiane

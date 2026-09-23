@@ -1098,6 +1098,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   da lg dei telai avevano l'intestazione legata a `global/default-spacer` (32) mentre il componente dice
   `BS/spacer/4` (24): la CTA stava 8 più in basso su nove telai e nessuna altezza lo mostrava, perché la
   foto a misura fissa detta l'intro. Si censisce `boundVariables` sulle **istanze**, non sulla variante.
+- **Un `d-flex` della produzione cambia l'interlinea di uno `span`.** Nel kit la `span.card-date` è in linea e
+  la riga la detta il blocco (24); in produzione il suo `card-wrap` è `d-flex`, lo `span` diventa un blocco e
+  vale la sua `line-height: 1.4` (**22,39**). Stessa classe, stesso CSS, riga diversa: prima di correggere
+  un'interlinea, guardare il `display` del **genitore** nel markup di quella pagina.
+- **Il `paddingBottom` di una variante sopravvive al cambio di variante come override.** Portando le card del
+  kit da `margin=none` (32 sotto) a `margin=default` (16) l'istanza è rimasta a 32: dopo un `setProperties` su un
+  asse che cambia padding, rileggere i padding sull'istanza.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

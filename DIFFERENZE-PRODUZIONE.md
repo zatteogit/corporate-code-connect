@@ -475,3 +475,40 @@ filtri, risultati (vuoti senza query). Il corpo è montato col JavaScript: vale 
   «+» a destra, alta 46. In Figma è una barra composta (`dettaglio/option` dalla library esterna). **pagina**.
 - Dopo il pannello c'è il `mb-5` (32) prima della `section` dei risultati, vuota: in Figma è il
   `paddingBottom` della fascia.
+
+---
+
+# Comunicati stampa, indice (`/it/media/comunicati`)
+
+È la pagina `comunicati` del kit con tre differenze vistose: intro boxed con foto (il kit ha l'intro
+fotografica), una fascia `bg-primary-light` con una notizia in evidenza, e i comunicati veri (7 di settembre,
+3 di agosto) in card con l'ombra, più la paginazione. Il corpo è montato con Angular (`app-card`): vale solo il DOM.
+
+- **Fascia in evidenza**: `section-context section-bg bg-primary-light` (`#EEF0FF`, `colors/primary/95`) con
+  titolo `h2 fw-medium` a sinistra con barretta e `btn-sm btn-secondary` con freccia in coda, centrato sotto lg e
+  a sinistra da lg. A 375 il bottone è largo quanto la colonna e l'etichetta **sborda** a sinistra («ai ai
+  Documenti…»): in Figma l'etichetta ci sta. **pagina** (lo sbordo è un difetto della produzione).
+- **Ricerca**: lo stesso `input-search` con bordo intero e `rounded-5` di glossario e cerca, e in più la **lente**
+  (`btn-primary` tondo) dove il kit e `comp-input-search` hanno la freccia `001b`. Stesso residuo nominato.
+- **Pillole dei filtri**: cinque `btn-sm btn-secondary` («Filtri» con l'icona dei cursori, «Ultimi 12 mesi»,
+  «2026», «2025», «2024»), nessuna attiva. Il kit ne ha quattro e la prima piena. A xs e sm stanno a sinistra e a
+  375 **escono** dalla colonna (466 di contenuto su 351): in Figma la riga ha il clip; da md sono centrate.
+  **pagina**.
+- **Titolo del mese** `h2 heading fw-bold` (700, `heading/heading-2`): lo stesso del kit.
+- **Card** `comp-card-simple-text` `elevation=default` (bianca, raggio 16, ombra) invece della `elevation=none`
+  del kit, 32 fra l'una e l'altra (il kit 24). Anatomia 16 · data · 16 · titolo · 16 · testo · 16 · CTA · 16.
+  Tre differenze di markup:
+  - la data sta in un `card-wrap mb-3 d-flex`: il **flex** fa della `span.card-date` un blocco e la sua
+    `line-height: 1.4` (`core.css:17797`) conta, quindi la riga è **22,39**, non i 24 del kit (dove lo `span` è
+    in linea e la riga la detta il blocco). Con il `tag-dot` «Price sensitive» accanto torna 24. In Figma
+    `lineHeight` 22,4 px sulla data delle card senza tag;
+  - `p.card-text.card-text-ellipsis` taglia a **4 righe** con i puntini: la classe nel kit **non c'è**, e il testo
+    arriva già accorciato dal server («…»). In Figma `maxLines: 4` con troncamento `ENDING`;
+  - i CTA sono «Scopri di più» (freccia in testa) e «Scarica» (download in testa), `btn-sm btn-link` a 24 l'uno
+    dall'altro; la prima card non ha «Scarica», la sesta non ha il testo.
+- **Paginazione** `ul.pagination.custom-pagination`: tondi da 38 a passo 51, testo 16/500, « e ‹ disabilitati
+  `#C6C6C9`, la pagina attiva piena `#03338F` col testo bianco, le altre blu. Cinque pagine da sm, tre a xs. Il kit
+  non ha paginazione e la library non ha un componente: in Figma è composta a mano. **pagina**, da portare in
+  library se torna su altre pagine.
+- **Foto dell'intro a sm e md**: 32 sotto la foto, perché la fascia dopo è una `section-bg` (la regola
+  `:has(+ .section-bg)` già vista su `foglia-customerexp`). Sull'istanza, non sul componente.

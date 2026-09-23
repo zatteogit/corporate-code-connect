@@ -1,0 +1,11 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@src	@srcset
+comunicati-indice	1024	main > section:nth-of-type(1) img	0	img		912	390	351.9844	140		https://www.media.poste.it/c8725236-766f-43e7-8b73-e59164c0e4d8/lg/webp/corpmoduleintrobox-l-comunicatistampa@2x	
+comunicati-indice	1024	main > section:nth-of-type(1) source	0	source		0	0	351.9844	140			https://www.media.poste.it/c8725236-766f-43e7-8b73-e59164c0e4d8/sm/webp/corpmoduleintrobox-s-comunicatistampa@2x 2x
+comunicati-indice	1024	main > section:nth-of-type(1) source	1	source		0	0	351.9844	140			https://www.media.poste.it/c8725236-766f-43e7-8b73-e59164c0e4d8/sm/webp/corpmoduleintrobox-s-comunicatistampa@1x 1x
+comunicati-indice	1024	main > section:nth-of-type(1) source	2	source		0	0	351.9844	140			https://www.media.poste.it/c8725236-766f-43e7-8b73-e59164c0e4d8/sm/jpeg/corpmoduleintrobox-s-comunicatistampa@1x 1x
+comunicati-indice	1024	main > section:nth-of-type(1) source	3	source		0	0	351.9844	140			https://www.media.poste.it/c8725236-766f-43e7-8b73-e59164c0e4d8/md/webp/corpmoduleintrobox-m-comunicatistampa@2x 2x
+comunicati-indice	1024	main > section:nth-of-type(1) source	4	source		0	0	351.9844	140			https://www.media.poste.it/c8725236-766f-43e7-8b73-e59164c0e4d8/md/webp/corpmoduleintrobox-m-comunicatistampa@1x 1x
+comunicati-indice	1024	main > section:nth-of-type(1) source	5	source		0	0	351.9844	140			https://www.media.poste.it/c8725236-766f-43e7-8b73-e59164c0e4d8/md/jpeg/corpmoduleintrobox-m-comunicatistampa@1x 1x
+comunicati-indice	1024	main > section:nth-of-type(1) h1	0	h1	visually-hidden	1	1	-1	107	Comunicati		
+comunicati-indice	1024	main > section:nth-of-type(1) p										
+comunicati-indice	1024	main > section:nth-of-type(1) .breadcrumb li	0	li		69.7969	24	44	140	Media		

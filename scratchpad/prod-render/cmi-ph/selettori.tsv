@@ -1,0 +1,2 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@placeholder	@aria-label
+comunicati-indice	1024	main > section:nth-of-type(3) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	776	50	123.9844	888.8125		Cerca tra i comunicati	Cerca tra i comunicati

@@ -2950,3 +2950,14 @@ a tutte le tele. CODA 4.318.
 **Prossimo passo**: comunicati (indice `/it/media/comunicati` e foglia), poi calendario finanziario, eventi,
 presentazioni, bilanci e relazioni, trend di mercato, la nostra storia, Polis, Casina Poste — secondo
 `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Comunicati stampa» (indice) alle sei tele
+
+Intro boxed dal database finanziario, fascia blu con la notizia in evidenza, ricerca, pillole, dieci card
+vere e paginazione composta. Le card tornano al pixel a 1024 (la data a 22,4 dove manca il tag: in
+produzione il `card-wrap` è flex). Fasce entro 1,8 a ogni tela salvo l'elenco a −5,12 (arrotondamento di
+dieci card e due titoli). CODA 4.319.
+
+**Prossimo passo**: la foglia di un comunicato (`/it/comunicati-stampa/benetton-group-17-04-2026`), poi
+calendario finanziario, eventi, presentazioni, bilanci e relazioni, trend di mercato, la nostra storia,
+Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
