@@ -2843,3 +2843,12 @@ quanto la più alta della fila. Footer riportato al contenuto di produzione.
 **Prossimo passo**: `home @375`, poi riordinare le tele nella sezione (375 · 744 · 834 · 1024 ·
 1280 · 1920).
 
+## 23/09 — la Home a 375: Home chiusa
+
+La Home di produzione è composta alle sei tele, tutte entro i residui nominati (widget PST, frecce
+38/46, arrotondamenti). Trovato e corretto un difetto di `.atom-card-carousel-controls` (24 frecce
+col nero della library di illustrazioni). CODA 4.307.
+
+**Prossimo passo**: «Investitori» (`/it/investitori`), con lo stesso metodo — misura della
+produzione alle sei tele, composizione a 1024, poi le altre tele.
+

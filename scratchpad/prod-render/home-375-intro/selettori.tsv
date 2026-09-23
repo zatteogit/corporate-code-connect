@@ -1,0 +1,7 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	font-size	line-height
+home	375	main > section:nth-of-type(1) .section-wrap	0	div	section-wrap	375	596.4063	0	96	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.Sc	32px 0px 0px	0px	16px	24px
+home	375	main > section:nth-of-type(1) .module-wrap	0	div	module-wrap pb-5 py-md-5	351	344.4063	12	128	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.Sc	0px 0px 32px	0px	16px	24px
+home	375	main > section:nth-of-type(1) h1	0	h1	heading h2	351	182.0313	12	128	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)	0px	0px 0px 8px	28px	36.4px
+home	375	main > section:nth-of-type(1) .content	0	div	content mt-3	351	52.375	12	326.0313	L'OPAS è riaperta ed è ancora più vantaggiosa.	0px	16px 0px 0px	18px	25.2px
+home	375	main > section:nth-of-type(1) .btn	0	a	btn btn-sm btn-primary	123.9688	38	12	402.4063	Scopri di più	6px 12px	0px	16px	24px
+home	375	main > section:nth-of-type(1) .img-module	0	div	img-module	351	220	12	472.4063		0px	0px	16px	24px
