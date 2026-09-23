@@ -102,3 +102,51 @@ dire «ricostruita col kit»: si ricostruisce con quello che la library ha, e il
 
 Le tele restano le sei di progetto (375 · 744 · 834 · 1024 · 1280 · 1920), non le sette vecchie
 del main.
+
+## 5 · La sonda della produzione
+
+`tools/gate/prod.mjs` — stesso protocollo di `scatta_pagine.mjs`, su URL veri.
+
+```bash
+node tools/gate/prod.mjs --pagine=home                      # sei tele, misure + scatti
+node tools/gate/prod.mjs --pagine=home --larghezze=1024 --solo-misure
+node tools/gate/prod.mjs --url=https://… --nome=prova
+```
+
+Tre cose che sono costate una prova ciascuna, e che restano nel codice:
+
+- **Chromium non vede la CA del proxy.** Parte con un profilo temporaneo, quindi lo store
+  NSS di `$HOME/.pki/nssdb` non lo legge e ogni `goto` muore con
+  `ERR_CERT_AUTHORITY_INVALID`. Non si spegne la verifica: si **appunta** la chiave pubblica
+  della CA del proxy con `--ignore-certificate-errors-spki-list`, che accetta quella e solo
+  quella.
+- **`networkidle` non scatta mai** sul sito vero — analytics e long-polling tengono la rete
+  sveglia, e la navigazione va in timeout. Si aspetta il `load` e poi si dà tempo al JS di
+  montare (`--attesa`, 4000 ms).
+- **Il banner dei cookie è `.content-alert-browser`** (più `#trustarc-banner-overlay`), ed è
+  `position: fixed`: non entra nelle altezze — la somma delle fasce più gli stacchi fa
+  `main` al centesimo, con e senza — ma copre due fasce negli scatti. Si **toglie dal DOM**
+  invece di cliccare «Accetta» o «Non accetto»: cliccare manderebbe un consenso vero al sito,
+  e una sonda non deve avere effetti fuori dal proprio container.
+
+## 6 · La Home misurata (20/09)
+
+| tela | altezza | fasce |
+|---|---|---|
+| 375 | 7847,47 | 11 |
+| 744 | 7488,50 | 11 |
+| 834 | 7065,97 | 11 |
+| 1024 | 6318,31 | 11 |
+| 1280 | 6106,16 | 11 |
+| 1920 | 6006,97 | 11 |
+
+**Undici** fasce, non le nove del sorgente: due le monta il JavaScript.
+
+⚠ **Il ritmo della Home è già tutto nei token che abbiamo.** Gli stacchi misurati sono
+`8 · 64 · 8 · 40 · 32 · 8 · 32 · 8 · 32 · 8` a 375 e `24 · 96 · 24 · 72 · 48 · 24 · 48 · 24 ·
+48 · 24` da 834: cioè, nell'ordine, `…-before-track` · `…-double` · `…-before-track` ·
+`…-double-before-track` · `page/section-gap` · `…-before-track` · `section-gap` ·
+`…-before-track` · `section-gap` · `…-before-track`. Nessun numero nuovo.
+
+E il `<header>` misura **0**: in produzione è `.sticky-wrap`, `position: fixed` — l'altezza
+la fa il `padding-top` del body, esattamente come in Figma.
