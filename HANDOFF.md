@@ -2609,3 +2609,51 @@ Esito: telai entro 20 dal kit da **13** a **26** su 54, entro 10 da 5 a **17**, 
 il rapporto bloccato di CODA 4.57) · `menu` e `foglia-manager` a 744/834 (+40) ·
 `foglia-educazione-finanziaria` (+30) · `comunicati`, che in Figma ha **quattro** fasce dove il
 kit ne ha tre. Il resto è sotto i 20.
+
+## 23/09 — l'intro boxed, la briciola e il tag: due difetti di padding, metà del divario
+
+Terzo giro sui 54 telai, sempre scomponendo la fascia invece di guardare il totale. I due
+difetti trovati sono **tutti e due un padding verticale che il kit non dichiara**, e tutti e
+due invisibili sulla main.
+
+**1. Il `.section-wrap` dell'intro boxed.** Il kit dichiara, senza condizioni,
+`main .section.section-module .section-wrap { padding-top: 2rem; padding-bottom: 0 }`, e solo
+**da lg** `.concept-boxed` aggiunge `padding-bottom: 2rem` (più `min-height: 25rem`). In Figma
+il `wrap` di `.atom-intro-boxed-element` portava 32 sotto anche a sm e md, legato a
+`global/default-spacer`. Slegato e azzerato sulle sei varianti `breakpoint=xs|sm|md`; le tre
+`lg` restano a 32.
+
+**2. Il padding verticale di `.atom-pill`.** Tre varianti su quattro legavano
+`paddingTop`/`paddingBottom` a `BS/spacer/1` (4), e su due il kit dichiara zero:
+
+| variante | cos'è nel kit | altezza kit | era |
+|---|---|---|---|
+| `type=crumb` | `.breadcrumb li a` | 24 | 32 |
+| `type=tag` | `.tag.tag-dot` | 24 | 32 |
+| `type=default` | `.tag` / `.tag-pill` | 32 | 32 ✓ |
+| `type=badge` | badge | 34 | 34 ✓ |
+
+⚠ La prima ipotesi sul tag era sbagliata: *«manca una variante `tag-dot`»*. Non mancava. La
+variante `type=tag` ha già il pallino (un `ELLIPSE` 8×8 `#00297A` dentro un wrap da 8, con gap
+6 → i 14 di `padding-left` del kit), il fondo invisibile e il testo `#00297A`: è `tag-dot` col
+nome sbagliato, e `type=default` è il tag pieno. **Prima di aggiungere una variante si guarda
+cosa contiene quella che c'è.** Il censimento sul kit dice che nelle dieci pagine i `.tag`
+sono 21 e **tutti** `tag-dot`: nessun tag pieno, quindi nessuna controindicazione.
+
+### Esito
+
+| soglia | prima | dopo |
+|---|---|---|
+| entro 5 | 8 | **37** |
+| entro 10 | 17 | **38** |
+| entro 20 | 26 | **44** |
+| somma degli scarti | 1346,8 | **1101,1** |
+
+`foglia-manager` e `menu` chiudono a +0,24…+1,36 su tutte e sei le tele; `comunicati` a
+−1,2…−2,3; `foglia-educazione-finanziaria` a −3,5…+2,9.
+
+### Cosa resta, nominato
+
+`sub-investitori` (+230 · +199 · −134 · −127 · −58 · +19: il caso `mod-infografica`, l'unico
+con una struttura diversa per tela) · `foglia-customerexp` (+16…+18 costante, +53 a 1280) ·
+`foglia-comunicati` (−28 sotto lg, +4,9 da lg) · `sub-sostenibilita @375` (+33,5).

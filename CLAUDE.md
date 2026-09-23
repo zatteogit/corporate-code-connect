@@ -1008,6 +1008,21 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   hanno portato i telai entro 20 da 13 a 26 su 54, e il massimo da 302 a 238. Prima di
   correggere una fascia, guardare se lo stesso numero torna su pagine diverse: se torna, il
   difetto è nel componente.
+- **`.section-wrap` di un `.section-module` ha `padding-top: 2rem` e `padding-bottom: 0`**, senza
+  condizioni; solo **da lg** `.concept-boxed` aggiunge `padding-bottom: 2rem` e `min-height: 25rem`.
+  Un'intro boxed con 32 sotto anche a sm e md è +32 per telaio, e sulla main non si vede
+  perché il padding è legato a una variabile costante.
+- **Le tre `.atom-pill` che modellano il kit sono già lì, con i nomi spostati**: `type=tag` è
+  **`.tag.tag-dot`** (fondo invisibile, pallino 8×8 `#00297A` in un wrap da 8 con gap 6 = i 14
+  di `padding-left`, alta **24**), `type=default` è **`.tag`/`.tag-pill`** (fondo `#E2E2E6`,
+  testo `#03338F`, `padding: 4px 6px`, alta **32**), `type=crumb` è il `li` della briciola
+  (alto **24**, `padding: 0`). Prima di aggiungere una variante, leggere cosa **contiene**
+  quella che c'è: qui il pallino c'era già, mancava solo di togliere i 4 di padding verticale.
+- **Nelle dieci pagine del kit i `.tag` sono 21 e tutti `tag-dot`**: nessun tag pieno. Un +8
+  per card nella riga `meta` è quasi sempre questo.
+- **Un padding legato a `BS/spacer/1` su un'etichetta è sospetto**: tre varianti di `.atom-pill`
+  su quattro lo portavano, e su due il kit dichiara `padding: 0`. Il binding «non cambia
+  geometria» vale per gli alias dello stesso primitivo, non per un valore che il kit non ha.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
