@@ -2961,3 +2961,13 @@ dieci card e due titoli). CODA 4.319.
 **Prossimo passo**: la foglia di un comunicato (`/it/comunicati-stampa/benetton-group-17-04-2026`), poi
 calendario finanziario, eventi, presentazioni, bilanci e relazioni, trend di mercato, la nostra storia,
 Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — Foglia di un comunicato alle sei tele
+
+`foglia-comunicati` del kit col titolo nell'intro e il corpo del comunicato Benetton (grassetti, link e
+`&nbsp;` presi dall'HTML). Entro 1,6 a ogni tela. Trovato e corretto un difetto dei telai del kit: da md i
+bottoni di condivisione stavano 24 sotto il punto giusto. CODA 4.320.
+
+**Prossimo passo**: calendario finanziario (`/it/investitori/calendario-finanziario`), poi eventi,
+presentazioni, bilanci e relazioni, trend di mercato, la nostra storia, Polis, Casina Poste — secondo
+`PIANO-PAGINE-PRODUZIONE.md`.

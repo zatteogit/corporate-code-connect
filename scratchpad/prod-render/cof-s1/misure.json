@@ -1,0 +1,142 @@
+[
+ {
+  "nome": "comunicato-foglia",
+  "url": "https://www.posteitaliane.it/it/comunicati-stampa/benetton-group-17-04-2026",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3578.8906,
+  "header": 0,
+  "main": 2777.5625,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro",
+    "h": 217.625
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2551.9375
+   }
+  ]
+ },
+ {
+  "nome": "comunicato-foglia",
+  "url": "https://www.posteitaliane.it/it/comunicati-stampa/benetton-group-17-04-2026",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2859.7656,
+  "header": 0,
+  "main": 2109.0313,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro",
+    "h": 181.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1919.8125
+   }
+  ]
+ },
+ {
+  "nome": "comunicato-foglia",
+  "url": "https://www.posteitaliane.it/it/comunicati-stampa/benetton-group-17-04-2026",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2412.6875,
+  "header": 0,
+  "main": 1670.75,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro",
+    "h": 155.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1491.5625
+   }
+  ]
+ },
+ {
+  "nome": "comunicato-foglia",
+  "url": "https://www.posteitaliane.it/it/comunicati-stampa/benetton-group-17-04-2026",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2036.4219,
+  "header": 0,
+  "main": 1493.625,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro",
+    "h": 155.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1314.4375
+   }
+  ]
+ },
+ {
+  "nome": "comunicato-foglia",
+  "url": "https://www.posteitaliane.it/it/comunicati-stampa/benetton-group-17-04-2026",
+  "larghezza": 1920,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1793.7031,
+  "header": 0,
+  "main": 1274.9063,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro",
+    "h": 113.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1137.3125
+   }
+  ]
+ }
+]

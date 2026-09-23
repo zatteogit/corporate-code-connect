@@ -512,3 +512,25 @@ fotografica), una fascia `bg-primary-light` con una notizia in evidenza, e i com
   library se torna su altre pagine.
 - **Foto dell'intro a sm e md**: 32 sotto la foto, perché la fascia dopo è una `section-bg` (la regola
   `:has(+ .section-bg)` già vista su `foglia-customerexp`). Sull'istanza, non sul componente.
+
+---
+
+# Comunicato stampa, foglia (`/it/comunicati-stampa/benetton-group-17-04-2026`)
+
+È la `foglia-comunicati` del kit, con il titolo spostato e senza le parti accessorie (tabella, nota, evento,
+contatti strutturati, carosello). Sorgente in `scratchpad/prod-render/cof-src/` (`cof_parse.py` → `cof-data.json`).
+
+- **Titolo nell'intro**: la produzione mette l'`h1.heading.h2.fw-medium` in una `section-module module-intro`
+  semplice (fondo `#f5f5f7` a ogni larghezza, 32 sopra e 32 sotto, nessuna briciola), 28/36,4 sotto md e
+  32/41,6 da md. Il kit lo tiene dentro la `content-heading` del corpo, sotto la data. In Figma: intro di «Cerca»
+  col titolo a **Medium** (override sul nodo: `heading/intro-title` è Bold, ed è quello del kit) e il fondo
+  `body/background/neutral` sull'istanza sotto lg. **pagina**.
+- **Data in maiuscolo**: `.content-heading .caption` è `text-transform: uppercase` in produzione; nel CSS del kit
+  la regola non c'è. In Figma il testo è scritto in maiuscolo (un `textCase` sul nodo staccherebbe lo stile).
+- **«Scarica PDF»** invece di «Scarica in PDF».
+- **Abstract** in un `h3.h4.fw-medium > p` (20/500/26, `#1A1C1E`) con i 24 del `p` in cima e i 24 del `h3` in
+  fondo; il kit ha un `.content > p` normale. Poi i `p` del corpo in una `.row` (24 fra l'uno e l'altro), un
+  `p.note` vuoto che lascia solo il suo margine, e cinque `p.col-xs-12.spacer-xs-top-20` di contatti (il primo
+  è un `&nbsp;`). **pagina**.
+- **I `&nbsp;` dell'HTML contano**: «2026 –&nbsp;**Accordo**» e «Group.&nbsp;**Nasce**» non vanno a capo lì;
+  con uno spazio normale Figma faceva una riga in meno a 375 (−25). Ripristinati nel TEXT.

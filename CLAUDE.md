@@ -1105,6 +1105,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il `paddingBottom` di una variante sopravvive al cambio di variante come override.** Portando le card del
   kit da `margin=none` (32 sotto) a `margin=default` (16) l'istanza è rimasta a 32: dopo un `setProperties` su un
   asse che cambia padding, rileggere i padding sull'istanza.
+- **Un `&nbsp;` dell'HTML di produzione decide un a capo.** «2026 –&nbsp;Accordo» con uno spazio normale
+  faceva a 375 una riga in meno del browser (−25). Quando si trascrive prosa, i `&nbsp;` si tengono (`\u00a0`).
+- **Un TEXT clonato e riscritto a più stili può restare più alto senza motivo**: unendo sei capoversi in un
+  clone del `p` del kit il TEXT misurava +16 rispetto allo stesso testo in un nodo nuovo, con tutte le
+  proprietà identiche, e il rastrello non si può passare (più segmenti). Si ricrea il nodo da zero
+  (`createText`) e si ricopiano i segmenti.
+- **Un fill legato a una variabile su un'istanza può renderizzare il colore statico.** Legato
+  `body/background/neutral` alla radice dell'intro con un colore di ripiego bianco, lo scatto restava bianco
+  benché `resolveForConsumer` desse `#F5F5F7`. Si scrive il paint col colore **già risolto** e poi lo si
+  lega; e si controlla il pixel dello scatto, non il binding.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
