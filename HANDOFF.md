@@ -2979,3 +2979,11 @@ briciola. Elenco +5,28 a ogni tela, tutto arrotondamento delle date. CODA 4.321.
 
 **Prossimo passo**: eventi (`/it/media/eventi`), poi presentazioni, bilanci e relazioni, trend di mercato,
 la nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Iniziative ed eventi» alle sei tele
+
+Terza pagina del widget dei comunicati: gruppi per anno, card col testo. Entro 3 a ogni tela salvo 744
+(−26,69: un titolo che il browser manda a capo e Figma no). CODA 4.322.
+
+**Prossimo passo**: presentazioni (`/it/investitori/presentazioni`), poi bilanci e relazioni, trend di
+mercato, la nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.

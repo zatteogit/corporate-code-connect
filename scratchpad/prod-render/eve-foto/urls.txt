@@ -1,0 +1,3 @@
+intro-s	https://www.media.poste.it/fb0fcc45-d8e0-4130-ba72-c9496acac012/sm/webp/corpmoduleintrobox-s-corporateuniversity@2x
+intro-m	https://www.media.poste.it/fb0fcc45-d8e0-4130-ba72-c9496acac012/md/webp/corpmoduleintrobox-m-corporateuniversity@2x
+intro-l	https://www.media.poste.it/fb0fcc45-d8e0-4130-ba72-c9496acac012/lg/webp/corpmoduleintrobox-l-corporateuniversity@2x

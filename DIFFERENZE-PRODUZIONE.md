@@ -548,3 +548,14 @@ fascia in evidenza: lo stacco dopo l'intro è la `section` normale (32/48).
 - **Card senza testo**: data (22,39, come nei comunicati: `card-wrap` flex), titolo, CTA «Scopri di più» e
   «Scarica» con l'icona **`013a-today-m`** (il calendario: scarica l'evento). L'«Assemblea Straordinaria» del
   18 giugno ha solo «Scarica». **pagina**.
+
+---
+
+# Iniziative ed eventi (`/it/media/eventi`)
+
+Stesso widget di comunicati e calendario: intro boxed con foto e **solo titolo** («Iniziative ed eventi»,
+niente sottotitolo né briciola), ricerca «Cerca fra gli eventi», pillole, tre gruppi per anno (2026: 4 ·
+2024: 5 · 2023: 1), paginazione a tre pagine a ogni larghezza.
+
+- **Card** con data, titolo, testo a 4 righe con i puntini (`card-text-ellipsis`) e il solo «Scopri di più».
+  Una data porta la città («Roma - 19 Giugno 2024»), le altre no. **pagina**.
