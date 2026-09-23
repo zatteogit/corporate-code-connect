@@ -393,3 +393,27 @@ Ogni fascia di card è una `col-10 col-md-12 col-lg-10` con dentro una riga di `
   un'altra struttura), quindi non c'è una regola del kit da citare. In Figma: `tgposte` spento
   sull'istanza in tutti i telai di produzione a 375 (sei ce l'avevano ancora, clonati da tele più larghe).
   **pagina**.
+
+---
+
+# Codice etico (`/it/governance/sistema-di-governance/codice-etico`)
+
+Tre fasce: intro `concept-boxed` con foto e CTA «Guarda il video» · «Principi e finalità» (testo e CTA PDF) ·
+«Ambiti e valori» (fisarmonica di otto voci, la prima aperta). Fra intro e contenuti c'è una `section` vuota
+col modale del video (alta 0).
+
+- **Briciola dentro la colonna di testo.** Nel kit (`code-html-ui-module-intro-concept-boxed.html`) la
+  briciola sta in una `row` sopra testo e foto, come nel componente; in produzione sta **dentro la
+  `col-lg-4`**, sopra il titolo, e a 1024 va a capo (296 di colonna: «GOVERNANCE» / «• Sistema di
+  Governance», 80 d'altezza). L'intro non cresce perché la detta la foto (390). In Figma: briciola del
+  componente spenta, una copia `ABSOLUTE` in cima alla colonna (dentro `main`: l'intro è un'istanza e non
+  accetta figli), `paddingTop` della colonna = briciola + 32. **pagina**.
+- **Stacco intro → prima fascia: 72 a ogni tela.** È il margine dell'intro che collassa con quello della
+  `section` vuota del modale. In Figma `paddingBottom: 72` sull'intro, valore misurato. **pagina**.
+- **«Principi e finalità»**: primo paragrafo in grassetto (`strong`, 600) e **due paragrafi vuoti**
+  (`&nbsp;`) prima della CTA, che allungano la fascia di 2 × 49,19. Riprodotti come due capoversi con uno
+  spazio non separabile. CTA `btn-sm btn-secondary` con la freccia a sinistra. **pagina**.
+- **Fisarmonica**: rende esattamente le regole del kit (`core.css:17948`); il difetto era del componente
+  (v. CODA 4.315). **Il testo della voce aperta**: il primo paragrafo ha un `<br>` (in Figma ` `) e
+  i valori hanno il nome in grassetto. A 834 un paragrafo va a capo una riga prima in produzione (6 contro
+  5, verificato su un TEXT nuovo): **−25,19**, metrica del font, nominato. **pagina**.

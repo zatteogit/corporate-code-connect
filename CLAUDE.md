@@ -1088,6 +1088,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   applica **solo** dove il bottone naturale supera la colonna, e la lista si confronta con la produzione
   (`prod.mjs --selettori='… h3 a'`: il bottone largo quanto la colonna è quello andato a capo), perché
   Figma misura il testo ~0,3 più largo e al limite sbaglia.
+- **Un'istanza non accetta figli, e allora il nodo in più va nel primo antenato che è un frame, in
+  `ABSOLUTE`.** La briciola che la produzione mette dentro la colonna di testo dell'intro boxed (il kit
+  la mette in una riga sopra) non si sposta dentro l'istanza: `appendChild` risponde `Cannot move node.
+  New parent is an instance`. Si spegne quella del componente, se ne mette una copia `ABSOLUTE` in
+  `main` alle coordinate della colonna, e si fa posto con il `paddingTop` della colonna (che invece
+  sull'istanza si scrive).
+- **Un binding sull'istanza vince su quello della main e non si vede leggendo la main.** Le intro boxed
+  da lg dei telai avevano l'intestazione legata a `global/default-spacer` (32) mentre il componente dice
+  `BS/spacer/4` (24): la CTA stava 8 più in basso su nove telai e nessuna altezza lo mostrava, perché la
+  foto a misura fissa detta l'intro. Si censisce `boundVariables` sulle **istanze**, non sulla variante.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

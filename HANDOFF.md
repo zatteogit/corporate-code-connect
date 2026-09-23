@@ -2913,3 +2913,14 @@ Poste sotto sm: spento sui telai a 375 di tutte le pagine di produzione. CODA 4.
 
 **Prossimo passo**: codice etico (`/it/governance/sistema-di-governance/codice-etico`), poi database
 finanziario, glossario, … secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Codice etico» alle sei tele
+
+Intro boxed con briciola dentro la colonna di testo (come la produzione, non come il kit), una fascia di
+testo e una fisarmonica. La fisarmonica ha fatto emergere che `.atom-accordion-element` non era mai stato
+allineato al kit (nessuna pagina del kit la usa): rifatto su `core.css`. Trovato anche un binding
+sbagliato sull'intestazione di tutte le intro boxed da lg (32 invece di 24). Fasce entro 1 px, tranne una
+riga di prosa a 834. CODA 4.315.
+
+**Prossimo passo**: database finanziario (`/it/investitori/database-finanziario`), poi glossario, cerca,
+… secondo `PIANO-PAGINE-PRODUZIONE.md`.
