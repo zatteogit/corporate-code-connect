@@ -97,6 +97,11 @@ dichiara una regola morta (v. `SEGNALAZIONI-KIT.md`).
   da lg), senza controlli da lg in su. Il kit non ha questa forma. In Figma è composta con la
   traccia e le card della library, con tre token di larghezza di slide
   (`mod-cardset/carousel/slide-width/track-lg-10/*`).
+- **Pareggio delle altezze sotto md**: a 744 le card del carosello a fascia e di «In evidenza»
+  **non** sono pareggiate (444 · 418 · 444 e 418 · 442 · 442), ma la traccia è alta quanto la card
+  più alta della fila, anche se è fuori vista. A 834 invece «In evidenza» pareggia (365,13 × 3).
+- **Controlli senza CTA sotto md**: alti 70 — frecce 46 + il `row-gap` di 24 verso una
+  `.swiper-action` vuota che resta nel markup (`flex-column-reverse`). In Figma: `paddingBottom: 24`.
 - **Paginazione**: puntini dinamici pieni (8 · 5,28 · 2,64). In Figma `.atom-dots` ha il secondo
   vuoto. Da verificare anche contro il kit.
 

@@ -2834,3 +2834,12 @@ messe su 744 e 834. CODA 4.305, appunti in `DIFFERENZE-PRODUZIONE.md`.
 **Prossimo passo**: il resto di `home @744` (swiper-fascia a una slide con i controlli, «In
 evidenza», footer impilato, verificare le altre foto art-directed), poi `home @375`.
 
+## 23/09 — la Home a 744
+
+Tutte le fasce entro i residui già nominati (CODA 4.306). I caroselli sotto md si modellano come
+il browser: `.swiper` a larghezza fissa che taglia, card alla loro altezza naturale, traccia alta
+quanto la più alta della fila. Footer riportato al contenuto di produzione.
+
+**Prossimo passo**: `home @375`, poi riordinare le tele nella sezione (375 · 744 · 834 · 1024 ·
+1280 · 1920).
+
