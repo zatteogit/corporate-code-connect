@@ -559,3 +559,14 @@ niente sottotitolo né briciola), ricerca «Cerca fra gli eventi», pillole, tre
 
 - **Card** con data, titolo, testo a 4 righe con i puntini (`card-text-ellipsis`) e il solo «Scopri di più».
   Una data porta la città («Roma - 19 Giugno 2024»), le altre no. **pagina**.
+
+---
+
+# Presentazioni e risultati (`/it/investitori/presentazioni`)
+
+Stesso widget: intro boxed con briciola «Investitori» e sottotitolo, ricerca «Cerca anno» **senza pillole**,
+tre gruppi per anno (2026: 4 · 2025: 5 · 2024: 1), paginazione a cinque pagine (tre a xs). Lo stacco dopo
+l'intro è 8/24 come nei comunicati (la sezione è uno `swiper-container`).
+
+- **Card** con data e titolo; CTA «Scarica» (`017a-file-download-m`) e «Ascolta» (`058a-volume-up-m`, il file
+  audio della conference call). Due card hanno solo «Scarica». **pagina**.

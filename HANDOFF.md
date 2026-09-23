@@ -2987,3 +2987,11 @@ Terza pagina del widget dei comunicati: gruppi per anno, card col testo. Entro 3
 
 **Prossimo passo**: presentazioni (`/it/investitori/presentazioni`), poi bilanci e relazioni, trend di
 mercato, la nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Presentazioni» alle sei tele
+
+Quarta pagina del widget: gruppi per anno, «Scarica» e «Ascolta». +4,88 a ogni tela, tutto arrotondamento.
+CODA 4.323.
+
+**Prossimo passo**: bilanci e relazioni (`/it/investitori/bilanci-e-relazioni`), poi trend di mercato, la
+nostra storia, Polis, Casina Poste — secondo `PIANO-PAGINE-PRODUZIONE.md`.

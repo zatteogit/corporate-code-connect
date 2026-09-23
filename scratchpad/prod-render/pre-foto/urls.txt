@@ -1,0 +1,3 @@
+intro-s	https://www.media.poste.it/631a038e-abb8-435a-b3d6-f72f989a1ba3/sm/webp/corpmoduleintrobox-s-presentazioni@2x
+intro-m	https://www.media.poste.it/631a038e-abb8-435a-b3d6-f72f989a1ba3/md/webp/corpmoduleintrobox-m-presentazioni@2x
+intro-l	https://www.media.poste.it/631a038e-abb8-435a-b3d6-f72f989a1ba3/lg/webp/corpmoduleintrobox-l-presentazioni@2x

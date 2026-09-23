@@ -1,0 +1,170 @@
+[
+ {
+  "nome": "presentazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/presentazioni",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3744.75,
+  "header": 0,
+  "main": 2943.4219,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 370.2969
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2565.125
+   }
+  ]
+ },
+ {
+  "nome": "presentazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/presentazioni",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3652.6406,
+  "header": 0,
+  "main": 2901.9063,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 432.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2461.125
+   }
+  ]
+ },
+ {
+  "nome": "presentazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/presentazioni",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3605.8438,
+  "header": 0,
+  "main": 2863.9063,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 456.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2383.125
+   }
+  ]
+ },
+ {
+  "nome": "presentazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/presentazioni",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3377.9219,
+  "header": 0,
+  "main": 2835.125,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2357.125
+   }
+  ]
+ },
+ {
+  "nome": "presentazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/presentazioni",
+  "larghezza": 1280,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3353.9219,
+  "header": 0,
+  "main": 2835.125,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2357.125
+   }
+  ]
+ },
+ {
+  "nome": "presentazioni",
+  "url": "https://www.posteitaliane.it/it/investitori/presentazioni",
+  "larghezza": 1920,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3353.9219,
+  "header": 0,
+  "main": 2835.125,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2357.125
+   }
+  ]
+ }
+]
