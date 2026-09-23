@@ -2904,3 +2904,12 @@ spento dell'intro `mode-minimal` da lg e la radice della briciola non maiuscola 
 
 **Prossimo passo**: la scheda di un manager (`laura-furlan`), poi codice etico, database finanziario, …
 secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — scheda di un manager alle sei tele
+
+La `foglia-manager` del kit dentro i telai di produzione, col rail della `menu` (nome e ruolo sotto la
+foto) e la prosa vera. Fasce entro 1 px. Trovato di passaggio che la produzione nasconde il logo TG
+Poste sotto sm: spento sui telai a 375 di tutte le pagine di produzione. CODA 4.314.
+
+**Prossimo passo**: codice etico (`/it/governance/sistema-di-governance/codice-etico`), poi database
+finanziario, glossario, … secondo `PIANO-PAGINE-PRODUZIONE.md`.

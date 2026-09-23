@@ -367,3 +367,29 @@ Ogni fascia di card è una `col-10 col-md-12 col-lg-10` con dentro una riga di `
   `FILL` verticale non funziona: altezza `FIXED` al massimo naturale della sezione. **pagina**.
 - L'intro è la `mode-minimal` del kit (`foglia-manager`, `menu`) e ha dato due difetti di **componente**,
   non di produzione: il fondo `#f5f5f7` da lg e la briciola radice in maiuscolo (v. CODA 4.313).
+
+---
+
+# Scheda di un manager (`/it/azienda/chi-siamo/i-nostri-manager/laura-furlan`)
+
+È la `foglia-manager` del kit, con poche differenze:
+
+- **Briciola**: `d-none d-lg-block breadcrumb-lg-trim-a` (nel kit `d-none d-sm-block`, senza taglio). Sotto
+  lg non c'è; da lg il livello intermedio diventa «...» (la regola `breadcrumb-lg-trim-a` sta nel CSS del
+  kit, ma il markup del kit non la usa). **pagina**.
+- **Rail**: foto `formatolibero` **4:3** (280 · 340 · 400 da lg, contro la foto verticale del kit) e sotto
+  nome in `.caption` maiuscola più ruolo: è il blocco che nella `foglia-manager` del kit è commentato e
+  nella `menu` c'è. **Nessuna** `contextual-share`. Sotto lg il rail è una colonna vuota da 24 (il `mb-4`).
+  In Figma: rail clonato da `menu`, condivisione spenta, e sotto lg la colonna `FIXED` a 24 (senza figli
+  visibili terrebbe l'ultima altezza). **pagina**.
+- **Corpo**: sette paragrafi di prosa 18/25,2 con 24 fra l'uno e l'altro, una `section` con 96 sotto (64
+  sotto md, `page/section-gap-double`) e una nota in una seconda `section` con due link sottolineati
+  `#0047BB`. Niente `lead`, niente citazione. **pagina**.
+
+# Header a xs: il logo TG Poste
+
+- In produzione il logo «TG Poste» della barra federata **non c'è sotto sm** (a 375 manca su tutte le
+  pagine misurate, a 744 c'è). La barra federata di produzione non è quella del kit (che ha «Privati» e
+  un'altra struttura), quindi non c'è una regola del kit da citare. In Figma: `tgposte` spento
+  sull'istanza in tutti i telai di produzione a 375 (sei ce l'avevano ancora, clonati da tele più larghe).
+  **pagina**.

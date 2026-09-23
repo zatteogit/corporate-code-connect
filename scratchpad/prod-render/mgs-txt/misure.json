@@ -1,0 +1,30 @@
+[
+ {
+  "nome": "manager-scheda",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager/laura-furlan",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1687.0781,
+  "header": 0,
+  "main": 1144.2813,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 892.5
+   }
+  ]
+ }
+]
