@@ -1,0 +1,9 @@
+intro-l https://www.media.poste.it/48a4d696-fb9e-462b-972a-fd3056376751/lg/webp/corpmoduleintrophoto-l-homegovernance@2x
+intro-m https://www.media.poste.it/48a4d696-fb9e-462b-972a-fd3056376751/md/webp/corpmoduleintrophoto-m-homegovernance@2x
+intro-s https://www.media.poste.it/48a4d696-fb9e-462b-972a-fd3056376751/sm/webp/corpmoduleintrophoto-s-homegovernance@2x
+c1-sistemagovernance https://www.media.poste.it/dc9cdb84-06d4-4c21-bd49-64bdcd9b1a03/lg/webp/corpcardsimplereactive-sistemagovernance@2x
+c2-cda https://www.media.poste.it/548bf9b7-04a1-4103-9901-eb92021c2894/lg/webp/corpcardsimplereactive-consigliodiamministrazione@2x
+c3-collegiosindacale https://www.media.poste.it/eb618a10-eb2a-4bcd-bbd5-2ae1a7b4a430/lg/webp/corpcardsimplereactive-collegiosindacale@2x
+c4-remunerazione https://www.media.poste.it/c882ca9c-2206-45f0-974b-e138b1b826a1/lg/webp/corpcardsimplereactive-remunerazione@2x
+c5-certificazioni https://www.media.poste.it/0fc807e6-227c-4310-9ede-86a70a392ef5/lg/webp/corpcardsimplereactive-certificazionigruppo@2x
+c6-segnalazioni https://www.media.poste.it/907822cb-6b68-4e18-90c6-6120ad5b2688/lg/webp/corpcardsimplereactive-sistemasegnalazioniviolazioni@2x

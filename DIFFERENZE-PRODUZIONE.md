@@ -288,3 +288,30 @@ Sette fasce: intro · «Highlight 2025» · fascia foto «Il nostro approccio al
 - Immagine a sinistra (`col-lg-6 d-none d-lg-flex`, raggio 16, centrata in verticale) e testo a destra:
   titolo, `.content-evidence`, CTA `btn-primary-accent`. Sotto lg l'immagine passa **dentro** la colonna
   del testo, fra titolo e paragrafo (`col-12 d-lg-none`).
+
+---
+
+# Governance (`/it/governance`)
+
+Sei fasce: intro · testo · due caroselli a fascia di card reattive (senza titolo) · Assemblea (la stessa
+della Home) · «Documenti».
+
+## Caroselli
+
+- `col-lg-10` con **tre** slide per vista già da md (216 a 834): il profilo `track-lg-10/1-3-3-3`, non il
+  `1-2-3-3` di Carriere. A md le tre card stanno in vista e i controlli non ci sono.
+- ⚠ Due paragrafi finiscono con `<br>&nbsp;` nell'HTML («Il collegio sindacale…» e «Un portale per
+  segnalare…»): una riga vuota in più che, col pareggio, allunga tutta la fila di 24. In Figma è un
+  ` ` più uno spazio non separabile in coda al testo. **pagina**. Sembra un residuo di redazione.
+
+## «Documenti»
+
+- Titolo centrato **senza** barretta gialla (`content-heading text-center`, 36,41) e una card con una
+  `ul.list-arrow`: dieci link `btn-sm btn-link` con la freccia a sinistra, `text-wrap-auto h-auto` (vanno a
+  capo e l'altezza segue il testo, 36 su una riga), `my-1` sotto md, due colonne da xl (`col-xl-6`). La
+  `ul` tiene i suoi 16 di margine sotto.
+- La classe `list-arrow` non esiste nel kit e la library non ha un componente per un elenco di link che
+  vanno a capo (`.atom-button` ha l'altezza fissa 38). In Figma: card composta sui token della card
+  (`comp-card/surface/default`, `corner/smooth`, `card-shadow`) con righe icona + TEXT sugli stessi
+  colori del bottone link, e due token per la larghezza e il padding delle voci
+  (`page/list-arrow/item-width`, `page/list-arrow/item-padding-y`). **pagina**.

@@ -1070,6 +1070,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il pareggio delle card della produzione prende il massimo su tutte le slide**, anche quelle fuori
   vista: l'altezza non si ricava dalle card visibili, si legge per tela (`prod.mjs`). Sotto md il
   pareggio è spento, ma la traccia resta alta quanto la card più alta della fila.
+- **Uno scarto di una riga sistematico sulla stessa card non è rendering: leggere l'HTML grezzo.** Su
+  `/it/governance` due paragrafi erano una riga più corti in Figma a **ogni** tela: nel sorgente finiscono
+  con `<br>&nbsp;`. Si riproduce con `\u2028` più uno spazio non separabile in coda.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

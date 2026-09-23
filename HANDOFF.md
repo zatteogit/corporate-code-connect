@@ -2876,5 +2876,12 @@ con lo stesso script. Scarti entro 1 px da md in su, −8 sotto md (frecce 38/46
 Assemblata dalle fasce già composte della stessa tela (Investitori e Home), poi riempita per tela con
 gli stessi script. Tutte le fasce entro 1,2 px, −8 sotto lg per le frecce. CODA 4.310.
 
-**Prossimo passo**: «Governance» (`/it/governance`).
+**Prossimo passo**: «Governance» (`/it/governance`) — fatta, v. sotto.
+
+## 23/09 — «Governance» alle sei tele
+
+Assemblata dalle fasce già composte (Sostenibilità, Home, Carriere) più una card «Documenti» nuova.
+Tutte le fasce entro 1,2 px, −8 sotto md per le frecce. CODA 4.311.
+
+**Prossimo passo**: «Media» (`/it/media`).
 
