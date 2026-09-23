@@ -2941,3 +2941,12 @@ numero di righe della produzione a ogni tela tranne due. CODA 4.317.
 
 **Prossimo passo**: «Cerca» (`/it/cerca-nel-sito`), poi comunicati (indice e foglia), calendario
 finanziario, … secondo `PIANO-PAGINE-PRODUZIONE.md`.
+
+## 23/09 — «Cerca nel sito» alle sei tele
+
+Ricerca e filtri (cinque campi, due token di colonna nuovi), con la barra «Filtri» a xs. `main` entro 0,41
+a tutte le tele. CODA 4.318.
+
+**Prossimo passo**: comunicati (indice `/it/media/comunicati` e foglia), poi calendario finanziario, eventi,
+presentazioni, bilanci e relazioni, trend di mercato, la nostra storia, Polis, Casina Poste — secondo
+`PIANO-PAGINE-PRODUZIONE.md`.

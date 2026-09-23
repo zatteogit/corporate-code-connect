@@ -456,3 +456,22 @@ tutte le lettere nel DOM e mostra la A). Pagina lunga 14–27 mila px. Le voci s
   e icona play o freccia. **pagina**.
 - **Elenchi**: il kit disegna il pallino come un quadrato giallo (`li:before`); in Figma l'elenco è la lista
   del TEXT, col pallino tondo del colore del testo. Come nei telai del kit. **residuo nominato**.
+
+---
+
+# Cerca nel sito (`/it/cerca-nel-sito`)
+
+Intro con solo titolo (nessuna briciola) e un widget Angular (`cerca-globale-widget`): ricerca, pannello
+filtri, risultati (vuoti senza query). Il corpo è montato col JavaScript: vale solo il DOM.
+
+- **Ricerca**: lo stesso `input-search` con **bordo intero** e `rounded-5` del glossario, largo quanto una
+  `col-lg-10` (in Figma `page/body-column/lg-10-offset-1`). Stesso residuo nominato. **pagina**.
+- **Filtri**: pannello `bg-neutral-97 py-4` con cinque campi — `Area di ricerca` e `Ordina per` (select,
+  `col-sm-6 col-xl-3`), `Tipologia` (select, `col-xl-2`), `Dal` e `Al` (date, `col-6 col-xl-2`) —: due per riga
+  da sm a lg, una riga sola da xl. Il pannello del kit (`comunicati`) ne ha tre `col-md-4`. In Figma: colonne
+  clonate dal kit, larghezze su due token nuovi (`page/search-filters/col-3`, `…/col-2`). **pagina**.
+- **A xs** il pannello sparisce e al suo posto c'è una fisarmonica chiusa «Filtri» con uno stile che il kit non
+  ha: fondo `rgba(226,226,230,.5)`, padding 8/12, niente bordo, testo 20/500 blu, icona dei cursori a sinistra e
+  «+» a destra, alta 46. In Figma è una barra composta (`dettaglio/option` dalla library esterna). **pagina**.
+- Dopo il pannello c'è il `mb-5` (32) prima della `section` dei risultati, vuota: in Figma è il
+  `paddingBottom` della fascia.
