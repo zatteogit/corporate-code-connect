@@ -2807,3 +2807,19 @@ contenuto del componente, slot dei badge `FIXED` sul componente): tutto in CODA 
 **Prossimo passo**: le tre tele sotto lg (834 · 744 · 375), dove cambia la struttura —
 impilamenti, una slide per vista a sm, `swiper` a 12 di padding a xs, highlights in WRAP.
 
+## 23/09 — la Home a 834, e il controllo di header e comunicati
+
+`home @834` composta: tutte le fasce entro pochi pixel tranne i residui noti (PST, controlli 46/38,
+logo del piede). Trovati tre difetti di componente passando sotto lg (colonna dell'intro fissa a
+400, PST e highlights fissi a 936) — CODA 4.304.
+
+Su richiesta dell'utente, controllo visivo di **header** e **card dei comunicati** (CODA 4.303): la
+barra federata era tutta a 18 dove il kit è 16 (binding di font per modo sui range dei TEXT), gli
+spaziamenti erano quelli di un altro modo, l'icona del «Menu» un cerchio che nel DOM non esiste
+(segnalato al kit), e `.atom-pill type=tag` rendeva 8 di stacco invece di 6. Sulla Home la barra
+alta ora è quella della produzione («I nostri siti», PST, globo). Collaudo dei 54 telai invariato.
+
+**Prossimo passo**: rifare la fascia «Assemblea» in auto-layout legata ai token dell'intro (è
+sbagliata a 834, 1280 e 1920), poi `home @744` (già clonata, in lavorazione: intro impilata fatta)
+e `home @375`.
+

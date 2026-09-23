@@ -1,0 +1,13 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	font-size	line-height	letter-spacing	font-weight	padding	margin
+home	834	main > section:nth-of-type(7) .card-title	0	h3	card-title h4 fw-medium	304	182	85	4276.5	Poste Italiane S.p.A. comunica la variazione del capitale so	20px	26px	normal	500	0px	0px
+home	834	main > section:nth-of-type(7) .card-title	1	h3	card-title h4 fw-medium	276.375	26	458.8125	4276.5	Risultati definitivi dell’Offerta	20px	26px	normal	500	0px	0px
+home	834	main > section:nth-of-type(7) .card-title	2	h3	card-title h4 fw-medium	304	208	805	4276.5	Risultati provvisori dell'Offerta: Poste Italiane S.p.A. con	20px	26px	normal	500	0px	0px
+home	834	main > section:nth-of-type(7) .card-body	0	div	card-body	336	272	69	4220.5	18 Set 2026 19:15 Price sensitivePoste Italiane S.p.A. comun	16px	24px	normal	400	16px 16px 8px	0px
+home	834	main > section:nth-of-type(7) .card-body	1	div	card-body	308.375	272	442.8125	4220.5	15 Set 2026 18:30 Price sensitiveRisultati definitivi dell’O	16px	24px	normal	400	16px 16px 8px	0px
+home	834	main > section:nth-of-type(7) .card-body	2	div	card-body	336	272	789	4220.5	11 Set 2026 19:40 Price sensitiveRisultati provvisori dell'O	16px	24px	normal	400	16px 16px 8px	0px
+home	834	main > section:nth-of-type(7) .card-footer	0	div	card-footer	336	100	69	4492.5	Scopri di più Scarica PDF	16px	24px	normal	400	8px 16px 16px	0px
+home	834	main > section:nth-of-type(7) .card-footer	1	div	card-footer	308.375	100	442.8125	4492.5	Scopri di più Scarica PDF	16px	24px	normal	400	8px 16px 16px	0px
+home	834	main > section:nth-of-type(7) .card-footer	2	div	card-footer	336	100	789	4492.5	Scopri di più Scarica PDF	16px	24px	normal	400	8px 16px 16px	0px
+home	834	main > section:nth-of-type(7) .card-date	0	span	card-date	134.4531	24	85	4236.5	18 Set 2026 19:15	16px	22.4px	normal	400	0px	0px
+home	834	main > section:nth-of-type(7) .card-date	1	span	card-date	137.2344	24	458.8125	4236.5	15 Set 2026 18:30	16px	22.4px	normal	400	0px	0px
+home	834	main > section:nth-of-type(7) .card-date	2	span	card-date	135.1406	24	805	4236.5	11 Set 2026 19:40	16px	22.4px	normal	400	0px	0px

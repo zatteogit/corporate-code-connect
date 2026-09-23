@@ -1,0 +1,43 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	position	padding	margin	font-size	line-height
+home	744	main > section:nth-of-type(8) *	0	div	section-wrap	744	504.5938	0	4793.8906	Assemblea degli AzionistiRoma,	static	32px 0px 0px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	1	div	container	540	472.5938	102	4825.8906	Assemblea degli AzionistiRoma,	static	0px 12px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	2	div	row	540	472.5938	102	4825.8906	Assemblea degli AzionistiRoma,	static	0px	0px -12px	16px	24px
+home	744	main > section:nth-of-type(8) *	3	div	col-md-5 col-xxl-4	540	172.5938	102	4825.8906	Assemblea degli AzionistiRoma,	static	0px 12px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	4	div	module-wrap pb-5 pb-md-0	516	172.5938	114	4825.8906	Assemblea degli AzionistiRoma,	static	0px 0px 32px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	5	div	module	516	140.5938	114	4825.8906	Assemblea degli AzionistiRoma,	static	0px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	6	div	row	540	140.5938	102	4825.8906	Assemblea degli AzionistiRoma,	static	0px	0px -12px	16px	24px
+home	744	main > section:nth-of-type(8) *	7	div	col-12	540	140.5938	102	4825.8906	Assemblea degli AzionistiRoma,	static	0px 12px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	8	div	module-heading px-3	516	78.5938	114	4825.8906	Assemblea degli AzionistiRoma,	static	0px 16px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	9	h2	heading fw-medium	484	36.4063	130	4825.8906	Assemblea degli Azionisti	static	0px	0px 0px 8px	28px	36.4px
+home	744	main > section:nth-of-type(8) *	10	p		484	36.4063	130	4825.8906	Assemblea degli Azionisti	static	0px	0px	28px	36.4px
+home	744	main > section:nth-of-type(8) *	11	div	content mt-3	484	26.1875	130	4878.2969	Roma, 23 luglio 2026	static	0px	16px 0px 0px	18px	25.2px
+home	744	main > section:nth-of-type(8) *	12	span	fs-9 fw-medium	201.8125	24	130	4879.2969	Roma, 23 luglio 2026	static	0px	0px	20px	26px
+home	744	main > section:nth-of-type(8) *	13	div	btn-container mt-4 px-3	516	38	114	4928.4844	Approfondisci	static	0px 16px	24px 0px 0px	16px	24px
+home	744	main > section:nth-of-type(8) *	14	a	btn btn-sm btn-icon btn-primary	164.9219	38	130	4928.4844	Approfondisci	relative	6px 12px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	15	span	icon	24	24	144	4935.4844		static	0px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	16	svg	[object SVGAnimatedString]	24	24	144	4935.4844		static	0px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	17	use	[object SVGAnimatedString]	15.375	14.9126	148	4940.4844		static	0px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	18	div	col-md-7 col-xxl-8	540	300	102	4998.4844		static	0px 12px	0px	16px	24px
+home	744	main > section:nth-of-type(8) *	19	div	img-module	516	300	114	4998.4844		relative	0px	0px	16px	24px
+home	744	main > section:nth-of-type(8) .module-wrap::before	0	div	module-wrap pb-5 pb-md-0	792	568.594	90	4793.8906		absolute	0px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	0	div	section-wrap	375	541	0	5193.6094	Assemblea degli AzionistiRoma,	static	32px 0px 0px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	1	div	container	375	509	0	5225.6094	Assemblea degli AzionistiRoma,	static	0px 12px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	2	div	row	375	509	0	5225.6094	Assemblea degli AzionistiRoma,	static	0px	0px -12px	16px	24px
+home	375	main > section:nth-of-type(8) *	3	div	col-md-5 col-xxl-4	375	209	0	5225.6094	Assemblea degli AzionistiRoma,	static	0px 12px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	4	div	module-wrap pb-5 pb-md-0	351	209	12	5225.6094	Assemblea degli AzionistiRoma,	static	0px 0px 32px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	5	div	module	351	177	12	5225.6094	Assemblea degli AzionistiRoma,	static	0px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	6	div	row	375	177	0	5225.6094	Assemblea degli AzionistiRoma,	static	0px	0px -12px	16px	24px
+home	375	main > section:nth-of-type(8) *	7	div	col-12	375	177	0	5225.6094	Assemblea degli AzionistiRoma,	static	0px 12px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	8	div	module-heading px-3	351	115	12	5225.6094	Assemblea degli AzionistiRoma,	static	0px 16px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	9	h2	heading fw-medium	319	72.8125	28	5225.6094	Assemblea degli Azionisti	static	0px	0px 0px 8px	28px	36.4px
+home	375	main > section:nth-of-type(8) *	10	p		319	72.8125	28	5225.6094	Assemblea degli Azionisti	static	0px	0px	28px	36.4px
+home	375	main > section:nth-of-type(8) *	11	div	content mt-3	319	26.1875	28	5314.4219	Roma, 23 luglio 2026	static	0px	16px 0px 0px	18px	25.2px
+home	375	main > section:nth-of-type(8) *	12	span	fs-9 fw-medium	201.8125	24	28	5315.4219	Roma, 23 luglio 2026	static	0px	0px	20px	26px
+home	375	main > section:nth-of-type(8) *	13	div	btn-container mt-4 px-3	351	38	12	5364.6094	Approfondisci	static	0px 16px	24px 0px 0px	16px	24px
+home	375	main > section:nth-of-type(8) *	14	a	btn btn-sm btn-icon btn-primary	164.9219	38	28	5364.6094	Approfondisci	relative	6px 12px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	15	span	icon	24	24	42	5371.6094		static	0px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	16	svg	[object SVGAnimatedString]	24	24	42	5371.6094		static	0px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	17	use	[object SVGAnimatedString]	15.375	14.9126	46	5376.6094		static	0px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	18	div	col-md-7 col-xxl-8	375	300	0	5434.6094		static	0px 12px	0px	16px	24px
+home	375	main > section:nth-of-type(8) *	19	div	img-module	351	300	12	5434.6094		relative	0px	0px	16px	24px
+home	375	main > section:nth-of-type(8) .module-wrap::before	0	div	module-wrap pb-5 pb-md-0	423	605	-12	5193.6094		absolute	0px	0px	16px	24px

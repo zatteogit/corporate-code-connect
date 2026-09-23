@@ -1,0 +1,9 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	font-size	line-height	margin	padding
+home	834	main > section:nth-of-type(6) .content-heading *	0	span	caption	696	0	69	3543.3125		16px	20px	0px 0px 4px	0px
+home	834	main > section:nth-of-type(6) .content-heading *	1	h2	heading fw-medium	696	36.4063	69	3547.3125	Bilanci e relazioni	28px	36.4px	0px	0px
+home	834	main > section:nth-of-type(6) .content-evidence	0	div	content content-evidence	696	66.375	69	3607.7188	I bilanci e i documenti relativi alle Re	18px	25.2px	0px	8px 16px
+home	834	main > section:nth-of-type(6) .content-evidence *	0	p		662	50.375	87	3615.7188	I bilanci e i documenti relativi alle Re	18px	25.2px	0px	0px
+home	1024	main > section:nth-of-type(6) .content-heading *	0	span	caption	456	0	44	3244.3125		16px	20px	0px 0px 4px	0px
+home	1024	main > section:nth-of-type(6) .content-heading *	1	h2	heading fw-medium	456	36.4063	44	3248.3125	Bilanci e relazioni	28px	36.4px	0px	0px
+home	1024	main > section:nth-of-type(6) .content-evidence	0	div	content content-evidence	456	66.375	44	3308.7188	I bilanci e i documenti relativi alle Re	18px	25.2px	0px	8px 16px
+home	1024	main > section:nth-of-type(6) .content-evidence *	0	p		422	50.375	62	3316.7188	I bilanci e i documenti relativi alle Re	18px	25.2px	0px	0px

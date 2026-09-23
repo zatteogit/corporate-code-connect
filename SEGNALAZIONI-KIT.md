@@ -438,3 +438,20 @@ stessa fascia è un pulito `rgba(255, 255, 255, 0.8)`.
 
 Non cambia nulla nella resa, ma costringe chiunque ricostruisca il token a portarsi dietro
 `90,19607843137255 %` invece di `90 %`. Proposta: `0.9`.
+
+## Il cerchio giallo del bottone «Menu» non si vede mai
+
+**Dove**: `dist/assets/core/css/core.css`, righe 16840 e 18766.
+
+Da md in su il kit dichiara il cerchio dietro l'hamburger:
+`header .section-navbar ul.nav > li .navbar-object.navbar-object-mainmenu span.icon
+{ width: 2rem; padding: .25rem; background-color: #fff47e }` (riga 18766, dentro la media
+query). Ma la regola senza media query di riga 16840 ha **una classe in più** nel selettore
+(`… .section-navbar .navbar ul.nav > li …`) e mette `width: auto; padding: .25rem 0;
+background-color: transparent`: vince sempre, per specificità. Misurato sul DOM di `index` a
+375, 834 e 1920 e su posteitaliane.it a 1920: l'icona è **24×32 senza fondo** a ogni larghezza.
+
+In più il markup porta la classe `icon-round-xs-trasparent`, che in `core.css` non ha nessuna
+regola. Se il cerchio è voluto da md in su, la regola di riga 18766 va scritta con lo stesso
+selettore di riga 16840; se non è voluto, va tolta insieme alla classe. La library segue il DOM
+(icona nuda).

@@ -1,0 +1,41 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	font-size	font-weight	background-color	border-radius	padding	@href
+home	1920	header *	0	div	sticky-wrap	1920	108	0	0	I nostri siti PST 25,46€-0,59%	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	1	section	section section-fedbar	1920	44	0	0	I nostri siti PST 25,46€-0,59%	16px	400	rgb(242, 248, 255)	0px	0px	
+home	1920	header *	2	div	section-wrap	1920	44	0	0	I nostri siti PST 25,46€-0,59%	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	3	div	container	1320	44	300	0	I nostri siti PST 25,46€-0,59%	16px	400	rgba(0, 0, 0, 0)	0px	0px 12px	
+home	1920	header *	4	div	row	1320	44	300	0	I nostri siti PST 25,46€-0,59%	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	5	div	col-12	1320	44	300	0	I nostri siti PST 25,46€-0,59%	16px	400	rgba(0, 0, 0, 0)	0px	0px 12px	
+home	1920	header *	6	div	section-fedbar-wrap	1302	44	312	0	I nostri siti PST 25,46€-0,59%	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	7	div	fedbar-wrap	220.0469	44	312	0	I nostri siti	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	8	ul	nav fedbar-nav	220.0469	41	312	1.5	I nostri siti	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	9	li		108.3906	41	316	1.5	I nostri siti	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	10	button	fedbar-object offcanvas-toggle pi-targetarea p-md-0	108.3906	38	316	4.5	I nostri siti	16px	600	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	11	span	icon mt-n2	24	24	400.3906	9.1406		16px	600	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	12	svg	[object SVGAnimatedString]	24	24	400.3906	11.7813		16px	600	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	13	use	[object SVGAnimatedString]	11.2125	6.6885	406.3906	20.7813		16px	600	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	14	li	d-none d-sm-block	95.6563	41	432.3906	1.5		16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	15	a	pi-targetarea	95.6563	38	432.3906	4.5		16px	600	rgba(0, 0, 0, 0)	0px	6px 12px	https://tgposte.poste.it/
+home	1920	header *	16	img	logo-tgposte	71.6563	26	444.3906	10.5		16px	600	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	17	div	fedbar-wrap	294.5781	44	1319.4219	0	PST 25,46€-0,59% English	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	18	ul	nav fedbar-nav	294.5781	41	1319.4219	1.5	PST 25,46€-0,59% English	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	19	li	d-none fedbar-object d-lg-flex	174.1563	38	1323.4219	3	PST 25,46€-0,59%	16px	600	rgba(0, 0, 0, 0)	0px	10px	
+home	1920	header *	20	span	badge rounded-pill text-bg-gray	58.6563	20.375	1428.9219	11.8125	-0,59%	12px	700	rgb(198, 198, 201)	800px	4.2px 7.8px	
+home	1920	header *	21	li		104.4219	41	1505.5781	1.5	English	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	22	a	pi-targetarea d-flex align-items-center	104.4219	38	1505.5781	4.5	English	16px	600	rgba(0, 0, 0, 0)	0px	6px 12px	https://www.posteitaliane.it/en
+home	1920	header *	23	span	icon	24	24	1517.5781	11.5		16px	600	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	24	img		24	24	1517.5781	11.5		16px	600	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	25	section	section section-navbar	1920	64	0	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgb(238, 220, 0)	0px	0px	
+home	1920	header *	26	div	section-wrap	1920	64	0	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgb(238, 220, 0)	0px	0px	
+home	1920	header *	27	div	container	1320	64	300	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px 12px	
+home	1920	header *	28	div	row	1320	64	300	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	29	div	col-12	1320	64	300	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px 12px	
+home	1920	header *	30	div	section-navbar-wrap	1308	64	306	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	31	div	row	1332	64	294	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	32	div	col-12	1332	64	294	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px 12px	
+home	1920	header *	33	nav	navbar navbar-default	1308	64	306	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	34	div	navbar-header	1308	64	306	44	Menu Menu Chiudi Chiudi Cerca 	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	35	div	navbar-wrap w-100 justify-content-start	557	64	306	44	Menu Menu Chiudi Chiudi	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	36	ul	nav navbar-nav	87.4844	44	306	54	Menu Menu Chiudi Chiudi	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	37	li		87.4844	44	306	54	Menu Menu Chiudi Chiudi	16px	400	rgba(0, 0, 0, 0)	0px	0px	
+home	1920	header *	38	button	navbar-object offcanvas-toggle navbar-object-mainmenu	87.4844	44	306	54	Menu Menu	16px	600	rgba(0, 0, 0, 0)	0px	6px	
+home	1920	header *	39	span	icon icon-round icon-round-yellow icon-round-xs-trasparent	24	32	312	60	Menu	16px	600	rgba(0, 0, 0, 0)	50%	4px 0px	
