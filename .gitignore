@@ -56,3 +56,6 @@ html kit/__*.html
 # foto della produzione (asset di posteitaliane.it): si riscaricano da urls.txt
 scratchpad/prod-render/home-foto/*.bin
 scratchpad/prod-render/home-foto/*.jpg
+# scatti della produzione: si rifanno con prod.mjs
+scratchpad/prod-render/**/*.png
+scratchpad/prod-render/*.png

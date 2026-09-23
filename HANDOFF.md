@@ -2779,3 +2779,31 @@ le altezze non vedevano (la fascia «Bilanci» in tema scuro, l'intro spostata d
 con due righe in più, la data della timeline regular).
 
 **Prossimo passo**: le altre cinque tele della Home (375 · 744 · 834 · 1280 · 1920).
+
+## 23/09 — la Home a 1280 e a 1920
+
+Clonate da 1024 col modo `Responsive` appuntato a xl e xxl, rastrello, confronto con la
+produzione fascia per fascia e poi sugli scatti affiancati.
+
+| fascia (più lo stacco dopo) | Δ 1280 | Δ 1920 |
+|---|---|---|
+| 00 intro fotografica | 0 | 0 |
+| 01 chi siamo | −0,16 | −0,16 |
+| 02 PST | **−34,93** | **−34,93** |
+| 03 highlights | −0,61 | −0,61 |
+| 04 calendario finanziario | −4,41 | −4,41 |
+| 05 bilanci e relazioni | 0 | 0 |
+| 06 comunicati stampa | −8,41 | −8,41 |
+| 07 assemblea | 0 | 0 |
+| 08 swiper-fascia | −0,37 | −0,25 |
+| 09 section-visual | 0 | 0 |
+| 10 in evidenza | +1,22 | +1,34 |
+| piede | +0,20 | +0,20 |
+
+Tre token nuovi, quattro difetti che le altezze non vedevano (highlights spostati di 180 a
+destra, card centrale dei comunicati più stretta in produzione, footer a 1920 tornato al
+contenuto del componente, slot dei badge `FIXED` sul componente): tutto in CODA 4.302.
+
+**Prossimo passo**: le tre tele sotto lg (834 · 744 · 375), dove cambia la struttura —
+impilamenti, una slide per vista a sm, `swiper` a 12 di padding a xs, highlights in WRAP.
+
