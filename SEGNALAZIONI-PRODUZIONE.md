@@ -77,8 +77,9 @@ grassetto (`fw-bold`); nel kit è una `card-date` normale e grigia.
 
 ### 1.8 Header
 
-**Decisione dell'utente (24/09): sull'header vince la produzione.** La voce resta come differenza dal kit, ma i
-telai seguono la produzione (v. «Stato dei telai»).
+**Decisione dell'utente (24/09): sull'header vince la produzione**, anche nella library: il componente è passato alla
+forma del sito e la differenza è diventata una segnalazione al kit (`SEGNALAZIONI-KIT.md`, «La barra federata del
+kit non è quella del sito»). Il badge PST ha i due stati: verde nel kit, grigio nel sito.
 
 - Barra federata: «I nostri siti ⌄» e logo TG Poste; il kit ha Privati · Business · Premium · Chi siamo più il TG.
 - Il logo TG sparisce sotto sm (assente a 375 su tutte le pagine misurate).

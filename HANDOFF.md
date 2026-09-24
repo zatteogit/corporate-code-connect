@@ -3133,5 +3133,9 @@ due passi (booleane della barra federata, poi etichetta, voci spente, PST grigio
 `p-md-0`). Testo di «I nostri siti» al pixel su tutte le tele; il logo TG resta 3,39 a sinistra per la larghezza
 del testo. CODA 4.331.
 
-**Da decidere con l'utente**: se anche il componente `mod-header` della library debba passare alla forma della
-produzione (oggi la differenza vive come override sui soli telai di produzione).
+Poi l'utente ha deciso che anche la library segue la produzione («in particolare per il menu "I nostri siti"») e
+che il PST deve avere entrambi gli stati. `comp-header-barra-federata` è passata alla forma del sito (via le voci
+del kit e «Sei in», padding del bottone su due variabili per modo, TG legato alla nuova `BS/is-sm-up`, globo di
+default, booleane rinominate `has-sites-menu` e `has-tgposte`); `.atom-stock-pill` ha `status=gray`. Poi reset degli
+override e booleane su `mod-header`, 54 telai del kit, 132 di produzione e 78 barre dei mockup del menu. Le
+altezze non cambiano. CODA 4.332; la differenza del kit è in `SEGNALAZIONI-KIT.md`.

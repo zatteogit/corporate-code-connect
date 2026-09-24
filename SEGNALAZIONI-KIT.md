@@ -479,3 +479,20 @@ colonna, le righe diventano due (60 px) e sbordano sopra e sotto il bottone da 4
 titoli-CTA delle card dei manager (`/it/azienda/chi-siamo/i-nostri-manager`): 14 nomi su 27 a 834, 2 a 1024. La
 produzione aggiunge `white-space-normal`, che non cambia niente perché è già il comportamento di serie. O il bottone
 passa a `min-height` (e cresce con il testo), o l'etichetta va tenuta su una riga (`nowrap` più `text-truncate`).
+
+## La barra federata del kit non è quella del sito
+
+**Dove**: `dist/includes/header/` (barra federata) e `core.css` (`.text-bg-success` sul badge PST).
+
+Decisione dell'utente del 24/09: **sull'header vince la produzione**, e la library segue posteitaliane.it. Il kit
+v1.2.2 differisce in tre punti, misurati sul DOM del sito a 375 · 744 · 1024:
+- a sinistra il sito ha **«I nostri siti ⌄»** (`button.fedbar-object offcanvas-toggle p-md-0`, 16/600, padding 12
+  sotto md e 0 da md) a ogni larghezza e il **logo TG Poste da sm** (`li.d-none.d-sm-block`, 8 dopo il bottone);
+  il kit ha Privati · Business · Premium · Chi siamo + TG da md e il solo «Privati» sotto md;
+- il **badge del PST** del sito è `text-bg-gray` (`#C6C6C9`, testo `#1A1C1E`) per ogni valore; il kit ha
+  `text-bg-success` e un valore fisso. La library tiene entrambe le forme (`.atom-stock-pill` `status=positive` e
+  `status=gray`), perché il valore del titolo è dinamico;
+- l'icona di «English» sul sito è un **globo** (`<img>`); il kit usa `042a-panorama-m`, il segnaposto dello sprite.
+  La library usa `base/083-language` della library esterna.
+
+Da allineare nel kit alla forma del sito; `text-bg-gray` va aggiunta a `core.css` (oggi non esiste).
