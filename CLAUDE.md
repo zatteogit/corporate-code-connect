@@ -1210,7 +1210,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Quando le card d'esempio del kit sono uguali, il DOM non decide: si fa una prova in memoria.** Si carica la pagina,
   si allunga il testo di **una** card (in memoria, i file restano in sola lettura) e si rimisura la fila. Così si è visto
   che i caroselli del kit **non** pareggiano le card (396 → 500 una, le altre ferme), e che con due slide la traccia resta
-  larga tutta la `.swiper`. Script in `scratchpad/prova-pareggio.mjs` e `prova-traccia.mjs`.
+  larga tutta la `.swiper`. Si fa con lo stesso protocollo della sonda (`ssi_inline` + `eager.mjs` + `pg.evaluate`).
 - **Una section di Figma non cresce coi telai che contiene.** Aggiungendo stacchi o fasce ai telai, la section resta
   alta com'era e i telai invadono quella sotto (Manager sbordava di 7507). Dopo ogni lotto che allunga dei telai si
   rifanno le altezze delle section (margine sotto = margine sopra) e si ricontrolla la tavola.
