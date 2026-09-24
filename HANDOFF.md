@@ -3271,3 +3271,10 @@ Sette commenti, tutti chiusi con risposta nel thread.
   altezze invariate. Voci e titoli al pixel col DOM; la card mini resta più alta (residuo nominato in CODA).
 - **Card mini (4.343)**: `comp-card-mini` rifatta sulla `.card-mini` del kit (padding, foto 136 fissa, bordo `#E2E2E6`
   dentro, testi del kit); nel drilldown le card sono al DOM a tutte le tele. `variant=pic` senza ancora: domanda all'utente.
+
+### Decisioni dell'utente del 24/09 sera
+
+- Vince la library su hover in scuro, testo card in scuro e colori di stato del form (4.183 · 4.203 · 4.185; regola
+  in CLAUDE). Stili 4.32 · 4.47 · 4.67 approvati. Card da vetrina (4.214) tenute; `comp-card-mini variant=pic` tolta.
+- Fatti: righe alternate della tabella (`.atom-table-row` `striped`, 4.344) e `comp-blockquote` al posto delle 24
+  citazioni composte (4.345), altezze dei telai invariate. 4.2 era già superata.

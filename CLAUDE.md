@@ -44,6 +44,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   il taglio a 4 righe) restano come fatti misurati, non come ricette. **Eccezione, decisione dell'utente del 24/09:
   le card si pareggiano e non lasciano buchi a destra, in tutti i telai (kit e produzione), nei caroselli e nelle
   griglie** — anche se il kit da solo non pareggia (v. la prova prima del caricamento, più sotto).
+- **Tre eccezioni alla fedeltà di colore, decise dall'utente il 24/09: vince la library** dove il kit eredita Bootstrap
+  di serie o non ridefinisce il tema scuro — l'hover dei bottoni in scuro (`#C5CEE1`, 4.183), il testo della card in
+  scuro (`#FDFDFD`, 4.203), i colori di stato del form tutti DLS (4.185). Sono divergenze dichiarate, non residui.
 - **Il criterio è la fedeltà di resa al kit.** Tolleranza sulle conversioni rem→px, ma un
   residuo si chiude quando è *nominato*, non quando è piccolo.
 - **Bidirezionale**: ciò che è nel kit e non in Figma si crea; ciò che è in Figma e non nel
@@ -1280,6 +1283,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Prima di chiamare «del contesto» una regola, cercare la classe nel CSS**: le misure della card del drilldown erano
   della `.card-mini` (`core.css:17708`), e la `.card-mini` nel pacchetto esiste solo lì. Il componente da correggere era
   `comp-card-mini`, non il drilldown.
+- **Prima di sostituire un blocco composto con un'istanza, guardare se il frame trovato è l'involucro.** In
+  `foglia-comunicati` la citazione stava dentro un frame con lo **stesso nome** che portava i margini di contesto (24
+  sopra, 16 sotto): `findOne` prende l'esterno e la sostituzione dava −40. Si sostituisce il blocco interno, si tiene
+  l'involucro, e si rimuove il vecchio solo se altezza e larghezza tornano identiche.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
