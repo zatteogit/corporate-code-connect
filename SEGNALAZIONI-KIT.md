@@ -498,3 +498,28 @@ v1.2.2 differisce in tre punti, misurati sul DOM del sito a 375 · 744 · 1024:
 
 Da allineare nel kit: barra federata e icona come il sito; per il PST, uno stato negativo accanto a `text-bg-success`
 (fondo `#46474A`, testo bianco), non il `text-bg-gray` del sito.
+
+## Due stati del form che il kit non ha: `warning` e `read-only`
+
+**Dove**: `core.css` (regole di `.form-control`, `.form-select`, `.form-label`, `.form-text`) e la vetrina `ui-form`.
+
+La library ha due stati di campo che nel kit v1.2.2 non esistono: **zero** regole CSS, **zero** occorrenze nel markup e
+nel JavaScript (`grep -i warning`, `grep readonly` su `core.css`, pagine e vetrine). Decisione dell'utente del 24/09:
+**restano nella library** e si chiede al kit di definirli. Sono su tre componenti — `comp-input-field` (6 varianti
+`warning`, 3 `read-only`), `comp-select` (2 e 2) e `comp-text-area` (2 e 1) — e oggi sono fatti così:
+
+- **`warning`**: bordo `#DF7400` (`.bg-evidence-40` della palette del kit) con icona di avviso accanto all'etichetta,
+  come `is-valid` e `is-invalid`;
+- **`read-only`**: nessun bordo, testo allineato a sinistra senza rientro, icona matita (`002a-edit`) a destra.
+
+Da decidere nel kit, e poi da riportare nella library:
+1. **lo spessore del bordo di `warning`**: in Figma è 2px, mentre nel kit `is-invalid` e `is-valid` sono 1px e i 2px
+   sono solo del fuoco e del disabilitato. Per coerenza col kit sarebbe 1px;
+2. **etichetta e messaggio di `warning`**: in Figma restano neri (`#1A1C1E`), quindi lo stato si vede solo dal bordo;
+   in `is-valid`/`is-invalid` il kit colora anche l'etichetta (`#006D36`, `#BA1B1B`). Sulla textarea il messaggio è
+   perfino un altro grigio (`#5D5E61` invece di `#1A1C1E`);
+3. **`read-only` sulla select**: `<select>` non ha l'attributo `readonly` in HTML. O il kit definisce una forma di sola
+   lettura per la select (per esempio il valore come testo semplice), o lo stato va tolto da `comp-select`.
+
+Finché il kit non li definisce, nella library sono marcati come propri nella descrizione dei tre set.
+

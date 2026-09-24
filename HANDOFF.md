@@ -3165,3 +3165,8 @@ le altezze dei telai non si muovono. Dei tre alfa ne ho tolti due: `white/100-al
 ritratto dichiarato dal kit e resta. Lo script `tools/figma/foundations-collaudo.js` ha trovato un fantasma vero nella
 card reattiva 9:10, sistemato. CODA 4.335.
 
+Poi l'utente su `warning` e `read-only`: «lasciali e segnala». Restano; voce nuova in `SEGNALAZIONI-KIT.md` con tre
+punti da decidere nel kit (spessore del bordo di `warning`, etichetta e messaggio dello stato, `read-only` su una
+select che in HTML non lo prevede); una riga nella descrizione di `comp-input-field`, `comp-select` e `comp-text-area`.
+CODA 4.189 e 4.193 chiuse come decise.
+
