@@ -3207,3 +3207,20 @@ le fasce con posti vuoti (`prod.mjs`-like, `equalizeHeightCard-*`, `slidesPerVie
   `mod-infografica`). Section di Pages rilette: margini a 160/200, passo 800, niente sovrapposizioni.
 - Scarti che restano, noti: manager e Polis più alti del sito (testo 18/140 % del kit contro 16/24). CODA 4.337 chiusa.
 
+### Commenti del 24/09 pomeriggio (CODA 4.338)
+
+Sette commenti, tutti chiusi con risposta nel thread.
+
+- **Intro fotografica a 834** («fix larghezza visual», Sostenibilità): `Responsive=lg` appuntato sull'istanza dell'atomo.
+  Censimento dei pin su tutti i telai: 15 casi, stesse cinque pagine a 834 · 1280 · 1920. Tolti, riletti: i container
+  sono 375 · 540 · 720 · 960 · 1140 · 1320 su tutti i 66 telai con l'intro fotografica.
+- **`mod-tabella`**: binding di spaziatura sulle main di riga e intestazione (v. CLAUDE). Sciolti, istanze riportate,
+  514 per variante, colonne allineate fra intestazione e corpo, fondo tolto dalla didascalia.
+- **Titoli in inglese**: 19 section rinominate sulle page di libreria. Non toccate le section di Pages (sono nomi di
+  pagine del sito) né quelle di `.Backup`.
+- **Image assets**: `kit — photos` (le 20 foto e il grafico, prima sciolte), `image placeholders`,
+  `production — pages` (153 asset in 19 righe, una per pagina, nomi `prod/<pagina>/<asset>`). In fila a y=0, passo 400.
+- **Foundations**: 07 · 09 · 10 · 11 nel formato della 01; 06 senza data; barra in testa uguale ovunque; righe
+  riallineate a 200. Collaudo: nessun rilievo di tavola (restano gli avvisi «celle» noti). ⚠ Nella 11 il quadro delle
+  varianti di radio e checkbox è scalato (testi a 7-8 px): c'era già, da rifare con istanze a misura.
+

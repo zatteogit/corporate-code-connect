@@ -1236,6 +1236,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `slidesPerView` 2 da lg). In Figma si restringe il modulo col padding (+80 · +95 · +110 per lato): la traccia è
   `ABSOLUTE` a `STRETCH` e segue da sé, e la foto 16:9 della card reattiva cresce con la larghezza. Con meno card di
   `slidesPerView` e `centerInsufficientSlides` (Trend, card-icon a 744) le card stanno **al centro**.
+- **Un pin di modo viaggia coi cloni.** Le intro fotografiche dei telai di produzione, clonate da un telaio a 1024,
+  si portavano dietro `Responsive=lg` sull'`.atom-intro-photo-element`: container a 960 anche a 834, 1280 e 1920 su
+  cinque pagine. Dopo ogni lotto di cloni fra tele diverse si ripete il censimento dei pin (la regola sul modo
+  appuntato, sopra), non solo le altezze: a 834 la scatola foto a misura fissa nascondeva lo sbordo.
+- **Un binding di spaziatura su una main di tabella rompe la griglia senza farsi vedere sulla main.** `.atom-table-row`
+  e `.atom-table-heading` portavano `BS/spacer/3` · `/2` · `/4` su padding e gap: la main leggeva 0, le istanze
+  rendevano 16 · 8 · 24, e `mod-tabella` passava da 514 a 562 con le righe staccate. La cella del kit ha padding
+  proprio e bordo condiviso: sulla riga padding 0 e gap −1, **crudi**.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
