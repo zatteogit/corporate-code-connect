@@ -3136,6 +3136,12 @@ del testo. CODA 4.331.
 Poi l'utente ha deciso che anche la library segue la produzione («in particolare per il menu "I nostri siti"») e
 che il PST deve avere entrambi gli stati. `comp-header-barra-federata` è passata alla forma del sito (via le voci
 del kit e «Sei in», padding del bottone su due variabili per modo, TG legato alla nuova `BS/is-sm-up`, globo di
-default, booleane rinominate `has-sites-menu` e `has-tgposte`); `.atom-stock-pill` ha `status=gray`. Poi reset degli
+default, booleane rinominate `has-sites-menu` e `has-tgposte`); `.atom-stock-pill` aveva avuto `status=gray`, tolto subito dopo (v. sotto). Poi reset degli
 override e booleane su `mod-header`, 54 telai del kit, 132 di produzione e 78 barre dei mockup del menu. Le
 altezze non cambiano. CODA 4.332; la differenza del kit è in `SEGNALAZIONI-KIT.md`.
+
+Poi l'utente: un solo grigio per il PST, quello del kit, purché il contrasto sia giusto, e le differenze col sito
+segnate. Il kit non ha un grigio per il PST (solo `text-bg-success`): il grigio della library è `negative`,
+`#46474A` = `.bg-neutral-30` del kit, testo bianco a 9,29:1. Tolti `status=gray` e le sue due variabili; i telai di
+produzione sono su `negative`. Il `#C6C6C9` del sito è ora una differenza della produzione (SEGNALAZIONI-PRODUZIONE
+1.8, DIFFERENZE). CODA 4.333.

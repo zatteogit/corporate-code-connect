@@ -489,10 +489,12 @@ v1.2.2 differisce in tre punti, misurati sul DOM del sito a 375 · 744 · 1024:
 - a sinistra il sito ha **«I nostri siti ⌄»** (`button.fedbar-object offcanvas-toggle p-md-0`, 16/600, padding 12
   sotto md e 0 da md) a ogni larghezza e il **logo TG Poste da sm** (`li.d-none.d-sm-block`, 8 dopo il bottone);
   il kit ha Privati · Business · Premium · Chi siamo + TG da md e il solo «Privati» sotto md;
-- il **badge del PST** del sito è `text-bg-gray` (`#C6C6C9`, testo `#1A1C1E`) per ogni valore; il kit ha
-  `text-bg-success` e un valore fisso. La library tiene entrambe le forme (`.atom-stock-pill` `status=positive` e
-  `status=gray`), perché il valore del titolo è dinamico;
+- il **badge del PST** del kit ha un solo stato, `text-bg-success`, con un valore fisso, ma il titolo è dinamico e
+  può scendere. La library ha due stati: `positive` (verde) e `negative` (grigio `#46474A`, il `.bg-neutral-30` del
+  kit, testo bianco, 9,29:1). Qui **non** segue il sito, che usa `text-bg-gray` chiaro per ogni valore (decisione
+  dell'utente del 24/09: un solo grigio, quello del kit);
 - l'icona di «English» sul sito è un **globo** (`<img>`); il kit usa `042a-panorama-m`, il segnaposto dello sprite.
   La library usa `base/083-language` della library esterna.
 
-Da allineare nel kit alla forma del sito; `text-bg-gray` va aggiunta a `core.css` (oggi non esiste).
+Da allineare nel kit: barra federata e icona come il sito; per il PST, uno stato negativo accanto a `text-bg-success`
+(fondo `#46474A`, testo bianco), non il `text-bg-gray` del sito.

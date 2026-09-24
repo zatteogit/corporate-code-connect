@@ -49,12 +49,14 @@ sappiamo: dove una voce sembra un difetto lo dico, ma resta un'ipotesi.
 ## Header
 
 **24/09 — sull'header vince la produzione** (decisione dell'utente), anche nel componente della library: le tre
-righe qui sotto ora descrivono il kit, che è quello che differisce (`SEGNALAZIONI-KIT.md`). Il badge PST ha i due stati.
+righe qui sotto ora descrivono il kit, che è quello che differisce (`SEGNALAZIONI-KIT.md`). **Tranne il badge PST**, che
+resta una differenza della produzione: la library ha verde (`positive`) e il grigio del kit `#46474A` con testo bianco
+(`negative`), non il `#C6C6C9` del sito.
 
 | | produzione | kit | Figma |
 |---|---|---|---|
 | Barra alta, a sinistra | «I nostri siti ⌄» (bottone con tendina, `p-md-0`: da md niente padding) + logo TG, a ogni larghezza (il TG sparisce a xs) | navigazione Privati · Business · Premium · Chi siamo + TG da md; sotto md solo «Privati» | pagina |
-| Badge del titolo PST | grigio (`text-bg-gray`, `#C6C6C9`, testo scuro), valore in tempo reale | verde (`text-bg-success`), «PST 9,12 € +1,46» fisso | pagina |
+| Badge del titolo PST | grigio (`text-bg-gray`, `#C6C6C9`, testo scuro), valore in tempo reale | verde (`text-bg-success`), «PST 9,12 € +1,46» fisso | **componente**: `positive` verde / `negative` `#46474A` testo bianco (grigio del kit); il `#C6C6C9` del sito non entra |
 | Icona di «English» | globo (un `<img>`) | `042a-panorama-m`, il segnaposto dello sprite | pagina (`base/083-language` della library esterna) |
 
 Nota: l'icona del «Menu» senza cerchio **non** è una differenza. Kit e produzione rendono

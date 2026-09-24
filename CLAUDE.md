@@ -35,8 +35,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 
 - **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09), **tranne sull'header, dove vince la
   produzione** (24/09): il componente `comp-header-barra-federata` della library e quindi ogni telaio, del kit e di
-  produzione, hanno la barra federata di posteitaliane.it; il badge PST ha i due stati (`positive` del kit, `gray`
-  del sito). Una differenza della produzione non
+  produzione, hanno la barra federata di posteitaliane.it; il badge PST invece ha il verde (`positive`) e il grigio
+  **del kit** (`negative`, `#46474A` testo bianco, 9,29:1): il `#C6C6C9` del sito resta una differenza segnalata. Una differenza della produzione non
   entra nella library: si registra in `DIFFERENZE-PRODUZIONE.md` e si segnala in
   `SEGNALAZIONI-PRODUZIONE.md`. Dal 24/09 anche i telai «… - Produzione» seguono il kit: restano della produzione
   solo i contenuti e le forme che il kit non ha. Le lezioni più sotto che dicono come *riprodurre* un comportamento

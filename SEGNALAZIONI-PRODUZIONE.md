@@ -79,11 +79,17 @@ grassetto (`fw-bold`); nel kit è una `card-date` normale e grigia.
 
 **Decisione dell'utente (24/09): sull'header vince la produzione**, anche nella library: il componente è passato alla
 forma del sito e la differenza è diventata una segnalazione al kit (`SEGNALAZIONI-KIT.md`, «La barra federata del
-kit non è quella del sito»). Il badge PST ha i due stati: verde nel kit, grigio nel sito.
+kit non è quella del sito»). **Eccezione, il badge PST** (decisione dell'utente, 24/09: «un solo grigio, quello del
+kit, l'importante è che il contrasto sia giusto»): la library ha due stati, verde (`positive`) e grigio `#46474A`
+con testo bianco (`negative`, il `.bg-neutral-30` del kit, 9,29:1). Il grigio chiaro del sito resta una differenza
+della produzione, qui sotto.
 
 - Barra federata: «I nostri siti ⌄» e logo TG Poste; il kit ha Privati · Business · Premium · Chi siamo più il TG.
 - Il logo TG sparisce sotto sm (assente a 375 su tutte le pagine misurate).
-- Badge del titolo PST grigio (`text-bg-gray`, classe che nel kit non esiste); nel kit è verde (`text-bg-success`).
+- Badge del titolo PST grigio chiaro per ogni valore (`text-bg-gray`: fondo `#C6C6C9`, testo `#1A1C1E`, 10,03:1),
+  classe che nel kit non esiste; nel kit è verde (`text-bg-success`). **Resta una differenza**: la library non usa quel
+  grigio. Mostra il verde per una variazione positiva e il grigio del kit `#46474A` con testo bianco per una negativa
+  o nulla. Da fare in produzione: `text-bg-gray` → uno stato per segno, col grigio `.bg-neutral-30` e testo bianco.
 
 ### 1.9 Footer
 
@@ -265,7 +271,7 @@ non ha (sezione 2), perché lì non c'è un kit da seguire.
 | 1.5 card dei comunicati | «PDF» spento, riga della data a 24 con 16,5 di stacco, niente taglio a 4 righe; nelle liste `elevation=none` a 24 fra le card e 48 fra i mesi |
 | 1.6 `section-visual` | già col `.container` del kit |
 | 1.7 timeline | colonna `col-xl-10`, stacchi e data della main |
-| 1.8 header | **della produzione, nel componente** (24/09): `comp-header-barra-federata` ha «I nostri siti ⌄» a ogni tela (padding su `comp-header-barra-federata/sites-padding-left`/`-right`, 6/12 sotto md e 4/0 da md) e il logo TG (`has-tgposte` legata a `BS/is-sm-up`); le voci del kit e «Sei in» sono tolte, il globo è il default. Telai di produzione: PST `status=gray` «PST 25,46€ −0,59%» (valore della sonda del 24/09); telai del kit: PST verde del kit. Residuo: il TG sta 3,39 più a sinistra (Figma rende «I nostri siti» largo 81, il browser 84,39) |
+| 1.8 header | **della produzione, nel componente** (24/09): `comp-header-barra-federata` ha «I nostri siti ⌄» a ogni tela (padding su `comp-header-barra-federata/sites-padding-left`/`-right`, 6/12 sotto md e 4/0 da md) e il logo TG (`has-tgposte` legata a `BS/is-sm-up`); le voci del kit e «Sei in» sono tolte, il globo è il default. PST: telai di produzione `status=negative` (grigio del kit `#46474A`, testo bianco) con «PST 25,46€ −0,59%», il valore della sonda del 24/09 — il grigio chiaro del sito resta una differenza (v. 1.8); telai del kit `positive` verde. Residuo: il TG sta 3,39 più a sinistra (Figma rende «I nostri siti» largo 81, il browser 84,39) |
 | 1.9 footer | sostituito con quello dei telai del kit della stessa tela |
 | 1.10 briciole | nella riga sopra, visibili da 744; scheda manager senza taglio |
 | 1.11 comunicato | intro «Comunicato stampa» con briciola, titolo sotto la data, abstract in prosa, paragrafi a 40 |
