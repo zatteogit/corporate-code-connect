@@ -41,7 +41,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `SEGNALAZIONI-PRODUZIONE.md`. Dal 24/09 anche i telai «… - Produzione» seguono il kit: restano della produzione
   solo i contenuti e le forme che il kit non ha. Le lezioni più sotto che dicono come *riprodurre* un comportamento
   della produzione (il `margin-bottom` del `.card-title`, il pareggio JS, la data a 22,4, la briciola nella colonna,
-  il taglio a 4 righe) restano come fatti misurati, non come ricette.
+  il taglio a 4 righe) restano come fatti misurati, non come ricette. **Eccezione, decisione dell'utente del 24/09:
+  le card si pareggiano e non lasciano buchi a destra, in tutti i telai (kit e produzione), nei caroselli e nelle
+  griglie** — anche se il kit da solo non pareggia (v. la prova prima del caricamento, più sotto).
 - **Il criterio è la fedeltà di resa al kit.** Tolleranza sulle conversioni rem→px, ma un
   residuo si chiude quando è *nominato*, non quando è piccolo.
 - **Bidirezionale**: ciò che è nel kit e non in Figma si crea; ciò che è in Figma e non nel
@@ -1213,13 +1215,27 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   **dopo** il caricamento non prova niente sugli script: l'utente me l'ha contestato a ragione (24/09). Rifatta così, la
   prova dice che i caroselli del kit **non** pareggiano (index a 1024: 522 contro 396) e con due card lasciano vuoto il
   terzo posto (`locked`, `centerInsufficientSlides: false`); il pareggio e le card raggruppate sono del **sito**
-  (`equalizeHeightCard-*`).
+  (`equalizeHeightCard-*`). L'utente ha deciso comunque per il pareggio ovunque (24/09, v. le regole in testa).
 - **Una section di Figma non cresce coi telai che contiene.** Aggiungendo stacchi o fasce ai telai, la section resta
   alta com'era e i telai invadono quella sotto (Manager sbordava di 7507). Dopo ogni lotto che allunga dei telai si
   rifanno le altezze delle section (margine sotto = margine sopra) e si ricontrolla la tavola.
 - **Un pavimento responsive si verifica su ogni tela in cui la variante è usata, non su quella per cui è nata.** La
   variante `xs` del footer serve 375 **e** 744: un pavimento legato a `BS/container/min-width` (360 · 540) usciva di 9 e
   di 24. Il pavimento giusto impila in **tutte** le righe servite: qui (246, 351] → 336.
+- **La ricetta del pareggio** (24/09, 138 caroselli e 4 griglie): prima si riportano **tutte** le card a `HUG` (card,
+  `row`, `body`) e si passa il rastrello, poi si legge il massimo. In una fila orizzontale (lo slot del carosello) la
+  card più alta resta `HUG` e le altre vanno a `FILL` insieme a `row` e `body`, così i link scendono in fondo come nel
+  sito. In una `WRAP` o in colonne separate il `FILL` non regge: altezza `FIXED` al massimo del **gruppo intero** (il
+  sito pareggia tutte e 24 le card dei manager, non riga per riga) e `row`/`body` a `FILL`. La card-icon va a `FIXED`
+  con `primaryAxisAlignItems: MIN`, altrimenti il contenuto scende al centro.
+- **Un buco si misura sulla larghezza delle card, non sui margini.** Il predicato «spazio a destra > spazio a sinistra»
+  ha detto «nessun buco» su una fila di due card da 296 e 376 centrate: i margini erano uguali, le card no. E una
+  larghezza scritta su una card di slot può **tornare indietro** senza errori dentro un lotto di scritture (6 su 18):
+  a fine lotto si rileggono le larghezze contro il valore atteso, in una chiamata separata.
+- **La fascia a due card del sito sta in una `col-lg-10 offset-lg-1`** (traccia 824 · 974 · 1124, card 376 · 451 · 526,
+  `slidesPerView` 2 da lg). In Figma si restringe il modulo col padding (+80 · +95 · +110 per lato): la traccia è
+  `ABSOLUTE` a `STRETCH` e segue da sé, e la foto 16:9 della card reattiva cresce con la larghezza. Con meno card di
+  `slidesPerView` e `centerInsufficientSlides` (Trend, card-icon a 744) le card stanno **al centro**.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

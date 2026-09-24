@@ -3184,3 +3184,26 @@ prova modificava il DOM dopo il caricamento. Rifatta modificando l'HTML generato
 cambia (il kit non pareggia, il sito sì), e una tavola affiancata sito / Figma / kit lo mostra. Decisione dell'utente in
 sospeso (CODA 4.337). Le 25 section di Pages stanno su quattro righe (kit; produzione 8 · 8 · 6): la fila unica non entrava.
 
+### Pareggio delle card e niente buchi (decisione dell'utente, 24/09)
+
+«Devono pareggiare! niente buchi a destra e altezze equalizzate», poi «equalizza anche i telai kit» e «vale anche
+sulle griglie di card». Censiti i caroselli di Pages (78 nei telai del kit, 138 in produzione; 138 in tutto hanno almeno due card) e misurate sul sito
+le fasce con posti vuoti (`prod.mjs`-like, `equalizeHeightCard-*`, `slidesPerView`, posizione delle card).
+
+- **Buchi**: Carriere «Perché scegliere», Polis «Sportello Unico», Casina Poste «Attività sportive» a 1024/1280/1920
+  sono fasce a due card in `col-lg-10 offset-lg-1` (card 376 · 451 · 526, traccia 824 · 974 · 1124): card allargate,
+  modulo stretto col padding (+80 · +95 · +110), traccia e foto 16:9 seguono da sole. Trend e le card-icon a 744
+  (Investitori 06, Sostenibilità 05b, Polis 06) centrate. «Highlight 2025» e le griglie 06 a 1280/1920 con la slide
+  a traccia piena del sito (356; 378 con 62 di stacco da xxl) invece di 292,66/342,66. I comunicati a 834 partono da
+  sinistra (erano centrati con una card fuori a sinistra).
+- **Altezze**: caroselli con la card più alta `HUG` e le altre `FILL` fino a `row`/`body`; card-icon `FIXED` al
+  massimo, contenuto in cima. Griglie fuori carosello, da md: Polis «Principali obiettivi» (304 · 328 · 304 · 304),
+  manager (vertici e 24 manager, 292/367 · 312/362 · 324,5/374,5 · 362/412), Home «Bilanci e relazioni» (138).
+  Sotto md le colonne sono una card per riga: non c'è niente da pareggiare.
+- **Verifica** in lettura separata: 138 gruppi su 138 con scarto 0 e margini simmetrici; larghezze rilette (sei card
+  erano tornate a 296/356 senza errori: riscritte). Scatti di Carriere, Trend, Polis e manager; Carriere a 1024
+  confrontata col sito: traccia e card coincidono, la card è 489,5 contro 460 per il testo 18/140 % del kit (1.2).
+  Telai del kit: altezze invariate contro `kit-altezze.tsv` (restano i residui noti, `sub-investitori` è
+  `mod-infografica`). Section di Pages rilette: margini a 160/200, passo 800, niente sovrapposizioni.
+- Scarti che restano, noti: manager e Polis più alti del sito (testo 18/140 % del kit contro 16/24). CODA 4.337 chiusa.
+

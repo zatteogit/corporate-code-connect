@@ -267,7 +267,7 @@ non ha (sezione 2), perché lì non c'è un kit da seguire.
 | voce | in Figma ora |
 |---|---|
 | 1.1 frecce | già a 38, come nel kit |
-| 1.2 · 1.3 · 1.4 · 1.13 · 1.14 card | tutte le 1.014 istanze di card riportate alla main: testo 18/140 %, niente 16 sotto il titolo, niente pareggio (altezza naturale), card-icon con titolo `h2` 28/600, ruolo dei manager `#46474A` |
+| 1.2 · 1.3 · 1.4 · 1.13 · 1.14 card | tutte le 1.014 istanze di card riportate alla main: testo 18/140 %, niente 16 sotto il titolo, **pareggiate** (decisione dell'utente del 24/09, v. riga «pareggio»), card-icon con titolo `h2` 28/600, ruolo dei manager `#46474A` |
 | 1.5 card dei comunicati | «PDF» spento, riga della data a 24 con 16,5 di stacco, niente taglio a 4 righe; nelle liste `elevation=none` a 24 fra le card e 48 fra i mesi |
 | 1.6 `section-visual` | già col `.container` del kit |
 | 1.7 timeline | colonna `col-xl-10`, stacchi e data della main |
@@ -278,6 +278,7 @@ non ha (sezione 2), perché lì non c'è un kit da seguire.
 | 1.15 titoli delle fasce foto | Medium 500 (`strong` a 600), senza gli 8 dell'`h2` vuoto |
 | 3.2 · 3.3 righe e blocchi vuoti | tolti: `<br>&nbsp;`, `<p>&nbsp;</p>`, paragrafi vuoti, `.caption` vuota, `p.note` vuoto, lo stacco di 72 del modale (ora 8/24 come dopo ogni intro boxed) |
 | 2 caroselli (24/09) | 17 fasce di card reattive → `mod-cardset-carousel` del carosello **01** clonato da `index`; Investitori «Highlight» e Polis «impatti» → **06** (carosello sotto lg, griglia 3 colonne da lg); Sostenibilità «Highlight 2025» → **05b**; Investitori «Bilanci e Relazioni» → **03a**. Slide mostrate = min(card, `slidesPerView` del kit); bloccato quando card ≤ `slidesPerView` (niente frecce né pallini, e senza CTA niente riga dei controlli) |
+| pareggio e buchi (24/09) | decisione dell'utente: card pareggiate e niente posti vuoti **in tutti i telai**, anche se il kit non pareggia. Caroselli: la più alta `HUG`, le altre `FILL`; griglie (Polis «Principali obiettivi», manager, «Bilanci e relazioni» della Home): `FIXED` al massimo del gruppo, da md. Le fasce a due card di Carriere, Polis e Casina Poste sono in `col-lg-10` come sul sito (card 376 · 451 · 526); Trend e le card-icon a 744 centrate; «Highlight 2025» e le griglie 06 a 1280/1920 con la slide a traccia piena del sito (356; 378 centrata nella slide da 416) invece di quella con il rientro delle frecce |
 | 2 `list-arrow` | `ul.list-file` del kit (clonata da `foglia-customerexp`), una colonna, senza sottotitolo di formato che la produzione non dà |
 | 2 paginazione | ‹ 1 2 3 (4 5) › in `.atom-button` `size=sm`, 38×38; gap 4 sotto md, 8 da md; «primo» e «ultimo» tolti |
 | 2 «Filtri» di Cerca | `.atom-accordion-element` chiuso, largo quanto la colonna (`BS/col-inner/12`) |
