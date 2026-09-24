@@ -3241,3 +3241,19 @@ Sette commenti, tutti chiusi con risposta nel thread.
   chiuse come superate o verificate la 4.19, 4.248, 4.288, 4.98. Restano aperte soprattutto decisioni di team e famiglie
   ancora da costruire (v. risposta all'utente del 24/09).
 
+
+### Testi, stili e catena dei token (24/09, CODA 4.340)
+
+- **Catena**: primitivi → Semantic/Responsive → Theme e token di componente. Nuovo livello Semantic per la tipografia
+  (`typography/font-family/default`, `typography/font-style/*`): gli stili non puntano più ai primitivi
+  `text/font-weight/*` e `text/font-family/*`. Dimensioni su `headings/font-size/*` e `text/font-size/*` (Responsive).
+  Gli undici alias «stesso livello» rimasti sono token di componente che puntano a token condivisi: ammessi.
+- **Stili**: 129 (70 pubblici, 59 `.documentation/*`). Nuovi quelli della prosa composta (`body/body-default-prose*`,
+  interlinea 25,1875 px) e quelli che mancavano ai tratti in grassetto e alle note (`heading/heading-2-strong`,
+  `asset-specific/content/fs-base-strong`, `asset-specific/card/caption-note`, …).
+- **Testi**: zero senza stile sulle page di libreria e su Pages. Esenti e dichiarati: Cover, barre di stato «9:41»,
+  il grafico scalato della 01. `.Backup` non toccato.
+- **Primitivi sui nodi**: zero, tranne i 54 swatch della palette primitiva. 48 testi portavano un **legame fantasma**
+  (nessun carattere lo usava, ma `boundVariables` lo elencava): ricreati da zero con gli stessi segmenti, altezze uguali.
+- Verifiche: altezze dei 186 telai di Pages contro l'istantanea di prima (solo i −1 già noti), collaudo Foundations
+  (solo avvisi «celle»), calendario di `foglia-comunicati` contro il DOM a 375.

@@ -1244,6 +1244,23 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   e `.atom-table-heading` portavano `BS/spacer/3` · `/2` · `/4` su padding e gap: la main leggeva 0, le istanze
   rendevano 16 · 8 · 24, e `mod-tabella` passava da 514 a 562 con le righe staccate. La cella del kit ha padding
   proprio e bordo condiviso: sulla riga padding 0 e gap −1, **crudi**.
+- **La tipografia ha il suo livello Semantic**: gli stili legano famiglia e peso a `typography/font-family/default` e
+  `typography/font-style/*` (Semantic), la dimensione a `headings/font-size/*` o `text/font-size/*` (Responsive); interlinea
+  e interlettera restano crude nello stile. Un nodo non si lega mai a un primitivo, tranne gli swatch della palette primitiva.
+  I conti si fanno per **tier della collection**, non per nome del token.
+- **`boundVariables` di un TEXT può elencare un legame che nessun carattere usa.** 48 testi dicevano `text/font-weight/*`
+  (primitivo) mentre `getRangeBoundVariable` carattere per carattere dava solo i token Semantic. Non lo tolgono né
+  staccare e riapplicare gli stili per intervallo né inserire e cancellare un carattere; su un testo **d'istanza** a
+  segmento unico basta `setTextStyleIdAsync('')` e poi lo stile; negli altri casi si **ricrea il nodo** (`createText`,
+  stessi segmenti: stile, fill, link, `listOptions`, `indentation`) e si confrontano altezza, larghezza e firma dei
+  segmenti prima di togliere il vecchio. Dentro uno slot il nodo si può ricreare (è contenuto locale).
+- **Prima di ricreare un testo, ogni segmento deve avere uno stile**: un tratto senza stile (il `<span class="fw-semibold">`
+  di un titolo) nel nodo nuovo torna a 12 px e il titolo fa una riga in meno. Il confronto delle altezze l'ha fermato; la
+  cura è dare prima lo stile al tratto (`heading/heading-2-strong`).
+- **Una copia di prova di un elenco va fatta con `listOptions` e `indentation`**, e con `resize()` *prima* di
+  `textAutoResize = 'HEIGHT'`: senza, la copia è più bassa di una riga e sembra un latch dell'originale che non c'è.
+- **Il censimento dei testi senza stile guarda anche i segmenti** (`textStyleId === figma.mixed` con un segmento vuoto):
+  69 testi di Pages erano «stilati» a metà — date in grassetto, tratti `fw-semibold`, note in didascalia.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
