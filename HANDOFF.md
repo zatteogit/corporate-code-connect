@@ -3182,5 +3182,5 @@ altezze diverse sono giuste. Risposte scritte in ogni thread; la risoluzione res
 Secondo giro di commenti: l'utente contesta il «niente pareggio» sui caroselli. Aveva ragione a dubitare del metodo: la mia
 prova modificava il DOM dopo il caricamento. Rifatta modificando l'HTML generato prima del caricamento, il risultato non
 cambia (il kit non pareggia, il sito sì), e una tavola affiancata sito / Figma / kit lo mostra. Decisione dell'utente in
-sospeso (CODA 4.337). Le 25 section di Pages sono ora in una fila a y=0.
+sospeso (CODA 4.337). Le 25 section di Pages stanno su quattro righe (kit; produzione 8 · 8 · 6): la fila unica non entrava.
 
