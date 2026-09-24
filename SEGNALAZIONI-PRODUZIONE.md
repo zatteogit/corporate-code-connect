@@ -77,6 +77,9 @@ grassetto (`fw-bold`); nel kit è una `card-date` normale e grigia.
 
 ### 1.8 Header
 
+**Decisione dell'utente (24/09): sull'header vince la produzione.** La voce resta come differenza dal kit, ma i
+telai seguono la produzione (v. «Stato dei telai»).
+
 - Barra federata: «I nostri siti ⌄» e logo TG Poste; il kit ha Privati · Business · Premium · Chi siamo più il TG.
 - Il logo TG sparisce sotto sm (assente a 375 su tutte le pagine misurate).
 - Badge del titolo PST grigio (`text-bg-gray`, classe che nel kit non esiste); nel kit è verde (`text-bg-success`).
@@ -261,7 +264,8 @@ non ha (sezione 2), perché lì non c'è un kit da seguire.
 | 1.5 card dei comunicati | «PDF» spento, riga della data a 24 con 16,5 di stacco, niente taglio a 4 righe; nelle liste `elevation=none` a 24 fra le card e 48 fra i mesi |
 | 1.6 `section-visual` | già col `.container` del kit |
 | 1.7 timeline | colonna `col-xl-10`, stacchi e data della main |
-| 1.8 · 1.9 header e footer | sostituiti con quelli dei telai del kit della stessa tela |
+| 1.8 header | **della produzione** (decisione dell'utente, 24/09), sull'istanza di `mod-header` dei telai del kit: forma compressa della barra federata a ogni tela con «I nostri siti ⌄» (16/600; padding 12 per lato sotto md e 0 da md, testo a 18 · 120 · 48 dal bordo come nel DOM), logo TG da 744 a 8 dal bottone (voci Privati · Business · Premium · Chi siamo spente), PST da lg col badge grigio su `colors/neutral/80` e testo `colors/neutral/10` («PST 25,46€ −0,59%», il valore della sonda del 24/09), globo `base/083-language` su «English». Residuo: il TG sta 3,39 più a sinistra perché Figma rende «I nostri siti» largo 81 contro 84,39 |
+| 1.9 footer | sostituito con quello dei telai del kit della stessa tela |
 | 1.10 briciole | nella riga sopra, visibili da 744; scheda manager senza taglio |
 | 1.11 comunicato | intro «Comunicato stampa» con briciola, titolo sotto la data, abstract in prosa, paragrafi a 40 |
 | 1.15 titoli delle fasce foto | Medium 500 (`strong` a 600), senza gli 8 dell'`h2` vuoto |

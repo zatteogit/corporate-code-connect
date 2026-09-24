@@ -3124,3 +3124,14 @@ Verifica: `card-reset` a vuoto su 726 card con zero differenze, rastrello su 2.7
 `SEGNALAZIONI-PRODUZIONE.md` sezione 2 ha ora la colonna «forma del kit» e lo stato dei telai è aggiornato.
 
 **Prossimo passo**: invariato — passare i due registri a chi mantiene la produzione e al team HTML.
+
+## 24/09 — Sull'header vince la produzione
+
+Decisione dell'utente. Applicata ai **telai di produzione**, non al componente: `mod-header` della library resta
+quello del kit. Sonda della produzione a 375 · 744 · 1024 (`prod-render/hdr/`), poi override sulle 132 istanze in
+due passi (booleane della barra federata, poi etichetta, voci spente, PST grigio, globo, padding del bottone
+`p-md-0`). Testo di «I nostri siti» al pixel su tutte le tele; il logo TG resta 3,39 a sinistra per la larghezza
+del testo. CODA 4.331.
+
+**Da decidere con l'utente**: se anche il componente `mod-header` della library debba passare alla forma della
+produzione (oggi la differenza vive come override sui soli telai di produzione).

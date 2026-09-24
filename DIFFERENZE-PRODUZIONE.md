@@ -48,6 +48,9 @@ sappiamo: dove una voce sembra un difetto lo dico, ma resta un'ipotesi.
 
 ## Header
 
+**24/09 — sull'header vince la produzione** (decisione dell'utente): i telai rendono le tre righe qui sotto come
+la produzione. Stato in `SEGNALAZIONI-PRODUZIONE.md`, 1.8.
+
 | | produzione | kit | Figma |
 |---|---|---|---|
 | Barra alta, a sinistra | «I nostri siti ⌄» (bottone con tendina, `p-md-0`: da md niente padding) + logo TG, a ogni larghezza (il TG sparisce a xs) | navigazione Privati · Business · Premium · Chi siamo + TG da md; sotto md solo «Privati» | pagina |

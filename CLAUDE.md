@@ -33,7 +33,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
-- **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09). Una differenza della produzione non
+- **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09), **tranne sull'header, dove vince la
+  produzione** (24/09): nei telai «… - Produzione» la barra federata è quella di posteitaliane.it. Una differenza della produzione non
   entra nella library: si registra in `DIFFERENZE-PRODUZIONE.md` e si segnala in
   `SEGNALAZIONI-PRODUZIONE.md`. Dal 24/09 anche i telai «… - Produzione» seguono il kit: restano della produzione
   solo i contenuti e le forme che il kit non ha. Le lezioni più sotto che dicono come *riprodurre* un comportamento
