@@ -523,3 +523,16 @@ Da decidere nel kit, e poi da riportare nella library:
 
 Finché il kit non li definisce, nella library sono marcati come propri nella descrizione dei tre set.
 
+## Il campo di ricerca esce dal sistema di colore e non mostra il fuoco col mouse
+
+**Dove**: `dist/pages/comunicati.shtml` (`input.form-control.form-control-lg.input-search.border.border-1.border-secondary.rounded-5.ps-3.pe-6`).
+
+Misurato sul DOM a 375 e 1024 (24/09):
+- il bordo è `#6C757D`, il `.border-secondary` di serie di Bootstrap, fuori dalla palette del kit (i campi usano `#909194`,
+  `.bg-neutral-60`). La library usa `#909194` anche per la ricerca;
+- `.border`, `.border-1` e `.border-secondary` sono `!important`, quindi `.form-control:focus` (2px `#0047BB` sotto) non
+  attacca: a fuoco col mouse il campo **non cambia aspetto**. Da tastiera c'è l'anello `:focus-visible` arancio da 3px.
+  Gli altri campi del kit mostrano il fuoco anche col mouse (bordo blu da 2px). Proposta: togliere `border-secondary` e
+  dare al campo la regola di fuoco degli altri (bordo `#0047BB`), oppure una sua regola di fuoco esplicita;
+- l'`input` è largo 2px più del suo `.input-group` (353 in 351 a 375), per il `ms-n6` del bottone.
+

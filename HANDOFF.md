@@ -3170,3 +3170,12 @@ punti da decidere nel kit (spessore del bordo di `warning`, etichetta e messaggi
 select che in HTML non lo prevede); una riga nella descrizione di `comp-input-field`, `comp-select` e `comp-text-area`.
 CODA 4.189 e 4.193 chiuse come decise.
 
+## 24/09 — I commenti dell'utente sul branch
+
+Trenta commenti, tutti di oggi. Corretti: le righe di card della 06, la testata della 07, il margine delle Do / Don't
+(09-11), le colonne del footer a 375 e 744 (pavimento nuovo `comp-footer-main/col-stack-floor`), lo stacco prima del
+footer su 24 telai, il campo di ricerca (pillola chiusa, una riga, anello di focus), le section di Pages. Su richiesta
+dell'utente `mod-infografica` sostituisce il segnaposto del grafico in `sub-investitori` (scostamento dal kit). Sui
+caroselli nessuna correzione: una prova in memoria sul DOM del kit mostra che le card non si pareggiano, quindi le
+altezze diverse sono giuste. Risposte scritte in ogni thread; la risoluzione resta all'utente. CODA 4.336.
+

@@ -944,8 +944,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   lo stato d'errore e sbagliato: l'errore lo porta il **colore**, non lo spessore.
 - **Il blu del focus del campo e #0047BB**, lo stesso di checkbox e radio — non il #03338F
   dei bottoni. Vale per input, select, textarea e ricerca.
-- **`.input-search` ha il bordo solo sotto**, come gli altri campi (`border-width: 0 0 1px 0`),
-  ma raggio **32** e altezza **50**: il raggio non implica un bordo intero.
+- **⚠ `.input-search` in pagina è una pillola chiusa**, non un campo col bordo sotto: la classe da sola dichiara
+  `border-width: 0 0 1px 0`, ma l'unico markup del kit (`comunicati`) aggiunge `border border-1 border-secondary
+  rounded-5 ps-3 pe-6`, utility con `!important`: bordo 1px su quattro lati `#6C757D`, raggio 32, alto 50, testo
+  20/400 a 17 dal bordo, bottone `btn-cta` 46 dentro il bordo a 2. E a fuoco il bordo **non** cambia: resta solo
+  l'anello arancio da 3px di `:focus-visible`. Avevo scritto il contrario leggendo la classe e non il markup: la
+  resa di un elemento la decidono anche le utility che il markup gli mette accanto.
 - **Un override su un'istanza sopravvive alla correzione della main, e lascia indietro un nodo
   solo.** Tolto il padding dall'icona di stato (36 → 24), 29 istanze su 30 hanno seguito e una
   no, perche portava l'override. E il gemello della trappola del 4.255: li il binding
@@ -1203,6 +1207,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   istanze di quella variante e i loro override su quel nodo.
 - **Un 1px colorato in uno scatto ridotto sembra scuro**: il rosso del bordo della select in errore l'ho letto grigio.
   Il colore di una riga sottile si legge dal **pixel** di uno scatto a scala 1, o dal nodo, mai a occhio.
+- **Quando le card d'esempio del kit sono uguali, il DOM non decide: si fa una prova in memoria.** Si carica la pagina,
+  si allunga il testo di **una** card (in memoria, i file restano in sola lettura) e si rimisura la fila. Così si è visto
+  che i caroselli del kit **non** pareggiano le card (396 → 500 una, le altre ferme), e che con due slide la traccia resta
+  larga tutta la `.swiper`. Script in `scratchpad/prova-pareggio.mjs` e `prova-traccia.mjs`.
+- **Una section di Figma non cresce coi telai che contiene.** Aggiungendo stacchi o fasce ai telai, la section resta
+  alta com'era e i telai invadono quella sotto (Manager sbordava di 7507). Dopo ogni lotto che allunga dei telai si
+  rifanno le altezze delle section (margine sotto = margine sopra) e si ricontrolla la tavola.
+- **Un pavimento responsive si verifica su ogni tela in cui la variante è usata, non su quella per cui è nata.** La
+  variante `xs` del footer serve 375 **e** 744: un pavimento legato a `BS/container/min-width` (360 · 540) usciva di 9 e
+  di 24. Il pavimento giusto impila in **tutte** le righe servite: qui (246, 351] → 336.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
