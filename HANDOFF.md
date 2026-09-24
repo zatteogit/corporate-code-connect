@@ -3266,3 +3266,6 @@ Sette commenti, tutti chiusi con risposta nel thread.
 - `comp-text-area` (etichetta al primo livello, campo 86), `comp-card-icon size=small` (icona 24), slot con valori
   preferiti. 4.29 · 4.63 · 4.4 · 4.35 erano già superate; la 4.58 resta sull'istanza per come il kit collassa i margini.
 - Resta aperta la **4.225** (drilldown del menu).
+- **Drilldown del menu (4.225 → 4.342)**: `mod-drilldown-menu` (Navigation, section «menu», le section a destra spostate
+  di 474), `layout=columns` da lg e `layout=single` sotto; nei sei telai `menu` come overlay `ABSOLUTE` sotto il header,
+  altezze invariate. Voci e titoli al pixel col DOM; la card mini resta più alta (residuo nominato in CODA).

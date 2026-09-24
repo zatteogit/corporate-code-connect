@@ -1268,6 +1268,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Le varianti di un set in `GRID` si piazzano con `setGridChildPosition(riga, colonna)`**: `gridRowAnchorIndex` è in
   sola lettura, e `gridRowCount` non si scrive se le righe sono automatiche. Allargare la griglia si fa con
   `gridColumnCount` e `gridColumnSizes`; il set a larghezza fissa va ridimensionato a mano, e la section con lui.
+- **Un overlay del kit (`position: fixed`) nel telaio è un'istanza `ABSOLUTE`** sotto il header, alta quanto la sonda
+  la misura (`100vh − 96` = 904 con la finestra da 1000): non entra nel flusso e l'altezza del telaio non cambia. Un
+  pannello `col-md-8` non è centrato: comincia al bordo del container (`inset-left` per modo), non a metà tela.
+- **Un `findOne` sul bottone dentro una variante trova anche quello delle card**: cercando il «indietro» del drilldown
+  ho cambiato l'icona alla CTA della card. Si cerca dentro il frame che lo contiene per nome
+  (`.drilldown-section-pinned`), non su tutta la variante.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
