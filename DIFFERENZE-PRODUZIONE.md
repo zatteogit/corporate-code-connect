@@ -48,8 +48,8 @@ sappiamo: dove una voce sembra un difetto lo dico, ma resta un'ipotesi.
 
 ## Header
 
-**24/09 — sull'header vince la produzione** (decisione dell'utente): i telai rendono le tre righe qui sotto come
-la produzione. Stato in `SEGNALAZIONI-PRODUZIONE.md`, 1.8.
+**24/09 — sull'header vince la produzione** (decisione dell'utente), anche nel componente della library: le tre
+righe qui sotto ora descrivono il kit, che è quello che differisce (`SEGNALAZIONI-KIT.md`). Il badge PST ha i due stati.
 
 | | produzione | kit | Figma |
 |---|---|---|---|
