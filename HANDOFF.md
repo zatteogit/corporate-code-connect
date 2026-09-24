@@ -3257,3 +3257,12 @@ Sette commenti, tutti chiusi con risposta nel thread.
   (nessun carattere lo usava, ma `boundVariables` lo elencava): ricreati da zero con gli stessi segmenti, altezze uguali.
 - Verifiche: altezze dei 186 telai di Pages contro l'istantanea di prima (solo i −1 già noti), collaudo Foundations
   (solo avvisi «celle»), calendario di `foglia-comunicati` contro il DOM a 375.
+
+### Residui del 24/09 sera (CODA 4.341)
+
+- `.atom-button` ha l'asse `icon-only` (il `.btn-cta` del kit): 66 varianti, 589 istanze migrate. Dopo la migrazione
+  le frecce dei caroselli erano tornate chevron su 93 coppie: la main di `.atom-rail-controls` portava ancora `008a`/`008b`
+  (prima le correggevano override sulle istanze, che il cambio di variante ha fatto cadere). Corretta la main.
+- `comp-text-area` (etichetta al primo livello, campo 86), `comp-card-icon size=small` (icona 24), slot con valori
+  preferiti. 4.29 · 4.63 · 4.4 · 4.35 erano già superate; la 4.58 resta sull'istanza per come il kit collassa i margini.
+- Resta aperta la **4.225** (drilldown del menu).

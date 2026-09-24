@@ -1261,6 +1261,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `textAutoResize = 'HEIGHT'`: senza, la copia è più bassa di una riga e sembra un latch dell'originale che non c'è.
 - **Il censimento dei testi senza stile guarda anche i segmenti** (`textStyleId === figma.mixed` con un segmento vuoto):
   69 testi di Pages erano «stilati» a metà — date in grassetto, tratti `fw-semibold`, note in didascalia.
+- **Un cambio di variante fa cadere lo scambio d'icona fatto *più in basso*.** Portando i bottoni delle frecce su
+  `icon-only=true`, le istanze nei telai che avevano corretto il chevron in freccia con un override sono tornate al
+  chevron della main (93 coppie su 152). Prima di cambiare variante a un atomo annidato, si legge se la **main che lo
+  contiene** porta il valore giusto: se lo correggevano solo gli override, va corretta la main, prima.
+- **Le varianti di un set in `GRID` si piazzano con `setGridChildPosition(riga, colonna)`**: `gridRowAnchorIndex` è in
+  sola lettura, e `gridRowCount` non si scrive se le righe sono automatiche. Allargare la griglia si fa con
+  `gridColumnCount` e `gridColumnSizes`; il set a larghezza fissa va ridimensionato a mano, e la section con lui.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
