@@ -3145,3 +3145,15 @@ segnate. Il kit non ha un grigio per il PST (solo `text-bg-success`): il grigio 
 `#46474A` = `.bg-neutral-30` del kit, testo bianco a 9,29:1. Tolti `status=gray` e le sue due variabili; i telai di
 produzione sono su `negative`. Il `#C6C6C9` del sito è ora una differenza della produzione (SEGNALAZIONI-PRODUZIONE
 1.8, DIFFERENZE). CODA 4.333.
+
+## 24/09 — Foundations
+
+Richiesta: «sistemiamo le foundations». Ogni scheda è stata collaudata contro il file (nomi citati, stili, legami dei
+campioni, catene di alias e consumatori, istanze fantasma), non contro i suoi stessi numeri. Correzioni in 01 (ruoli
+delle famiglie, gradino 20 del blu, consumatori unici), 02 (conteggi degli stili), 03 (collection `Responsive`, stroke,
+ombra), 04 (quattro nomi di moduli che non esistono), 06 (fantasma portrait tolto, celle 9:10 e reactive 16:9 title
+aggiunte), 07 (46/38, bordo 2 legato, hover senza velo), 09-11 (refuso e Do / Don't). Su scelta dell'utente la Select
+è passata dalla 05 alla 09 e le schede 05 e 08 sono state tolte. La tavola è su due file senza sovrapposizioni e
+senza testi che sbordano. Restano da decidere: i tre primitivi alfa senza alias, la frase del 62 % senza fonte nella
+03, e se mettere nel repo uno script di collaudo della page. CODA 4.334.
+

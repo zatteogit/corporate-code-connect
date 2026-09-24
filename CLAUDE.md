@@ -1188,6 +1188,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   del padding della `.swiper` si vedono anche quando l'intestazione non c'è.
 - **Una card nascosta in una fascia di produzione può essere un residuo**, non una slide fuori vista: in Carriere
   «Avviso di gara» veniva dal clone della Home. Il numero di card si prende dalla sonda, non dal telaio.
+- **I consumatori di un token si contano unici, non per modo.** Un semantico consumato in light e in dark da
+  un token di `Theme` compare due volte se si scorrono i modi: le pillole di `colors/neutral/100` della Foundations
+  dicevano 60 e i consumatori sono 49. E una scheda che mostra le varianti di un set si collauda contando le
+  **celle** contro `set.children`: la 06 ne mostrava 6 su 7 da settimane.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
