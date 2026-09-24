@@ -1274,6 +1274,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un `findOne` sul bottone dentro una variante trova anche quello delle card**: cercando il «indietro» del drilldown
   ho cambiato l'icona alla CTA della card. Si cerca dentro il frame che lo contiene per nome
   (`.drilldown-section-pinned`), non su tutta la variante.
+- **`layoutGrow` su un figlio di una colonna in `HUG` lo rende ad altezza fissa**: l'abstract della card mini è finito a
+  51 con un testo da 66. Per spingere un link in fondo si raggruppa il contenuto sopra in un frame e si usa
+  `SPACE_BETWEEN` **solo** dove l'altezza la fissa qualcos'altro (la foto da 136), con lo stacco minimo come padding.
+- **Prima di chiamare «del contesto» una regola, cercare la classe nel CSS**: le misure della card del drilldown erano
+  della `.card-mini` (`core.css:17708`), e la `.card-mini` nel pacchetto esiste solo lì. Il componente da correggere era
+  `comp-card-mini`, non il drilldown.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

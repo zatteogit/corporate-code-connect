@@ -3269,3 +3269,5 @@ Sette commenti, tutti chiusi con risposta nel thread.
 - **Drilldown del menu (4.225 → 4.342)**: `mod-drilldown-menu` (Navigation, section «menu», le section a destra spostate
   di 474), `layout=columns` da lg e `layout=single` sotto; nei sei telai `menu` come overlay `ABSOLUTE` sotto il header,
   altezze invariate. Voci e titoli al pixel col DOM; la card mini resta più alta (residuo nominato in CODA).
+- **Card mini (4.343)**: `comp-card-mini` rifatta sulla `.card-mini` del kit (padding, foto 136 fissa, bordo `#E2E2E6`
+  dentro, testi del kit); nel drilldown le card sono al DOM a tutte le tele. `variant=pic` senza ancora: domanda all'utente.
