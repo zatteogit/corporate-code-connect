@@ -3063,3 +3063,29 @@ pagine). Corrette in `DIFFERENZE-PRODUZIONE.md` e `CLAUDE.md`. Al kit vanno due 
   produzione (testo delle card a 16/24, 16 sotto il titolo, card pareggiate, data a 22,4, «PDF» acceso, card con
   ombra nei comunicati, briciola nella colonna, header e footer di produzione…). Le frecce sono già a 38 come nel
   kit. Da decidere con l'utente se restano una riproduzione della produzione o si portano al kit.
+
+## 24/09 — I telai di produzione portati al kit
+
+Decisione dell'utente: «portiamoli al kit e segnaliamo tutto». Lavoro per categorie su tutti i 132 telai insieme,
+partendo da un inventario degli override (`instance.overrides` raggruppati per componente, nodo e proprietà):
+
+1. **Header e footer**: sostituiti con quelli di `index @W` del kit, stessa tela.
+2. **Card** (1.014 istanze): `tools/figma/card-reset.js` confronta ogni istanza con la sua main e riporta padding,
+   gap, dimensionamento verticale, stili di testo e righe massime. Prima a vuoto (conteggio), poi per gruppi di
+   pagine, poi di nuovo a vuoto dopo il rastrello: zero differenze.
+3. **Liste applicative**: card senza ombra a 24, mesi a 48, come la pagina `comunicati` del kit.
+4. **Moduli**: timeline, briciole (sette pagine con intro boxed, visibili da 744), comunicato foglia, titoli
+   delle fasce foto.
+5. **Contenuto vuoto**: `&nbsp;`, `.caption` e `p.note` vuoti, stacco del modale.
+
+Verifica visiva su comunicato, Polis, Trend e Codice etico. Le altezze non si collaudano più contro la produzione
+(i telai ora ne differiscono apposta) e non c'è un kit della stessa pagina: il collaudo è il confronto
+istanza/main a zero e lo sguardo.
+
+Rileggendo il CSS sono cadute altre due voci del registro (data maiuscola, nome a capo nel bottone): erano il kit.
+`SEGNALAZIONI-PRODUZIONE.md` ha ora in fondo lo stato dei telai, voce per voce, e cosa non è stato riportato e
+perché. CODA 4.329.
+
+**Prossimo passo**: passare `SEGNALAZIONI-PRODUZIONE.md` a chi mantiene la produzione e
+`SEGNALAZIONI-KIT.md` al team HTML. Poi, se l'utente vuole, decidere cosa della sezione 2 (forme che il kit non ha)
+entra nel kit e nella library.

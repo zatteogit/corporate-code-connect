@@ -469,3 +469,13 @@ regole in `core.css`, quindi oggi non cambia la resa. La produzione usa `section
 **Dove**: 12 include di `dist/includes/object/` (per esempio `carousel-swiper-05b.html`, `swiper-gallery-01.html`).
 L'`aria-label` della freccia sinistra dice «Slide precendente»: lo legge lo screen reader. Il refuso è passato
 in produzione (misurato su Polis e Casina Poste).
+
+## Un'etichetta lunga va a capo dentro un bottone ad altezza fissa
+
+**Dove**: `core.css`, `.btn { height: 2.875rem }` (e `.btn-sm` 2.375rem), senza nessuna regola `white-space`.
+
+Il bottone ha l'altezza dichiarata ma il testo è libero di andare a capo: quando l'etichetta non entra nella
+colonna, le righe diventano due (60 px) e sbordano sopra e sotto il bottone da 46. Misurato in produzione sui
+titoli-CTA delle card dei manager (`/it/azienda/chi-siamo/i-nostri-manager`): 14 nomi su 27 a 834, 2 a 1024. La
+produzione aggiunge `white-space-normal`, che non cambia niente perché è già il comportamento di serie. O il bottone
+passa a `min-height` (e cresce con il testo), o l'etichetta va tenuta su una riga (`nowrap` più `text-truncate`).

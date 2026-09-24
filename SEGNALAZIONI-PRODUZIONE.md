@@ -98,16 +98,20 @@ grassetto (`fw-bold`); nel kit è una `card-date` normale e grigia.
 
 - Scheda manager: `d-none d-lg-block breadcrumb-lg-trim-a` (sparisce sotto lg, livello intermedio «...»); nel
   kit `d-none d-sm-block`, senza taglio.
-- Codice etico: la briciola sta **dentro** la colonna del testo dell'intro boxed, sopra il titolo; nel kit sta in
-  una riga sopra testo e foto. A 1024 la colonna è larga 296 e la briciola va a capo (80 px d'altezza).
+- Intro boxed (Codice etico, Database finanziario, Comunicati, Presentazioni, Bilanci e relazioni, Trend di
+  mercato, La nostra storia): la briciola sta **dentro** la colonna del testo, sopra il titolo, e c'è solo da lg.
+  Nel kit (`module-intro-01`) sta in una riga sopra testo e foto ed è `d-none d-sm-block breadcrumb-sm-trim-a`:
+  si vede già da 576. A 1024 la colonna di produzione è larga 296 e la briciola va a capo (80 px d'altezza).
 
 ### 1.11 Comunicato stampa (foglia)
 
-- Il titolo è in un `module-intro` a sé (fondo `#f5f5f7`); nel kit è dentro la `content-heading` del corpo,
-  sotto la data.
-- La data è in maiuscolo (`.content-heading .caption { text-transform: uppercase }`): regola che nel CSS del kit
-  non c'è.
+- Il titolo del comunicato è nel `module-intro` in cima; nel kit l'intro porta «Comunicato stampa» con la
+  briciola «Media › Comunicati stampa», e il titolo (`h1.heading.h2.fw-medium`) sta nella `content-heading` del
+  corpo, sotto la data.
 - L'abstract è un `h3.h4.fw-medium` 20/500; nel kit è un `.content > p` normale (v. anche 3.4).
+- I paragrafi stanno in una `.row` (24 fra l'uno e l'altro); nel kit in una `.content.d-flex.flex-column.gap-3`
+  (16 di gap più i 24 del `p`: 40).
+- «Scarica PDF»; nel kit l'etichetta è «Scarica in PDF».
 
 **Dove**: `/it/comunicati-stampa/benetton-group-17-04-2026` (e quindi il modello di tutti i comunicati).
 
@@ -165,13 +169,16 @@ forma esistente.
 
 ### 3.1 Testo che sborda
 
-- **Nomi dei manager su due righe dentro un bottone da 46**: il testo (60) esce sopra e sotto il bottone. 14 nomi
-  su 27 a 834, 2 a 1024 («Silvia Maria Rovere», «Francesca Giannone»).
+- ~~Nomi dei manager su due righe dentro un bottone da 46~~ (14 nomi su 27 a 834, 2 a 1024): **non è della
+  produzione**. Nel kit il `.btn` ha l'altezza dichiarata (46) e nessun `white-space: nowrap`, quindi un nome lungo
+  va a capo e sborda anche col kit; la classe `white-space-normal` della produzione non cambia niente. Spostata in
+  `SEGNALAZIONI-KIT.md`.
 - **Etichetta del bottone che esce a sinistra** a 375 nella fascia in evidenza di Comunicati: si legge «ai ai
   Documenti…».
 - **Pillole dei filtri fuori dalla colonna** a 375: 466 px di contenuto in 351.
 - **CTA dell'intro della Home tagliata a 834**: il titolo è lungo e «Scopri di più» finisce sotto i 470 della
-  scatola, invisibile.
+  scatola, invisibile. La scatola fissa è del kit: il limite va dato ai redattori (lunghezza del titolo) o al kit
+  (altezza minima invece che fissa).
 
 ### 3.2 Righe vuote fatte col contenuto
 
@@ -213,7 +220,6 @@ quindi su mobile si scarica l'immagine grande.
   **scambiate**; «parita» e «comunita» senza accento.
 - Media: il titolo della fascia è «**Media Galley**».
 - Casina Poste: «un’ area», «l’ allenamento» con lo spazio dopo l'apostrofo.
-- Comunicato: «Scarica PDF»; nel kit l'etichetta è «Scarica in PDF».
 
 ---
 
@@ -224,3 +230,37 @@ produzione. **Non è così**: `bg-primary-light` è in `core.css:16332` (il chan
 e `mode-minimal` è usata da `foglia-manager` e `menu`. `section-split` è nella vetrina del kit (`ui-content`,
 `code-html-ui-content-evidence-*`), mentre le pagine del kit scrivono `section-spit`: il refuso è del kit ed è
 segnalato in `SEGNALAZIONI-KIT.md`. Anche «Slide precendente» (`aria-label` delle frecce) viene dal kit.
+
+Anche la **data in maiuscolo** del comunicato non è una differenza: nel kit la `.caption` è già
+`text-transform: uppercase` (`core.css:15488`). E il nome del manager che va a capo nel bottone è un difetto del
+kit (v. 3.1).
+
+---
+
+## Stato dei telai Figma (24/09)
+
+I telai «… - Produzione» sono stati **portati al kit**: dove la produzione si scosta da una regola del kit, il
+telaio segue il kit. Restano come in produzione i contenuti (testi, foto, numero di card) e le forme che il kit
+non ha (sezione 2), perché lì non c'è un kit da seguire.
+
+| voce | in Figma ora |
+|---|---|
+| 1.1 frecce | già a 38, come nel kit |
+| 1.2 · 1.3 · 1.4 · 1.13 · 1.14 card | tutte le 1.014 istanze di card riportate alla main: testo 18/140 %, niente 16 sotto il titolo, niente pareggio (altezza naturale), card-icon con titolo `h2` 28/600, ruolo dei manager `#46474A` |
+| 1.5 card dei comunicati | «PDF» spento, riga della data a 24 con 16,5 di stacco, niente taglio a 4 righe; nelle liste `elevation=none` a 24 fra le card e 48 fra i mesi |
+| 1.6 `section-visual` | già col `.container` del kit |
+| 1.7 timeline | colonna `col-xl-10`, stacchi e data della main |
+| 1.8 · 1.9 header e footer | sostituiti con quelli dei telai del kit della stessa tela |
+| 1.10 briciole | nella riga sopra, visibili da 744; scheda manager senza taglio |
+| 1.11 comunicato | intro «Comunicato stampa» con briciola, titolo sotto la data, abstract in prosa, paragrafi a 40 |
+| 1.15 titoli delle fasce foto | Medium 500 (`strong` a 600), senza gli 8 dell'`h2` vuoto |
+| 3.2 · 3.3 righe e blocchi vuoti | tolti: `<br>&nbsp;`, `<p>&nbsp;</p>`, paragrafi vuoti, `.caption` vuota, `p.note` vuoto, lo stacco di 72 del modale (ora 8/24 come dopo ogni intro boxed) |
+
+**Non riportati**, e perché:
+- 1.12 intro boxed invece di fotografica negli indici: sono due moduli del kit, la scelta è di composizione.
+  Pillole senza filtro attivo: è uno stato della pagina, non una regola. La lente della ricerca era già la
+  freccia `001b` del kit.
+- Il lato dell'icona nei CTA (in testa o in coda) cambia di pagina in pagina anche nel kit: non c'è una regola da
+  seguire.
+- Sezione 2: `swiper-fascia`, `swiper-tab`, `list-arrow`, paginazione, alfabeto, filtri di Cerca, widget PST e
+  timeline con immagine restano come in produzione, con i token che servono solo a loro.

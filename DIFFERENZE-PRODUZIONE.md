@@ -8,6 +8,12 @@ Le misure vengono dal DOM renderizzato: `tools/gate/prod.mjs` per la produzione 
 `tools/gate/misura_elementi.mjs` per il kit. Le cartelle `scratchpad/prod-render/*` hanno i
 TSV di ogni sonda.
 
+**⚠ 24/09 — i telai sono stati portati al kit** (fra produzione e kit vince il kit). La colonna «Figma» e le note
+**pagina** descrivono come la produzione era stata riprodotta prima; lo stato di oggi, voce per voce, è in
+`SEGNALAZIONI-PRODUZIONE.md`, «Stato dei telai Figma». Due voci qui sotto non sono differenze: la data maiuscola del
+comunicato (la `.caption` del kit è già `uppercase`) e il nome del manager che va a capo nel bottone (è il `.btn` del
+kit).
+
 **Come si legge la colonna «Figma»**
 - **pagina**: override sulle istanze della pagina di produzione. Il componente resta fedele al kit.
 - **residuo**: lasciato diverso e nominato in `CODA.md`.

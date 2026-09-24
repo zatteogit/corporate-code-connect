@@ -35,8 +35,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 
 - **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09). Una differenza della produzione non
   entra nella library: si registra in `DIFFERENZE-PRODUZIONE.md` e si segnala in
-  `SEGNALAZIONI-PRODUZIONE.md`. Nei telai «… - Produzione» un override che segue la produzione è una
-  riproduzione, non un modello.
+  `SEGNALAZIONI-PRODUZIONE.md`. Dal 24/09 anche i telai «… - Produzione» seguono il kit: restano della produzione
+  solo i contenuti e le forme che il kit non ha. Le lezioni più sotto che dicono come *riprodurre* un comportamento
+  della produzione (il `margin-bottom` del `.card-title`, il pareggio JS, la data a 22,4, la briciola nella colonna,
+  il taglio a 4 righe) restano come fatti misurati, non come ricette.
 - **Il criterio è la fedeltà di resa al kit.** Tolleranza sulle conversioni rem→px, ma un
   residuo si chiude quando è *nominato*, non quando è piccolo.
 - **Bidirezionale**: ciò che è nel kit e non in Figma si crea; ciò che è in Figma e non nel
@@ -1064,8 +1066,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   corpo sta dentro `row`, che se resta in `HUG` fa ricadere il corpo sull'altezza della main
   (347).
 - **La produzione dà `margin-bottom: 1rem` al `.card-title`**, il kit v1.2.2 no. Quando il titolo
-  chiude il corpo della card (niente abstract) in produzione restano 16 in più: sulle pagine di
-  produzione si portano come `paddingBottom: 16` del `body` dell'istanza, non sul componente.
+  chiude il corpo della card (niente abstract) in produzione restano 16 in più. Dal 24/09 non si portano
+  più nei telai (vince il kit): è una voce di `SEGNALAZIONI-PRODUZIONE.md`.
 - **Il colore che la produzione mette su una fascia si legge dagli attributi, non dallo scatto**:
   `data-pi-overlay` e `data-bs-theme` (`prod.mjs --attr=data-pi-overlay,data-bs-theme`). Una fascia
   clonata da un'altra pagina si porta dietro il modo di `Theme` appuntato: «Bilanci e relazioni»
@@ -1148,6 +1150,20 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il `slidesPerView` della produzione ha un quarto profilo**: **1·3·3·3** («In evidenza» di «Casina Poste»,
   `data-slides-per-view-md=3`), con 216 a 834 invece dei 336 del profilo 1·2·3·3. Il profilo si legge dagli
   attributi `data-slides-per-view-*` della `section`, non dalla fascia da cui si clona.
+- **Prima di chiamare «della produzione» una differenza, cercare la stessa regola nel CSS del kit.** Tre voci del
+  registro erano sbagliate per questo: `bg-primary-light`, `section-split` e `mode-minimal` esistevano (in
+  `core.css`, nel changelog, nelle vetrine); la data maiuscola del comunicato è la `.caption` del kit
+  (`text-transform: uppercase`); il nome che va a capo nel bottone da 46 è il `.btn` del kit (altezza dichiarata,
+  nessun `nowrap`). La domanda giusta non è «il markup del kit ha questa classe?» ma «il CSS del kit, su questo
+  markup, renderebbe diverso?».
+- **Riportare un'istanza alla main si fa confrontando i binding, non i numeri.** Una main si risolve al modo
+  predefinito (xs): `cta-wrap` leggeva 16 sulla main e 24 sull'istanza nel telaio a 1024 solo per questo. Il
+  confronto giusto è: se la main ha un binding, l'istanza deve avere **lo stesso binding**; se non ce l'ha, il valore
+  crudo. Scrivere il numero della main sopra un binding lo stacca. Lo script `card-reset` (in `HANDOFF.md`, 24/09) ha
+  riportato 1.014 card con zero differenze residue.
+- **Header e footer di un telaio si allineano sostituendoli, non correggendoli.** Si clonano dal telaio del kit
+  della **stessa** tela (`index @W`) e si mettono al posto di quelli vecchi: 132 telai in una chiamata, nessun
+  override da inventariare.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
