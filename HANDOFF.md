@@ -3233,3 +3233,11 @@ Sette commenti, tutti chiusi con risposta nel thread.
   `imageHash` nei sei telai. Altezze contro il sito: lo stesso scarto che aveva Furlan, tranne 834 (−25: una riga di
   biografia in meno in Figma).
 
+### Commento «manca link» e giro dei residui (24/09)
+
+- Scheda manager: i due link della nota («qui», «effettuato operazioni») sottolineati e legati a `base-text/link`
+  (#0047BB, il colore misurato sul sito) nei sei telai.
+- CODA: corrette la 4.110 (bordo 3 e testo a 19 nel menu contestuale, telai del kit invariati) e la 4.20 (`has-share`);
+  chiuse come superate o verificate la 4.19, 4.248, 4.288, 4.98. Restano aperte soprattutto decisioni di team e famiglie
+  ancora da costruire (v. risposta all'utente del 24/09).
+
