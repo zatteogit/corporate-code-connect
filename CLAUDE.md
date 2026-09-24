@@ -1000,7 +1000,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `html kit/` (v1.2.2) non ha: `swiper-card`, `swiper-fascia`, `card-text-ellipsis`, `box-search`,
   `list-arrow`, `custom-pagination`. ⚠ `bg-primary-light`, `section-split` e `mode-minimal` invece **ci
   sono** (le avevo date per assenti cercando solo nelle pagine: vanno cercate anche in `core.css`, nel
-  changelog e nelle vetrine `docs/`). Si misura con `tools/gate/prod.mjs`, che ha
+  changelog e nelle vetrine `docs/`). Il kit ha anche la **paginazione** (vetrina `ui-paths`:
+  `ul.pagination` di `btn-cta btn-sm`) e `ul.list-file`: `custom-pagination` e `list-arrow` sono varianti di
+  forme che esistono. Si misura con `tools/gate/prod.mjs`, che ha
   lo stesso protocollo di `scatta_pagine.mjs`. Metà delle pagine monta il corpo col
   **JavaScript**: lì il sorgente non dice niente e vale solo il DOM renderizzato.
 - **Un divario di pagina si scompone prima di inseguirlo: header · main · gap · footer.** Col
@@ -1164,6 +1166,25 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Header e footer di un telaio si allineano sostituendoli, non correggendoli.** Si clonano dal telaio del kit
   della **stessa** tela (`index @W`) e si mettono al posto di quelli vecchi: 132 telai in una chiamata, nessun
   override da inventariare.
+- **Un carosello con poche slide nel kit perde i controlli: è Swiper, non la pagina.** Con `watchOverflow` (attivo di
+  serie) e slide ≤ `slidesPerView`, Swiper mette `swiper-button-lock`/`swiper-pagination-lock` e il CSS li nasconde;
+  senza CTA sparisce la riga dei controlli e il margine sotto la `.swiper` va a 0 (−42 a 1024, −62 da xl). In Figma:
+  riga dei controlli spenta e `paddingBottom` 24 sul modulo; con la CTA, `show-dots` e `has-carousel-controls` a
+  `false` e la riga resta. Prima di chiamare «differenza» un carosello senza frecce, contare le slide.
+- **Il 06 con `grid.fill: "row"` riempie per righe**: 6 slide fanno 2 righe da 3, 9 fanno 3×3 (misurato); da xxl la
+  slide è 342,66 perché il 06 usa la geometria inset.
+- **Nello slot di `mod-cardset-carousel` le card stanno in cima.** La `.swiper-slide` ha `height: 100%`, non `auto`,
+  quindi lo stretch del flex non si applica e la card tiene la sua altezza. Il componente aveva `CENTER` su slot e
+  `wrap` in tutte le varianti (corretto il 24/09): nel kit non si vedeva perché le card d'esempio sono uguali. Con
+  meno card di `slidesPerView` la fila va a sinistra (`primaryAxisAlignItems: MIN`): Swiper non centra.
+- **Un'intestazione di fascia si copia dal TEXT, non dalla proprietà.** Su un'istanza il titolo può essere un
+  override del nodo mentre `section-title` tiene ancora il valore del clone d'origine: copiando le proprietà,
+  Governance diventava «I nostri riconoscimenti». E un'intestazione **nascosta** (l'istanza o il suo frame a
+  `visible: false`) si copia spenta: le proprietà non lo dicono. Poi si confronta con la sonda della produzione.
+- **Senza titolo, un modulo carosello del kit prende `gap-heading` in cima** (24 fino a lg, 48 da xl): da xl i 24
+  del padding della `.swiper` si vedono anche quando l'intestazione non c'è.
+- **Una card nascosta in una fascia di produzione può essere un residuo**, non una slide fuori vista: in Carriere
+  «Avviso di gara» veniva dal clone della Home. Il numero di card si prende dalla sonda, non dal telaio.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

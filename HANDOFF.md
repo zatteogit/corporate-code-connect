@@ -3089,3 +3089,38 @@ perché. CODA 4.329.
 **Prossimo passo**: passare `SEGNALAZIONI-PRODUZIONE.md` a chi mantiene la produzione e
 `SEGNALAZIONI-KIT.md` al team HTML. Poi, se l'utente vuole, decidere cosa della sezione 2 (forme che il kit non ha)
 entra nel kit e nella library.
+
+## 24/09 — Contenuti di produzione, tutto il resto kit
+
+Precisazione dell'utente: «contenuti di produzione, tutto il resto kit». Domande e risposte: caroselli del kit
+per tipo di card; i moduli restano quelli scelti dalla produzione (per es. l'intro boxed negli indici); widget
+PST e timeline fotografica restano come sono, segnalati.
+
+Prima di convertire ho misurato il kit sul DOM, con pagine di prova temporanee (`__lock*`, `__g6x*`, tolte
+dopo): il carosello 01 con 2 e 3 slide e con e senza CTA, il 06 con 3, 6 e 9 slide. Due fatti che hanno cambiato
+il piano:
+- **Swiper blocca** quando le slide sono ≤ `slidesPerView` (`watchOverflow`): il kit nasconde frecce e pallini e,
+  senza CTA, anche la riga dei controlli, e il margine sotto la `.swiper` va a 0. Quindi i caroselli di
+  produzione «senza controlli da lg» erano già il kit: la voce del registro era sbagliata.
+- Il 06 con `grid.fill: "row"` fa 2 righe da 3 con 6 slide e 3×3 con 9; da xxl la slide è 342,66 (inset).
+
+Poi, per fascia e per tela: clono la fascia del kit della stessa tela (`index` «03 carosello 01»,
+`sub-sostenibilita` «04 carosello 06 (griglia)» e «02 carosello 05b», `index` «07 carosello 03a»), copio
+l'intestazione, sposto le card di produzione nello slot `cards` (larghezza legata al token della card del kit),
+applico il blocco e il ritmo (il `paddingTop` della fascia perde i 24 che nel modulo del kit sono il
+`paddingTop` del modulo; il `paddingBottom` resta quello della produzione), e tolgo la fascia vecchia.
+Script in `tools/figma/carosello-kit.js`: fase A clona, B1 intestazione e controlli, B2 card
+e ritmo, B3 toglie. Ogni fase in una chiamata a sé (le istanze mutate rigenerano gli id).
+
+Le forme residue: `list-arrow` → `ul.list-file` del kit; paginazione → quella della vetrina `ui-paths`
+(`.atom-button sm`, niente «primo»/«ultimo»); «Filtri» di Cerca → `.atom-accordion-element`. Ricerca e alfabeto
+del glossario erano già fatti di pezzi del kit.
+
+Errori miei, presi guardando gli scatti e non dai numeri: titolo di fascia copiato dalla proprietà (vale il TEXT
+se il nodo ha un override), intestazioni nascoste riaccese, una card residua di un clone resa visibile. Dopo
+quegli scatti ho rifatto l'inventario dei titoli contro la sonda della produzione (`prod-render/car-audit*`).
+
+Verifica: `card-reset` a vuoto su 726 card con zero differenze, rastrello su 2.700 TEXT, scatti. CODA 4.330;
+`SEGNALAZIONI-PRODUZIONE.md` sezione 2 ha ora la colonna «forma del kit» e lo stato dei telai è aggiornato.
+
+**Prossimo passo**: invariato — passare i due registri a chi mantiene la produzione e al team HTML.

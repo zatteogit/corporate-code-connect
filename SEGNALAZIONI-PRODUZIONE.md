@@ -148,20 +148,31 @@ Nel kit i titoli di fascia sono `fw-medium` (500).
 Per ognuna va deciso se entra nel kit (e allora serve una vetrina e una regola) o se la produzione torna a una
 forma esistente.
 
-| forma | cosa fa | dove |
-|---|---|---|
-| `swiper-fascia` con `data-view=grid` e `data-slides-per-view-*` | carosello in una `col-lg-10 offset-lg-1`, profili di slide non previsti dal kit (1·3·3·3 in `col-lg-10` e a traccia piena; 1·1·2·2), senza controlli da lg; `swiper-grid` a griglia 3×3 | Home, Investitori, Carriere, Governance, Polis, Casina Poste |
-| `swiper-card`, `swiper-tab` | carosello a slide verticali di due card, traccia `bg-track-over` | Investitori («Bilanci e relazioni») |
-| `card-text-ellipsis` | testo della card tagliato a 4 righe con i puntini; nel kit non c'è nessun `line-clamp` | indici comunicati ed eventi |
-| `white-space-normal` sul titolo-CTA | il nome va su due righe dentro un bottone alto 46 (v. 3.1) | I nostri manager |
-| `box-search` | ricerca a bordo intero, raggio 30, testo 16; il kit ha `.input-search` (solo bordo sotto, raggio 32, testo 20) | Glossario, Cerca, indici applicativi |
-| `list-arrow` | elenco di link con freccia che vanno a capo, due colonne da xl | Governance («Documenti») |
-| `custom-pagination` | paginazione a tondi da 38; il kit non ha paginazione | indici applicativi |
-| alfabeto del glossario | 26 `btn-cta btn-sm` in una `nav-tabs` che scorre | Glossario |
-| fisarmonica «Filtri» a xs | barra con fondo `rgba(226,226,230,.5)`, testo 20/500, icona cursori | Cerca |
-| widget PST | iframe di terzi, alto 663–690 sotto xl e 494 da xl | Home, Investitori |
-| timeline con immagine | tappa con immagine tonda 140×140 a misura naturale; nel kit la timeline ha card di testo | La nostra storia |
-| `text-bg-gray`, `carousel-text-heading` | v. 1.8 e 1.15 | Header, Carriere |
+La colonna «forma del kit» dice con che cosa la si sostituisce; dal 24/09 i telai Figma usano già quella
+(decisione dell'utente: contenuti di produzione, tutto il resto kit).
+
+| forma | cosa fa | dove | forma del kit |
+|---|---|---|---|
+| `swiper-fascia` con `data-view=grid` e `data-slides-per-view-*` | carosello in una `col-lg-10 offset-lg-1`, profili di slide non previsti dal kit (1·3·3·3 in `col-lg-10` e a traccia piena; 1·1·2·2); `swiper-grid` a griglia 3×3; Polis senza `bg-track` | Home, Investitori, Carriere, Sostenibilità, Governance, Trend, La nostra storia, Polis, Casina Poste | card reattive → carosello **01** (traccia piena, 1·2·3·3); griglie di card-icon → **06**; card-icon in fila → **05b** |
+| `swiper-card`, `swiper-tab` | carosello a slide verticali di due card, traccia `bg-track-over` | Investitori («Bilanci e relazioni») | carosello **03a** (1·2·3·4), una card per slide, CTA «Approfondisci» |
+| `card-text-ellipsis` | testo della card tagliato a 4 righe con i puntini; nel kit non c'è nessun `line-clamp` | indici comunicati ed eventi | testo intero |
+| `white-space-normal` sul titolo-CTA | il nome va su due righe dentro un bottone alto 46 (v. 3.1) | I nostri manager | è il `.btn` del kit (v. 3.1) |
+| `box-search` | ricerca a bordo intero, raggio 30, testo 16 | Glossario, Cerca, indici applicativi | `.input-search` (solo bordo sotto, raggio 32, testo 20): i telai usavano già `comp-input-search` senza override di forma |
+| `list-arrow` | elenco di link con freccia che vanno a capo, due colonne da xl | Governance («Documenti») | `ul.list-file` di `.content` (icona documento a sinistra, una colonna) |
+| `custom-pagination` | paginazione a tondi da 38 con «primo» e «ultimo» | indici applicativi | `ul.pagination gap-1 gap-md-2` della vetrina `ui-paths`: ‹ numeri ›, `btn-cta btn-sm`, attivo `btn-primary`, gli altri `btn-tertiary`, frecce `btn-secondary` |
+| alfabeto del glossario | 26 `btn-cta btn-sm` in una `nav-tabs` che scorre | Glossario | fatto di soli pezzi del kit: resta |
+| fisarmonica «Filtri» a xs | barra con fondo `rgba(226,226,230,.5)`, testo 20/500, icona cursori | Cerca | `.accordion-item` del kit, chiuso |
+| widget PST | iframe di terzi, alto 663–690 sotto xl e 494 da xl | Home, Investitori | resta (decisione dell'utente) |
+| timeline con immagine | tappa con immagine tonda 140×140 a misura naturale; nel kit la timeline ha card di testo | La nostra storia | resta (decisione dell'utente) |
+| `text-bg-gray`, `carousel-text-heading` | v. 1.8 e 1.15 | Header, Carriere | v. 1.8 e 1.15 |
+
+**Non è una differenza** (lo credevo, 23/09): i caroselli di produzione **senza frecce né pallini da lg**. È il
+kit: Swiper ha `watchOverflow` attivo, e quando le slide sono ≤ `slidesPerView` aggiunge
+`swiper-button-lock`/`swiper-pagination-lock`, che `swiper-corporate.css` e il CSS di Swiper nascondono; se non
+c'è nemmeno la CTA, la riga dei controlli sparisce e il margine sotto la `.swiper` va a 0
+(`.swiper:is(.swiper-container:has(.swiper-pagination-lock, .swiper-button-lock):not(:has(.swiper-action > .btn)) .swiper)`).
+Misurato sul DOM del kit (carosello 01 con 2 e 3 slide, con e senza CTA, alle sei tele): con 3 slide a 1024 la
+fascia passa da 594,58 a 552,58 (−38 di controlli −4 di margine), a 1280 da 621,16 a 559,16 (−38 −24).
 
 ---
 
@@ -255,6 +266,10 @@ non ha (sezione 2), perché lì non c'è un kit da seguire.
 | 1.11 comunicato | intro «Comunicato stampa» con briciola, titolo sotto la data, abstract in prosa, paragrafi a 40 |
 | 1.15 titoli delle fasce foto | Medium 500 (`strong` a 600), senza gli 8 dell'`h2` vuoto |
 | 3.2 · 3.3 righe e blocchi vuoti | tolti: `<br>&nbsp;`, `<p>&nbsp;</p>`, paragrafi vuoti, `.caption` vuota, `p.note` vuoto, lo stacco di 72 del modale (ora 8/24 come dopo ogni intro boxed) |
+| 2 caroselli (24/09) | 17 fasce di card reattive → `mod-cardset-carousel` del carosello **01** clonato da `index`; Investitori «Highlight» e Polis «impatti» → **06** (carosello sotto lg, griglia 3 colonne da lg); Sostenibilità «Highlight 2025» → **05b**; Investitori «Bilanci e Relazioni» → **03a**. Slide mostrate = min(card, `slidesPerView` del kit); bloccato quando card ≤ `slidesPerView` (niente frecce né pallini, e senza CTA niente riga dei controlli) |
+| 2 `list-arrow` | `ul.list-file` del kit (clonata da `foglia-customerexp`), una colonna, senza sottotitolo di formato che la produzione non dà |
+| 2 paginazione | ‹ 1 2 3 (4 5) › in `.atom-button` `size=sm`, 38×38; gap 4 sotto md, 8 da md; «primo» e «ultimo» tolti |
+| 2 «Filtri» di Cerca | `.atom-accordion-element` chiuso, largo quanto la colonna (`BS/col-inner/12`) |
 
 **Non riportati**, e perché:
 - 1.12 intro boxed invece di fotografica negli indici: sono due moduli del kit, la scelta è di composizione.
@@ -262,5 +277,9 @@ non ha (sezione 2), perché lì non c'è un kit da seguire.
   freccia `001b` del kit.
 - Il lato dell'icona nei CTA (in testa o in coda) cambia di pagina in pagina anche nel kit: non c'è una regola da
   seguire.
-- Sezione 2: `swiper-fascia`, `swiper-tab`, `list-arrow`, paginazione, alfabeto, filtri di Cerca, widget PST e
-  timeline con immagine restano come in produzione, con i token che servono solo a loro.
+- Widget PST e timeline con immagine: restano come in produzione (decisione dell'utente, 24/09). L'alfabeto del
+  glossario è già fatto di pezzi del kit. Il margine sopra e sotto la paginazione (32/16) resta quello della
+  produzione: il kit non la usa in nessuna pagina, quindi non c'è una regola di composizione da seguire.
+- Token tolti perché senza più consumatori: `track-lg-10/1-3-3-3`, `…/1-2-3-3`, `…/1-1-2-2`,
+  `track-full/1-3-3-3`, `page/list-arrow/item-width`, `…/item-padding-y`. `track/margin-top-from-xl` resta: lo usa
+  la griglia statica di Polis 03.

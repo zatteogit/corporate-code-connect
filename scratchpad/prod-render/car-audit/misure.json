@@ -1,0 +1,356 @@
+[
+ {
+  "nome": "home",
+  "url": "https://www.posteitaliane.it/",
+  "larghezza": 1024,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 6318.3125,
+  "header": 0,
+  "main": 5775.5156,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   96,
+   24,
+   72,
+   48,
+   24,
+   48,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 329.5313
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 808.1563
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 379.6094
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 768.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 402
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 601.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 417
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual",
+    "h": 272
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 495.4063
+   }
+  ]
+ },
+ {
+  "nome": "carriere",
+  "url": "https://www.posteitaliane.it/it/carriere",
+  "larghezza": 1024,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3127.6094,
+  "header": 0,
+  "main": 2584.8125,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 508
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 567.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 519.4063
+   }
+  ]
+ },
+ {
+  "nome": "sostenibilita",
+  "url": "https://www.posteitaliane.it/it/sostenibilita",
+  "larghezza": 1024,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3954.625,
+  "header": 0,
+  "main": 3411.8281,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   48,
+   24,
+   24,
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 395.6094
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 552.6563
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 513
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 537
+   },
+   {
+    "tag": "section",
+    "cls": "section section-split",
+    "h": 327.5625
+   }
+  ]
+ },
+ {
+  "nome": "governance",
+  "url": "https://www.posteitaliane.it/it/governance",
+  "larghezza": 1024,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3193.5156,
+  "header": 0,
+  "main": 2650.7188,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 224.3125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 459
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 461
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 492.4063
+   }
+  ]
+ },
+ {
+  "nome": "polis",
+  "url": "https://www.posteitaliane.it/it/progetto-polis",
+  "larghezza": 1024,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5575.4844,
+  "header": 0,
+  "main": 4984.6875,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24,
+   24,
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 199.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 484
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg bg-neutral",
+    "h": 1269.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 433.4688
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 702.2031
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 499.2656
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 687.4063
+   }
+  ]
+ },
+ {
+  "nome": "casina-poste",
+  "url": "https://www.posteitaliane.it/it/azienda/casina-poste",
+  "larghezza": 1024,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3290.8281,
+  "header": 0,
+  "main": 2748.0313,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24,
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 199.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 412
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual section-context",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 501.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg section-split bg-neutral",
+    "h": 597.5
+   }
+  ]
+ }
+]

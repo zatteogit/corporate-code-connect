@@ -14,6 +14,8 @@ TSV di ogni sonda.
 comunicato (la `.caption` del kit è già `uppercase`) e il nome del manager che va a capo nel bottone (è il `.btn` del
 kit).
 
+**⚠ 24/09, seconda passata — contenuti di produzione, tutto il resto kit.** Anche le forme che il kit non ha sono state sostituite con la forma del kit più vicina (caroselli 01 · 03a · 05b · 06, `list-file`, paginazione, fisarmonica): le voci su `swiper-fascia`, `swiper-tab`, `list-arrow`, `custom-pagination` e «Filtri» descrivono la produzione, non più i telai. La tabella è in `SEGNALAZIONI-PRODUZIONE.md`, sezione 2. E una voce di quelle sezioni non è una differenza: i caroselli **senza controlli da lg** sono il blocco di Swiper del kit (slide ≤ `slidesPerView`).
+
 **Come si legge la colonna «Figma»**
 - **pagina**: override sulle istanze della pagina di produzione. Il componente resta fedele al kit.
 - **residuo**: lasciato diverso e nominato in `CODA.md`.

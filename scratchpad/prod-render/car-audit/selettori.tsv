@@ -1,0 +1,68 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+home	1024	main .swiper-container .content-heading h2	0	h2	heading fw-medium	936	36.4063	44	3601.7031	Comunicati Stampa
+home	1024	main .swiper-container .content-heading h2	1	h2	heading fw-medium	776	36.4063	123.9844	5436.1094	In evidenza
+home	1024	main .swiper-container .swiper-slide .card-title	0	h3	card-title h4 fw-medium	264	208	60	3738.8906	Poste Italiane S.p.A. comunica la variazione del capitale sociale a seguito dell’esecuzione dell’aumento di capitale al servizio dell’offerta e della conseguent
+home	1024	main .swiper-container .swiper-slide .card-title	1	h3	card-title h4 fw-medium	264	52	380	3738.8906	Risultati definitivi dell’Offerta
+home	1024	main .swiper-container .swiper-slide .card-title	2	h3	card-title h4 fw-medium	264	234	700	3738.8906	Risultati provvisori dell'Offerta: Poste Italiane S.p.A. conclude il periodo di adesione all'offerta sulle azioni ordinarie di Telecom Italia S.p.A. raggiungend
+home	1024	main .swiper-container .swiper-slide .card-title	3	h3	card-title h4 fw-medium	264	234	1020	3738.8906	Incremento del corrispettivo dell’Offerta Pubblica di Acquisto e Scambio volontaria totalitaria promossa da Poste Italiane S.p.A. sulle azioni ordinarie di Tele
+home	1024	main .swiper-container .swiper-slide .card-title	4	h3	card-title h4 fw-medium	264	182	1340	3738.8906	Poste Italiane: informativa sull’acquisto di azioni proprie nel periodo 25 agosto - 31 agosto 2026 e chiusura di una prima tranche del programma di acquisto di 
+home	1024	main .swiper-container .swiper-slide .card-title	5	h3	card-title h4 fw-medium	264	104	1660	3738.8906	Poste Italiane: informativa sull’acquisto di azioni proprie nel periodo 18 agosto - 24 agosto 2026
+home	1024	main .swiper-container .swiper-slide .card-title	6	h3	card-title h4 fw-medium text-start	210.6563	78	139.9844	4803.6875	Piano Strategico 2024-2028: "The Connecting Platform"
+home	1024	main .swiper-container .swiper-slide .card-title	7	h3	card-title h4 fw-medium text-start	210.6563	26	406.6406	4803.6875	Progetto Polis
+home	1024	main .swiper-container .swiper-slide .card-title	8	h3	card-title h4 fw-medium text-start	210.6563	130	673.2969	4803.6875	Avviso di gara per la vendita di un immobile a Teramo in via Pannella/via Gasbarrini
+home	1024	main .swiper-container .swiper-slide .card-title	9	h3	card-title h4 fw-medium text-start	210.6563	52	139.9844	5649.0938	Il nostro approccio alla sostenibilità
+home	1024	main .swiper-container .swiper-slide .card-title	10	h3	card-title h4 fw-medium text-start	210.6563	52	406.6406	5649.0938	TGPoste premia il tuo talento
+home	1024	main .swiper-container .swiper-slide .card-title	11	h3	card-title h4 fw-medium text-start	210.6563	52	673.2969	5649.0938	Casina Poste e Parco Fluviale
+home	1024	main section:has(.swiper) h2	0	h2	heading fw-medium	936	36.4063	44	3601.7031	Comunicati Stampa
+home	1024	main section:has(.swiper) h2	1	h2	heading fw-medium	776	36.4063	123.9844	5436.1094	In evidenza
+carriere	1024	main .swiper-container .content-heading h2	0	h2	heading fw-medium	776	36.4063	123.9844	1182	I nostri riconoscimenti
+carriere	1024	main .swiper-container .content-heading h2	1	h2	heading fw-medium	776	36.4063	123.9844	2221.4063	Lavora con noi
+carriere	1024	main .swiper-container .swiper-slide .card-title	0	h3	card-title h4 fw-medium text-start	344	26	139.9844	853.6406	Perché scegliere Poste
+carriere	1024	main .swiper-container .swiper-slide .card-title	1	h3	card-title h4 fw-medium text-start	344	26	539.9844	853.6406	Valorizziamo le persone
+carriere	1024	main .swiper-container .swiper-slide .card-title	2	h3	card-title h4 fw-medium text-start	210.6563	26	139.9844	1394.9844	Top Employer 2026
+carriere	1024	main .swiper-container .swiper-slide .card-title	3	h3	card-title h4 fw-medium text-start	210.6563	52	406.6406	1394.9844	Top Companies di Linkedin
+carriere	1024	main .swiper-container .swiper-slide .card-title	4	h3	card-title h4 fw-medium text-start	210.6563	52	673.2969	1394.9844	DFC - Dyslexia Friendly Company
+carriere	1024	main .swiper-container .swiper-slide .card-title	5	h3	card-title h4 fw-medium text-start	210.6563	26	139.9844	2434.3906	Posizioni aperte
+carriere	1024	main .swiper-container .swiper-slide .card-title	6	h3	card-title h4 fw-medium text-start	210.6563	52	406.6406	2434.3906	Candidatura spontanea
+carriere	1024	main .swiper-container .swiper-slide .card-title	7	h3	card-title h4 fw-medium text-start	210.6563	26	673.2969	2434.3906	Come candidarti
+carriere	1024	main section:has(.swiper) h2	0	h2	heading fw-medium	776	36.4063	123.9844	1182	I nostri riconoscimenti
+carriere	1024	main section:has(.swiper) h2	1	h2	heading fw-medium	776	36.4063	123.9844	2221.4063	Lavora con noi
+sostenibilita	1024	main .swiper-container .content-heading h2	0	h2	heading fw-medium	936	36.4063	44	650	Highlight 2025
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	0	span	card-title h3 fw-semibold text-center	98.6719	29	142.6563	839.4063	14 mld €
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	1	span	card-title h3 fw-semibold text-center	64.1719	29	479.9063	839.4063	182 K
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	2	span	card-title h3 fw-semibold text-center	85.2344	29	789.375	839.4063	7 mld €
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	3	h3	card-title h4 fw-medium text-start	264	26	60	2252.875	Valorizziamo le persone
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	4	h3	card-title h4 fw-medium text-start	264	52	380	2252.875	Assicuriamo la coesione del territorio italiano
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	5	h3	card-title h4 fw-medium text-start	264	52	700	2252.875	Contrastiamo il cambiamento climatico
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	6	h3	card-title h4 fw-medium text-start	264	52	60	2789.875	Innoviamo al servizio dei cittadini e delle imprese
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	7	h3	card-title h4 fw-medium text-start	264	52	380	2789.875	Agiamo con etica e trasparenza
+sostenibilita	1024	main .swiper-container .swiper-slide .card-title	8	h3	card-title h4 fw-medium text-start	264	26	700	2789.875	Policy e performance
+sostenibilita	1024	main section:has(.swiper) h2	0	h2	heading fw-medium	936	36.4063	44	650	Highlight 2025
+governance	1024	main .swiper-container .content-heading h2								
+governance	1024	main .swiper-container .swiper-slide .card-title	0	h3	card-title h4 fw-medium text-start	210.6563	52	139.9844	1026.8906	Sistema di Governance
+governance	1024	main .swiper-container .swiper-slide .card-title	1	h3	card-title h4 fw-medium text-start	210.6563	52	406.6406	1026.8906	Consiglio di Amministrazione
+governance	1024	main .swiper-container .swiper-slide .card-title	2	h3	card-title h4 fw-medium text-start	210.6563	26	673.2969	1026.8906	Collegio sindacale
+governance	1024	main .swiper-container .swiper-slide .card-title	3	h3	card-title h4 fw-medium text-start	210.6563	26	139.9844	1509.8906	Remunerazione
+governance	1024	main .swiper-container .swiper-slide .card-title	4	h3	card-title h4 fw-medium text-start	210.6563	52	406.6406	1509.8906	Certificazioni del Gruppo
+governance	1024	main .swiper-container .swiper-slide .card-title	5	h3	card-title h4 fw-medium text-start	210.6563	78	673.2969	1509.8906	Sistema di segnalazione delle violazioni
+governance	1024	main section:has(.swiper) h2								
+polis	1024	main .swiper-container .content-heading h2	0	h2	heading fw-medium	936	36.4063	44	4453.2813	L’evento di presentazione
+polis	1024	main .swiper-container .swiper-slide .card-title	0	h3	card-title h4 fw-medium text-start	344	26	139.9844	1076.7656	Sportello Unico
+polis	1024	main .swiper-container .swiper-slide .card-title	1	h3	card-title h4 fw-medium text-start	344	26	539.9844	1076.7656	Spazi per l'Italia
+polis	1024	main .swiper-container .swiper-slide .card-title	2	span	card-title h3 fw-semibold text-start	117.7969	29	133.0938	3260.8125	380 mln €
+polis	1024	main .swiper-container .swiper-slide .card-title	3	span	card-title h3 fw-semibold text-start	117.7813	29	453.1094	3260.8125	348 mln €
+polis	1024	main .swiper-container .swiper-slide .card-title	4	span	card-title h3 fw-semibold text-start	101.2031	29	781.3906	3260.8125	32 mln €
+polis	1024	main .swiper-container .swiper-slide .card-title	5	span	card-title h3 fw-semibold text-start	130.625	29	126.6875	3600.0156	1.061 mln €
+polis	1024	main .swiper-container .swiper-slide .card-title	6	span	card-title h3 fw-semibold text-start	80.3906	29	471.7969	3600.0156	18.600
+polis	1024	main .swiper-container .swiper-slide .card-title	7	span	card-title h3 fw-semibold text-start	118.1094	29	772.9375	3600.0156	484 mln €
+polis	1024	main .swiper-container .swiper-slide .card-title	8	h3	card-title h4 fw-medium text-start	264	52	60	4696.2969	Polis, il racconto dell’evento per immagini
+polis	1024	main .swiper-container .swiper-slide .card-title	9	h3	card-title h4 fw-medium text-start	264	52	380	4696.2969	Il servizio del TGPoste dedicato all’evento
+polis	1024	main .swiper-container .swiper-slide .card-title	10	h3	card-title h4 fw-medium text-start	264	78	700	4696.2969	Polis: al TG il Condirettore Lasco illustra tutti i numeri del progetto
+polis	1024	main section:has(.swiper) h2	0	h2	heading fw-medium	936	36.4063	44	4453.2813	L’evento di presentazione
+casina-poste	1024	main .swiper-container .content-heading h2	0	h2	heading fw-medium	936	36.4063	44	1757.125	In evidenza
+casina-poste	1024	main .swiper-container .swiper-slide .card-title	0	h3	card-title h4 fw-medium text-start	344	26	139.9844	1076.7656	Attività sportive
+casina-poste	1024	main .swiper-container .swiper-slide .card-title	1	h3	card-title h4 fw-medium text-start	344	26	539.9844	1076.7656	Ristorazione
+casina-poste	1024	main .swiper-container .swiper-slide .card-title	2	h3	card-title h4 fw-medium text-start	264	26	60	2000.1406	Casina Poste: il circolo
+casina-poste	1024	main .swiper-container .swiper-slide .card-title	3	h3	card-title h4 fw-medium text-start	264	52	380	2000.1406	Parco Fluviale: relax e benessere
+casina-poste	1024	main .swiper-container .swiper-slide .card-title	4	h3	card-title h4 fw-medium text-start	264	26	700	2000.1406	Il restauro
+casina-poste	1024	main section:has(.swiper) h2	0	h2	heading fw-medium	936	36.4063	44	1757.125	In evidenza
