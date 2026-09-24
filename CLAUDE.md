@@ -1207,10 +1207,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   istanze di quella variante e i loro override su quel nodo.
 - **Un 1px colorato in uno scatto ridotto sembra scuro**: il rosso del bordo della select in errore l'ho letto grigio.
   Il colore di una riga sottile si legge dal **pixel** di uno scatto a scala 1, o dal nodo, mai a occhio.
-- **Quando le card d'esempio del kit sono uguali, il DOM non decide: si fa una prova in memoria.** Si carica la pagina,
-  si allunga il testo di **una** card (in memoria, i file restano in sola lettura) e si rimisura la fila. Così si è visto
-  che i caroselli del kit **non** pareggiano le card (396 → 500 una, le altre ferme), e che con due slide la traccia resta
-  larga tutta la `.swiper`. Si fa con lo stesso protocollo della sonda (`ssi_inline` + `eager.mjs` + `pg.evaluate`).
+- **Quando le card d'esempio del kit sono uguali, il DOM non decide: si fa una prova, e la si fa PRIMA del caricamento.**
+  Si modifica l'HTML **generato** da `ssi_inline` (non i sorgenti del kit) — si allunga il testo di una card, si tolgono
+  slide — e poi si carica, così gli script di avvio (pareggi, Swiper) girano sul contenuto modificato. Modificare il DOM
+  **dopo** il caricamento non prova niente sugli script: l'utente me l'ha contestato a ragione (24/09). Rifatta così, la
+  prova dice che i caroselli del kit **non** pareggiano (index a 1024: 522 contro 396) e con due card lasciano vuoto il
+  terzo posto (`locked`, `centerInsufficientSlides: false`); il pareggio e le card raggruppate sono del **sito**
+  (`equalizeHeightCard-*`).
 - **Una section di Figma non cresce coi telai che contiene.** Aggiungendo stacchi o fasce ai telai, la section resta
   alta com'era e i telai invadono quella sotto (Manager sbordava di 7507). Dopo ogni lotto che allunga dei telai si
   rifanno le altezze delle section (margine sotto = margine sopra) e si ricontrolla la tavola.

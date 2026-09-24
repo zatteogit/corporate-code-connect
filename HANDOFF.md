@@ -3179,3 +3179,8 @@ dell'utente `mod-infografica` sostituisce il segnaposto del grafico in `sub-inve
 caroselli nessuna correzione: una prova in memoria sul DOM del kit mostra che le card non si pareggiano, quindi le
 altezze diverse sono giuste. Risposte scritte in ogni thread; la risoluzione resta all'utente. CODA 4.336.
 
+Secondo giro di commenti: l'utente contesta il «niente pareggio» sui caroselli. Aveva ragione a dubitare del metodo: la mia
+prova modificava il DOM dopo il caricamento. Rifatta modificando l'HTML generato prima del caricamento, il risultato non
+cambia (il kit non pareggia, il sito sì), e una tavola affiancata sito / Figma / kit lo mostra. Decisione dell'utente in
+sospeso (CODA 4.337). Le 25 section di Pages sono ora in una fila a y=0.
+
