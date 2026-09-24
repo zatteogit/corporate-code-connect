@@ -3278,3 +3278,12 @@ Sette commenti, tutti chiusi con risposta nel thread.
   in CLAUDE). Stili 4.32 · 4.47 · 4.67 approvati. Card da vetrina (4.214) tenute; `comp-card-mini variant=pic` tolta.
 - Fatti: righe alternate della tabella (`.atom-table-row` `striped`, 4.344) e `comp-blockquote` al posto delle 24
   citazioni composte (4.345), altezze dei telai invariate. 4.2 era già superata.
+
+### Foundations, i campioni (24/09 sera, CODA 4.346)
+
+- 02 rigenerata dagli stili (73 righe, sezione nuova asset-specific/utility); 07 con la griglia degli stati corretta
+  (etichette tertiary/link erano invertite) e i Do/Don't veri; 09 · 10 · 11 con tutti gli stati e campioni nei Do/Don't;
+  06 con card-icon small e card picture; 01 con pillole rigenerate e 25 righe di catena.
+- Correzioni emerse dai campioni: interlinea 24 su `input/placeholder` e `input/value`; `comp-text-area` a 88 con bordo
+  2 px negli stati e disabilitata a tre righe tratteggiata.
+- Collaudo pulito (sei avvisi «celle»). Seconda fila della tavola spostata a y 9298.

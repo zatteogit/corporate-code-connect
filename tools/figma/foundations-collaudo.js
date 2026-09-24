@@ -97,7 +97,7 @@ for (const s of sheets) {
       if (!st) row = row.parent;
     }
     if (!st) { warn('SPEC', s.name + ' «' + t.characters + '» senza campione'); continue; }
-    const want = st.fontSize + 'px  ·  ' + st.fontName.style + '  ·  ' + lh(st.lineHeight);
+    const want = (Math.round(st.fontSize * 100) / 100) + 'px  ·  ' + st.fontName.style + '  ·  ' + lh(st.lineHeight);
     if (!t.characters.startsWith(want)) warn('SPEC', st.name + ': scheda «' + t.characters + '», stile «' + want + '»');
   }
 

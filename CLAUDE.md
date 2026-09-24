@@ -1287,6 +1287,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `foglia-comunicati` la citazione stava dentro un frame con lo **stesso nome** che portava i margini di contesto (24
   sopra, 16 sotto): `findOne` prende l'esterno e la sostituzione dava −40. Si sostituisce il blocco interno, si tiene
   l'involucro, e si rimuove il vecchio solo se altezza e larghezza tornano identiche.
+- **Un campione per ogni stile, non una scelta.** La 02 mostrava 30 stili su 70 e dichiarava quali mancavano: finché
+  un campione non c'è, un difetto dello stile non si vede (l'interlinea `auto` degli stili del form è saltata fuori solo
+  mettendoli in fila). Le righe della 02 si rigenerano dagli stili; la specifica e il token si leggono dallo stile.
+- **Una griglia di stati si collauda leggendo le istanze, non le etichette**: nella 07 «Tertiary» e «Link» erano
+  invertite e sembrava che le varianti fossero sbagliate. Prima di correggere un componente per quel che mostra una
+  scheda, leggere `mainComponent.name` delle istanze.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
