@@ -3224,3 +3224,12 @@ Sette commenti, tutti chiusi con risposta nel thread.
   riallineate a 200. Collaudo: nessun rilievo di tavola (restano gli avvisi «celle» noti). ⚠ Nella 11 il quadro delle
   varianti di radio e checkbox è scalato (testi a 7-8 px): c'era già, da rifare con istanze a misura.
 
+### Scheda 11 e scheda manager (24/09, CODA 4.339)
+
+- **Foundations 11**: istanze di `comp-selection` rifatte a misura piena (le vecchie erano scalate), due per riga.
+- **Scheda manager**: ora è Paolo Iammatteo (`/it/azienda/chi-siamo/i-nostri-manager/paolo-iammatteo`, anche in
+  `scratchpad/pagine-produzione.tsv`). Testi sostituiti per contenuto (nome, ruolo, biografia a quattro paragrafi; la
+  nota sulle partecipazioni è la stessa), foto caricate sui nodi `prod/manager-scheda/*` di Image assets e rimappate per
+  `imageHash` nei sei telai. Altezze contro il sito: lo stesso scarto che aveva Furlan, tranne 834 (−25: una riga di
+  biografia in meno in Figma).
+

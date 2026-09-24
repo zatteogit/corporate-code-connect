@@ -388,7 +388,10 @@ Ogni fascia di card è una `col-10 col-md-12 col-lg-10` con dentro una riga di `
 
 ---
 
-# Scheda di un manager (`/it/azienda/chi-siamo/i-nostri-manager/laura-furlan`)
+# Scheda di un manager (`/it/azienda/chi-siamo/i-nostri-manager/paolo-iammatteo`)
+
+Composta prima su `laura-furlan`; dal 24/09 i telai portano Paolo Iammatteo (richiesta dell'utente). Stessa struttura,
+stesse regole: cambiano testi, foto e numero di paragrafi.
 
 È la `foglia-manager` del kit, con poche differenze:
 
@@ -400,7 +403,7 @@ Ogni fascia di card è una `col-10 col-md-12 col-lg-10` con dentro una riga di `
   nella `menu` c'è. **Nessuna** `contextual-share`. Sotto lg il rail è una colonna vuota da 24 (il `mb-4`).
   In Figma: rail clonato da `menu`, condivisione spenta, e sotto lg la colonna `FIXED` a 24 (senza figli
   visibili terrebbe l'ultima altezza). **pagina**.
-- **Corpo**: sette paragrafi di prosa 18/25,2 con 24 fra l'uno e l'altro, una `section` con 96 sotto (64
+- **Corpo**: quattro paragrafi (sette per Furlan) di prosa 18/25,2 con 24 fra l'uno e l'altro, una `section` con 96 sotto (64
   sotto md, `page/section-gap-double`) e una nota in una seconda `section` con due link sottolineati
   `#0047BB`. Niente `lead`, niente citazione. **pagina**.
 
