@@ -895,7 +895,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   ma solo se ha un'àncora. Un semantico senza consumatori è normale: è superficie d'API, ed è il
   livello a cui il kit pubblica la sua scala. Un **primitivo** senza consumatori è peso morto.
   Dove l'àncora è debole (un colore che compare solo dentro un `mask-image`) non si inventa un
-  ruolo: si scrive il perché nella descrizione e lo si lascia orfano, nominato.
+  ruolo: si scrive il perché nella descrizione e lo si lascia orfano, nominato. (24/09: su scelta dell'utente i due
+  neri del `.placeholder-wave` sono stati tolti — un'àncora dentro un `mask-image` non tiene in vita un primitivo;
+  `white/100-alpha-90` resta, perché è un valore di **stato** che il kit dichiara, in attesa dell'asse.)
 - **L'alfa di una variabile colore si lega, ed è un valore composto.** Il valore accettato da
   `setValueForMode` su una COLOR non è solo RGBA o un alias: è anche
   **`{ color: <alias|RGB>, opacity: <alias|numero> }`**, ed è il campo «100 %» che si vede
@@ -1192,6 +1194,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   un token di `Theme` compare due volte se si scorrono i modi: le pillole di `colors/neutral/100` della Foundations
   dicevano 60 e i consumatori sono 49. E una scheda che mostra le varianti di un set si collauda contando le
   **celle** contro `set.children`: la 06 ne mostrava 6 su 7 da settimane.
+- **La tipografia del form del kit è tutta a 400** (DOM di `uiform0003`, 24/09): `.form-label` 14/400/21 `#5D5E61`,
+  `.form-control`/`.form-select` 16/400/24, `.form-text` e `.*-feedback` 12/400/18 **corsivi**. La chevron della select
+  è uno SVG di sfondo che cambia colore per stato (`#BA1B1B`, `#006D36`, `#909194` da disabilitata). I portatori in
+  Figma sono gli stili `asset-specific/input/*`: si corregge lo stile, non l'istanza.
+- **Staccare un'istanza dentro una main cambia l'id del nodo**, e ogni override che le istanze avevano su quel nodo
+  (una foto, un testo) si perde senza errori. Prima di `detachInstance()` su un figlio di variante si censiscono le
+  istanze di quella variante e i loro override su quel nodo.
+- **Un 1px colorato in uno scatto ridotto sembra scuro**: il rosso del bordo della select in errore l'ho letto grigio.
+  Il colore di una riga sottile si legge dal **pixel** di uno scatto a scala 1, o dal nodo, mai a occhio.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1390,4 +1401,5 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine= --selettori= [--stili=] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti). Un selettore che finisce in `::before`/`::after` misura lo pseudo-elemento |
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |
+| `tools/figma/foundations-collaudo.js` (in `use_figma`) | collaudo in sola lettura della page Foundations: sovrapposizioni, sbordi, nomi citati, fantasmi, righe di specifica, swatch, celle contro varianti |
 | `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo=]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |

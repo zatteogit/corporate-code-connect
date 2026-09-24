@@ -3157,3 +3157,11 @@ aggiunte), 07 (46/38, bordo 2 legato, hover senza velo), 09-11 (refuso e Do / Do
 senza testi che sbordano. Restano da decidere: i tre primitivi alfa senza alias, la frase del 62 % senza fonte nella
 03, e se mettere nel repo uno script di collaudo della page. CODA 4.334.
 
+Poi l'utente: via i tre alfa, la frase del 62 % resta, sì allo script, «Sistema Select». La Select in errore era già
+rossa (il grigio era uno scatto ridotto); mancavano la chevron colorata per stato e il disabilitato completo, presi dal
+DOM di `uiform0003`. Dallo stesso DOM è uscito che la tipografia del form era sbagliata sugli stili condivisi (valore ed
+etichetta Medium invece di 400, supporto a 24 invece di 18, colore del supporto): corretti gli stili, non le istanze;
+le altezze dei telai non si muovono. Dei tre alfa ne ho tolti due: `white/100-alpha-90` è l'hover della card
+ritratto dichiarato dal kit e resta. Lo script `tools/figma/foundations-collaudo.js` ha trovato un fantasma vero nella
+card reattiva 9:10, sistemato. CODA 4.335.
+
