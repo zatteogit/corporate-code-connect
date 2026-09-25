@@ -1333,6 +1333,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `FIXED` alla tela (il set in verticale le stira a `FILL`) → modo `Responsive` appuntato. Confronto figlio per figlio:
   zero scarti. E un clone di variante si ricabla **dopo** averlo rimesso nel set: fuori, `componentPropertyReferences`
   solleva «Could not find a component property» e annulla lo script.
+- **Un componente può essere staccato dal file e continuare a vivere nelle istanze.** `parent` nullo (o un set con
+  `parent` nullo), istanze che rendono, Code Connect che non lo vede. `remove()` su un componente lo lascia così
+  (card-logo); ne sono emersi altri tre (un'illustrazione, `atom-text-block-element`, `x/atom-more`). Si trovano
+  con un giro su `getMainComponentAsync()` che risale fino alla page, e si rimettono con `section.appendChild()`.
+- **Un componente locale senza Code Connect non è un layer per il runtime**: né `findLayers` né `children` lo
+  vedono. Si riconosce dallo scambio che lo porta, per `symbolId` (id o key del componente).
+- **L'id di uno stile di testo locale finisce con una virgola** (`S:<hash>,`): senza, `setTextStyleIdAsync` non
+  solleva errori e non applica niente. Lo stile si prende per nome da `getLocalTextStylesAsync()`.
+- **Cambiare il default di una booleana va censito prima, sempre**: le istanze che ereditavano cambiano in
+  silenzio. Il 25/09 le briciole hanno perso i livelli III e IV su 108 istanze, rimessi dal censimento del mattino.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

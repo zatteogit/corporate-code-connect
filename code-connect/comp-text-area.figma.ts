@@ -25,10 +25,9 @@ const content = instance.getEnum('content', { value: 'value', placeholder: 'plac
 const label = instance.getString('label')
 const value = instance.getString('value')
 const placeholder = instance.getString('placeholder')
-const hasSupporting = instance.getBoolean('has-supporting.text')
+const hasSupporting = instance.getBoolean('has-supporting-text')
 // Il testo di supporto non ha una proprietà TEXT: si legge dal layer.
-const supportingNode = instance.findText('Supporting text')
-const supporting = supportingNode && supportingNode.type === 'TEXT' ? supportingNode.textContent : ''
+const supporting = instance.getString('supporting-text')
 
 const stateClass = status === 'error' ? ' is-invalid' : status === 'valid' ? ' is-valid' : ''
 const labelClass = status === 'disabled' ? ' disabled' : stateClass

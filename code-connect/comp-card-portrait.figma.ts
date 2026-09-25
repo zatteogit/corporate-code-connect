@@ -28,7 +28,10 @@ const foto = instance.getEnum('img-ratio', {
   '16:9': '800/450',
   '9:10': '900/1000',
 })
-const content = instance.getEnum('content', { default: 'default', minimal: 'minimal' })
+const content = instance.getEnum('content', { default: 'default', minimal: 'minimal', quote: 'quote' })
+// `content=quote`: la citazione nell'overlay (portrait-case-04/06), testi dalle proprietà `quote` e `author`.
+const quote = instance.getString('quote')
+const author = instance.getString('author')
 const hasTopCta = instance.getBoolean('has-top-cta')
 
 const p = instance.findText('p')
@@ -88,6 +91,30 @@ const conOverlay = figma.code`<div class="card card-portrait ratio ${ratio} m-au
     </div>
 </div>`
 
+const conCitazione = figma.code`<div class="card card-portrait ratio ${ratio} m-auto" style="background-image: url(https://picsum.photos/id/669/${foto});">
+    <div class="card-header" data-bs-theme="dark">
+        <div class="card-wrap">
+            ${ctaTonda(true)}
+        </div>
+    </div>
+    <div class="card-overlay">
+        <div class="card-body">
+            <div class="card-wrap">
+                <div class="card-text fs-base">
+                    <figure class="text-start">
+                        <blockquote class="blockquote card-text fs-base">
+                            <p>${quote}</p>
+                        </blockquote>
+                        <figcaption class="blockquote-footer">
+                            <cite title="${author}">${author}</cite>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>`
+
 const minimal = figma.code`<div class="card card-portrait ratio ${ratio} m-auto" style="background-image: url(https://picsum.photos/id/669/${foto});">
     <div class="card-footer" data-bs-theme="dark">
         <div class="card-wrap">
@@ -97,7 +124,7 @@ const minimal = figma.code`<div class="card card-portrait ratio ${ratio} m-auto"
 </div>`
 
 export default {
-  example: content === 'minimal' ? minimal : conOverlay,
+  example: content === 'minimal' ? minimal : content === 'quote' ? conCitazione : conOverlay,
   id: 'comp-card-portrait',
   metadata: { nestable: true },
 }

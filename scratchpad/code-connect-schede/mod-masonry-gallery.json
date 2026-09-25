@@ -32,6 +32,14 @@
     }
    }
   },
+  "has-headings#18418:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-CTA#18418:2": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
   "Property 1": {
    "type": "VARIANT",
    "defaultValue": "Default",
@@ -51,6 +59,10 @@
    {
     "name": "row",
     "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-headings"
+    },
     "children": [
      {
       "name": "comp-intestazione-fascia",
@@ -155,6 +167,10 @@
    {
     "name": "row",
     "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-CTA"
+    },
     "children": [
      {
       "name": ".atom-button",
@@ -163,7 +179,7 @@
       "props": {
        "label": "Vedi altre",
        "has-trailing-icon": false,
-       "icon-type": "12918:125983",
+       "icon-type": "12918:123343",
        "show-label": true,
        "has-leading-icon": true,
        "type": "primary",

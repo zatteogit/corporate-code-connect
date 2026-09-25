@@ -40,6 +40,7 @@
           "type": "INSTANCE",
           "main": ".atom-main-menu-item / state=default",
           "props": {
+           "label": "Menu",
            "state": "default"
           }
          }
@@ -62,6 +63,7 @@
           "type": "INSTANCE",
           "main": ".atom-main-menu-item / state=default",
           "props": {
+           "label": "Cerca",
            "state": "default"
           }
          }

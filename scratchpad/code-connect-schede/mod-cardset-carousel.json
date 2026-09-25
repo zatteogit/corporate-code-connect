@@ -110,6 +110,8 @@
             "type": "INSTANCE",
             "main": "comp-card-portrait / img-ratio=2:3, content=default",
             "props": {
+             "author": "Author name",
+             "quote": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue sed volutpat eu morbi.",
              "has-top-cta": false,
              "img-ratio": "2:3",
              "content": "default"
@@ -120,6 +122,8 @@
             "type": "INSTANCE",
             "main": "comp-card-portrait / img-ratio=2:3, content=default",
             "props": {
+             "author": "Author name",
+             "quote": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue sed volutpat eu morbi.",
              "has-top-cta": false,
              "img-ratio": "2:3",
              "content": "default"
@@ -130,6 +134,8 @@
             "type": "INSTANCE",
             "main": "comp-card-portrait / img-ratio=2:3, content=default",
             "props": {
+             "author": "Author name",
+             "quote": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue sed volutpat eu morbi.",
              "has-top-cta": false,
              "img-ratio": "2:3",
              "content": "default"

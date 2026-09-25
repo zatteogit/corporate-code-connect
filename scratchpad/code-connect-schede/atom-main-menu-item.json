@@ -5,6 +5,10 @@
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=3717-43652",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
+  "label#18421:13": {
+   "type": "TEXT",
+   "defaultValue": "label"
+  },
   "state": {
    "type": "VARIANT",
    "defaultValue": "default",
@@ -38,6 +42,9 @@
     "name": "label",
     "type": "TEXT",
     "text": "label",
+    "refs": {
+     "characters": "label"
+    },
     "children": []
    }
   ]

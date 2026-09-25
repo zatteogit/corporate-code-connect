@@ -109,7 +109,10 @@
   "content=value, status=disabled, prefix/suffix=suffix",
   "content=value, status=read-only, prefix/suffix=none",
   "content=value, status=read-only, prefix/suffix=prefix",
-  "content=value, status=read-only, prefix/suffix=suffix"
+  "content=value, status=read-only, prefix/suffix=suffix",
+  "content=placeholder, status=disabled, prefix/suffix=none",
+  "content=placeholder, status=disabled, prefix/suffix=prefix",
+  "content=placeholder, status=disabled, prefix/suffix=suffix"
  ],
  "layerTreeOfFirstVariant": {
   "name": "content=placeholder, status=default, prefix/suffix=none",

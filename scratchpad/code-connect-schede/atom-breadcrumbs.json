@@ -15,11 +15,11 @@
   },
   "has-level-III#4223:12": {
    "type": "BOOLEAN",
-   "defaultValue": true
+   "defaultValue": false
   },
   "has-level-IV#17700:0": {
    "type": "BOOLEAN",
-   "defaultValue": true
+   "defaultValue": false
   }
  },
  "description": "",
@@ -74,6 +74,7 @@
    {
     "name": "III",
     "type": "FRAME",
+    "hidden": true,
     "refs": {
      "visible": "has-level-III"
     },
@@ -92,6 +93,7 @@
    {
     "name": "IV",
     "type": "FRAME",
+    "hidden": true,
     "refs": {
      "visible": "has-level-IV"
     },

@@ -11,8 +11,7 @@ const instance = figma.selectedInstance
 
 // `state=hover` è uno stato CSS (`:hover`), non una classe.
 const state = instance.getEnum('state', { default: '', hover: '' })
-const t = instance.findText('label')
-const label = t && t.type === 'TEXT' ? t.textContent : 'Menu'
+const label = instance.getString('label')
 
 export default {
   example: figma.code`<li>

@@ -9,6 +9,14 @@
    "type": "BOOLEAN",
    "defaultValue": false
   },
+  "quote#18420:0": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue sed volutpat eu morbi."
+  },
+  "author#18420:7": {
+   "type": "TEXT",
+   "defaultValue": "Author name"
+  },
   "img-ratio": {
    "type": "VARIANT",
    "defaultValue": "2:3",
@@ -23,7 +31,8 @@
    "defaultValue": "default",
    "variantOptions": [
     "default",
-    "minimal"
+    "minimal",
+    "quote"
    ]
   }
  },
@@ -34,7 +43,9 @@
   "img-ratio=4:5, content=default",
   "img-ratio=4:5, content=minimal",
   "img-ratio=9:10, content=default",
-  "img-ratio=9:10, content=minimal"
+  "img-ratio=9:10, content=minimal",
+  "img-ratio=4:5, content=quote",
+  "img-ratio=9:10, content=quote"
  ],
  "layerTreeOfFirstVariant": {
   "name": "img-ratio=2:3, content=default",

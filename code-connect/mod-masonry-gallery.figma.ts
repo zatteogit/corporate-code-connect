@@ -28,6 +28,9 @@ const immagini = instance
   })
   .flat()
 
+// `has-headings` e `has-CTA` (spente di default): intestazione e bottone non sono nella vetrina del kit.
+const hasHeadings = instance.getBoolean('has-headings')
+const hasCTA = instance.getBoolean('has-CTA')
 const heading = instance.findInstance('comp-intestazione-fascia')
 const headingCode = heading && heading.type === 'INSTANCE' ? heading.executeTemplate().example : ''
 
@@ -41,16 +44,16 @@ export default {
   <div class="section-wrap">
     <div class="container">
       <div class="row g-4">
-        <div class="col-12">
+        ${hasHeadings ? figma.code`<div class="col-12">
           ${headingCode}
-        </div>
+        </div>` : ''}
         <div class="col-12">
           <div class="row masonry gap-1">${immagini}
           </div>
         </div>
-        <div class="col-12">
+        ${hasCTA ? figma.code`<div class="col-12">
           <div class="btn-container btn-container-center">${buttonCode}</div>
-        </div>
+        </div>` : ''}
       </div>
     </div>
   </div>

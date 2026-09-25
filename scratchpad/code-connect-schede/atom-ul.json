@@ -20,28 +20,14 @@
    "variantOptions": [
     "list"
    ]
-  },
-  "marker": {
-   "type": "VARIANT",
-   "defaultValue": "bullet",
-   "variantOptions": [
-    "bullet"
-   ]
-  },
-  "content": {
-   "type": "VARIANT",
-   "defaultValue": "item",
-   "variantOptions": [
-    "item"
-   ]
   }
  },
  "description": "",
  "variants": [
-  "element=list, marker=bullet, content=item"
+  "element=list"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "element=list, marker=bullet, content=item",
+  "name": "element=list",
   "type": "COMPONENT",
   "children": [
    {
@@ -56,10 +42,15 @@
       "type": "FRAME",
       "children": [
        {
-        "name": "p",
-        "type": "TEXT",
-        "text": "■",
-        "children": []
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
        },
        {
         "name": "Lorem ipsum dolet sicut amet sint simplicitur",
@@ -74,10 +65,15 @@
       "type": "FRAME",
       "children": [
        {
-        "name": "p",
-        "type": "TEXT",
-        "text": "■",
-        "children": []
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
        },
        {
         "name": "Lorem ipsum dolet sicut amet sint simplicitur",
@@ -92,10 +88,15 @@
       "type": "FRAME",
       "children": [
        {
-        "name": "p",
-        "type": "TEXT",
-        "text": "■",
-        "children": []
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
        },
        {
         "name": "Lorem ipsum dolet sicut amet sint simplicitur",
@@ -110,10 +111,15 @@
       "type": "FRAME",
       "children": [
        {
-        "name": "p",
-        "type": "TEXT",
-        "text": "■",
-        "children": []
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
        },
        {
         "name": "Lorem ipsum dolet sicut amet sint simplicitur",
@@ -128,10 +134,15 @@
       "type": "FRAME",
       "children": [
        {
-        "name": "p",
-        "type": "TEXT",
-        "text": "■",
-        "children": []
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
        },
        {
         "name": "Lorem ipsum dolet sicut amet sint simplicitur",

@@ -17,9 +17,13 @@
    "type": "TEXT",
    "defaultValue": "placeholder text"
   },
-  "has-supporting.text#8920:0": {
+  "has-supporting-text#8920:0": {
    "type": "BOOLEAN",
    "defaultValue": true
+  },
+  "supporting-text#18421:0": {
+   "type": "TEXT",
+   "defaultValue": "Supporting text"
   },
   "status": {
    "type": "VARIANT",
@@ -56,7 +60,8 @@
   "status=warning, content=placeholder",
   "status=warning, content=value",
   "status=disabled, content=value",
-  "status=read-only, content=value"
+  "status=read-only, content=value",
+  "status=disabled, content=placeholder"
  ],
  "layerTreeOfFirstVariant": {
   "name": "status=default, content=placeholder",
@@ -102,13 +107,16 @@
     "name": "supporting-text",
     "type": "FRAME",
     "refs": {
-     "visible": "has-supporting.text"
+     "visible": "has-supporting-text"
     },
     "children": [
      {
       "name": "Supporting text",
       "type": "TEXT",
       "text": "Supporting text",
+      "refs": {
+       "characters": "supporting-text"
+      },
       "children": []
      }
     ]

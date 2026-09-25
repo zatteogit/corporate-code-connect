@@ -36,9 +36,21 @@ const livello = instance.findLayers(
 )[0]
 const connessa = spriteDa(instance)
 const nomeLivello = livello && livello.type === 'INSTANCE' ? livello.name : connessa ? connessa.layer : ''
+// Le illustrazioni del kit (SVG inline, card-icon-03.shtml) sono componenti locali senza Code Connect: il runtime non
+// le vede come layer, si riconoscono dal componente dello scambio `icon` (id o key).
+const ILLUSTRAZIONI: Record<string, string> = {
+  '17844:2152': 'pilastri-sostenibilita',
+  '2798b3aac00daa2490194d2172367c602c9ece2c': 'pilastri-sostenibilita',
+}
+const scambioIcon = instance.getInstanceSwap('icon')
+const illDaScambio =
+  scambioIcon && scambioIcon.type === 'INSTANCE'
+    ? ILLUSTRAZIONI[scambioIcon.symbolId] || (/^illustrazione\//.test(scambioIcon.name || '') ? scambioIcon.name.split('/').pop() : '')
+    : ''
 const illustrazione =
+  !!illDaScambio ||
   nomeLivello.startsWith('illustrazione/') || (!!connessa && !connessa.nome && /illustra|pilastri/i.test(connessa.codice + connessa.layer))
-const icona = (connessa && connessa.nome) || (nomeLivello ? nomeLivello.split('/').pop() : '042a-panorama-m')
+const icona = illDaScambio || (connessa && connessa.nome) || (nomeLivello ? nomeLivello.split('/').pop() : '042a-panorama-m')
 
 function testo(layer: string) {
   const t = instance.findText(layer)

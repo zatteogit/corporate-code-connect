@@ -3345,3 +3345,10 @@ infografica di `sub-investitori` come la produzione; tondo con testo in `.atom-b
 con due forme (`filters`, `swiper`); intestazione senza `mini`; solo i refusi nei testi delle main; masonry e widget
 foto a immagini nude, via tre rapporti della ritratto; intro boxed coi default del kit e le 55 istanze fissate.
 Telai del kit entro 20: 49/54. Code Connect ripubblicato (collaudo 0 errori, 0 avvisi; render verificato).
+
+### Residui chiusi (CODA 4.353)
+
+`<a>`/`<button>` per regola nel template; ritratto con citazione; masonry con intestazione e bottone spenti; lista,
+briciole, text area, main-menu-item, badge, selezione e footer allineati; tre componenti staccati dal file rimessi a
+posto; Code Connect verificato sul render (illustrazione, citazione, link). Resta solo: social del footer vettori
+(nessuna icona nella library esterna) e quattro avvisi «celle» della Foundations.

@@ -9,7 +9,7 @@
 // la finale dopo (come «Approfondisci» nei caroselli). Il nome dell'icona si legge dal
 // layer dell'istanza d'icona annidata (`base/001b-arrow-forward-m` → `#001b-arrow-forward-m`: gli id
 // dello sprite coincidono coi nomi della library), non da `getInstanceSwap('icon-type').name`, che non si
-// risolve (l'icona usciva sempre 001b). Il tag resta `<button>` (il kit usa spesso `<a>`: decisione aperta).
+// risolve (l'icona usciva sempre 001b). Il tag segue il kit: `<a>` con etichetta, `<button>` per il tondo senza etichetta.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -85,9 +85,19 @@ const withIcon = !iconOnly && !textRound && (leading || trailing)
 const shape = iconOnly || textRound ? ' btn-cta' : withIcon ? ' btn-icon' : ''
 const text = textRound ? label : !iconOnly && showLabel ? label : ''
 
+// Tag, come nel kit: con un'etichetta è una CTA che porta altrove (`<a href title>`, 40 casi contro 18 nelle pagine),
+// il tondo senza etichetta è un controllo (`<button type="button">`: frecce, play, chiusura). Il tondo con testo della
+// paginazione è un link. Da disabilitato il link prende `disabled` e `aria-disabled` come la paginazione del kit.
+const isLink = textRound || (!iconOnly && showLabel)
+const inner = figma.code`${iconOnly || (!textRound && leading) ? icon : ''}${text}${!iconOnly && !textRound && trailing ? icon : ''}`
+
 export default {
-  example: figma.code`<button type="button" class="btn${shape}${size} ${type}"${disabled ? ' disabled="disabled"' : ''}>
-    ${iconOnly || (!textRound && leading) ? icon : ''}${text}${!iconOnly && !textRound && trailing ? icon : ''}
+  example: isLink
+    ? figma.code`<a href="#" title="${label}" class="btn${shape}${size} ${type}${disabled ? ' disabled" aria-disabled="true' : ''}">
+    ${inner}
+</a>`
+    : figma.code`<button type="button" class="btn${shape}${size} ${type}"${disabled ? ' disabled="disabled"' : ''}>
+    ${inner}
 </button>`,
   id: 'atom-button',
   metadata: { nestable: true },

@@ -4,16 +4,14 @@
 //
 // Non è un `.badge` di Bootstrap: è il bollino tondo del kit, «box-rack - bollino» di
 // code-html-ui-box-rack.html (lo stesso di module-display-photo-01.html), con illustrazione,
-// titolo e link «Scopri». Stili in linea e immagine sono quelli del kit. Il componente non
-// ha proprietà: i testi si leggono dai layer `label` e `link`.
+// titolo e link «Scopri». Stili in linea e immagine sono quelli del kit. Testi dalle proprietà
+// `label` e `link`.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
-const labelNode = instance.findText('label')
-const label = labelNode && labelNode.type === 'TEXT' ? labelNode.textContent : ''
-const linkNode = instance.findText('link')
-const link = linkNode && linkNode.type === 'TEXT' ? linkNode.textContent : ''
+const label = instance.getString('label')
+const link = instance.getString('link')
 
 export default {
   example: figma.code`<div class="box-rack d-inline-flex rounded-circle shadow" style="width: 168px; height: 168px;">
