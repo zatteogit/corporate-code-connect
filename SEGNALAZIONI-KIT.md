@@ -536,3 +536,12 @@ Misurato sul DOM a 375 e 1024 (24/09):
   dare al campo la regola di fuoco degli altri (bordo `#0047BB`), oppure una sua regola di fuoco esplicita;
 - l'`input` è largo 2px più del suo `.input-group` (353 in 351 a 375), per il `ms-n6` del bottone.
 
+
+## Due refusi nella tabella del Consiglio di Amministrazione
+
+**Dove**: `dist/pages/foglia-customerexp.shtml:175` e `:302`.
+
+- l'intestazione dell'ultima colonna è «Comitati.» con il punto (le altre intestazioni non lo hanno);
+- nella riga di «Membro B» c'è «Nomine e remuneraziojne» (la riga di «Silvia Maria Rovere» dice «remunerazione»).
+
+La library li riproduce com'è il kit (il telaio collauda il kit): si correggono alla fonte.
