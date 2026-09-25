@@ -1,0 +1,106 @@
+{
+ "figmaName": "comp-card-portrait",
+ "nodeId": "2722:4903",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2722-4903",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-top-cta#17708:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "img-ratio": {
+   "type": "VARIANT",
+   "defaultValue": "2:3",
+   "variantOptions": [
+    "4:5",
+    "2:3",
+    "4:3",
+    "1:1",
+    "16:9",
+    "9:10"
+   ]
+  },
+  "content": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "minimal"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "img-ratio=2:3, content=default",
+  "img-ratio=2:3, content=minimal",
+  "img-ratio=4:5, content=default",
+  "img-ratio=4:5, content=minimal",
+  "img-ratio=1:1, content=default",
+  "img-ratio=1:1, content=minimal",
+  "img-ratio=16:9, content=default",
+  "img-ratio=16:9, content=minimal",
+  "img-ratio=4:3, content=minimal",
+  "img-ratio=9:10, content=default",
+  "img-ratio=9:10, content=minimal"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "img-ratio=2:3, content=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": ".atom-button",
+      "type": "INSTANCE",
+      "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+      "props": {
+       "label": "Button label",
+       "has-trailing-icon": true,
+       "icon-type": "12918:123343",
+       "show-label": true,
+       "has-leading-icon": false,
+       "type": "link",
+       "size": "default",
+       "state": "default",
+       "icon-only": "false"
+      }
+     },
+     {
+      "name": "text",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "p",
+        "type": "TEXT",
+        "text": "Lorem ipsum Lorem ipsum sum dolor sit amet aliqua.",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": ".atom-button",
+    "type": "INSTANCE",
+    "main": ".atom-button / type=primary-basic, size=default, state=default, icon-only=true",
+    "props": {
+     "has-trailing-icon": true,
+     "label": "Button label",
+     "has-leading-icon": false,
+     "show-label": false,
+     "icon-type": "12918:125848",
+     "type": "primary-basic",
+     "size": "default",
+     "state": "default",
+     "icon-only": "true"
+    },
+    "hidden": true,
+    "refs": {
+     "visible": "has-top-cta"
+    }
+   }
+  ]
+ }
+}

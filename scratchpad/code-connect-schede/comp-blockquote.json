@@ -1,0 +1,64 @@
+{
+ "figmaName": "comp-blockquote",
+ "nodeId": "18353:91475",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=18353-91475",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {
+  "quote#18353:0": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet consectetur. Egestas tristique sit nulla semper eget. Faucibus sit amet est tellus."
+  },
+  "author#18353:1": {
+   "type": "TEXT",
+   "defaultValue": "Author name"
+  }
+ },
+ "description": "",
+ "layerTree": {
+  "name": "comp-blockquote",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "blockquote.blockquote",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "p",
+      "type": "TEXT",
+      "text": "Lorem ipsum dolor sit amet consectetur. Egestas tristique sit nulla semper eget. Faucibus sit amet est tellus.",
+      "refs": {
+       "characters": "quote"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "figcaption.blockquote-footer",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "cite",
+      "type": "TEXT",
+      "text": "Author name",
+      "refs": {
+       "characters": "author"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "icon-blockquote.svg",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "Vector",
+      "type": "VECTOR",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

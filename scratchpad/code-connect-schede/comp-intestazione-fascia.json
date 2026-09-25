@@ -1,0 +1,170 @@
+{
+ "figmaName": "comp-intestazione-fascia",
+ "nodeId": "2572:2491",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2572-2491",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-sub#2572:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-title#2572:2": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-logo#2886:120": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "logo-type#2886:128": {
+   "type": "INSTANCE_SWAP",
+   "defaultValue": "10309:77064"
+  },
+  "has-caption#2886:139": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-separator#2886:150": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "section-title#3896:13": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolet"
+  },
+  "section-caption#3896:21": {
+   "type": "TEXT",
+   "defaultValue": "Caption"
+  },
+  "alignment": {
+   "type": "VARIANT",
+   "defaultValue": "center",
+   "variantOptions": [
+    "left",
+    "center"
+   ]
+  },
+  "has-background": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "true",
+    "false"
+   ]
+  },
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "full",
+   "variantOptions": [
+    "full",
+    "mini",
+    "tabs",
+    "dropdown"
+   ]
+  },
+  "title-level": {
+   "type": "VARIANT",
+   "defaultValue": "h2",
+   "variantOptions": [
+    "h2",
+    "h3"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "alignment=center, has-background=false, type=full, title-level=h2",
+  "alignment=left, has-background=false, type=full, title-level=h2",
+  "alignment=left, has-background=true, type=full, title-level=h2",
+  "alignment=left, has-background=false, type=mini, title-level=h3",
+  "alignment=left, has-background=false, type=tabs, title-level=h2",
+  "alignment=left, has-background=false, type=dropdown, title-level=h2",
+  "alignment=center, has-background=false, type=full, title-level=h3",
+  "alignment=left, has-background=false, type=full, title-level=h3",
+  "alignment=left, has-background=true, type=full, title-level=h3"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "alignment=center, has-background=false, type=full, title-level=h2",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "separator",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-separator"
+    },
+    "children": [
+     {
+      "name": "separator",
+      "type": "RECTANGLE",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "text",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "logo",
+      "type": "INSTANCE",
+      "main": "10309:77064",
+      "props": {
+       "Color": "Default"
+      },
+      "hidden": true,
+      "refs": {
+       "visible": "has-logo",
+       "mainComponent": "logo-type"
+      }
+     },
+     {
+      "name": "row",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "caption",
+        "type": "TEXT",
+        "text": "Caption",
+        "refs": {
+         "visible": "has-caption",
+         "characters": "section-caption"
+        },
+        "children": []
+       },
+       {
+        "name": "title",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-title"
+        },
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "Lorem ipsum dolet",
+          "refs": {
+           "visible": "has-title",
+           "characters": "section-title"
+          },
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "sub",
+      "type": "TEXT",
+      "text": "Eventuale sottotitolo o abstract",
+      "hidden": true,
+      "refs": {
+       "visible": "has-sub"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

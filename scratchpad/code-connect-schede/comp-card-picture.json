@@ -1,0 +1,131 @@
+{
+ "figmaName": "comp-card-picture",
+ "nodeId": "17805:2132",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=17805-2132",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {
+  "has-abstract#17805:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  }
+ },
+ "description": "",
+ "layerTree": {
+  "name": "comp-card-picture",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "picture-wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "picture — 636x315 naturale",
+      "type": "RECTANGLE",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "body",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "title",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "Lorem ipsum sum dolor sit amet aliqua lorem dolor solor sit lorem dolor sit amet sint simpli sadsadsa de rerum novarum p",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "abstract",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-abstract"
+        },
+        "children": [
+         {
+          "name": "p",
+          "type": "TEXT",
+          "text": "Sicut amet de simplicitur haec definito semper lorem ipsum dolor sit amet aliqua lorem dolor sit amet dolor sit amet sim",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "bottom",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "cta-wrap",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+          "props": {
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "show-label": true,
+           "label": "Button label",
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "sm",
+           "state": "default",
+           "icon-only": "false"
+          }
+         },
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+          "props": {
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "show-label": true,
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "default",
+           "state": "default",
+           "icon-only": "false"
+          },
+          "hidden": true
+         },
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+          "props": {
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "show-label": true,
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "default",
+           "state": "default",
+           "icon-only": "false"
+          },
+          "hidden": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

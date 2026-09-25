@@ -1,0 +1,34 @@
+{
+ "figmaName": ".atom-thumbnail",
+ "nodeId": "4829:123025",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4829-123025",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "state": {
+   "type": "VARIANT",
+   "defaultValue": "active",
+   "variantOptions": [
+    "active",
+    "hover",
+    "default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "state=active",
+  "state=hover",
+  "state=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "state=active",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".atom-16_9img-placeholder",
+    "type": "INSTANCE",
+    "main": ".atom-16_9img-placeholder"
+   }
+  ]
+ }
+}

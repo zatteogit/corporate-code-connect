@@ -1,0 +1,241 @@
+{
+ "figmaName": "comp-card-simple-reactive",
+ "nodeId": "2637:389",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2637-389",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "tags#12918:79": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "has-abstract#17528:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "img-ratio": {
+   "type": "VARIANT",
+   "defaultValue": "16:9",
+   "variantOptions": [
+    "16:9",
+    "1:1",
+    "9:10",
+    "4:3",
+    "3:2"
+   ]
+  },
+  "layout": {
+   "type": "VARIANT",
+   "defaultValue": "v",
+   "variantOptions": [
+    "v"
+   ]
+  },
+  "CTA-position": {
+   "type": "VARIANT",
+   "defaultValue": "bottom",
+   "variantOptions": [
+    "bottom",
+    "title"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "img-ratio=16:9, layout=v, CTA-position=bottom",
+  "img-ratio=1:1, layout=v, CTA-position=bottom",
+  "img-ratio=1:1, layout=v, CTA-position=title",
+  "img-ratio=4:3, layout=v, CTA-position=title",
+  "img-ratio=3:2, layout=v, CTA-position=title",
+  "img-ratio=9:10, layout=v, CTA-position=title",
+  "img-ratio=16:9, layout=v, CTA-position=title"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "img-ratio=16:9, layout=v, CTA-position=bottom",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "img",
+    "type": "FRAME",
+    "children": []
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "top",
+      "type": "FRAME",
+      "hidden": true,
+      "children": [
+       {
+        "name": "logo",
+        "type": "FRAME",
+        "hidden": true,
+        "children": [
+         {
+          "name": "tgposte",
+          "type": "INSTANCE",
+          "main": "10309:77064",
+          "props": {
+           "Color": "Default"
+          }
+         }
+        ]
+       },
+       {
+        "name": "meta",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "date",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "text-wrap",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "19 dicembre 2025",
+              "type": "TEXT",
+              "text": "19 dicembre 2025",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "tags",
+          "type": "SLOT",
+          "refs": {
+           "slotContentId": "tags"
+          },
+          "children": [
+           {
+            "name": ".atom-pill",
+            "type": "INSTANCE",
+            "main": ".atom-pill / type=tag",
+            "props": {
+             "type": "tag"
+            }
+           },
+           {
+            "name": ".atom-pill",
+            "type": "INSTANCE",
+            "main": ".atom-pill / type=tag",
+            "props": {
+             "type": "tag"
+            },
+            "hidden": true
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "body",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "title",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "Lorem ipsum sum dolor sit amet aliqua lorem dolor solor sit lorem dolor sit amet sint simpli sadsadsa de rerum novarum p",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "abstract",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-abstract"
+        },
+        "children": [
+         {
+          "name": "p",
+          "type": "TEXT",
+          "text": "Sicut amet de simplicitur haec definito semper lorem ipsum dolor sit amet aliqua lorem dolor sit amet dolor sit amet sim",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "bottom",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "cta-wrap",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+          "props": {
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "show-label": true,
+           "label": "Button label",
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "sm",
+           "state": "default",
+           "icon-only": "false"
+          }
+         },
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+          "props": {
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "show-label": true,
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "default",
+           "state": "default",
+           "icon-only": "false"
+          },
+          "hidden": true
+         },
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+          "props": {
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "show-label": true,
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "default",
+           "state": "default",
+           "icon-only": "false"
+          },
+          "hidden": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
