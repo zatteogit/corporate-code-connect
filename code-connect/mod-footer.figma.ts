@@ -9,8 +9,8 @@ import figma from 'figma'
 const instance = figma.selectedInstance
 
 const hasInfo = instance.getBoolean('has-info')
-// `variant` si riflette già sulle istanze annidate (comp-footer-main `variant=mini`): nessuna classe qui.
-const variant = instance.getEnum('variant', { default: '', mini: '' })
+// `variant` ha la sola opzione `default`: nessuna classe.
+const variant = instance.getEnum('variant', { default: '' })
 
 const info = instance.findConnectedInstance('comp-footer-main')
 const extra = instance.findConnectedInstance('comp-footer-bottom')

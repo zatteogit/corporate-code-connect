@@ -79,19 +79,16 @@
        {
         "name": "comp-intestazione-fascia",
         "type": "INSTANCE",
-        "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=tabs, title-level=h2",
+        "main": "comp-intestazione-fascia / alignment=left, type=full, title-level=h2",
         "props": {
-         "has-sub": false,
-         "has-title": true,
-         "logo-type": "10309:77064",
-         "has-caption": true,
          "section-caption": "Caption",
          "has-separator": true,
+         "has-caption": true,
+         "has-sub": false,
          "section-title": "Lorem ipsum dolet",
-         "has-logo": false,
+         "has-title": true,
          "alignment": "left",
-         "has-background": "false",
-         "type": "tabs",
+         "type": "full",
          "title-level": "h2"
         }
        }
@@ -102,44 +99,21 @@
       "type": "FRAME",
       "children": [
        {
-        "name": "bg-wrap",
-        "type": "FRAME",
-        "children": [
-         {
-          "name": "bg",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": "x/atom-cardset-bg",
-            "type": "INSTANCE",
-            "main": ".atom-cardset-bg / color=grey",
-            "props": {
-             "color": "grey"
-            }
-           }
-          ]
-         }
-        ]
-       },
-       {
         "name": "wrap",
         "type": "FRAME",
         "children": [
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
           "props": {
-           "has-separator": true,
            "has-caption": true,
-           "logo-type": "10309:77064",
-           "has-logo": false,
            "section-caption": "Caption",
            "has-sub": false,
+           "has-separator": true,
            "section-title": "Titolo sezione",
            "has-title": true,
            "alignment": "left",
-           "has-background": "false",
            "type": "mini",
            "title-level": "h3"
           }
@@ -162,9 +136,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -183,9 +159,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -204,18 +182,15 @@
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
           "props": {
-           "has-separator": true,
            "has-caption": true,
-           "logo-type": "10309:77064",
-           "has-logo": false,
            "section-caption": "Caption",
            "has-sub": false,
+           "has-separator": true,
            "section-title": "Lorem ipsum dolet",
            "has-title": true,
            "alignment": "left",
-           "has-background": "false",
            "type": "mini",
            "title-level": "h3"
           }
@@ -238,9 +213,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -259,9 +236,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -280,18 +259,15 @@
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
           "props": {
-           "has-separator": true,
            "has-caption": true,
-           "logo-type": "10309:77064",
-           "has-logo": false,
            "section-caption": "Caption",
            "has-sub": false,
+           "has-separator": true,
            "section-title": "Lorem ipsum dolet",
            "has-title": true,
            "alignment": "left",
-           "has-background": "false",
            "type": "mini",
            "title-level": "h3"
           }
@@ -314,9 +290,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -335,9 +313,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -357,18 +337,15 @@
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
           "props": {
-           "has-separator": true,
            "has-caption": true,
-           "logo-type": "10309:77064",
-           "has-logo": false,
            "section-caption": "Caption",
            "has-sub": false,
+           "has-separator": true,
            "section-title": "Lorem ipsum dolet",
            "has-title": true,
            "alignment": "left",
-           "has-background": "false",
            "type": "mini",
            "title-level": "h3"
           }
@@ -391,9 +368,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -412,9 +391,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -440,11 +421,11 @@
      {
       "name": ".atom-card-carousel-controls",
       "type": "INSTANCE",
-      "main": ".atom-card-carousel-controls / has-CTA=true, has-carousel-controls=true, breakpoint=md, has-thumbs=false",
+      "main": ".atom-card-carousel-controls / has-CTA=true, has-carousel-controls=false, breakpoint=md, has-thumbs=false",
       "props": {
-       "show-dots": true,
+       "show-dots": false,
        "has-CTA": "true",
-       "has-carousel-controls": "true",
+       "has-carousel-controls": "false",
        "breakpoint": "md",
        "has-thumbs": "false"
       }

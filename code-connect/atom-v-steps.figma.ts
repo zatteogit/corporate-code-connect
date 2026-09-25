@@ -4,34 +4,23 @@
 //
 // Un `li.row` della `.timeline-tree`: due colonne `tl-left`/`tl-right`, la card evento in una e l'altra vuota
 // (`h-position`). Il pallino e la linea (.atom-v-steps-indicator) sono pseudo-elementi del CSS, senza markup.
-// La card evento del kit non ha immagine né testo: `has-image` usa la `.picture-wrap` della card reattiva
-// (card-simple-reactive-01) e `has-p` il suo `p.card-text`.
+// La card evento del kit ha solo data, titolo e CTA («Salva in agenda», 013a-today-m, dal template del bottone).
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
 const lato = instance.getEnum('h-position', { right: 'right', left: 'left' })
-// Il rapporto della foto non è una classe nel kit: cambia solo la misura del segnaposto picsum.
-const misuraFoto = instance.getEnum('img-ratio', { '16:9': '636/358', '1:1': '636/636' })
 // `breakpoint` esclusa: non ha classe, `col-12 col-md-6` impila da sé sotto md.
 
 const conData = instance.getBoolean('has-date')
 const data = instance.getString('date')
 const titolo = instance.getString('title')
-const conFoto = instance.getBoolean('has-image')
-const conTesto = instance.getBoolean('has-p')
-const testo = instance.getString('p')
 const conCTA = instance.getBoolean('has-CTA')
 
 const bottone = instance.findInstance('.atom-button')
 const cta = bottone && bottone.type === 'INSTANCE' ? bottone.executeTemplate().example : ''
 
-const card = figma.code`<div class="card h-100 shadow-none">${conFoto ? figma.code`
-                <div class="picture-wrap">
-                    <picture>
-                        <img class="img-fluid" src="https://picsum.photos/id/109/${misuraFoto}" alt="lorem ipsum">
-                    </picture>
-                </div>` : ''}
+const card = figma.code`<div class="card h-100 shadow-none">
                 <div class="card-body">${conData ? figma.code`
                     <div class="card-wrap">
                         <div class="mb-3">
@@ -40,10 +29,7 @@ const card = figma.code`<div class="card h-100 shadow-none">${conFoto ? figma.co
                     </div>` : ''}
                     <div class="card-wrap">
                         <h3 class="card-title h4 fw-medium">${titolo}</h3>
-                    </div>${conTesto ? figma.code`
-                    <div class="card-wrap">
-                        <p class="card-text">${testo}</p>
-                    </div>` : ''}
+                    </div>
                 </div>${conCTA ? figma.code`
                 <div class="card-footer">
                     <div class="card-wrap">

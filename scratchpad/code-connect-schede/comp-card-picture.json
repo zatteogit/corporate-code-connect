@@ -86,40 +86,6 @@
            "state": "default",
            "icon-only": "false"
           }
-         },
-         {
-          "name": ".atom-button",
-          "type": "INSTANCE",
-          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-          "props": {
-           "label": "Button label",
-           "has-trailing-icon": false,
-           "icon-type": "12918:123343",
-           "show-label": true,
-           "has-leading-icon": true,
-           "type": "link",
-           "size": "default",
-           "state": "default",
-           "icon-only": "false"
-          },
-          "hidden": true
-         },
-         {
-          "name": ".atom-button",
-          "type": "INSTANCE",
-          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-          "props": {
-           "label": "Button label",
-           "has-trailing-icon": false,
-           "icon-type": "12918:123343",
-           "show-label": true,
-           "has-leading-icon": true,
-           "type": "link",
-           "size": "default",
-           "state": "default",
-           "icon-only": "false"
-          },
-          "hidden": true
          }
         ]
        }

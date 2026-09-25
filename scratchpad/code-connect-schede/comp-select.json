@@ -21,14 +21,6 @@
    "type": "TEXT",
    "defaultValue": "value text"
   },
-  "prefix#7525:30": {
-   "type": "TEXT",
-   "defaultValue": "+39"
-  },
-  "has-trailing-icon#7527:0": {
-   "type": "BOOLEAN",
-   "defaultValue": true
-  },
   "status": {
    "type": "VARIANT",
    "defaultValue": "default",
@@ -41,35 +33,20 @@
     "read-only",
     "disabled"
    ]
-  },
-  "has-prefix": {
-   "type": "VARIANT",
-   "defaultValue": "false",
-   "variantOptions": [
-    "true",
-    "false"
-   ]
   }
  },
  "description": "",
  "variants": [
-  "status=default, has-prefix=false",
-  "status=default, has-prefix=true",
-  "status=focus, has-prefix=false",
-  "status=focus, has-prefix=true",
-  "status=error, has-prefix=false",
-  "status=error, has-prefix=true",
-  "status=valid, has-prefix=false",
-  "status=valid, has-prefix=true",
-  "status=warning, has-prefix=false",
-  "status=warning, has-prefix=true",
-  "status=disabled, has-prefix=false",
-  "status=disabled, has-prefix=true",
-  "status=read-only, has-prefix=false",
-  "status=read-only, has-prefix=true"
+  "status=default",
+  "status=focus",
+  "status=error",
+  "status=valid",
+  "status=warning",
+  "status=disabled",
+  "status=read-only"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "status=default, has-prefix=false",
+  "name": "status=default",
   "type": "COMPONENT",
   "children": [
    {

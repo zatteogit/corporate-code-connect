@@ -21,18 +21,52 @@ const colClass = instance.getEnum('right-content', {
 const hasImgInline = instance.getBoolean('has-img-inline')
 const hasImgSide = instance.getBoolean('has-img-side')
 
-// SLOT `cards`: le card della colonna destra (una per `col-12` nel kit).
-const cards = instance.getSlot('cards')
+// SLOT `cards`: le card della colonna destra, ognuna nel suo `div.col-12` come nel kit (lo slot interpolato
+// intero usciva come un `<div>` JSX).
+const slotCards = instance.getSlot('cards')
+const cards = slotCards
+  ? slotCards.connectedInstances
+      .map((c) => figma.code`
+          <div class="col-12">
+            ${c.executeTemplate().example}
+          </div>`.sections)
+      .flat()
+  : ''
 
 const heading = instance.findInstance('comp-intestazione-fascia')
 const headingCode = heading && heading.type === 'INSTANCE' ? heading.executeTemplate().example : ''
 
-// Il paragrafo (TEXT `p` senza proprietà). Il secondo `text` e il bottone «mostra altro» del
-// `block-element` sono nascosti nel componente senza proprietà: non entrano nel markup.
-const pLayer = instance.findText('p')
-const paragraph = pLayer && pLayer.type === 'TEXT' ? pLayer.textContent : ''
+// I paragrafi sono TEXT `p` senza proprietà. Il blocco «mostra altro» è quello della vetrina
+// (code-html-ui-content-evidence-case-01.html:21-33): `show-more` accende il secondo paragrafo, che nel kit è
+// il `div.collapse` (`show` quando è aperto), e `has-more` il bottone `btn-link` che lo apre e chiude.
+const hasMore = instance.getBoolean('has-more')
+const showMore = instance.getBoolean('show-more')
+const paragrafi = instance.findLayers((n) => n.type === 'TEXT' && n.name === 'p')
+const paragraph = paragrafi[0] && paragrafi[0].type === 'TEXT' ? paragrafi[0].textContent : ''
+const altro =
+  paragrafi[1] && paragrafi[1].type === 'TEXT'
+    ? paragrafi[1].textContent
+    : 'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veniam quia autem, expedita quod magnam iusto possimus in mollitia, tempore ipsam, placeat eum unde harum repudiandae eaque aspernatur saepe. Ex, unde!'
+const bottoneAltro = instance
+  .findLayers((n) => n.type === 'INSTANCE' && n.name === '.atom-button' && n.getPropertyValue('type') === 'link')[0]
+const etichettaAltro =
+  bottoneAltro && bottoneAltro.type === 'INSTANCE' ? bottoneAltro.getString('label') : 'mostra altro'
+const bloccoAltro = figma.code`${hasMore || showMore ? figma.code`
+                <div class="collapse${showMore ? ' show' : ''}" id="collapse-content">
+                  <p>${altro}</p>
+                </div>` : ''}${hasMore ? figma.code`
+                <div class="btn-container mt-3 mt-lg-4">
+                  <button type="button" class="btn btn-sm btn-icon btn-link${showMore ? '' : ' collapsed'}" data-bs-toggle="collapse" data-bs-target="#collapse-content" aria-expanded="${showMore ? 'true' : 'false'}" aria-controls="collapse-content">
+                    <span class="icon">
+                      <svg focusable="false">
+                        <title>Lorem ipsum</title>
+                        <use xlink:href="/dist/assets/core/images/iconset/sprite.svg#007a-expand-more-m" href="/dist/assets/core/images/iconset/sprite.svg#007a-expand-more-m"></use>
+                      </svg>
+                    </span>${etichettaAltro}
+                  </button>
+                </div>` : ''}`
 
-// La CTA è l'`.atom-button` `primary-accent` (l'altro `.atom-button` è il «mostra altro» spento).
+// La CTA è l'`.atom-button` `primary-accent` (l'altro `.atom-button`, `link`, è il «mostra altro»).
 const ctas = instance.findLayers(
   (n) => n.type === 'INSTANCE' && n.name === '.atom-button' && n.getPropertyValue('type') === 'primary-accent',
 )
@@ -44,9 +78,7 @@ const rightCode =
   rightContent === 'cards'
     ? figma.code`
       <div class="col-12 col-md-6 d-flex flex-column justify-content-center">
-        <div class="row g-4">
-          <!-- ogni card dello slot va in un <div class="col-12"> -->
-          ${cards}
+        <div class="row g-4">${cards}
         </div>
       </div>`
     : hasImgSide
@@ -74,7 +106,7 @@ export default {
             </div>` : ''}
             <div class="col-12">
               <div class="content content-evidence">
-                <p>${paragraph}</p>
+                <p>${paragraph}</p>${bloccoAltro}
               </div>
             </div>
             <div class="col-12">

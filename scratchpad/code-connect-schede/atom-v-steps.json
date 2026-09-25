@@ -5,21 +5,9 @@
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4838-141375",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
-  "has-image#4838:18": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
-  "p#4863:0": {
-   "type": "TEXT",
-   "defaultValue": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed"
-  },
   "has-CTA#4863:6": {
    "type": "BOOLEAN",
    "defaultValue": true
-  },
-  "has-p#4863:8": {
-   "type": "BOOLEAN",
-   "defaultValue": false
   },
   "date#17420:0": {
    "type": "TEXT",
@@ -41,14 +29,6 @@
     "left"
    ]
   },
-  "img-ratio": {
-   "type": "VARIANT",
-   "defaultValue": "16:9",
-   "variantOptions": [
-    "16:9",
-    "1:1"
-   ]
-  },
   "breakpoint": {
    "type": "VARIANT",
    "defaultValue": "md",
@@ -60,15 +40,13 @@
  },
  "description": "",
  "variants": [
-  "h-position=right, img-ratio=16:9, breakpoint=md",
-  "h-position=left, img-ratio=16:9, breakpoint=md",
-  "h-position=right, img-ratio=1:1, breakpoint=md",
-  "h-position=left, img-ratio=1:1, breakpoint=md",
-  "h-position=left, img-ratio=16:9, breakpoint=xs",
-  "h-position=right, img-ratio=16:9, breakpoint=xs"
+  "h-position=right, breakpoint=md",
+  "h-position=left, breakpoint=md",
+  "h-position=left, breakpoint=xs",
+  "h-position=right, breakpoint=xs"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "h-position=right, img-ratio=16:9, breakpoint=md",
+  "name": "h-position=right, breakpoint=md",
   "type": "COMPONENT",
   "children": [
    {
@@ -104,34 +82,14 @@
         "children": []
        },
        {
-        "name": ".atom-16_9img-placeholder",
-        "type": "INSTANCE",
-        "main": ".atom-16_9img-placeholder",
-        "hidden": true,
-        "refs": {
-         "visible": "has-image"
-        }
-       },
-       {
-        "name": "p",
-        "type": "TEXT",
-        "text": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
-        "hidden": true,
-        "refs": {
-         "visible": "has-p",
-         "characters": "p"
-        },
-        "children": []
-       },
-       {
         "name": ".atom-button",
         "type": "INSTANCE",
         "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
         "props": {
          "has-trailing-icon": false,
-         "icon-type": "12918:123343",
+         "icon-type": "12918:125873",
          "show-label": true,
-         "label": "Button label",
+         "label": "Salva in agenda",
          "has-leading-icon": true,
          "type": "link",
          "size": "sm",

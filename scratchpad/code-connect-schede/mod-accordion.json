@@ -38,18 +38,15 @@
      {
       "name": "comp-intestazione-fascia",
       "type": "INSTANCE",
-      "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=full, title-level=h2",
+      "main": "comp-intestazione-fascia / alignment=left, type=full, title-level=h2",
       "props": {
        "section-caption": "Caption",
        "has-separator": true,
-       "logo-type": "10309:77064",
        "has-caption": false,
-       "has-logo": false,
-       "section-title": "Lorem ipsum dolet",
        "has-sub": false,
+       "section-title": "Lorem ipsum dolet",
        "has-title": true,
        "alignment": "left",
-       "has-background": "false",
        "type": "full",
        "title-level": "h2"
       }

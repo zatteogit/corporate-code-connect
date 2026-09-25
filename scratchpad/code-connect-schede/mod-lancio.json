@@ -22,6 +22,14 @@
    "type": "BOOLEAN",
    "defaultValue": true
   },
+  "has-more#18409:41": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "show-more#18409:44": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
   "right-content": {
    "type": "VARIANT",
    "defaultValue": "cards",
@@ -51,18 +59,15 @@
        {
         "name": "comp-intestazione-fascia",
         "type": "INSTANCE",
-        "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=full, title-level=h2",
+        "main": "comp-intestazione-fascia / alignment=left, type=full, title-level=h2",
         "props": {
          "section-caption": "Caption",
          "has-separator": true,
-         "logo-type": "10309:77064",
          "has-caption": true,
-         "has-logo": false,
-         "section-title": "Lorem ipsum dolet",
          "has-sub": false,
+         "section-title": "Lorem ipsum dolet",
          "has-title": true,
          "alignment": "left",
-         "has-background": "false",
          "type": "full",
          "title-level": "h2"
         }
@@ -91,6 +96,9 @@
             "name": "text",
             "type": "FRAME",
             "hidden": true,
+            "refs": {
+             "visible": "show-more"
+            },
             "children": [
              {
               "name": "p",
@@ -115,7 +123,10 @@
              "state": "default",
              "icon-only": "false"
             },
-            "hidden": true
+            "hidden": true,
+            "refs": {
+             "visible": "has-more"
+            }
            }
           ]
          },
@@ -157,9 +168,11 @@
            "localID": -1
           }
          },
+         "has-logo": false,
          "has-meta": true,
          "has-2nd-CTA": false,
          "has-CTAs": true,
+         "has-1st-CTA": true,
          "has-details": false,
          "has-abstract": false,
          "elevation": "default",
@@ -178,9 +191,11 @@
            "localID": -1
           }
          },
+         "has-logo": false,
          "has-meta": true,
          "has-2nd-CTA": false,
          "has-CTAs": true,
+         "has-1st-CTA": true,
          "has-details": false,
          "has-abstract": false,
          "elevation": "default",
@@ -199,9 +214,11 @@
            "localID": -1
           }
          },
+         "has-logo": false,
          "has-meta": true,
          "has-2nd-CTA": false,
          "has-CTAs": true,
+         "has-1st-CTA": true,
          "has-details": false,
          "has-abstract": false,
          "elevation": "default",

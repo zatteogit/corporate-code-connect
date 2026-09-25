@@ -5,10 +5,6 @@
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2572-2459",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
-  "has-CTA#2641:17": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
   "icon#17845:0": {
    "type": "INSTANCE_SWAP",
    "defaultValue": "9230:9318"
@@ -21,27 +17,16 @@
     "large",
     "small"
    ]
-  },
-  "img type": {
-   "type": "VARIANT",
-   "defaultValue": "icon",
-   "variantOptions": [
-    "icon",
-    "image bg"
-   ]
   }
  },
  "description": "",
  "variants": [
-  "size=medium, img type=icon",
-  "size=medium, img type=image bg",
-  "size=large, img type=icon",
-  "size=large, img type=image bg",
-  "size=small, img type=icon",
-  "size=small, img type=image bg"
+  "size=medium",
+  "size=large",
+  "size=small"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "size=medium, img type=icon",
+  "name": "size=medium",
   "type": "COMPONENT",
   "children": [
    {
@@ -92,36 +77,6 @@
           "children": []
          }
         ]
-       }
-      ]
-     },
-     {
-      "name": "CTAs",
-      "type": "FRAME",
-      "hidden": true,
-      "refs": {
-       "visible": "has-CTA"
-      },
-      "children": [
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        },
-        "hidden": true,
-        "refs": {
-         "visible": "has-CTA"
-        }
        }
       ]
      }

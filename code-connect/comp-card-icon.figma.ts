@@ -4,9 +4,10 @@
 //
 // `size` porta tre cose insieme, come nel kit: large = `icon-xl` + `span.h2` + corpo `.caption` (maiuscolo),
 // medium = `icon-l` + `span.h3` + corpo `.fst-italic`, small = icona senza taglia + `span.h3` + `.card-text`.
-// `img type=image bg` è l'illustrazione SVG scritta nell'HTML (dist/includes/object/card-icon-03.shtml), non
-// un'icona dello sprite. L'icona viene da una library esterna senza Code Connect: ne leggo il nome dello
-// sprite dal nome del layer scambiato, e se non è un'icona dello sprite resta quella del kit.
+// L'icona viene da una library esterna senza Code Connect: il nome si legge dal layer dell'istanza d'icona
+// annidata nello scambio `icon` (il default è il segnaposto `.atom-1_1ico-placeholder`, che la contiene).
+// Un'illustrazione (`illustrazione/…`) è l'SVG scritto nell'HTML di dist/includes/object/card-icon-03.shtml
+// (`icon icon-xl`, senza `icon-blue`), non un'icona dello sprite.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -14,14 +15,30 @@ const instance = figma.selectedInstance
 const iconSize = instance.getEnum('size', { medium: ' icon-l', large: ' icon-xl', small: '' })
 const titleClass = instance.getEnum('size', { medium: 'h3', large: 'h2', small: 'h3' })
 const bodyClass = instance.getEnum('size', { medium: 'fst-italic', large: 'caption', small: 'card-text' })
-const imgType = instance.getEnum('img type', { icon: 'icon', 'image bg': 'image' })
-const hasCTA = instance.getBoolean('has-CTA')
 
+// `icon` (INSTANCE_SWAP) non si legge col suo nome: si cerca il layer d'icona dentro lo scambio.
 const SPRITE = '/dist/assets/core/images/iconset/sprite.svg'
-const scambio = instance.getInstanceSwap('icon')
-const nomeScambio = scambio && scambio.type === 'INSTANCE' ? scambio.name : ''
-const trovato = nomeScambio.match(/\d{3}[a-z]-[a-z0-9-]+/)
-const icona = trovato ? trovato[0] : '042a-panorama-m'
+// Le icone della library esterna hanno un Code Connect loro: per il runtime sono istanze connesse, non layer.
+// Il nome dello sprite si legge dal loro snippet (`#001b-arrow-forward-m`).
+function spriteDa(radice: any): { nome?: string; codice: string; layer: string } | undefined {
+  if (!radice || radice.type !== 'INSTANCE') return undefined
+  for (const c of radice.findConnectedInstances((n: any) => n.codeConnectId() !== 'atom-button', { traverseInstances: true })) {
+    if (!c || c.type !== 'INSTANCE') continue
+    const codice = (c.executeTemplate().example as any[]).map((x) => (x && typeof x.code === 'string' ? x.code : '')).join('')
+    const m = codice.match(/#(\d{3}[a-z]?-[\w-]+)/)
+    return { nome: m ? m[1] : undefined, codice, layer: c.name || '' }
+  }
+  return undefined
+}
+const livello = instance.findLayers(
+  (l) => l.type === 'INSTANCE' && /^(base|dettaglio|icon-inline|illustrazione|pilastri)\//.test(l.name),
+  { traverseInstances: true },
+)[0]
+const connessa = spriteDa(instance)
+const nomeLivello = livello && livello.type === 'INSTANCE' ? livello.name : connessa ? connessa.layer : ''
+const illustrazione =
+  nomeLivello.startsWith('illustrazione/') || (!!connessa && !connessa.nome && /illustra|pilastri/i.test(connessa.codice + connessa.layer))
+const icona = (connessa && connessa.nome) || (nomeLivello ? nomeLivello.split('/').pop() : '042a-panorama-m')
 
 function testo(layer: string) {
   const t = instance.findText(layer)
@@ -30,16 +47,15 @@ function testo(layer: string) {
 const title = testo('title')
 const body = testo('p')
 
-const bottone = instance.findConnectedInstance('atom-button')
-const cta = bottone && bottone.type === 'INSTANCE' ? bottone.executeTemplate().example : ''
-
-const immagine =
-  imgType === 'image'
-    ? figma.code`<span class="icon icon-xl">
-                <svg xmlns="http://www.w3.org/2000/svg" width="97" height="96" viewBox="0 0 97 96" fill="none" aria-hidden="true"><!-- illustrazione inline, v. card-icon-03.shtml --></svg>
+const immagine = illustrazione
+  ? figma.code`<span class="icon${iconSize}">
+                <svg xmlns="http://www.w3.org/2000/svg" width="97" height="96" viewBox="0 0 97 96" fill="none" aria-hidden="true"><!-- ${icona}: illustrazione inline, v. card-icon-03.shtml --></svg>
             </span>`
-    : figma.code`<span class="icon icon-blue${iconSize}">
-                <svg focusable="false"><use href="${SPRITE}#${icona}"></use></svg>
+  : figma.code`<span class="icon icon-blue${iconSize}">
+                <svg focusable="false">
+                    <title>${title}</title>
+                    <use xlink:href="${SPRITE}#${icona}" href="${SPRITE}#${icona}"></use>
+                </svg>
             </span>`
 
 export default {
@@ -55,11 +71,6 @@ export default {
             <span class="${bodyClass}">${body}</span>
         </div>
     </div>
-    ${hasCTA ? figma.code`<div class="card-footer">
-        <div class="card-wrap">
-            ${cta}
-        </div>
-    </div>` : ''}
 </div>`,
   id: 'comp-card-icon',
   metadata: { nestable: true },

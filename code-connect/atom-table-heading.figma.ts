@@ -2,8 +2,7 @@
 // source=html kit/docs/includes/code/code-html-ui-tabelle.html (vetrina: docs/ui-tabelle.shtml)
 // component=.atom-table-heading
 //
-// È il `thead` delle tabelle del kit: una riga di `th scope="col"`. `intestazione` dà solo il numero di
-// celle; `int+2col` è la riga con l'angolo vuoto sopra le intestazioni di riga (il primo `title` è uno spazio).
+// È il `thead` delle tabelle del kit: una riga di `th scope="col"`. `intestazione` dà solo il numero di celle.
 // I testi delle celle non sono proprietà: si leggono dai layer `title`, nell'ordine.
 import figma from 'figma'
 
@@ -11,7 +10,6 @@ const instance = figma.selectedInstance
 
 // Numero di celle della riga (nel kit non c'è una classe: è il markup).
 const n = instance.getEnum('intestazione', {
-  'int+2col': 3,
   '3col': 3,
   '4col': 4,
   '5col': 5,

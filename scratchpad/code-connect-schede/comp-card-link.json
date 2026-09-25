@@ -5,34 +5,6 @@
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7654-128781",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
-  "has-top-caption-icon#4428:72": {
-   "type": "BOOLEAN",
-   "defaultValue": true
-  },
-  "has-top#4428:73": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
-  "has-top-icon#4428:74": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
-  "has-top-caption#4428:77": {
-   "type": "BOOLEAN",
-   "defaultValue": true
-  },
-  "has-abstract#4428:78": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
-  "top-icon-type#4510:0": {
-   "type": "INSTANCE_SWAP",
-   "defaultValue": "12918:125887"
-  },
-  "has-logo#4702:5": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
   "has-1st-col#7656:0": {
    "type": "BOOLEAN",
    "defaultValue": true
@@ -40,14 +12,6 @@
   "has-2nd-col#7656:2": {
    "type": "BOOLEAN",
    "defaultValue": true
-  },
-  "has-top-label#7656:4": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
-  "caption-icon-type#7656:6": {
-   "type": "INSTANCE_SWAP",
-   "defaultValue": "4337:7096"
   },
   "column-1#12918:51": {
    "type": "SLOT",
@@ -73,117 +37,20 @@
    "variantOptions": [
     "Default"
    ]
-  },
-  "title-level": {
-   "type": "VARIANT",
-   "defaultValue": "h3",
-   "variantOptions": [
-    "h3",
-    "h4"
-   ]
   }
  },
  "description": "",
  "variants": [
-  "variant=Default, title-level=h3",
-  "variant=Default, title-level=h4"
+  "variant=Default"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "variant=Default, title-level=h3",
+  "name": "variant=Default",
   "type": "COMPONENT",
   "children": [
    {
     "name": "row",
     "type": "FRAME",
     "children": [
-     {
-      "name": "top",
-      "type": "FRAME",
-      "hidden": true,
-      "refs": {
-       "visible": "has-top"
-      },
-      "children": [
-       {
-        "name": "logo",
-        "type": "INSTANCE",
-        "main": "tgposte / Color=Default",
-        "props": {
-         "Color": "Default"
-        },
-        "hidden": true,
-        "refs": {
-         "visible": "has-logo"
-        }
-       },
-       {
-        "name": "row",
-        "type": "FRAME",
-        "children": [
-         {
-          "name": "top-label",
-          "type": "FRAME",
-          "hidden": true,
-          "refs": {
-           "visible": "has-top-label"
-          },
-          "children": [
-           {
-            "name": "Top title or date",
-            "type": "TEXT",
-            "text": "Top title or date",
-            "hidden": true,
-            "refs": {
-             "visible": "has-top"
-            },
-            "children": []
-           }
-          ]
-         },
-         {
-          "name": "dettaglio/042a-panorama-m",
-          "type": "INSTANCE",
-          "main": "dettaglio/042a-panorama-m",
-          "hidden": true,
-          "refs": {
-           "visible": "has-top-icon",
-           "mainComponent": "top-icon-type"
-          }
-         }
-        ]
-       },
-       {
-        "name": "row",
-        "type": "FRAME",
-        "refs": {
-         "visible": "has-top-caption"
-        },
-        "children": [
-         {
-          "name": "icon-inline/price-sensitive",
-          "type": "INSTANCE",
-          "main": "icon-inline/price-sensitive",
-          "refs": {
-           "visible": "has-top-caption-icon",
-           "mainComponent": "caption-icon-type"
-          }
-         },
-         {
-          "name": "text-wrap",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": "caption",
-            "type": "TEXT",
-            "text": "Caption",
-            "children": []
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
      {
       "name": "body",
       "type": "FRAME",
@@ -196,22 +63,6 @@
           "name": "title",
           "type": "TEXT",
           "text": "Lorem ipsum",
-          "children": []
-         }
-        ]
-       },
-       {
-        "name": "abstract",
-        "type": "FRAME",
-        "hidden": true,
-        "refs": {
-         "visible": "has-abstract"
-        },
-        "children": [
-         {
-          "name": "p",
-          "type": "TEXT",
-          "text": "Sicut amet de simplicitur haec definito semper lorem ipsum dolor sit amet aliqua lorem dolor sit amet dolor sit amet sim",
           "children": []
          }
         ]
@@ -235,95 +86,15 @@
        {
         "name": ".atom-button",
         "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+        "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
         "props": {
-         "label": "Button label",
          "has-trailing-icon": false,
-         "icon-type": "12918:123343",
+         "icon-type": "12918:125907",
          "show-label": true,
+         "label": "Scarica il documento",
          "has-leading-icon": true,
          "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
+         "size": "sm",
          "state": "default",
          "icon-only": "false"
         }
@@ -339,100 +110,10 @@
       },
       "children": [
        {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-        "props": {
-         "label": "Button label",
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "default",
-         "state": "default",
-         "icon-only": "false"
-        }
+        "name": "size",
+        "type": "TEXT",
+        "text": "1.2 MB - PDF",
+        "children": []
        }
       ]
      }

@@ -13,14 +13,6 @@
    "type": "BOOLEAN",
    "defaultValue": true
   },
-  "has-logo#2886:120": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
-  "logo-type#2886:128": {
-   "type": "INSTANCE_SWAP",
-   "defaultValue": "10309:77064"
-  },
   "has-caption#2886:139": {
    "type": "BOOLEAN",
    "defaultValue": true
@@ -45,22 +37,12 @@
     "center"
    ]
   },
-  "has-background": {
-   "type": "VARIANT",
-   "defaultValue": "false",
-   "variantOptions": [
-    "true",
-    "false"
-   ]
-  },
   "type": {
    "type": "VARIANT",
    "defaultValue": "full",
    "variantOptions": [
     "full",
-    "mini",
-    "tabs",
-    "dropdown"
+    "mini"
    ]
   },
   "title-level": {
@@ -74,18 +56,14 @@
  },
  "description": "",
  "variants": [
-  "alignment=center, has-background=false, type=full, title-level=h2",
-  "alignment=left, has-background=false, type=full, title-level=h2",
-  "alignment=left, has-background=true, type=full, title-level=h2",
-  "alignment=left, has-background=false, type=mini, title-level=h3",
-  "alignment=left, has-background=false, type=tabs, title-level=h2",
-  "alignment=left, has-background=false, type=dropdown, title-level=h2",
-  "alignment=center, has-background=false, type=full, title-level=h3",
-  "alignment=left, has-background=false, type=full, title-level=h3",
-  "alignment=left, has-background=true, type=full, title-level=h3"
+  "alignment=center, type=full, title-level=h2",
+  "alignment=left, type=full, title-level=h2",
+  "alignment=left, type=mini, title-level=h3",
+  "alignment=center, type=full, title-level=h3",
+  "alignment=left, type=full, title-level=h3"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "alignment=center, has-background=false, type=full, title-level=h2",
+  "name": "alignment=center, type=full, title-level=h2",
   "type": "COMPONENT",
   "children": [
    {
@@ -106,19 +84,6 @@
     "name": "text",
     "type": "FRAME",
     "children": [
-     {
-      "name": "logo",
-      "type": "INSTANCE",
-      "main": "tgposte / Color=Default",
-      "props": {
-       "Color": "Default"
-      },
-      "hidden": true,
-      "refs": {
-       "visible": "has-logo",
-       "mainComponent": "logo-type"
-      }
-     },
      {
       "name": "row",
       "type": "FRAME",

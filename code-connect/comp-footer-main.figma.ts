@@ -4,15 +4,12 @@
 //
 // La `section.section-footer.section-footer-info` del kit: marchio e social, poi
 // «Informazioni societarie» e «Sede legale». I testi non sono proprietà: sono quelli del kit.
-// `variant=mini` (solo il marchio) non ha un corrispettivo nel kit: si tiene la sola colonna
-// del marchio, con le classi del kit.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
 // Il responsive lo fa il CSS (`col-lg-4 col-xl-3`, `align-items-md-start`…): nessuna classe.
 const breakpoint = instance.getEnum('breakpoint', { xs: '', md: '', lg: '', xxl: '' })
-const variant = instance.getEnum('variant', { default: 'default', mini: 'mini' })
 
 export default {
   example: figma.code`<section class="section section-footer section-footer-info${breakpoint}">
@@ -30,7 +27,7 @@ export default {
                       srcset="/dist/assets/core/images/loghi/logo-poste-italiane-medium@2x.png 2x" alt="Poste Italiane"
                       class="img-fluid">
                   </div>
-                  ${variant === 'default' ? figma.code`<div class="footer-media-area">
+                  <div class="footer-media-area">
                     <ul class="social-bar">
                       <li><span class="icon icon-round icon-round-blue"><a title="Visita il nostro canale FaceBook, in una nuova finestra del browser" href="#" target="_blank">
                         <svg focusable="false"><title>Facebook</title><use xlink:href="/dist/assets/core/images/iconset/sprite.svg#503a-facebook-c"></use></svg>
@@ -48,9 +45,9 @@ export default {
                         <svg focusable="false"><title>Instagram</title><use xlink:href="/dist/assets/core/images/iconset/sprite.svg#504a-Instagram-c"></use></svg>
                         <span class="visually-hidden">Instagram</span></a></span></li>
                     </ul>
-                  </div>` : ''}
+                  </div>
                 </div>
-                ${variant === 'default' ? figma.code`<div class="col-12 col-md-6 col-lg-4 col-xl-5">
+                <div class="col-12 col-md-6 col-lg-4 col-xl-5">
                   <h3 class="h6 d-block">Informazioni societarie</h3>
                   <ul class="footer-column list-unstyled">
                     <li>Poste Italiane S.p.A.</li>
@@ -66,7 +63,7 @@ export default {
                     <li>Viale Europa, 190 - 00144 Roma</li>
                     <li>Tel. +39 06 5958.1</li>
                   </ul>
-                </div>` : ''}
+                </div>
               </div>
             </div>
           </div>

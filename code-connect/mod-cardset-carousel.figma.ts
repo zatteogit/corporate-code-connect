@@ -33,8 +33,27 @@ const breakpoints = instance.getEnum('slides', {
   '4': '768: { slidesPerView: 2 }, 992: { slidesPerView: 3 }, 1400: { slidesPerView: 4 }',
 })
 
-// SLOT `cards`: le card del carosello (una per slide nel kit).
-const cards = instance.getSlot('cards')
+// SLOT `cards`: le card del carosello, una per `div.swiper-slide` come nel kit (lo slot interpolato intero
+// usciva come un `<div>` JSX). `mod-swiper-slide-grid` scrive già la sua `swiper-slide` e va in linea così
+// com'è. Nella griglia del 06 le card stanno in righe dentro un frame dello slot, quindi non sono istanze
+// dirette dello slot: in quel caso si prendono le card connesse del modulo, nell'ordine.
+const slotCards = instance.getSlot('cards')
+const dirette = slotCards ? slotCards.connectedInstances : []
+const elenco = dirette.length
+  ? dirette
+  : instance.findConnectedInstances((n) => /^comp-card-/.test(n.codeConnectId() || ''))
+const cards = elenco
+  .map((c) => {
+    if (c.type !== 'INSTANCE') return []
+    return (c.codeConnectId() === 'mod-swiper-slide-grid'
+      ? figma.code`
+              ${c.executeTemplate().example}`
+      : figma.code`
+              <div class="swiper-slide">
+                ${c.executeTemplate().example}
+              </div>`).sections
+  })
+  .flat()
 
 // Intestazione di fascia: istanza annidata con il proprio template.
 const heading = instance.findInstance('comp-intestazione-fascia')
@@ -97,9 +116,7 @@ export default {
         </div>
         <div class="col-12">
           <div class="${swiperClass}" data-pi-position="${piPosition}">
-            <div class="swiper-wrapper">
-              <!-- ogni card dello slot va in un <div class="swiper-slide"> -->
-              ${cards}
+            <div class="swiper-wrapper">${cards}
             </div>
           </div>
           <div class="d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-content-between row-gap-4 position-relative">

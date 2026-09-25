@@ -19,7 +19,12 @@ const hasShare = instance.getBoolean('has-share')
 const menu = instance.findInstance('menu')
 const share = instance.findInstance('share')
 const shareOk = share && share.type === 'INSTANCE'
-const links = shareOk ? share.getSlot('links') : undefined
+// Lo slot `links` non si interpola intero (usciva come JSX): ogni bottone col suo template.
+const slotLinks = shareOk ? share.getSlot('links') : undefined
+const links = slotLinks
+  ? slotLinks.connectedInstances.map((b) => figma.code`
+      ${b.executeTemplate().example}`.sections).flat()
+  : ''
 const hasCaption = shareOk ? share.getBoolean('has-caption') : false
 const cap = shareOk ? share.findText("Tempo di lettura: 2'") : null
 const caption = cap && cap.type === 'TEXT' ? cap.textContent : ''
@@ -45,8 +50,7 @@ export default {
   </div>` : ''}
   ${hasShare && shareOk ? figma.code`<div class="contextual-object contextual-share">
     ${hasCaption ? figma.code`<div class="py-2"><span class="caption">${caption}</span></div>` : ''}
-    <p class="${hasCaption ? 'my-4' : 'mb-md-4'} border-bottom">
-      ${links}
+    <p class="${hasCaption ? 'my-4' : 'mb-md-4'} border-bottom">${links}
     </p>
   </div>` : ''}
 </div>`,

@@ -16,7 +16,7 @@
   },
   "has-CTA#17452:0": {
    "type": "BOOLEAN",
-   "defaultValue": true
+   "defaultValue": false
   },
   "Property 1": {
    "type": "VARIANT",
@@ -41,18 +41,15 @@
      {
       "name": "comp-intestazione-fascia",
       "type": "INSTANCE",
-      "main": "comp-intestazione-fascia / alignment=center, has-background=false, type=full, title-level=h2",
+      "main": "comp-intestazione-fascia / alignment=center, type=full, title-level=h2",
       "props": {
-       "logo-type": "10309:77064",
        "section-caption": "Caption",
-       "section-title": "Lorem ipsum dolet",
        "has-separator": true,
        "has-caption": true,
        "has-sub": false,
-       "has-logo": false,
+       "section-title": "Lorem ipsum dolet",
        "has-title": true,
        "alignment": "center",
-       "has-background": "false",
        "type": "full",
        "title-level": "h2"
       }
@@ -69,102 +66,78 @@
      {
       "name": ".atom-v-steps",
       "type": "INSTANCE",
-      "main": ".atom-v-steps / h-position=right, img-ratio=16:9, breakpoint=md",
+      "main": ".atom-v-steps / h-position=right, breakpoint=md",
       "props": {
        "has-date": true,
        "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
        "date": "12 set 2024",
-       "has-p": false,
-       "p": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
        "has-CTA": true,
-       "has-image": false,
        "h-position": "right",
-       "img-ratio": "16:9",
        "breakpoint": "md"
       }
      },
      {
       "name": ".atom-v-steps",
       "type": "INSTANCE",
-      "main": ".atom-v-steps / h-position=left, img-ratio=16:9, breakpoint=md",
+      "main": ".atom-v-steps / h-position=left, breakpoint=md",
       "props": {
        "has-date": true,
-       "date": "12 set 2024",
-       "has-p": false,
-       "p": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
-       "has-CTA": true,
        "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
-       "has-image": false,
+       "date": "12 set 2024",
+       "has-CTA": true,
        "h-position": "left",
-       "img-ratio": "16:9",
        "breakpoint": "md"
       }
      },
      {
       "name": ".atom-v-steps",
       "type": "INSTANCE",
-      "main": ".atom-v-steps / h-position=right, img-ratio=16:9, breakpoint=md",
+      "main": ".atom-v-steps / h-position=right, breakpoint=md",
       "props": {
        "has-date": true,
        "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
        "date": "12 set 2024",
-       "has-p": false,
-       "p": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
        "has-CTA": true,
-       "has-image": false,
        "h-position": "right",
-       "img-ratio": "16:9",
        "breakpoint": "md"
       }
      },
      {
       "name": ".atom-v-steps",
       "type": "INSTANCE",
-      "main": ".atom-v-steps / h-position=left, img-ratio=16:9, breakpoint=md",
+      "main": ".atom-v-steps / h-position=left, breakpoint=md",
       "props": {
        "has-date": true,
-       "date": "12 set 2024",
-       "has-p": false,
-       "p": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
-       "has-CTA": true,
        "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
-       "has-image": false,
+       "date": "12 set 2024",
+       "has-CTA": true,
        "h-position": "left",
-       "img-ratio": "16:9",
        "breakpoint": "md"
       }
      },
      {
       "name": ".atom-v-steps",
       "type": "INSTANCE",
-      "main": ".atom-v-steps / h-position=right, img-ratio=16:9, breakpoint=md",
+      "main": ".atom-v-steps / h-position=right, breakpoint=md",
       "props": {
        "has-date": true,
        "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
        "date": "12 set 2024",
-       "has-p": false,
-       "p": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
        "has-CTA": true,
-       "has-image": false,
        "h-position": "right",
-       "img-ratio": "16:9",
        "breakpoint": "md"
       }
      },
      {
       "name": ".atom-v-steps",
       "type": "INSTANCE",
-      "main": ".atom-v-steps / h-position=left, img-ratio=16:9, breakpoint=md",
+      "main": ".atom-v-steps / h-position=left, breakpoint=md",
       "props": {
        "has-date": true,
-       "date": "12 set 2024",
-       "has-p": false,
-       "p": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
-       "has-CTA": true,
        "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
-       "has-image": false,
+       "date": "12 set 2024",
+       "has-CTA": true,
        "h-position": "left",
-       "img-ratio": "16:9",
        "breakpoint": "md"
       }
      }
@@ -173,6 +146,7 @@
    {
     "name": "row",
     "type": "FRAME",
+    "hidden": true,
     "refs": {
      "visible": "has-CTA"
     },

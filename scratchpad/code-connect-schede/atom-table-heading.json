@@ -7,9 +7,8 @@
  "componentPropertyDefinitions": {
   "intestazione": {
    "type": "VARIANT",
-   "defaultValue": "int+2col",
+   "defaultValue": "3col",
    "variantOptions": [
-    "int+2col",
     "3col",
     "4col",
     "5col",
@@ -19,14 +18,13 @@
  },
  "description": "",
  "variants": [
-  "intestazione=int+2col",
   "intestazione=3col",
   "intestazione=4col",
   "intestazione=5col",
   "intestazione=6col"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "intestazione=int+2col",
+  "name": "intestazione=3col",
   "type": "COMPONENT",
   "children": [
    {
@@ -36,7 +34,7 @@
      {
       "name": "title",
       "type": "TEXT",
-      "text": " ",
+      "text": "Titolo colonna",
       "children": []
      }
     ]

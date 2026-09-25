@@ -25,14 +25,14 @@ const cta2 = buttons[1]
 
 export default {
   example: figma.code`<div class="module-heading">
-    <h1 class="heading h2">${title}</h1>
-    ${hasSubtitle ? figma.code`<div class="content mt-3">
+    <h1 class="heading h2">${title}</h1>${hasSubtitle ? figma.code`
+    <div class="content mt-3">
         <span class="fs-9 fw-medium">${sub}</span>
     </div>` : ''}
 </div>
 ${hasCTA ? figma.code`<div class="btn-container mt-4">
-    ${cta1 && cta1.type === 'INSTANCE' ? cta1.executeTemplate().example : ''}
-    ${has2ndCTA && cta2 && cta2.type === 'INSTANCE' ? cta2.executeTemplate().example : ''}
+    ${cta1 && cta1.type === 'INSTANCE' ? cta1.executeTemplate().example : ''}${has2ndCTA && cta2 && cta2.type === 'INSTANCE' ? figma.code`
+    ${cta2.executeTemplate().example}` : ''}
 </div>` : ''}`,
   id: 'atom-main-headings',
   metadata: { nestable: true },

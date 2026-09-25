@@ -1,0 +1,63 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-table-row — foglia-comunicati (colonne non uguali)",
+ "nodeId": "17645:25937",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=17645-25937",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {},
+ "description": "",
+ "layerTree": {
+  "name": ".atom-table-row — foglia-comunicati (colonne non uguali)",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row-header",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row-title",
+      "type": "TEXT",
+      "text": "Ricavi totali",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "cell-content",
+      "type": "TEXT",
+      "text": "12.345",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "cell-content",
+      "type": "TEXT",
+      "text": "12.345",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "cell-content",
+      "type": "TEXT",
+      "text": "12.345",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

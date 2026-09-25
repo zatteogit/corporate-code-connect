@@ -5,12 +5,15 @@
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=9943-162287",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
+  "label#18409:37": {
+   "type": "TEXT",
+   "defaultValue": "Tag"
+  },
   "type": {
    "type": "VARIANT",
    "defaultValue": "default",
    "variantOptions": [
     "crumb",
-    "badge",
     "default",
     "tag"
    ]
@@ -20,7 +23,6 @@
  "variants": [
   "type=crumb",
   "type=tag",
-  "type=badge",
   "type=default"
  ],
  "layerTreeOfFirstVariant": {
@@ -46,6 +48,9 @@
       "name": "label",
       "type": "TEXT",
       "text": "Tag",
+      "refs": {
+       "characters": "label"
+      },
       "children": []
      }
     ]

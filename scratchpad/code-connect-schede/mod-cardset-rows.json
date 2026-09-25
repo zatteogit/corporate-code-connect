@@ -5,17 +5,9 @@
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4366-187632",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
-  "has-2nd-block#4337:4": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
   "has-headings#4367:26": {
    "type": "BOOLEAN",
    "defaultValue": true
-  },
-  "card-type#4382:0": {
-   "type": "INSTANCE_SWAP",
-   "defaultValue": "4158:37041"
   },
   "has-bottom-row#4383:0": {
    "type": "BOOLEAN",
@@ -57,18 +49,15 @@
        {
         "name": "comp-intestazione-fascia",
         "type": "INSTANCE",
-        "main": "comp-intestazione-fascia / alignment=center, has-background=false, type=full, title-level=h2",
+        "main": "comp-intestazione-fascia / alignment=center, type=full, title-level=h2",
         "props": {
-         "logo-type": "10309:77064",
          "section-caption": "Caption",
-         "section-title": "Lorem ipsum dolet",
          "has-separator": true,
          "has-caption": true,
          "has-sub": false,
-         "has-logo": false,
+         "section-title": "Lorem ipsum dolet",
          "has-title": true,
          "alignment": "center",
-         "has-background": "false",
          "type": "full",
          "title-level": "h2"
         },
@@ -104,9 +93,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -125,9 +116,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -146,9 +139,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": false,
              "elevation": "default",
@@ -180,9 +175,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": true,
              "elevation": "default",
@@ -201,9 +198,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": true,
              "elevation": "default",
@@ -222,9 +221,11 @@
                "localID": -1
               }
              },
+             "has-logo": false,
              "has-meta": true,
              "has-2nd-CTA": false,
              "has-CTAs": true,
+             "has-1st-CTA": true,
              "has-details": false,
              "has-abstract": true,
              "elevation": "default",
@@ -252,7 +253,7 @@
       "type": "INSTANCE",
       "main": ".atom-card-carousel-controls / has-CTA=true, has-carousel-controls=false, breakpoint=md, has-thumbs=false",
       "props": {
-       "show-dots": true,
+       "show-dots": false,
        "has-CTA": "true",
        "has-carousel-controls": "false",
        "breakpoint": "md",

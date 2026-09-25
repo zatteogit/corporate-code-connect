@@ -32,9 +32,9 @@
     "type": "FRAME",
     "children": [
      {
-      "name": "dettaglio/000a-placeholder-c",
+      "name": "base/083-language",
       "type": "INSTANCE",
-      "main": "dettaglio/000a-placeholder-c"
+      "main": "base/083-language"
      },
      {
       "name": "label",

@@ -13,12 +13,17 @@ const instance = figma.selectedInstance
 
 const hasHeadings = instance.getBoolean('has-headings')
 const hasBottomRow = instance.getBoolean('has-bottom-row')
-// `has-2nd-block` e `card-type` non governano nessun layer (nessun riferimento nel componente:
-// il secondo blocco e il tipo di card sono ormai contenuto dello slot `rows`), quindi non si leggono.
 // `Property 1` ha un'opzione sola (`rows`): nessuna classe da scrivere.
 
-// SLOT `rows`: le card della griglia.
-const rows = instance.getSlot('rows')
+// SLOT `rows`: le card della griglia, ognuna nel suo `div.col`. Nello slot stanno dentro i frame `wrap`
+// (righe di impaginazione), quindi non sono istanze dirette: si prendono le card connesse del modulo.
+const rows = instance
+  .findConnectedInstances((n) => /^comp-card-/.test(n.codeConnectId() || ''))
+  .map((c) => (c.type === 'INSTANCE' ? figma.code`
+            <div class="col">
+              ${c.executeTemplate().example}
+            </div>`.sections : []))
+  .flat()
 
 const heading = instance.findInstance('comp-intestazione-fascia')
 const headingCode = heading && heading.type === 'INSTANCE' ? heading.executeTemplate().example : ''
@@ -76,9 +81,7 @@ export default {
       <div class="row g-4">
         ${hasHeadings ? figma.code`<div class="col-12">${headingCode}</div>` : ''}
         <div class="col-12 card-set same-height">
-          <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3">
-            <!-- ogni card dello slot va in un <div class="col"> -->
-            ${rows}
+          <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3">${rows}
           </div>
         </div>${hasBottomRow ? bottomCode : ''}
       </div>

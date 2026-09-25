@@ -1320,6 +1320,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   con dentro una pillola da 129, e le card crescevano di una riga. Lo scioglimento va fatto sui due assi
   (`layoutSizingHorizontal` e `…Vertical`, giro `FIXED` → `HUG`) e poi serve il rastrello sui testi: da solo lo
   scioglimento ha lasciato 12 telai fuori, il rastrello li ha rimessi tutti.
+- **Code Connect: le icone della library esterna non sono layer per il runtime.** Hanno un Code Connect loro
+  (coi percorsi di Poste.it), quindi `findLayers`, `children` e `getInstanceSwap(...).name` non le trovano e il
+  template ripiega in silenzio sul default (ogni icona usciva `001b`). Il nome dello sprite si legge dallo snippet
+  dell'istanza connessa: `findConnectedInstances(…, { traverseInstances: true })` → `executeTemplate().example` →
+  `#001b-arrow-forward-m`. `findLayers` sui TEXT invece funziona. Si verifica sul render vero
+  (`get_code_connect_map` su un nodo), non col `parse` né col collaudo delle proprietà.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

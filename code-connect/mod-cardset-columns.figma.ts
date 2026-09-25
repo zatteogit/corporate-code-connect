@@ -16,10 +16,22 @@ const hasBottomRow = instance.getBoolean('has-bottom-row')
 // kit non la porta, quindi non entra nel markup.
 
 // SLOT delle quattro colonne. La quarta nel componente è spenta (frame nascosto senza proprietà).
-const col1 = instance.getSlot('column')
-const col2 = instance.getSlot('2nd column')
-const col3 = instance.getSlot('3rd column')
-const col4 = instance.getSlot('4th column')
+// Ogni card dello slot va nel suo `div.col-12` (lo slot interpolato intero usciva come un `<div>` JSX).
+function colonna(nome: string) {
+  const slot = instance.getSlot(nome)
+  return slot
+    ? slot.connectedInstances
+        .map((c) => figma.code`
+            <div class="col-12">
+              ${c.executeTemplate().example}
+            </div>`.sections)
+        .flat()
+    : ''
+}
+const col1 = colonna('column')
+const col2 = colonna('2nd column')
+const col3 = colonna('3rd column')
+const col4 = colonna('4th column')
 
 // Intestazioni: quella di fascia (type=tabs/full, h2) e quelle di colonna (type=mini, h3). Si
 // distinguono per variante, non per posizione, perché `has-headings` spegne la prima.
@@ -112,27 +124,22 @@ export default {
         ${hasHeadings ? figma.code`<div class="col-12">${top}</div>` : ''}
         <div class="${colClass}">
           ${head1}
-          <div class="row g-4">
-            <!-- ogni card dello slot va in un <div class="col-12"> -->
-            ${col1}
+          <div class="row g-4">${col1}
           </div>
         </div>
         <div class="${colClass}">
           ${head2}
-          <div class="row g-4">
-            ${col2}
+          <div class="row g-4">${col2}
           </div>
         </div>
         <div class="${colClass}">
           ${head3}
-          <div class="row g-4">
-            ${col3}
+          <div class="row g-4">${col3}
           </div>
         </div>${hasCol4 ? figma.code`
         <div class="${colClass}">
           ${head4}
-          <div class="row g-4">
-            ${col4}
+          <div class="row g-4">${col4}
           </div>
         </div>` : ''}${hasBottomRow ? bottomCode : ''}
       </div>

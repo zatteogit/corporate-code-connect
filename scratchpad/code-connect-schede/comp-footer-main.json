@@ -14,27 +14,17 @@
     "lg",
     "xxl"
    ]
-  },
-  "variant": {
-   "type": "VARIANT",
-   "defaultValue": "default",
-   "variantOptions": [
-    "default",
-    "mini"
-   ]
   }
  },
  "description": "",
  "variants": [
-  "breakpoint=xs, variant=default",
-  "breakpoint=xs, variant=mini",
-  "breakpoint=md, variant=default",
-  "breakpoint=lg, variant=default",
-  "breakpoint=lg, variant=mini",
-  "breakpoint=xxl, variant=default"
+  "breakpoint=xs",
+  "breakpoint=md",
+  "breakpoint=lg",
+  "breakpoint=xxl"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "breakpoint=xs, variant=default",
+  "name": "breakpoint=xs",
   "type": "COMPONENT",
   "children": [
    {

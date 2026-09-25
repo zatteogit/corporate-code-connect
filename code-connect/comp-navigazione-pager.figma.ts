@@ -2,10 +2,12 @@
 // source=html kit/docs/includes/code/code-html-ui-paths-pagination.html (vetrina: docs/ui-paths.shtml)
 // component=comp-navigazione-pager
 //
-// La paginazione del kit: `ul.pagination` di `btn-cta btn-sm` dentro `li.page-item`. Lo slot `row`
-// (le pagine) sta dentro la `ul` e rende i suoi `.atom-button`; nel kit ogni pagina è un
-// `li.page-item` con `btn btn-cta btn-sm`. Frecce (`.atom-rail-controls`, senza template) e coda
-// «… / ultima» (fuori dallo slot, senza proprietà) sono il markup del kit.
+// La paginazione del kit: `ul.pagination` di `btn-cta btn-sm` dentro `li.page-item`. Le pagine sono i
+// `.atom-button` dello slot `row` più i due della coda («…» e l'ultima, fuori dallo slot): di ciascuno si
+// leggono etichetta e tipo, e si scrive il `li.page-item` del kit (`.atom-button` non ha ancora la forma
+// «tondo con testo» `btn-cta`, quindi il suo template non si usa qui). `type=primary` è la pagina attiva
+// (`li.active` + `span.btn-primary`), le altre sono `a.btn-tertiary`. Frecce (`.atom-rail-controls`, senza
+// template) sono il markup del kit.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -14,7 +16,27 @@ const instance = figma.selectedInstance
 const type = instance.getEnum('type', { default: '' })
 const hasArrows = instance.getBoolean('has-arrows')
 const hasHeadings = instance.getBoolean('has-headings')
-const pages = instance.getSlot('row')
+// `row` (SLOT) non si interpola intero (usciva come JSX): le pagine si leggono bottone per bottone.
+const bottoni = instance.findConnectedInstances((n) => n.codeConnectId() === 'atom-button')
+const pages = bottoni
+  .map((b) => {
+    if (b.type !== 'INSTANCE') return []
+    const n = b.getString('label')
+    const attiva = b.getEnum('type', {
+      primary: true,
+      'primary-accent': false,
+      'primary-basic': false,
+      secondary: false,
+      tertiary: false,
+      link: false,
+    })
+    return (attiva
+      ? figma.code`
+    <li class="page-item active" aria-current="page"><span class="btn btn-cta btn-sm btn-primary">${n}</span></li>`
+      : figma.code`
+    <li class="page-item"><a class="btn btn-cta btn-sm btn-tertiary" href="#">${n}</a></li>`).sections
+  })
+  .flat()
 const heading = instance.findConnectedInstance('comp-intestazione-fascia')
 
 export default {
@@ -30,10 +52,7 @@ export default {
           </svg>
         </span>
       </span>
-    </li>` : ''}
-    ${pages}
-    <li class="page-item"><a class="btn btn-cta btn-sm btn-tertiary" href="#">...</a></li>
-    <li class="page-item"><a class="btn btn-cta btn-sm btn-tertiary" href="#">51</a></li>
+    </li>` : ''}${pages}
     ${hasArrows ? figma.code`<li class="page-item">
       <a class="btn btn-cta btn-sm btn-secondary" href="#">
         <span class="icon">

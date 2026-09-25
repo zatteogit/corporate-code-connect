@@ -51,18 +51,15 @@
    {
     "name": "comp-intestazione-fascia",
     "type": "INSTANCE",
-    "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=full, title-level=h2",
+    "main": "comp-intestazione-fascia / alignment=left, type=full, title-level=h2",
     "props": {
      "section-caption": "Caption",
      "has-separator": true,
-     "logo-type": "10309:77064",
      "has-caption": true,
-     "has-logo": false,
-     "section-title": "Lorem ipsum dolet",
      "has-sub": false,
+     "section-title": "Lorem ipsum dolet",
      "has-title": true,
      "alignment": "left",
-     "has-background": "false",
      "type": "full",
      "title-level": "h2"
     },
@@ -114,9 +111,8 @@
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "main": ".atom-table-row / col=3, striped=false",
           "props": {
-           "has-separator": "true",
            "col": "3",
            "striped": "false"
           }
@@ -124,9 +120,8 @@
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "main": ".atom-table-row / col=3, striped=false",
           "props": {
-           "has-separator": "true",
            "col": "3",
            "striped": "false"
           }
@@ -134,9 +129,8 @@
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "main": ".atom-table-row / col=3, striped=false",
           "props": {
-           "has-separator": "true",
            "col": "3",
            "striped": "false"
           }
@@ -144,9 +138,8 @@
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "main": ".atom-table-row / col=3, striped=false",
           "props": {
-           "has-separator": "true",
            "col": "3",
            "striped": "false"
           }
@@ -154,9 +147,8 @@
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "main": ".atom-table-row / col=3, striped=false",
           "props": {
-           "has-separator": "true",
            "col": "3",
            "striped": "false"
           }

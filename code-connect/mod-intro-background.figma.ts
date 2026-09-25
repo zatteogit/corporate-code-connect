@@ -11,8 +11,11 @@ import figma from 'figma'
 
 const instance = figma.selectedInstance
 
-// `overlay` ha solo `dark`: il velo scuro del kit porta anche il tema scuro e l'interruttore.
-const overlay = instance.getEnum('overlay', {
+// `overlay` del modulo ha solo `dark`. Il velo che si vede lo decide però l'`overlay` dell'elemento annidato:
+// nei telai di produzione metà delle istanze lo portano a `light`, che nel kit è `data-pi-overlay="light"
+// data-bs-theme="light"` (vetrina code-html-ui-module-intro-concept-photo-light.html:1); `dark` porta anche il
+// tema scuro e l'interruttore; `none` (sotto md, senza velo) resta il velo del modulo.
+const overlayModulo = instance.getEnum('overlay', {
   dark: 'data-pi-overlay="dark" data-pi-theme-switch="true" data-bs-theme="dark"',
 })
 
@@ -20,9 +23,11 @@ const el = instance.findInstance('.atom-intro-photo-element')
 let hasCardOverlay = false
 let isCarousel = false
 let headingsCode: any = ''
-// `breakpoint` e `overlay` dell'elemento non si leggono: il breakpoint lo fa il CSS, e il velo
-// è già quello del modulo.
+let overlay = overlayModulo
+// `breakpoint` dell'elemento non si legge: il breakpoint lo fa il CSS.
 if (el && el.type === 'INSTANCE') {
+  const velo = el.getPropertyValue('overlay')
+  if (velo === 'light') overlay = 'data-pi-overlay="light" data-bs-theme="light"'
   hasCardOverlay = el.getBoolean('has-card-overlay')
   isCarousel = el.getBoolean('is-carousel')
   const headings = el.findInstance('.atom-main-headings')

@@ -13,15 +13,13 @@
    "type": "VARIANT",
    "defaultValue": "default",
    "variantOptions": [
-    "default",
-    "mini"
+    "default"
    ]
   }
  },
  "description": "",
  "variants": [
-  "variant=default",
-  "variant=mini"
+  "variant=default"
  ],
  "layerTreeOfFirstVariant": {
   "name": "variant=default",
@@ -30,10 +28,9 @@
    {
     "name": "comp-footer-main",
     "type": "INSTANCE",
-    "main": "comp-footer-main / breakpoint=lg, variant=default",
+    "main": "comp-footer-main / breakpoint=lg",
     "props": {
-     "breakpoint": "lg",
-     "variant": "default"
+     "breakpoint": "lg"
     },
     "refs": {
      "visible": "has-info"

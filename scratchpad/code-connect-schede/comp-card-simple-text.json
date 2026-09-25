@@ -34,6 +34,14 @@
    "type": "BOOLEAN",
    "defaultValue": true
   },
+  "has-1st-CTA#18406:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-logo#18406:7": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
   "elevation": {
    "type": "VARIANT",
    "defaultValue": "default",
@@ -83,6 +91,9 @@
       "name": "logo",
       "type": "FRAME",
       "hidden": true,
+      "refs": {
+       "visible": "has-logo"
+      },
       "children": [
        {
         "name": "tgposte",
@@ -128,6 +139,7 @@
           "type": "INSTANCE",
           "main": ".atom-pill / type=tag",
           "props": {
+           "label": "Tag",
            "type": "tag"
           }
          },
@@ -136,6 +148,7 @@
           "type": "INSTANCE",
           "main": ".atom-pill / type=tag",
           "props": {
+           "label": "Tag",
            "type": "tag"
           },
           "hidden": true
@@ -204,6 +217,9 @@
          "size": "sm",
          "state": "default",
          "icon-only": "false"
+        },
+        "refs": {
+         "visible": "has-1st-CTA"
         }
        },
        {
@@ -220,9 +236,9 @@
           "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
           "props": {
            "has-trailing-icon": false,
-           "icon-type": "12918:123343",
+           "icon-type": "12918:125907",
            "show-label": true,
-           "label": "Button label",
+           "label": "Scarica",
            "has-leading-icon": true,
            "type": "link",
            "size": "sm",
@@ -253,23 +269,6 @@
           ]
          }
         ]
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
-        "props": {
-         "has-trailing-icon": false,
-         "icon-type": "12918:123343",
-         "show-label": true,
-         "label": "Button label",
-         "has-leading-icon": true,
-         "type": "link",
-         "size": "sm",
-         "state": "default",
-         "icon-only": "false"
-        },
-        "hidden": true
        }
       ]
      }

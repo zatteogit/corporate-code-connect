@@ -1,0 +1,63 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-table-heading — foglia-comunicati (colonne non uguali)",
+ "nodeId": "17645:2244",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=17645-2244",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {},
+ "description": "",
+ "layerTree": {
+  "name": ".atom-table-heading — foglia-comunicati (colonne non uguali)",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "TEXT",
+      "text": "Titolo colonna",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "TEXT",
+      "text": "Titolo colonna",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "TEXT",
+      "text": "Titolo colonna",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "TEXT",
+      "text": "Titolo colonna",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

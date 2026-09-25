@@ -5,15 +5,6 @@
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2637-389",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
-  "tags#12918:79": {
-   "type": "SLOT",
-   "defaultValue": {
-    "guid": {
-     "sessionID": -1,
-     "localID": -1
-    }
-   }
-  },
   "has-abstract#17528:0": {
    "type": "BOOLEAN",
    "defaultValue": true
@@ -68,78 +59,6 @@
     "name": "row",
     "type": "FRAME",
     "children": [
-     {
-      "name": "top",
-      "type": "FRAME",
-      "hidden": true,
-      "children": [
-       {
-        "name": "logo",
-        "type": "FRAME",
-        "hidden": true,
-        "children": [
-         {
-          "name": "tgposte",
-          "type": "INSTANCE",
-          "main": "tgposte / Color=Default",
-          "props": {
-           "Color": "Default"
-          }
-         }
-        ]
-       },
-       {
-        "name": "meta",
-        "type": "FRAME",
-        "children": [
-         {
-          "name": "date",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": "text-wrap",
-            "type": "FRAME",
-            "children": [
-             {
-              "name": "19 dicembre 2025",
-              "type": "TEXT",
-              "text": "19 dicembre 2025",
-              "children": []
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "name": "tags",
-          "type": "SLOT",
-          "refs": {
-           "slotContentId": "tags"
-          },
-          "children": [
-           {
-            "name": ".atom-pill",
-            "type": "INSTANCE",
-            "main": ".atom-pill / type=tag",
-            "props": {
-             "type": "tag"
-            }
-           },
-           {
-            "name": ".atom-pill",
-            "type": "INSTANCE",
-            "main": ".atom-pill / type=tag",
-            "props": {
-             "type": "tag"
-            },
-            "hidden": true
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     },
      {
       "name": "body",
       "type": "FRAME",
@@ -196,40 +115,6 @@
            "state": "default",
            "icon-only": "false"
           }
-         },
-         {
-          "name": ".atom-button",
-          "type": "INSTANCE",
-          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-          "props": {
-           "label": "Button label",
-           "has-trailing-icon": false,
-           "icon-type": "12918:123343",
-           "show-label": true,
-           "has-leading-icon": true,
-           "type": "link",
-           "size": "default",
-           "state": "default",
-           "icon-only": "false"
-          },
-          "hidden": true
-         },
-         {
-          "name": ".atom-button",
-          "type": "INSTANCE",
-          "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
-          "props": {
-           "label": "Button label",
-           "has-trailing-icon": false,
-           "icon-type": "12918:123343",
-           "show-label": true,
-           "has-leading-icon": true,
-           "type": "link",
-           "size": "default",
-           "state": "default",
-           "icon-only": "false"
-          },
-          "hidden": true
          }
         ]
        }

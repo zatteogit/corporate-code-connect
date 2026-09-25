@@ -4,23 +4,18 @@
 //
 // Tre forme del kit: `type=tag` è `.tag.tag-dot` (card-simple-comunicato-01.shtml), `default` è
 // il `.tag` pieno (code-html-ui-card-simple-comunicato-case-02.html), `crumb` è il `li` della
-// briciola (code-html-ui-paths-breadcrumb.html). `badge` (icona + testo, fondo trasparente) nel kit
-// non c'è: il più vicino è `.tag.tag-dot`, con il pallino al posto dell'icona.
-// L'etichetta non è una proprietà: si legge dal layer, che ha un nome diverso per variante.
+// briciola (code-html-ui-paths-breadcrumb.html). L'etichetta è la proprietà `label`.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
 const type = instance.getEnum('type', {
   crumb: 'crumb',
-  badge: 'badge',
   default: 'default',
   tag: 'tag',
 })
 
-const layer = type === 'badge' ? 'caption' : type === 'default' ? 'Label' : 'label'
-const node = instance.findText(layer)
-const label = node && node.type === 'TEXT' ? node.textContent : ''
+const label = instance.getString('label')
 
 const example =
   type === 'crumb'

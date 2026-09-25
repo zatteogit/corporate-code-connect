@@ -31,19 +31,15 @@
   },
   "has-trailing-icon#7527:0": {
    "type": "BOOLEAN",
-   "defaultValue": true
-  },
-  "has-prefix-choice#7530:24": {
-   "type": "BOOLEAN",
-   "defaultValue": true
-  },
-  "has-suffix-choice#7530:67": {
-   "type": "BOOLEAN",
-   "defaultValue": true
+   "defaultValue": false
   },
   "suffix#7530:79": {
    "type": "TEXT",
    "defaultValue": "@abc.it"
+  },
+  "trailing-icon#18409:0": {
+   "type": "INSTANCE_SWAP",
+   "defaultValue": "18409:1282"
   },
   "content": {
    "type": "VARIANT",
@@ -154,11 +150,13 @@
       ]
      },
      {
-      "name": "dettaglio/000a-placeholder-c",
+      "name": "base/005a-info-m",
       "type": "INSTANCE",
-      "main": "dettaglio/000a-placeholder-c",
+      "main": "base/005a-info-m",
+      "hidden": true,
       "refs": {
-       "visible": "has-trailing-icon"
+       "visible": "has-trailing-icon",
+       "mainComponent": "trailing-icon"
       }
      }
     ]

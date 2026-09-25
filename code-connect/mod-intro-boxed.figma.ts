@@ -3,7 +3,9 @@
 // component=mod-intro-boxed
 //
 // `section.section-module.module-intro.concept-boxed`; `mode=minimal` aggiunge `mode-minimal`
-// e nel kit impila titolo e foto in due `col-12`, invece di `col-lg-4` + `col-lg-8`. Il modulo
+// e nel kit impila titolo e foto in due `col-12`, invece di `col-lg-4` + `col-lg-8`. In `minimal` la foto
+// (picsum 669, senza la sorgente da lg) c'è sempre nel markup: da lg la nasconde il CSS (`core.css:18907`),
+// quindi si scrive anche quando in Figma, da lg, non si vede. Il modulo
 // Figma contiene solo `.atom-intro-boxed-element`, che non ha un template: si leggono le sue
 // proprietà e si scrivono i pezzi del kit; briciole, titoli e CTA hanno template propri.
 import figma from 'figma'
@@ -29,6 +31,17 @@ if (el && el.type === 'INSTANCE') {
   const headings = el.findInstance('.atom-main-headings')
   if (headings && headings.type === 'INSTANCE') headingsCode = headings.executeTemplate().example
 }
+
+const pictureMinimal = figma.code`
+          <div class="img-module">
+            <div class="picture-wrap">
+              <picture>
+                <source media="(min-width: 768px)" srcset="https://picsum.photos/id/669/720/309.webp" type="image/webp">
+                <source media="(max-width: 767px)" srcset="https://picsum.photos/id/669/575/309.webp" type="image/webp">
+                <img fetchpriority="high" src="https://picsum.photos/id/669/912/390.webp" class="" alt="Lorem ipsum">
+              </picture>
+            </div>
+          </div>`
 
 const picture = figma.code`
           <div class="img-module">
@@ -63,8 +76,10 @@ export default {
               </div>
             </div>
           </div>
-        </div>${hasImg ? figma.code`
-        <div class="${minimal ? 'col-12' : 'col-lg-8'}">${picture}
+        </div>${minimal ? figma.code`
+        <div class="col-12">${pictureMinimal}
+        </div>` : hasImg ? figma.code`
+        <div class="col-lg-8">${picture}
         </div>` : ''}
       </div>
     </div>

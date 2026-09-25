@@ -66,6 +66,11 @@
         },
         "children": [
          {
+          "name": "webranking-badge@2x (dal kit)",
+          "type": "RECTANGLE",
+          "children": []
+         },
+         {
           "name": "top-employer-badge@2x 1",
           "type": "RECTANGLE",
           "children": []
@@ -91,13 +96,6 @@
               "children": []
              }
             ]
-           },
-           {
-            "name": "Partita IVA 01114601006",
-            "type": "TEXT",
-            "text": "Partita IVA 01114601006",
-            "hidden": true,
-            "children": []
            }
           ]
          },

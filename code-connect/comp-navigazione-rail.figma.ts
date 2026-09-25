@@ -13,7 +13,14 @@ const instance = figma.selectedInstance
 // `overflow=true`: i bottoni sfondano e servono le frecce `swiper-btn-prev/next` del kit.
 const overflow = instance.getEnum('overflow', { true: true, false: false })
 const hasHeadings = instance.getBoolean('has-headings')
-const buttons = instance.getSlot('row')
+// `row` (SLOT) non si interpola intero (usciva come JSX): ogni bottone col suo template, in una `swiper-slide`.
+const slot = instance.getSlot('row')
+const buttons = slot
+  ? slot.connectedInstances.map((b) => figma.code`
+      <div class="swiper-slide">
+        ${b.executeTemplate().example}
+      </div>`.sections).flat()
+  : ''
 const cap = instance.findText('caption')
 const caption = cap && cap.type === 'TEXT' ? cap.textContent : ''
 const tit = instance.findText('title')
@@ -26,8 +33,7 @@ export default {
 </div>` : ''}
 <section class="swiper-container position-relative swiper-scroll-buttons" aria-roledescription="carousel" aria-label="${title}">
   <div class="swiper button-set">
-    <div class="swiper-wrapper">
-      ${buttons}
+    <div class="swiper-wrapper">${buttons}
     </div>
   </div>
   ${overflow ? figma.code`<div class="d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-content-between row-gap-4">

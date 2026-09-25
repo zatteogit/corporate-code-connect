@@ -85,14 +85,14 @@
    {
     "name": ".atom-button",
     "type": "INSTANCE",
-    "main": ".atom-button / type=primary-basic, size=default, state=default, icon-only=true",
+    "main": ".atom-button / type=primary, size=default, state=default, icon-only=true",
     "props": {
-     "has-trailing-icon": true,
-     "label": "Button label",
      "has-leading-icon": false,
+     "label": "Button label",
      "show-label": false,
-     "icon-type": "12918:125848",
-     "type": "primary-basic",
+     "has-trailing-icon": true,
+     "icon-type": "12918:125947",
+     "type": "primary",
      "size": "default",
      "state": "default",
      "icon-only": "true"

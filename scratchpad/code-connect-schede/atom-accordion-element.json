@@ -1,0 +1,60 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-accordion-element",
+ "nodeId": "4362:186748",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186748",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "content#12918:40": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "status": {
+   "type": "VARIANT",
+   "defaultValue": "closed",
+   "variantOptions": [
+    "closed",
+    "open"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "status=closed",
+  "status=open"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "status=closed",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "label",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "Lorem ipsum dolet sicut",
+        "type": "TEXT",
+        "text": "Lorem ipsum dolet sicut",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "dettaglio/019a-plus-m",
+      "type": "INSTANCE",
+      "main": "dettaglio/019a-plus-m"
+     }
+    ]
+   }
+  ]
+ }
+}

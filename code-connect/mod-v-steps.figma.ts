@@ -11,7 +11,13 @@ const instance = figma.selectedInstance
 
 // `Property 1` esclusa: ha la sola opzione `Default`, nessuna classe.
 
-const passi = instance.getSlot('steps')
+// Lo slot `steps` si scrive passo per passo col template di `.atom-v-steps`, così i `li` stanno direttamente
+// nella `ul` (interpolato intero usciva dentro un `<div>` JSX).
+const slotPassi = instance.getSlot('steps')
+const passi = slotPassi
+  ? slotPassi.connectedInstances.map((p) => figma.code`
+                            ${p.executeTemplate().example}`.sections).flat()
+  : ''
 const conCTA = instance.getBoolean('has-CTA')
 
 const fascia = instance.findInstance('comp-intestazione-fascia')
@@ -29,8 +35,7 @@ export default {
                 </div>
                 <div class="col-12 col-xl-10 offset-xl-1">
                     <div class="timeline mt-3 mt-xl-4">
-                        <ul class="timeline-tree">
-                            ${passi}
+                        <ul class="timeline-tree">${passi}
                         </ul>
                     </div>
                 </div>${conCTA ? figma.code`

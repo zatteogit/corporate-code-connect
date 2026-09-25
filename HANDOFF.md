@@ -3332,3 +3332,8 @@ divise in tre gruppi: difetti di Figma, difetti dei template, divergenze già de
 - **Aperti** (4.349, 4.350): `mod-visual-accent` ha un'àncora (`module-display` `primary-accent`), il bottone video
   della gallery è spento ma non tolto, i segnaposto di `mod-infografica`, il paginatore (serve un tondo con testo),
   l'àncora del rail, `mini` e `full h3`, i testi segnaposto delle main, masonry e widget-foto, i default dell'intro boxed.
+- **Code Connect ripubblicato** con i template corretti dall'audit: 63 file, 5 nuovi (`atom-accordion-element` e le
+  quattro main dedicate delle tabelle, `atom-table-{heading,row}-{comunicati,cda}`), `comp-card-logo` tolto. Schede
+  rigenerate, collaudo 0 errori e 0 avvisi. Sul render vero le icone uscivano tutte `001b`: ora si leggono dallo
+  snippet dell'icona connessa (lezione in CLAUDE); verificati `mod-widget-utility` (077a, 056a) e il campo «Dal» di
+  comunicati (012a). Da verificare a occhio in Dev Mode: la card-icon con l'illustrazione `pilastri-sostenibilita`.

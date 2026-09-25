@@ -34,9 +34,11 @@
        "localID": 2044
       }
      },
+     "has-logo": false,
      "has-meta": true,
      "has-2nd-CTA": false,
      "has-CTAs": true,
+     "has-1st-CTA": true,
      "has-details": false,
      "has-abstract": false,
      "elevation": "default",
@@ -55,9 +57,11 @@
        "localID": 2046
       }
      },
+     "has-logo": false,
      "has-meta": true,
      "has-2nd-CTA": false,
      "has-CTAs": true,
+     "has-1st-CTA": true,
      "has-details": false,
      "has-abstract": false,
      "elevation": "default",
@@ -76,9 +80,11 @@
        "localID": 2048
       }
      },
+     "has-logo": false,
      "has-meta": true,
      "has-2nd-CTA": false,
      "has-CTAs": true,
+     "has-1st-CTA": true,
      "has-details": false,
      "has-abstract": false,
      "elevation": "default",

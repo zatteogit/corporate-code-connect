@@ -3,8 +3,8 @@
 // component=.atom-table-row
 //
 // Una riga del `tbody` del kit: il `th scope="row"` (layer `row-title`) e poi `col − 1` celle `td`
-// (layer `cell-content`). `striped` e `has-separator` non hanno una classe sulla riga: la striscia la porta
-// la tabella (`table-striped-even` sul `table`, v. mod-tabella) e il bordo inferiore è quello della cella di `.table`.
+// (layer `cell-content`). `striped` non ha una classe sulla riga: la striscia la porta la tabella
+// (`table-striped-even` sul `table`, v. mod-tabella); il bordo inferiore è quello della cella di `.table`.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -14,8 +14,6 @@ const n = instance.getEnum('col', { '3': 3, '4': 4, '5': 5, '6': 6 }) || 0
 
 // `striped` esclusa: nel kit la striscia è `table-striped-even` sul `table` (nth-of-type), non una classe del `tr`;
 // la legge mod-tabella dalle righe del suo slot.
-// `has-separator` esclusa: il bordo inferiore è quello di ogni cella di `.table` (Bootstrap), nel kit ogni riga
-// ce l'ha e la riga senza separatore non ha una forma nel markup.
 
 const titolo = instance.findText('row-title')
 const titoloRiga = titolo && titolo.type === 'TEXT' ? titolo.textContent : ''

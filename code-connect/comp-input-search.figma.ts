@@ -12,14 +12,11 @@ const instance = figma.selectedInstance
 
 // `status` escluso: `focus` è uno stato CSS (a fuoco il kit mostra solo l'anello di `:focus-visible`).
 const content = instance.getEnum('content', { placeholder: 'placeholder', value: 'value' })
-// `prefix/suffix` escluso: ha una sola opzione (`none`), nessun markup.
 
 const placeholder = instance.getString('placeholder')
 const value = instance.getString('value')
 const hasSupporting = instance.getBoolean('has-supporting-text')
 const supporting = instance.getString('supporting-text')
-// `has-trailing-icon` esclusa: nelle varianti `value` accende una crocetta di cancellazione
-// (009a-close-small) che la ricerca del kit non ha.
 
 const valueAttr = content === 'value' ? ` value="${value}"` : ''
 

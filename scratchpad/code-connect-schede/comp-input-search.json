@@ -21,10 +21,6 @@
    "type": "TEXT",
    "defaultValue": "value text"
   },
-  "has-trailing-icon#7527:0": {
-   "type": "BOOLEAN",
-   "defaultValue": true
-  },
   "content": {
    "type": "VARIANT",
    "defaultValue": "placeholder",
@@ -40,24 +36,17 @@
     "default",
     "focus"
    ]
-  },
-  "prefix/suffix": {
-   "type": "VARIANT",
-   "defaultValue": "none",
-   "variantOptions": [
-    "none"
-   ]
   }
  },
  "description": "",
  "variants": [
-  "content=placeholder, status=default, prefix/suffix=none",
-  "content=value, status=default, prefix/suffix=none",
-  "content=placeholder, status=focus, prefix/suffix=none",
-  "content=value, status=focus, prefix/suffix=none"
+  "content=placeholder, status=default",
+  "content=value, status=default",
+  "content=placeholder, status=focus",
+  "content=value, status=focus"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "content=placeholder, status=default, prefix/suffix=none",
+  "name": "content=placeholder, status=default",
   "type": "COMPONENT",
   "children": [
    {
@@ -92,7 +81,7 @@
          "has-leading-icon": true,
          "label": "Button label",
          "show-label": false,
-         "icon-type": "12918:125951",
+         "icon-type": "12918:123343",
          "type": "primary",
          "size": "default",
          "state": "default",
