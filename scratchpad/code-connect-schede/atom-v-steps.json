@@ -1,0 +1,159 @@
+{
+ "figmaName": ".atom-v-steps",
+ "nodeId": "4838:141375",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4838-141375",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-image#4838:18": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "p#4863:0": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed"
+  },
+  "has-CTA#4863:6": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-p#4863:8": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "date#17420:0": {
+   "type": "TEXT",
+   "defaultValue": "12 set 2024"
+  },
+  "title#17420:7": {
+   "type": "TEXT",
+   "defaultValue": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti."
+  },
+  "has-date#17420:14": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "h-position": {
+   "type": "VARIANT",
+   "defaultValue": "right",
+   "variantOptions": [
+    "right",
+    "left"
+   ]
+  },
+  "img-ratio": {
+   "type": "VARIANT",
+   "defaultValue": "16:9",
+   "variantOptions": [
+    "16:9",
+    "1:1"
+   ]
+  },
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "md",
+   "variantOptions": [
+    "md",
+    "xs"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "h-position=right, img-ratio=16:9, breakpoint=md",
+  "h-position=left, img-ratio=16:9, breakpoint=md",
+  "h-position=right, img-ratio=1:1, breakpoint=md",
+  "h-position=left, img-ratio=1:1, breakpoint=md",
+  "h-position=left, img-ratio=16:9, breakpoint=xs",
+  "h-position=right, img-ratio=16:9, breakpoint=xs"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "h-position=right, img-ratio=16:9, breakpoint=md",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "half-empty",
+    "type": "FRAME",
+    "children": []
+   },
+   {
+    "name": "half-card",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "card",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "date",
+        "type": "TEXT",
+        "text": "12 set 2024",
+        "refs": {
+         "visible": "has-date",
+         "characters": "date"
+        },
+        "children": []
+       },
+       {
+        "name": "title",
+        "type": "TEXT",
+        "text": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+        "refs": {
+         "characters": "title"
+        },
+        "children": []
+       },
+       {
+        "name": ".atom-16_9img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder",
+        "hidden": true,
+        "refs": {
+         "visible": "has-image"
+        }
+       },
+       {
+        "name": "p",
+        "type": "TEXT",
+        "text": "Lorem ipsum dolet sicut amet sint sir simpliciture haec definitionem nostram sed",
+        "hidden": true,
+        "refs": {
+         "visible": "has-p",
+         "characters": "p"
+        },
+        "children": []
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+        "props": {
+         "has-trailing-icon": false,
+         "icon-type": "12918:123343",
+         "show-label": true,
+         "label": "Button label",
+         "has-leading-icon": true,
+         "type": "link",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        },
+        "refs": {
+         "visible": "has-CTA"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": ".atom-v-steps-indicator",
+    "type": "INSTANCE",
+    "main": ".atom-v-steps-indicator / status=default, v-position=top",
+    "props": {
+     "status": "default",
+     "v-position": "top"
+    }
+   }
+  ]
+ }
+}

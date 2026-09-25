@@ -1,0 +1,94 @@
+{
+ "figmaName": "mod-visual-minimal",
+ "nodeId": "4362:186591",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186591",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-CTA#5687:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "single",
+   "variantOptions": [
+    "single",
+    "double",
+    "triple"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "type=single",
+  "type=double",
+  "type=triple"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "type=single",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "body",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "container",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "col",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "Text",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "title",
+              "type": "TEXT",
+              "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "wrap",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": ".atom-button",
+              "type": "INSTANCE",
+              "main": ".atom-button / type=primary, size=sm, state=default, icon-only=false",
+              "props": {
+               "icon-type": "12918:123343",
+               "label": "Lorem ipsum",
+               "has-trailing-icon": true,
+               "show-label": true,
+               "has-leading-icon": false,
+               "type": "primary",
+               "size": "sm",
+               "state": "default",
+               "icon-only": "false"
+              },
+              "refs": {
+               "visible": "has-CTA"
+              }
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "figmaName": "mod-tabella",
+ "nodeId": "2641:2907",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2641-2907",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "show-section-heading#2641:33": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-table-caption#8253:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Caption#8253:5": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt."
+  },
+  "rows#12918:62": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "col": {
+   "type": "VARIANT",
+   "defaultValue": "3",
+   "variantOptions": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "col=3",
+  "col=4",
+  "col=5",
+  "col=6"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "col=3",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "comp-intestazione-fascia",
+    "type": "INSTANCE",
+    "main": "comp-intestazione-fascia / alignment=left, has-background=false, type=full, title-level=h2",
+    "props": {
+     "section-caption": "Caption",
+     "has-separator": true,
+     "logo-type": "10309:77064",
+     "has-caption": true,
+     "has-logo": false,
+     "section-title": "Lorem ipsum dolet",
+     "has-sub": false,
+     "has-title": true,
+     "alignment": "left",
+     "has-background": "false",
+     "type": "full",
+     "title-level": "h2"
+    },
+    "refs": {
+     "visible": "show-section-heading"
+    }
+   },
+   {
+    "name": "table",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "row",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-table-caption"
+        },
+        "children": [
+         {
+          "name": "figcaption",
+          "type": "TEXT",
+          "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.",
+          "refs": {
+           "characters": "Caption"
+          },
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "SLOT",
+        "refs": {
+         "slotContentId": "rows"
+        },
+        "children": [
+         {
+          "name": ".atom-table-heading",
+          "type": "INSTANCE",
+          "main": ".atom-table-heading / intestazione=3col",
+          "props": {
+           "intestazione": "3col"
+          }
+         },
+         {
+          "name": ".atom-table-row",
+          "type": "INSTANCE",
+          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "props": {
+           "has-separator": "true",
+           "col": "3",
+           "striped": "false"
+          }
+         },
+         {
+          "name": ".atom-table-row",
+          "type": "INSTANCE",
+          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "props": {
+           "has-separator": "true",
+           "col": "3",
+           "striped": "false"
+          }
+         },
+         {
+          "name": ".atom-table-row",
+          "type": "INSTANCE",
+          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "props": {
+           "has-separator": "true",
+           "col": "3",
+           "striped": "false"
+          }
+         },
+         {
+          "name": ".atom-table-row",
+          "type": "INSTANCE",
+          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "props": {
+           "has-separator": "true",
+           "col": "3",
+           "striped": "false"
+          }
+         },
+         {
+          "name": ".atom-table-row",
+          "type": "INSTANCE",
+          "main": ".atom-table-row / has-separator=true, col=3, striped=false",
+          "props": {
+           "has-separator": "true",
+           "col": "3",
+           "striped": "false"
+          }
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "x/atom-more",
+          "type": "INSTANCE",
+          "main": "4452:84968",
+          "props": {
+           "style": "default"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

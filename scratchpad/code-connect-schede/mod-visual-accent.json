@@ -1,0 +1,36 @@
+{
+ "figmaName": "mod-visual-accent",
+ "nodeId": "7127:16334",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7127-16334",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".atom-visual-accent-element",
+    "type": "INSTANCE",
+    "main": ".atom-visual-accent-element / breakpoint=lg",
+    "props": {
+     "has-CTA": true,
+     "has-badge": true,
+     "Text": "Lorem ipsum dolor sit amet, consectetur adipiscing",
+     "breakpoint": "lg"
+    }
+   }
+  ]
+ }
+}

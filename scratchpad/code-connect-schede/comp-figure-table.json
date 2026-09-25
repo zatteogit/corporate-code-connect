@@ -1,0 +1,196 @@
+{
+ "figmaName": "comp-figure-table",
+ "nodeId": "17910:48833",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=17910-48833",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {
+  "has-caption#17911:8": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "caption#17911:9": {
+   "type": "TEXT",
+   "defaultValue": "Composizione del Consiglio di Amministrazione"
+  },
+  "has-description#17911:10": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "description#17911:11": {
+   "type": "TEXT",
+   "defaultValue": "Dati aggiornati all'ultima nomina assembleare (maggio 2024)."
+  },
+  "is-scrolling#17911:12": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-note#17911:13": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "note#17911:14": {
+   "type": "TEXT",
+   "defaultValue": "L'indipendenza è valutata ai sensi degli artt. 147-ter e 148, comma 3 del TUF e dell'art. 3 del Codice"
+  },
+  "has-footnotes#17911:15": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "table#17911:16": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "footnotes#17912:0": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  }
+ },
+ "description": "",
+ "layerTree": {
+  "name": "comp-figure-table",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "figcaption",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-caption"
+    },
+    "children": [
+     {
+      "name": "figcaption",
+      "type": "TEXT",
+      "text": "Composizione del Consiglio di Amministrazione",
+      "refs": {
+       "characters": "caption"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": ".figure-description",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-description"
+    },
+    "children": [
+     {
+      "name": ".figure-description",
+      "type": "TEXT",
+      "text": "Dati aggiornati all'ultima nomina assembleare (maggio 2024).",
+      "refs": {
+       "characters": "description"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": ".table-wrap.table-responsive",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "table",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "table"
+      },
+      "children": [
+       {
+        "name": "mod-tabella",
+        "type": "INSTANCE",
+        "main": "mod-tabella / col=5",
+        "props": {
+         "rows": {
+          "guid": {
+           "sessionID": 17910,
+           "localID": 24687
+          }
+         },
+         "Caption": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.",
+         "has-table-caption": false,
+         "show-section-heading": false,
+         "col": "5"
+        }
+       }
+      ]
+     },
+     {
+      "name": ".table-overflow-end",
+      "type": "FRAME",
+      "hidden": true,
+      "refs": {
+       "visible": "is-scrolling"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": ".figure-extra.figure-extra-bordered",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-note"
+    },
+    "children": [
+     {
+      "name": "p",
+      "type": "TEXT",
+      "text": "L'indipendenza è valutata ai sensi degli artt. 147-ter e 148, comma 3 del TUF e dell'art. 3 del Codice",
+      "refs": {
+       "characters": "note"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": ".figure-extra > ul.fs-extrasmall.list-unstyled",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-footnotes"
+    },
+    "children": [
+     {
+      "name": "footnotes",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "footnotes"
+      },
+      "children": [
+       {
+        "name": "li",
+        "type": "TEXT",
+        "text": "¹ L'EBIT adjusted esclude oneri non ricorrenti, svalutazioni di avviamento e componenti non operative.",
+        "children": []
+       },
+       {
+        "name": "li",
+        "type": "TEXT",
+        "text": "² Solvency II ratio calcolato secondo la formula standard, al netto delle misure transitorie.",
+        "children": []
+       },
+       {
+        "name": "li",
+        "type": "TEXT",
+        "text": "³ CET1 ratio del patrimonio separato BancoPosta, calcolato ai sensi del Regolamento CRR/CRD IV.",
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
