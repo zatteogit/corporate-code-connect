@@ -5,9 +5,10 @@ Progetto: allineare la library Figma **UI Library - Corporate** al kit HTML Corp
 (repo GitHub privato `zatteogit/posteit-code-connect`, in locale `/Users/matteo/dev/posteit`:
 il suo `CLAUDE.md` è l'archivio delle lezioni, da leggere quando una trappola sembra nuova).
 
-- **File Figma**: main `QWgXy1MfSjIrA8SHMT6Snk`; **si lavora sul branch «1709»**
-  `O5pxcEoEBZW5F8VgBo6LiT` (altre persone lavorano sul main). Branch brevi, aggiornati
-  spesso dal main; pubblicazione solo dal main e solo per decisione umana.
+- **File Figma**: main `QWgXy1MfSjIrA8SHMT6Snk`. Il branch «1709» `O5pxcEoEBZW5F8VgBo6LiT` è stato **fuso nel
+  main il 25/09** (dal connettore non si apre più; via REST sì, in sola lettura). Il prossimo lavoro va su un branch
+  nuovo aperto dall'utente (altre persone lavorano sul main). Branch brevi, aggiornati spesso dal main;
+  pubblicazione solo dal main e solo per decisione umana.
 - **Skill**: `.claude/skills/figma-code-sync/` (caricarla sempre, più `figma-use` prima di
   ogni `use_figma`).
 - **Token Figma**: mai su file tracciato. Si passa in ambiente (`FIGMA_TOKEN`) alla
@@ -29,7 +30,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, «Decisione (utente, 17/09)», punto 1 — fondamenta.
+- Prossimo passo: `HANDOFF.md`, ultime voci (25/09): Code Connect da pubblicare su decisione dell'utente.
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
@@ -1293,6 +1294,25 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Una griglia di stati si collauda leggendo le istanze, non le etichette**: nella 07 «Tertiary» e «Link» erano
   invertite e sembrava che le varianti fossero sbagliate. Prima di correggere un componente per quel che mostra una
   scheda, leggere `mainComponent.name` delle istanze.
+- **⚠ Dopo un merge di branch, collaudare i telai, non la struttura.** Il 25/09 il main aveva page, id, componenti e
+  variabili identici al branch, e i telai fuori di centinaia di px: legami di variabile rimasti sulle main (spaziature,
+  `minWidth`) che nel branch non arrivavano alle istanze e nel main sì. La main li mostra **inerti** (il valore sul nodo
+  non è quello del token), le istanze li rendono. Il censimento è una chiamata per page: ogni proprietà legata di un
+  nodo di componente il cui valore ≠ `variable.resolveForConsumer(nodo).value`. Si toglie il legame tenendo il valore
+  della main, e si misura prima e dopo.
+- **La geometria REST di un file è il layout salvato, non quello vero.** Sul branch fuso diceva card alte 418 con figli
+  che sommavano 543, footer da 905 dove il kit ne ha 749: non è un riferimento per le altezze. Sul main, appena aperto
+  e rimisurato, REST e plugin coincidevano. Le **proprietà** REST invece si confrontano bene fra due file con gli
+  stessi id (è così che si è trovata la regressione).
+- **`findAll` può restituire nodi orfani** (genitore `null`): `getNodeByIdAsync` su di loro solleva «Unknown node type»
+  e i censimenti li contano (testi senza stile che non stanno in nessuna scheda). `remove()` li toglie. Erano 42 sulla
+  Foundations, resti di una scheda cancellata.
+- **La page «Pages» non si apre col connettore** (`setCurrentPageAsync` va oltre i 60 s): si lavora senza cambiare page,
+  con `getNodeByIdAsync` su section e telai (lettura e scrittura funzionano), e i censimenti grossi si fanno in REST
+  per section (`/nodes?ids=<section>`, 5-20 MB l'una).
+- **Code Connect: `publish --dry-run` controlla che il nodo esista, non che sia pubblicato né che le proprietà lette
+  esistano.** Accetta anche i `.atom-*` privati. Le proprietà le controlla `tools/figma/cc_collaudo.py` contro le schede
+  rigenerate da `cc_schede.py`, da rifare nello stesso commit di ogni cambio di proprietà in Figma.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1493,3 +1513,5 @@ editoriali di «Pagine di esempio» restano come sono.
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |
 | `tools/figma/foundations-collaudo.js` (in `use_figma`) | collaudo in sola lettura della page Foundations: sovrapposizioni, sbordi, nomi citati, fantasmi, righe di specifica, swatch, celle contro varianti |
 | `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo=]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |
+| `FIGMA_TOKEN=… python3 tools/figma/cc_schede.py [--extra=ID:nome]` | schede dei componenti per Code Connect (proprietà, varianti, livelli) → `scratchpad/code-connect-schede/` |
+| `python3 tools/figma/cc_collaudo.py [--severo]` | template Code Connect contro le schede: proprietà lette ⇄ dichiarate, opzioni di variante, `id` |

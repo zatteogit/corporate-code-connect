@@ -3287,3 +3287,33 @@ Sette commenti, tutti chiusi con risposta nel thread.
 - Correzioni emerse dai campioni: interlinea 24 su `input/placeholder` e `input/value`; `comp-text-area` a 88 con bordo
   2 px negli stati e disabilitata a tre righe tratteggiata.
 - Collaudo pulito (sei avvisi «celle»). Seconda fila della tavola spostata a y 9298.
+
+## 25/09 — Il main dopo il merge del branch «1709» (CODA 4.347)
+
+L'utente ha fuso il branch nel main e pubblicato. Collaudo e riordino sul **main** `QWgXy1MfSjIrA8SHMT6Snk`
+(il branch non è più leggibile dal connettore; via REST sì, ma la sua geometria salvata è in parte **scaduta**:
+non fa da riferimento per le altezze, lo fanno il kit e la produzione).
+
+- **Struttura**: identica al branch (page, id di nodo, 485 componenti, 78 set, 549 variabili per valore, stili).
+  Le modifiche fatte dall'utente dopo il merge (section «band parts» e «Menu - Legacy» tolte, `.misc-atoms`,
+  section spostate, pin di modo su alcune section) sono rimaste come sono.
+- **Regressione vera**: legami di variabile che sulle main del branch erano inerti e sul main si sono attivati
+  nelle istanze. Tolti 134 + 257 legami, tenendo il valore che la main mostrava (per i 134 il valore crudo del
+  branch, verificato sulla geometria). Telai del kit entro 20: da 8 a **45/54**; `index @375` −5,25 come prima del
+  merge; manager di produzione tornati a 4.557 · 4.417 · 4.505,5.
+- **Pulizia**: 76 legami a variabili cancellate, un'istanza fantasma nascosta, 15 raggi su primitivo, 42 nodi orfani
+  sulla Foundations, clip e `maxWidth` del footer, velo del drilldown (25 % → 50 %).
+- **Tavole**: gutter 400 e partenza da (0,0) su Display, Navigation, Layout, Extra; section di Pages riallungate.
+- Collaudo Foundations: i soliti sei avvisi «celle».
+- Strumenti: il censimento dei legami inerti (valore del nodo ≠ `variable.resolveForConsumer(nodo)`) è in
+  `CLAUDE.md`; il confronto branch ⇄ main per REST si rifà con `/v1/files/:key/nodes?ids=<page>` sui due file.
+
+## 25/09 — Code Connect rifatto (CODA P3)
+
+I 53 file erano impalcatura: 52 non leggevano nessuna proprietà del componente, l'ultimo ne leggeva due che non
+esistono più. Rifatti sui componenti del main con l'HTML del kit come esempio, più i sei pubblicati che mancavano
+(`comp-blockquote`, `comp-card-picture`, `comp-figure-table`, `mod-contextual`, `mod-drilldown-menu`,
+`mod-swiper-slide-grid`). Strumenti nuovi: `tools/figma/cc_schede.py` (schede dei componenti dal file, in
+`scratchpad/code-connect-schede/`) e `tools/figma/cc_collaudo.py` (proprietà lette ⇄ dichiarate, opzioni di variante
+tutte mappate, `id` = nome del file). **Non pubblicato**: `npx figma connect publish` va lanciato su decisione
+dell'utente.
