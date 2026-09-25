@@ -1,0 +1,242 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-gallery",
+ "nodeId": "4362:186709",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186709",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-CTA#4879:14": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-thumbs#17615:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "comp-intestazione-fascia",
+      "type": "INSTANCE",
+      "main": "comp-intestazione-fascia / alignment=center, has-background=false, type=full, title-level=h2",
+      "props": {
+       "logo-type": "10309:77064",
+       "section-caption": "Caption",
+       "section-title": "Lorem ipsum dolet",
+       "has-separator": true,
+       "has-caption": true,
+       "has-sub": false,
+       "has-logo": false,
+       "has-title": true,
+       "alignment": "center",
+       "has-background": "false",
+       "type": "full",
+       "title-level": "h2"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "col",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".swiper.swiper-preview",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "row",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "slide",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "row",
+              "type": "FRAME",
+              "children": [
+               {
+                "name": ".atom-16_9img-placeholder",
+                "type": "INSTANCE",
+                "main": ".atom-16_9img-placeholder"
+               }
+              ]
+             },
+             {
+              "name": "caption",
+              "type": "TEXT",
+              "text": "Lorem ipsum dolor sit amet 1",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "slide",
+            "type": "FRAME",
+            "hidden": true,
+            "children": [
+             {
+              "name": "row",
+              "type": "FRAME",
+              "children": [
+               {
+                "name": ".atom-16_9img-placeholder",
+                "type": "INSTANCE",
+                "main": ".atom-16_9img-placeholder"
+               }
+              ]
+             },
+             {
+              "name": "caption",
+              "type": "TEXT",
+              "text": "Lorem ipsum dolor sit amet 1",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=primary-basic, size=default, state=default, icon-only=true",
+            "props": {
+             "has-trailing-icon": true,
+             "label": "Button label",
+             "has-leading-icon": false,
+             "show-label": false,
+             "icon-type": "12918:125983",
+             "type": "primary-basic",
+             "size": "default",
+             "state": "default",
+             "icon-only": "true"
+            },
+            "refs": {
+             "visible": "has-CTA"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": ".swiper.swiper-thumbs",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-thumbs"
+        },
+        "children": [
+         {
+          "name": ".swiper-slide",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".ratio.ratio-16x9.rounded-3",
+            "type": "INSTANCE",
+            "main": ".atom-16_9img-placeholder"
+           }
+          ]
+         },
+         {
+          "name": ".swiper-slide",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".ratio.ratio-16x9.rounded-3",
+            "type": "INSTANCE",
+            "main": ".atom-16_9img-placeholder"
+           }
+          ]
+         },
+         {
+          "name": ".swiper-slide",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".ratio.ratio-16x9.rounded-3",
+            "type": "INSTANCE",
+            "main": ".atom-16_9img-placeholder"
+           }
+          ]
+         },
+         {
+          "name": ".swiper-slide",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".ratio.ratio-16x9.rounded-3",
+            "type": "INSTANCE",
+            "main": ".atom-16_9img-placeholder"
+           }
+          ]
+         },
+         {
+          "name": ".swiper-slide",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".ratio.ratio-16x9.rounded-3",
+            "type": "INSTANCE",
+            "main": ".atom-16_9img-placeholder"
+           }
+          ]
+         },
+         {
+          "name": ".swiper-slide",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".ratio.ratio-16x9.rounded-3",
+            "type": "INSTANCE",
+            "main": ".atom-16_9img-placeholder"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-card-carousel-controls",
+          "type": "INSTANCE",
+          "main": ".atom-card-carousel-controls / has-CTA=true, has-carousel-controls=true, breakpoint=md, has-thumbs=false",
+          "props": {
+           "show-dots": true,
+           "has-CTA": "true",
+           "has-carousel-controls": "true",
+           "breakpoint": "md",
+           "has-thumbs": "false"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

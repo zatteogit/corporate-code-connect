@@ -1,4 +1,5 @@
 {
+ "generata": "2026-09-25",
  "figmaName": "comp-header-barra-federata",
  "nodeId": "4362:186061",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186061",
@@ -70,7 +71,7 @@
            {
             "name": "tgposte",
             "type": "INSTANCE",
-            "main": "10309:77064",
+            "main": "tgposte / Color=Default",
             "props": {
              "Color": "Default"
             }

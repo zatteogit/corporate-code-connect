@@ -1,4 +1,5 @@
 {
+ "generata": "2026-09-25",
  "figmaName": "mod-tabella",
  "nodeId": "2641:2907",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2641-2907",
@@ -169,7 +170,7 @@
          {
           "name": "x/atom-more",
           "type": "INSTANCE",
-          "main": "4452:84968",
+          "main": "x/atom-more / style=default",
           "props": {
            "style": "default"
           }

@@ -1,0 +1,271 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-masonry-gallery",
+ "nodeId": "7127:17378",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7127-17378",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "imgs#12918:69": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "imgs 2#12918:71": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "imgs 3#12918:73": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "comp-intestazione-fascia",
+      "type": "INSTANCE",
+      "main": "comp-intestazione-fascia / alignment=center, has-background=false, type=full, title-level=h2",
+      "props": {
+       "logo-type": "10309:77064",
+       "section-caption": "Caption",
+       "section-title": "Lorem ipsum dolet",
+       "has-separator": true,
+       "has-caption": true,
+       "has-sub": false,
+       "has-logo": false,
+       "has-title": true,
+       "alignment": "center",
+       "has-background": "false",
+       "type": "full",
+       "title-level": "h2"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "col",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "imgs"
+      },
+      "children": [
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=4:5, content=default",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "4:5",
+         "content": "default"
+        }
+       },
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=1:1, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "1:1",
+         "content": "minimal"
+        }
+       },
+       {
+        "name": ".atom-16_9img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder",
+        "hidden": true
+       },
+       {
+        "name": ".atom-16_9img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder",
+        "hidden": true
+       },
+       {
+        "name": ".atom-16_9img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder",
+        "hidden": true
+       },
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=16:9, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "16:9",
+         "content": "minimal"
+        }
+       }
+      ]
+     },
+     {
+      "name": "col",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "imgs 2"
+      },
+      "children": [
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=2:3, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "2:3",
+         "content": "minimal"
+        }
+       },
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=4:3, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "4:3",
+         "content": "minimal"
+        }
+       },
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=4:5, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "4:5",
+         "content": "minimal"
+        }
+       },
+       {
+        "name": ".atom-1_1img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-1_1img-placeholder",
+        "hidden": true
+       },
+       {
+        "name": ".atom-1_1img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-1_1img-placeholder",
+        "hidden": true
+       }
+      ]
+     },
+     {
+      "name": "col",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "imgs 3"
+      },
+      "children": [
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=16:9, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "16:9",
+         "content": "minimal"
+        }
+       },
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=4:5, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "4:5",
+         "content": "minimal"
+        }
+       },
+       {
+        "name": "comp-card-portrait",
+        "type": "INSTANCE",
+        "main": "comp-card-portrait / img-ratio=1:1, content=minimal",
+        "props": {
+         "has-top-cta": false,
+         "img-ratio": "1:1",
+         "content": "minimal"
+        }
+       },
+       {
+        "name": ".atom-16_9img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder",
+        "hidden": true
+       },
+       {
+        "name": ".atom-1_1img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-1_1img-placeholder",
+        "hidden": true
+       },
+       {
+        "name": ".atom-16_9img-placeholder",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder",
+        "hidden": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": ".atom-button",
+      "type": "INSTANCE",
+      "main": ".atom-button / type=primary, size=sm, state=default, icon-only=false",
+      "props": {
+       "label": "Vedi altre",
+       "has-trailing-icon": false,
+       "icon-type": "12918:125983",
+       "show-label": true,
+       "has-leading-icon": true,
+       "type": "primary",
+       "size": "sm",
+       "state": "default",
+       "icon-only": "false"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,4 +1,5 @@
 {
+ "generata": "2026-09-25",
  "figmaName": "comp-intestazione-fascia",
  "nodeId": "2572:2491",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2572-2491",
@@ -108,7 +109,7 @@
      {
       "name": "logo",
       "type": "INSTANCE",
-      "main": "10309:77064",
+      "main": "tgposte / Color=Default",
       "props": {
        "Color": "Default"
       },

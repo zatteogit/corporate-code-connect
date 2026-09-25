@@ -1,4 +1,5 @@
 {
+ "generata": "2026-09-25",
  "figmaName": "comp-select",
  "nodeId": "7530:43279",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7530-43279",
@@ -108,7 +109,7 @@
      {
       "name": "base/007a-expand-more-m",
       "type": "INSTANCE",
-      "main": "12918:125943"
+      "main": "base/007a-expand-more-m"
      }
     ]
    },

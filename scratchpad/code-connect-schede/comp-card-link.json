@@ -1,4 +1,5 @@
 {
+ "generata": "2026-09-25",
  "figmaName": "comp-card-link",
  "nodeId": "7654:128781",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7654-128781",
@@ -106,7 +107,7 @@
        {
         "name": "logo",
         "type": "INSTANCE",
-        "main": "10309:77064",
+        "main": "tgposte / Color=Default",
         "props": {
          "Color": "Default"
         },
@@ -142,7 +143,7 @@
          {
           "name": "dettaglio/042a-panorama-m",
           "type": "INSTANCE",
-          "main": "12918:125887",
+          "main": "dettaglio/042a-panorama-m",
           "hidden": true,
           "refs": {
            "visible": "has-top-icon",

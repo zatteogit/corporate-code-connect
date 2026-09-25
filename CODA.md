@@ -55,9 +55,22 @@ compaiono in quasi tutte le pagine).
 
 ## P3 — Code Connect
 
-I **53 documenti** sono impalcatura inventata: vanno rifatti sui componenti veri, dopo le
-famiglie. `comp-standard-button` e `comp-navigazione-rail` sono già rifatti; `comp-pill-button`
-è stato tolto.
+**Rifatto il 25/09**: 59 template (`code-connect/*.figma.ts`) sui componenti del main, con l'HTML del kit come esempio
+e ogni proprietà mappata o esclusa con un commento. Nuovi: `comp-blockquote`, `comp-card-picture`,
+`comp-figure-table`, `mod-contextual`, `mod-drilldown-menu`, `mod-swiper-slide-grid`. Collaudo
+(`tools/figma/cc_collaudo.py`): 0 errori, 0 avvisi; `publish --dry-run`: valido. **Non pubblicato** (decisione
+dell'utente). Aperto:
+
+- Senza corrispettivo nel kit, resi con il markup più vicino e dichiarati nel commento: `comp-card-logo`,
+  `mod-infografica` (in produzione è un iframe), `mod-visual-accent` (badge sul visual), `mod-widget-utility`,
+  `mod-cardset-columns`, `comp-intestazione-fascia type=dropdown`, `.atom-pill type=badge`, `comp-footer-main variant=mini`.
+- Uno slot non avvolge i figli uno per uno: i contenitori del kit per elemento (`swiper-slide`, `col-*`, `li.page-item`)
+  sono scritti come commento accanto a `getSlot`. Gli atomi senza template (`.atom-card-carousel-controls`,
+  `.atom-intro-*-element`, `.atom-accordion-element`, `.atom-nav-v-li`, `.atom-contextual-*`) si leggono dal genitore.
+- Da verificare in Dev Mode dopo la pubblicazione: se `findConnectedInstances`/`findLayers` restituiscono i layer
+  nascosti; i template che trovano un testo per nome di layer (data della card, didascalie, copyright).
+- `mod-cardset-carousel`: `slides` è legato a una variabile `Responsive`, quindi il profilo di `slidesPerView`
+  scritto nello script è quello del valore massimo; il kit v1.2.2 non ha `data-slides-per-view*` (solo la produzione).
 
 ## P4 — Decisioni e contorno
 

@@ -1,0 +1,170 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-cardset-carousel",
+ "nodeId": "4486:17502",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4486-17502",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "cards#15808:9": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "pi-position": {
+   "type": "VARIANT",
+   "defaultValue": "track",
+   "variantOptions": [
+    "track",
+    "default",
+    "track-over"
+   ]
+  },
+  "slides": {
+   "type": "VARIANT",
+   "defaultValue": "3",
+   "variantOptions": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "pi-position=track, slides=3",
+  "pi-position=track, slides=1",
+  "pi-position=track, slides=2",
+  "pi-position=track, slides=4",
+  "pi-position=default, slides=1",
+  "pi-position=default, slides=2",
+  "pi-position=default, slides=3",
+  "pi-position=default, slides=4",
+  "pi-position=track-over, slides=1",
+  "pi-position=track-over, slides=2"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "pi-position=track, slides=3",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "comp-intestazione-fascia",
+        "type": "INSTANCE",
+        "main": "comp-intestazione-fascia / alignment=center, has-background=false, type=full, title-level=h2",
+        "props": {
+         "logo-type": "10309:77064",
+         "section-caption": "persone di poste",
+         "section-title": "Le storie di chi ogni giorno contribuisce a realizzare la nostra",
+         "has-separator": true,
+         "has-caption": true,
+         "has-sub": false,
+         "has-logo": false,
+         "has-title": true,
+         "alignment": "center",
+         "has-background": "false",
+         "type": "full",
+         "title-level": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "name": "row",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "bg-wrap",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "x/atom-cardset-bg",
+          "type": "INSTANCE",
+          "main": ".atom-cardset-bg / color=grey",
+          "props": {
+           "color": "grey"
+          }
+         }
+        ]
+       },
+       {
+        "name": "wrap",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "cards",
+          "type": "SLOT",
+          "refs": {
+           "slotContentId": "cards"
+          },
+          "children": [
+           {
+            "name": "comp-card-portrait",
+            "type": "INSTANCE",
+            "main": "comp-card-portrait / img-ratio=2:3, content=default",
+            "props": {
+             "has-top-cta": false,
+             "img-ratio": "2:3",
+             "content": "default"
+            }
+           },
+           {
+            "name": "comp-card-portrait",
+            "type": "INSTANCE",
+            "main": "comp-card-portrait / img-ratio=2:3, content=default",
+            "props": {
+             "has-top-cta": false,
+             "img-ratio": "2:3",
+             "content": "default"
+            }
+           },
+           {
+            "name": "comp-card-portrait",
+            "type": "INSTANCE",
+            "main": "comp-card-portrait / img-ratio=2:3, content=default",
+            "props": {
+             "has-top-cta": false,
+             "img-ratio": "2:3",
+             "content": "default"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": ".atom-card-carousel-controls",
+      "type": "INSTANCE",
+      "main": ".atom-card-carousel-controls / has-CTA=true, has-carousel-controls=true, breakpoint=md, has-thumbs=false",
+      "props": {
+       "show-dots": true,
+       "has-CTA": "true",
+       "has-carousel-controls": "true",
+       "breakpoint": "md",
+       "has-thumbs": "false"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
