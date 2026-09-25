@@ -1,0 +1,39 @@
+{
+ "figmaName": ".atom-badge",
+ "nodeId": "4362:186252",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186252",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {},
+ "description": "",
+ "layerTree": {
+  "name": ".atom-badge",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "bg",
+    "type": "ELLIPSE",
+    "children": []
+   },
+   {
+    "name": "link",
+    "type": "TEXT",
+    "text": "scopri",
+    "children": []
+   },
+   {
+    "name": "label",
+    "type": "TEXT",
+    "text": "Transizione green",
+    "children": []
+   },
+   {
+    "name": ".atom-1_1ico-placeholder",
+    "type": "INSTANCE",
+    "main": ".atom-1_1ico-placeholder / size=l",
+    "props": {
+     "size": "l"
+    }
+   }
+  ]
+ }
+}

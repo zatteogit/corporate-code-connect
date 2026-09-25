@@ -1,0 +1,54 @@
+{
+ "figmaName": ".atom-pill",
+ "nodeId": "9943:162287",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=9943-162287",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "crumb",
+    "badge",
+    "default",
+    "tag"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "type=crumb",
+  "type=tag",
+  "type=badge",
+  "type=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "type=crumb",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "separator",
+      "type": "ELLIPSE",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "text-wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "label",
+      "type": "TEXT",
+      "text": "Tag",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

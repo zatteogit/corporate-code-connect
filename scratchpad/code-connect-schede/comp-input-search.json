@@ -1,0 +1,128 @@
+{
+ "figmaName": "comp-input-search",
+ "nodeId": "7654:84873",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7654-84873",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "placeholder#7525:10": {
+   "type": "TEXT",
+   "defaultValue": "placeholder text"
+  },
+  "supporting-text#7525:15": {
+   "type": "TEXT",
+   "defaultValue": "Supporting text"
+  },
+  "has-supporting-text#7525:20": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "value#7525:25": {
+   "type": "TEXT",
+   "defaultValue": "value text"
+  },
+  "has-trailing-icon#7527:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "content": {
+   "type": "VARIANT",
+   "defaultValue": "placeholder",
+   "variantOptions": [
+    "placeholder",
+    "value"
+   ]
+  },
+  "status": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "focus"
+   ]
+  },
+  "prefix/suffix": {
+   "type": "VARIANT",
+   "defaultValue": "none",
+   "variantOptions": [
+    "none"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "content=placeholder, status=default, prefix/suffix=none",
+  "content=value, status=default, prefix/suffix=none",
+  "content=placeholder, status=focus, prefix/suffix=none",
+  "content=value, status=focus, prefix/suffix=none"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "content=placeholder, status=default, prefix/suffix=none",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "field",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "placeholder text",
+        "type": "TEXT",
+        "text": "placeholder text",
+        "refs": {
+         "characters": "placeholder"
+        },
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=primary, size=default, state=default, icon-only=true",
+        "props": {
+         "has-trailing-icon": false,
+         "has-leading-icon": true,
+         "label": "Button label",
+         "show-label": false,
+         "icon-type": "12918:125951",
+         "type": "primary",
+         "size": "default",
+         "state": "default",
+         "icon-only": "true"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "supporting-text",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-supporting-text"
+    },
+    "children": [
+     {
+      "name": "Supporting text",
+      "type": "TEXT",
+      "text": "Supporting text",
+      "hidden": true,
+      "refs": {
+       "visible": "has-supporting-text",
+       "characters": "supporting-text"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "figmaName": "comp-input-field",
+ "nodeId": "7525:124846",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7525-124846",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#7525:5": {
+   "type": "TEXT",
+   "defaultValue": "Field label"
+  },
+  "placeholder#7525:10": {
+   "type": "TEXT",
+   "defaultValue": "placeholder text"
+  },
+  "supporting-text#7525:15": {
+   "type": "TEXT",
+   "defaultValue": "Supporting text"
+  },
+  "has-supporting-text#7525:20": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "value#7525:25": {
+   "type": "TEXT",
+   "defaultValue": "value text"
+  },
+  "prefix#7525:30": {
+   "type": "TEXT",
+   "defaultValue": "+39"
+  },
+  "has-trailing-icon#7527:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-prefix-choice#7530:24": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-suffix-choice#7530:67": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "suffix#7530:79": {
+   "type": "TEXT",
+   "defaultValue": "@abc.it"
+  },
+  "content": {
+   "type": "VARIANT",
+   "defaultValue": "placeholder",
+   "variantOptions": [
+    "placeholder",
+    "value"
+   ]
+  },
+  "status": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "focus",
+    "error",
+    "valid",
+    "warning",
+    "read-only",
+    "disabled"
+   ]
+  },
+  "prefix/suffix": {
+   "type": "VARIANT",
+   "defaultValue": "none",
+   "variantOptions": [
+    "prefix",
+    "suffix",
+    "none"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "content=placeholder, status=default, prefix/suffix=none",
+  "content=placeholder, status=default, prefix/suffix=prefix",
+  "content=placeholder, status=default, prefix/suffix=suffix",
+  "content=value, status=default, prefix/suffix=none",
+  "content=value, status=default, prefix/suffix=prefix",
+  "content=value, status=default, prefix/suffix=suffix",
+  "content=placeholder, status=focus, prefix/suffix=none",
+  "content=placeholder, status=focus, prefix/suffix=prefix",
+  "content=placeholder, status=focus, prefix/suffix=suffix",
+  "content=value, status=focus, prefix/suffix=none",
+  "content=value, status=focus, prefix/suffix=prefix",
+  "content=value, status=focus, prefix/suffix=suffix",
+  "content=placeholder, status=error, prefix/suffix=none",
+  "content=placeholder, status=error, prefix/suffix=prefix",
+  "content=placeholder, status=error, prefix/suffix=suffix",
+  "content=value, status=error, prefix/suffix=none",
+  "content=value, status=error, prefix/suffix=prefix",
+  "content=value, status=error, prefix/suffix=suffix",
+  "content=placeholder, status=valid, prefix/suffix=none",
+  "content=placeholder, status=valid, prefix/suffix=prefix",
+  "content=placeholder, status=valid, prefix/suffix=suffix",
+  "content=value, status=valid, prefix/suffix=none",
+  "content=value, status=valid, prefix/suffix=prefix",
+  "content=value, status=valid, prefix/suffix=suffix",
+  "content=placeholder, status=warning, prefix/suffix=none",
+  "content=placeholder, status=warning, prefix/suffix=prefix",
+  "content=placeholder, status=warning, prefix/suffix=suffix",
+  "content=value, status=warning, prefix/suffix=none",
+  "content=value, status=warning, prefix/suffix=prefix",
+  "content=value, status=warning, prefix/suffix=suffix",
+  "content=value, status=disabled, prefix/suffix=none",
+  "content=value, status=disabled, prefix/suffix=prefix",
+  "content=value, status=disabled, prefix/suffix=suffix",
+  "content=value, status=read-only, prefix/suffix=none",
+  "content=value, status=read-only, prefix/suffix=prefix",
+  "content=value, status=read-only, prefix/suffix=suffix"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "content=placeholder, status=default, prefix/suffix=none",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "label",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "label",
+      "type": "TEXT",
+      "text": "Field label",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "field",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "placeholder text",
+        "type": "TEXT",
+        "text": "placeholder text",
+        "refs": {
+         "characters": "placeholder"
+        },
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "dettaglio/000a-placeholder-c",
+      "type": "INSTANCE",
+      "main": "12918:125985",
+      "refs": {
+       "visible": "has-trailing-icon"
+      }
+     }
+    ]
+   },
+   {
+    "name": "supporting-text",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-supporting-text"
+    },
+    "children": [
+     {
+      "name": "Supporting text",
+      "type": "TEXT",
+      "text": "Supporting text",
+      "refs": {
+       "visible": "has-supporting-text",
+       "characters": "supporting-text"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

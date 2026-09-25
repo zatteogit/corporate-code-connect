@@ -1,0 +1,124 @@
+{
+ "figmaName": "comp-selection",
+ "nodeId": "7527:10784",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7527-10784",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#7530:8": {
+   "type": "TEXT",
+   "defaultValue": "Field label"
+  },
+  "options#12918:55": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "radio",
+   "variantOptions": [
+    "radio",
+    "checkboxes"
+   ]
+  },
+  "orientation": {
+   "type": "VARIANT",
+   "defaultValue": "vertical",
+   "variantOptions": [
+    "vertical",
+    "horizontal"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "type=radio, orientation=vertical",
+  "type=checkboxes, orientation=vertical",
+  "type=radio, orientation=horizontal",
+  "type=checkboxes, orientation=horizontal"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "type=radio, orientation=vertical",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "Legend",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "Field label",
+      "type": "TEXT",
+      "text": "Field label",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "wrap",
+    "type": "SLOT",
+    "refs": {
+     "slotContentId": "options"
+    },
+    "children": [
+     {
+      "name": ".atom-radio-item",
+      "type": "INSTANCE",
+      "main": ".atom-radio-item / selected=false, status=default",
+      "props": {
+       "value": "Value text",
+       "selected": "false",
+       "status": "default"
+      }
+     },
+     {
+      "name": ".atom-radio-item",
+      "type": "INSTANCE",
+      "main": ".atom-radio-item / selected=false, status=default",
+      "props": {
+       "value": "Value text",
+       "selected": "false",
+       "status": "default"
+      }
+     },
+     {
+      "name": ".atom-radio-item",
+      "type": "INSTANCE",
+      "main": ".atom-radio-item / selected=false, status=default",
+      "props": {
+       "value": "Value text",
+       "selected": "false",
+       "status": "default"
+      }
+     },
+     {
+      "name": ".atom-radio-item",
+      "type": "INSTANCE",
+      "main": ".atom-radio-item / selected=false, status=default",
+      "props": {
+       "value": "Value text",
+       "selected": "false",
+       "status": "default"
+      }
+     },
+     {
+      "name": ".atom-radio-item",
+      "type": "INSTANCE",
+      "main": ".atom-radio-item / selected=false, status=default",
+      "props": {
+       "value": "Value text",
+       "selected": "false",
+       "status": "default"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

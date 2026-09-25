@@ -1,0 +1,136 @@
+{
+ "figmaName": "comp-select",
+ "nodeId": "7530:43279",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7530-43279",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#7525:5": {
+   "type": "TEXT",
+   "defaultValue": "Field label"
+  },
+  "supporting-text#7525:15": {
+   "type": "TEXT",
+   "defaultValue": "Supporting text"
+  },
+  "has-supporting-text#7525:20": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "value#7525:25": {
+   "type": "TEXT",
+   "defaultValue": "value text"
+  },
+  "prefix#7525:30": {
+   "type": "TEXT",
+   "defaultValue": "+39"
+  },
+  "has-trailing-icon#7527:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "status": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "focus",
+    "error",
+    "valid",
+    "warning",
+    "read-only",
+    "disabled"
+   ]
+  },
+  "has-prefix": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "true",
+    "false"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "status=default, has-prefix=false",
+  "status=default, has-prefix=true",
+  "status=focus, has-prefix=false",
+  "status=focus, has-prefix=true",
+  "status=error, has-prefix=false",
+  "status=error, has-prefix=true",
+  "status=valid, has-prefix=false",
+  "status=valid, has-prefix=true",
+  "status=warning, has-prefix=false",
+  "status=warning, has-prefix=true",
+  "status=disabled, has-prefix=false",
+  "status=disabled, has-prefix=true",
+  "status=read-only, has-prefix=false",
+  "status=read-only, has-prefix=true"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "status=default, has-prefix=false",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "label",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "label",
+      "type": "TEXT",
+      "text": "Field label",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "field",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "value text",
+        "type": "TEXT",
+        "text": "value text",
+        "refs": {
+         "characters": "value"
+        },
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "base/007a-expand-more-m",
+      "type": "INSTANCE",
+      "main": "12918:125943"
+     }
+    ]
+   },
+   {
+    "name": "supporting-text",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-supporting-text"
+    },
+    "children": [
+     {
+      "name": "Supporting text",
+      "type": "TEXT",
+      "text": "Supporting text",
+      "refs": {
+       "visible": "has-supporting-text",
+       "characters": "supporting-text"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

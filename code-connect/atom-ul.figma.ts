@@ -1,21 +1,22 @@
 // url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=5704-55767
-// source=knowledge/core_knowledge/01-foundations/typography.md
-// component=atom-ul
+// source=html kit/dist/pages/foglia-customerexp.shtml
+// component=.atom-ul
+//
+// L'elenco puntato della prosa del kit: una `ul` semplice dentro `.content` (il quadratino
+// è il marker del CSS, non un carattere). Le voci arrivano dallo slot `ul`.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
+const items = instance.getSlot('ul')
+// `element`, `marker` e `content` esclusi: hanno una sola opzione ciascuno (`list`, `bullet`, `item`).
+
 export default {
-  example: figma.code`
-    <ul className="list-group list-group-flush">
-      <li className="list-group-item">Elemento della lista 1</li>
-      <li className="list-group-item">Elemento della lista 2</li>
-      <li className="list-group-item">Elemento della lista 3</li>
+  example: figma.code`<div class="content">
+    <ul>
+        ${items}
     </ul>
-  `,
-  imports: ['import "bootstrap/dist/css/bootstrap.min.css"'],
+</div>`,
   id: 'atom-ul',
-  metadata: {
-    nestable: true,
-  },
+  metadata: { nestable: true },
 }

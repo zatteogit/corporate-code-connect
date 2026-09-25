@@ -1,0 +1,108 @@
+{
+ "figmaName": ".atom-main-headings",
+ "nodeId": "4317:94020",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4317-94020",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {
+  "has-subtitle#4409:22": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-CTA#17344:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-2nd-CTA#17344:1": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  }
+ },
+ "description": "",
+ "layerTree": {
+  "name": ".atom-main-headings",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "headings",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "Title",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "Title",
+        "type": "TEXT",
+        "text": "Titolo della pagina",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "Subtitle",
+      "type": "FRAME",
+      "refs": {
+       "visible": "has-subtitle"
+      },
+      "children": [
+       {
+        "name": "sub",
+        "type": "TEXT",
+        "text": "Altro eventuale titolo",
+        "refs": {
+         "visible": "has-subtitle"
+        },
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CTA",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-CTA"
+    },
+    "children": [
+     {
+      "name": ".atom-button",
+      "type": "INSTANCE",
+      "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+      "props": {
+       "icon-type": "12918:123343",
+       "label": "Call to action",
+       "has-trailing-icon": true,
+       "show-label": true,
+       "has-leading-icon": false,
+       "type": "secondary",
+       "size": "sm",
+       "state": "default",
+       "icon-only": "false"
+      }
+     },
+     {
+      "name": ".atom-button",
+      "type": "INSTANCE",
+      "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+      "props": {
+       "has-trailing-icon": true,
+       "icon-type": "12918:123343",
+       "show-label": true,
+       "label": "Call to action",
+       "has-leading-icon": false,
+       "type": "link",
+       "size": "sm",
+       "state": "default",
+       "icon-only": "false"
+      },
+      "hidden": true,
+      "refs": {
+       "visible": "has-2nd-CTA"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
