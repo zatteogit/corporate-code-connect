@@ -4,7 +4,7 @@
 //
 // Markup da code-html-ui-button{,-sm,-icon,-cta}.html. I valori delle varianti sono i selettori del kit: `type` dà la classe `btn-*`,
 // `size` dà `btn-sm` (il default del kit non ha classe), `state=disabled` dà
-// l'attributo, `icon-only=true` è il tondo `btn-cta` del kit. Con un'icona e
+// l'attributo, `icon-only=true` è il tondo `btn-cta` del kit, `icon-only=text` lo stesso tondo con un'etichetta. Con un'icona e
 // l'etichetta il kit aggiunge `btn-icon`; l'icona iniziale sta prima del testo,
 // la finale dopo (come «Approfondisci» nei caroselli). Il nome dell'icona si legge dal
 // layer dell'istanza d'icona annidata (`base/001b-arrow-forward-m` → `#001b-arrow-forward-m`: gli id
@@ -29,7 +29,9 @@ const size = instance.getEnum('size', { default: '', sm: ' btn-sm' })
 // `hover` è uno stato CSS (`:hover`), non ha markup.
 const disabled = instance.getEnum('state', { default: false, hover: false, disabled: true })
 
-const iconOnly = instance.getEnum('icon-only', { false: false, true: true })
+const iconOnly = instance.getEnum('icon-only', { false: false, true: true, text: false })
+// `icon-only=text` è il tondo con testo del kit (`btn-cta btn-sm` col numero, la paginazione di ui-paths).
+const textRound = instance.getEnum('icon-only', { false: false, true: false, text: true })
 
 const leading = instance.getBoolean('has-leading-icon')
 const trailing = instance.getBoolean('has-trailing-icon')
@@ -79,13 +81,13 @@ const icon = figma.code`<span class="icon">
         </svg>
     </span>`
 
-const withIcon = !iconOnly && (leading || trailing)
-const shape = iconOnly ? ' btn-cta' : withIcon ? ' btn-icon' : ''
-const text = !iconOnly && showLabel ? label : ''
+const withIcon = !iconOnly && !textRound && (leading || trailing)
+const shape = iconOnly || textRound ? ' btn-cta' : withIcon ? ' btn-icon' : ''
+const text = textRound ? label : !iconOnly && showLabel ? label : ''
 
 export default {
   example: figma.code`<button type="button" class="btn${shape}${size} ${type}"${disabled ? ' disabled="disabled"' : ''}>
-    ${iconOnly || leading ? icon : ''}${text}${!iconOnly && trailing ? icon : ''}
+    ${iconOnly || (!textRound && leading) ? icon : ''}${text}${!iconOnly && !textRound && trailing ? icon : ''}
 </button>`,
   id: 'atom-button',
   metadata: { nestable: true },

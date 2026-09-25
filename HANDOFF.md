@@ -3337,3 +3337,11 @@ divise in tre gruppi: difetti di Figma, difetti dei template, divergenze già de
   rigenerate, collaudo 0 errori e 0 avvisi. Sul render vero le icone uscivano tutte `001b`: ora si leggono dallo
   snippet dell'icona connessa (lezione in CLAUDE); verificati `mod-widget-utility` (077a, 056a) e il campo «Dal» di
   comunicati (012a). Da verificare a occhio in Dev Mode: la card-icon con l'illustrazione `pilastri-sostenibilita`.
+
+### Le nove decisioni dell'utente sui punti aperti (CODA 4.351, eseguite)
+
+Video della gallery spento e tenuto; `mod-visual-accent` rifatto dalle fasce 08 e usato in `foglia-customerexp`;
+infografica di `sub-investitori` come la produzione; tondo con testo in `.atom-button` e paginatore del kit; rail
+con due forme (`filters`, `swiper`); intestazione senza `mini`; solo i refusi nei testi delle main; masonry e widget
+foto a immagini nude, via tre rapporti della ritratto; intro boxed coi default del kit e le 55 istanze fissate.
+Telai del kit entro 20: 49/54. Code Connect ripubblicato (collaudo 0 errori, 0 avvisi; render verificato).

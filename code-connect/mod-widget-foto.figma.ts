@@ -3,7 +3,7 @@
 // component=mod-widget-foto
 //
 // La «card persona» del rail contestuale: foto, nome in `.caption`, ruolo. Nel kit la foto è un `img` nudo
-// (`img-fluid rounded-3`), non una card: l'istanza comp-card-portrait del componente non si rende come card.
+// (`img-fluid rounded-3`, 4:5): in Figma è l'immagine segnaposto 4:5 con raggio 16, prima di nome e ruolo.
 // Nome e ruolo sono due layer TEXT chiamati entrambi `name` (nei frame `name` e `detail`), nell'ordine.
 import figma from 'figma'
 

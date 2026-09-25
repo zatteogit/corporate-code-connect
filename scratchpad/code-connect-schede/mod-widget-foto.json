@@ -22,6 +22,11 @@
   "type": "COMPONENT",
   "children": [
    {
+    "name": "img.img-fluid.rounded-3 (4:5)",
+    "type": "INSTANCE",
+    "main": ".atom-4_5img-placeholder"
+   },
+   {
     "name": "text-wrap",
     "type": "FRAME",
     "children": [
@@ -50,16 +55,6 @@
       ]
      }
     ]
-   },
-   {
-    "name": "comp-card-portrait",
-    "type": "INSTANCE",
-    "main": "comp-card-portrait / img-ratio=4:3, content=minimal",
-    "props": {
-     "has-top-cta": false,
-     "img-ratio": "4:3",
-     "content": "minimal"
-    }
    }
   ]
  }

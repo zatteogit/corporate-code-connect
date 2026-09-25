@@ -9,10 +9,6 @@
    "type": "BOOLEAN",
    "defaultValue": true
   },
-  "has-headings#4892:17": {
-   "type": "BOOLEAN",
-   "defaultValue": false
-  },
   "row#12918:46": {
    "type": "SLOT",
    "defaultValue": {
@@ -41,32 +37,6 @@
    {
     "name": "row",
     "type": "FRAME",
-    "hidden": true,
-    "refs": {
-     "visible": "has-headings"
-    },
-    "children": [
-     {
-      "name": "comp-intestazione-fascia",
-      "type": "INSTANCE",
-      "main": "comp-intestazione-fascia / alignment=center, type=full, title-level=h2",
-      "props": {
-       "section-caption": "Caption",
-       "has-separator": true,
-       "has-caption": true,
-       "has-sub": false,
-       "section-title": "Lorem ipsum dolet",
-       "has-title": true,
-       "alignment": "center",
-       "type": "full",
-       "title-level": "h2"
-      }
-     }
-    ]
-   },
-   {
-    "name": "row",
-    "type": "FRAME",
     "children": [
      {
       "name": "col",
@@ -80,17 +50,19 @@
         },
         "children": [
          {
-          "name": ".atom-rail-controls",
+          "name": ".atom-button — indietro",
           "type": "INSTANCE",
-          "main": ".atom-rail-controls / direction=back, active=none, overflow=false",
+          "main": ".atom-button / type=secondary, size=sm, state=disabled, icon-only=true",
           "props": {
-           "show-autoplay-control": true,
-           "direction": "back",
-           "active": "none",
-           "overflow": "false"
-          },
-          "refs": {
-           "visible": "has-arrows"
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "show-label": true,
+           "has-leading-icon": true,
+           "icon-type": "12918:125961",
+           "type": "secondary",
+           "size": "sm",
+           "state": "disabled",
+           "icon-only": "true"
           }
          }
         ]
@@ -107,137 +79,83 @@
           },
           "children": [
            {
-            "name": ".atom-button",
+            "name": ".atom-button — 1",
             "type": "INSTANCE",
-            "main": ".atom-button / type=primary, size=default, state=default, icon-only=false",
+            "main": ".atom-button / type=primary, size=sm, state=default, icon-only=text",
             "props": {
+             "has-trailing-icon": false,
              "icon-type": "12918:123343",
+             "show-label": true,
+             "has-leading-icon": true,
              "label": "1",
-             "has-trailing-icon": false,
-             "show-label": true,
-             "has-leading-icon": false,
              "type": "primary",
-             "size": "default",
+             "size": "sm",
              "state": "default",
-             "icon-only": "false"
+             "icon-only": "text"
             }
            },
            {
-            "name": ".atom-button",
+            "name": ".atom-button — 2",
             "type": "INSTANCE",
-            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
             "props": {
+             "show-label": true,
+             "has-leading-icon": true,
              "has-trailing-icon": false,
+             "icon-type": "12918:123343",
              "label": "2",
-             "show-label": true,
-             "icon-type": "12918:123343",
-             "has-leading-icon": false,
              "type": "tertiary",
-             "size": "default",
+             "size": "sm",
              "state": "default",
-             "icon-only": "false"
+             "icon-only": "text"
             }
            },
            {
-            "name": ".atom-button",
+            "name": ".atom-button — 3",
             "type": "INSTANCE",
-            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
             "props": {
+             "show-label": true,
+             "has-leading-icon": true,
              "has-trailing-icon": false,
+             "icon-type": "12918:123343",
              "label": "3",
-             "show-label": true,
-             "icon-type": "12918:123343",
-             "has-leading-icon": false,
              "type": "tertiary",
-             "size": "default",
+             "size": "sm",
              "state": "default",
-             "icon-only": "false"
+             "icon-only": "text"
             }
            },
            {
-            "name": ".atom-button",
+            "name": ".atom-button — ...",
             "type": "INSTANCE",
-            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
             "props": {
-             "has-trailing-icon": false,
-             "label": "4",
              "show-label": true,
-             "icon-type": "12918:123343",
-             "has-leading-icon": false,
-             "type": "tertiary",
-             "size": "default",
-             "state": "default",
-             "icon-only": "false"
-            }
-           },
-           {
-            "name": ".atom-button",
-            "type": "INSTANCE",
-            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
-            "props": {
+             "has-leading-icon": true,
              "has-trailing-icon": false,
-             "label": "5",
-             "show-label": true,
              "icon-type": "12918:123343",
-             "has-leading-icon": false,
-             "type": "tertiary",
-             "size": "default",
-             "state": "default",
-             "icon-only": "false"
-            }
-           },
-           {
-            "name": ".atom-button",
-            "type": "INSTANCE",
-            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
-            "props": {
-             "has-trailing-icon": false,
-             "label": "6",
-             "show-label": true,
-             "icon-type": "12918:123343",
-             "has-leading-icon": false,
-             "type": "tertiary",
-             "size": "default",
-             "state": "default",
-             "icon-only": "false"
-            }
-           }
-          ]
-         },
-         {
-          "name": "row",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": ".atom-button",
-            "type": "INSTANCE",
-            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
-            "props": {
-             "has-trailing-icon": false,
              "label": "...",
-             "show-label": true,
-             "icon-type": "12918:123343",
-             "has-leading-icon": false,
              "type": "tertiary",
-             "size": "default",
+             "size": "sm",
              "state": "default",
-             "icon-only": "false"
+             "icon-only": "text"
             }
            },
            {
-            "name": ".atom-button",
+            "name": ".atom-button — 51",
             "type": "INSTANCE",
-            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
             "props": {
-             "has-trailing-icon": false,
-             "label": "12",
              "show-label": true,
+             "has-leading-icon": true,
+             "has-trailing-icon": false,
              "icon-type": "12918:123343",
-             "has-leading-icon": false,
+             "label": "51",
              "type": "tertiary",
-             "size": "default",
+             "size": "sm",
              "state": "default",
-             "icon-only": "false"
+             "icon-only": "text"
             }
            }
           ]
@@ -252,17 +170,19 @@
         },
         "children": [
          {
-          "name": ".atom-rail-controls",
+          "name": ".atom-button — avanti",
           "type": "INSTANCE",
-          "main": ".atom-rail-controls / direction=forward, active=forward, overflow=false",
+          "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=true",
           "props": {
-           "show-autoplay-control": true,
-           "direction": "forward",
-           "active": "forward",
-           "overflow": "false"
-          },
-          "refs": {
-           "visible": "has-arrows"
+           "show-label": true,
+           "has-leading-icon": true,
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "type": "secondary",
+           "size": "sm",
+           "state": "default",
+           "icon-only": "true"
           }
          }
         ]

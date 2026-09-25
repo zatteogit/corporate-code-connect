@@ -37,14 +37,6 @@
     "center"
    ]
   },
-  "type": {
-   "type": "VARIANT",
-   "defaultValue": "full",
-   "variantOptions": [
-    "full",
-    "mini"
-   ]
-  },
   "title-level": {
    "type": "VARIANT",
    "defaultValue": "h2",
@@ -56,14 +48,13 @@
  },
  "description": "",
  "variants": [
-  "alignment=center, type=full, title-level=h2",
-  "alignment=left, type=full, title-level=h2",
-  "alignment=left, type=mini, title-level=h3",
-  "alignment=center, type=full, title-level=h3",
-  "alignment=left, type=full, title-level=h3"
+  "alignment=center, title-level=h2",
+  "alignment=left, title-level=h2",
+  "alignment=center, title-level=h3",
+  "alignment=left, title-level=h3"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "alignment=center, type=full, title-level=h2",
+  "name": "alignment=center, title-level=h2",
   "type": "COMPONENT",
   "children": [
    {

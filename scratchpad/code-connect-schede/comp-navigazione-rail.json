@@ -25,15 +25,25 @@
     "true",
     "false"
    ]
+  },
+  "form": {
+   "type": "VARIANT",
+   "defaultValue": "filters",
+   "variantOptions": [
+    "filters",
+    "swiper"
+   ]
   }
  },
  "description": "",
  "variants": [
-  "overflow=false",
-  "overflow=true"
+  "overflow=false, form=filters",
+  "overflow=true, form=filters",
+  "overflow=false, form=swiper",
+  "overflow=true, form=swiper"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "overflow=false",
+  "name": "overflow=false, form=filters",
   "type": "COMPONENT",
   "children": [
    {
@@ -209,12 +219,12 @@
       },
       "children": [
        {
-        "name": "special-CTA-button",
+        "name": ".atom-button — Filtri",
         "type": "INSTANCE",
         "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
         "props": {
-         "label": "Button label",
-         "icon-type": "12918:125905",
+         "label": "Filtri",
+         "icon-type": "12918:125887",
          "has-trailing-icon": false,
          "show-label": true,
          "has-leading-icon": true,
@@ -230,7 +240,7 @@
         "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
         "props": {
          "icon-type": "12918:123343",
-         "label": "pill label",
+         "label": "Ultimi 12 mesi",
          "has-trailing-icon": false,
          "show-label": true,
          "has-leading-icon": false,
@@ -246,7 +256,7 @@
         "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
         "props": {
          "icon-type": "12918:123343",
-         "label": "pill label",
+         "label": "2025",
          "has-trailing-icon": false,
          "show-label": true,
          "has-leading-icon": false,
@@ -262,7 +272,7 @@
         "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
         "props": {
          "icon-type": "12918:123343",
-         "label": "pill label",
+         "label": "2024",
          "has-trailing-icon": false,
          "show-label": true,
          "has-leading-icon": false,
@@ -278,7 +288,7 @@
         "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
         "props": {
          "icon-type": "12918:123343",
-         "label": "pill label",
+         "label": "2023",
          "has-trailing-icon": false,
          "show-label": true,
          "has-leading-icon": false,
@@ -287,57 +297,6 @@
          "state": "default",
          "icon-only": "false"
         }
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
-        "props": {
-         "icon-type": "12918:123343",
-         "label": "pill label",
-         "has-trailing-icon": false,
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "secondary",
-         "size": "sm",
-         "state": "default",
-         "icon-only": "false"
-        },
-        "hidden": true
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
-        "props": {
-         "icon-type": "12918:123343",
-         "label": "pill label",
-         "has-trailing-icon": false,
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "secondary",
-         "size": "sm",
-         "state": "default",
-         "icon-only": "false"
-        },
-        "hidden": true
-       },
-       {
-        "name": ".atom-button",
-        "type": "INSTANCE",
-        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
-        "props": {
-         "icon-type": "12918:123343",
-         "label": "pill label",
-         "has-trailing-icon": false,
-         "show-label": true,
-         "has-leading-icon": true,
-         "type": "secondary",
-         "size": "sm",
-         "state": "default",
-         "icon-only": "false"
-        },
-        "hidden": true
        }
       ]
      }

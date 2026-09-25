@@ -62,7 +62,7 @@
        {
         "name": "comp-intestazione-fascia",
         "type": "INSTANCE",
-        "main": "comp-intestazione-fascia / alignment=center, type=full, title-level=h2",
+        "main": "comp-intestazione-fascia / alignment=center, title-level=h2",
         "props": {
          "section-caption": "persone di poste",
          "has-separator": true,
@@ -71,7 +71,6 @@
          "section-title": "Le storie di chi ogni giorno contribuisce a realizzare la nostra",
          "has-title": true,
          "alignment": "center",
-         "type": "full",
          "title-level": "h2"
         }
        }

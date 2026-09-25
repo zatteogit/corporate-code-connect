@@ -28,7 +28,7 @@
     "type": "INSTANCE",
     "main": ".atom-intro-boxed-element / breakpoint=lg, has-img=true, bg-color=alt",
     "props": {
-     "has-breadcrumbs": true,
+     "has-breadcrumbs": false,
      "is-carousel": false,
      "has-abstract": false,
      "breakpoint": "lg",

@@ -15,9 +15,6 @@
    "variantOptions": [
     "4:5",
     "2:3",
-    "4:3",
-    "1:1",
-    "16:9",
     "9:10"
    ]
   },
@@ -36,11 +33,6 @@
   "img-ratio=2:3, content=minimal",
   "img-ratio=4:5, content=default",
   "img-ratio=4:5, content=minimal",
-  "img-ratio=1:1, content=default",
-  "img-ratio=1:1, content=minimal",
-  "img-ratio=16:9, content=default",
-  "img-ratio=16:9, content=minimal",
-  "img-ratio=4:3, content=minimal",
   "img-ratio=9:10, content=default",
   "img-ratio=9:10, content=minimal"
  ],

@@ -5,30 +5,20 @@
 // Il pannello giallo con il bollino è il `section.section-module.module-display.concept-photo.module-overlay`
 // del kit con `data-pi-overlay="primary-accent" data-bs-theme="light"` (la CODA 4.14 lo dava senza àncora: falso).
 // Titolo in `col-md-5 col-xxl-4` (`.module-heading.px-3`, `h2.heading.fw-medium`), foto in `col-md-7 col-xxl-8`,
-// bollino in `.rack-module.mode-center` dal template di `.atom-badge`. Titolo e bollino si leggono dalla
-// `.atom-visual-accent-element` annidata (`Text`, `has-badge`).
+// bollino in `.rack-module.mode-center` (`box-rack` tondo da 168 con icona, `span.h4` e `a.stretched-link`).
+// Le varianti `breakpoint` sono le sei tele della fascia 08 di foglia-customerexp: il responsive lo fa il CSS.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
-// `Property 1` esclusa: ha la sola opzione `Default`, nessuna classe.
-
-// Le proprietà sono della .atom-visual-accent-element, non di questo modulo. `breakpoint` dell'elemento non si
-// legge (lo fa il CSS); `has-CTA` nemmeno: il `module-display` del kit non ha CTA, e il bottone non entra.
-const PROP_TESTO = 'Text'
-const PROP_BADGE = 'has-badge'
-
-const el = instance.findInstance('.atom-visual-accent-element')
-const ok = el && el.type === 'INSTANCE'
-const titolo = ok ? el.getPropertyValue(PROP_TESTO) : ''
-const vero = (v: unknown) => v === true || v === 'true'
-const conBadge = ok ? vero(el.getPropertyValue(PROP_BADGE)) : false
-
-const bd = ok ? el.findInstance('.atom-badge') : null
-const badge = bd && bd.type === 'INSTANCE' ? bd.executeTemplate().example : ''
+// `breakpoint`: una variante per tela, nessuna classe (il responsive lo fa il CSS del kit).
+const bp = instance.getEnum('breakpoint', { xs: '', sm: '', md: '', lg: '', xl: '', xxl: '' })
+const title = instance.getString('title')
+const label = instance.getString('label')
+const link = instance.getString('link')
 
 export default {
-  example: figma.code`<section class="section section-module module-display concept-photo module-overlay" data-pi-overlay="primary-accent" data-bs-theme="light">
+  example: figma.code`<section class="section section-module module-display concept-photo module-overlay${bp}" data-pi-overlay="primary-accent" data-bs-theme="light">
   <div class="section-wrap">
     <div class="container">
       <div class="row">
@@ -38,7 +28,7 @@ export default {
               <div class="row">
                 <div class="col-12">
                   <div class="module-heading px-3">
-                    <h2 class="heading fw-medium">${typeof titolo === 'string' ? titolo : ''}</h2>
+                    <h2 class="heading fw-medium">${title}</h2>
                   </div>
                 </div>
               </div>
@@ -56,14 +46,26 @@ export default {
               </picture>
             </div>
           </div>
-        </div>${conBadge ? figma.code`
+        </div>
         <div class="col-12 position-relative">
           <div class="rack-module mode-center">
             <div class="rack-wrap">
-              ${badge}
+              <div class="box-rack d-inline-flex rounded-circle shadow" style="width: 168px; height: 168px;">
+                <div class="box-wrap d-flex flex-column align-items-center justify-content-center gap-1" style="aspect-ratio: 1/1;">
+                  <div class="box-wrap d-flex align-items-center flex-shrink-0">
+                    <img class="img-fluid" alt="${label}" src="/dist/assets/core/images/generic/icon-pilastri-green.svg" style="width: 3rem; height: 3rem;">
+                  </div>
+                  <div class="box-wrap d-flex align-items-center">
+                    <span class="h4 m-0 text-center text_neutral_40">${label}</span>
+                  </div>
+                  <div class="box-wrap d-flex align-items-center flex-shrink-0">
+                    <a href="#" class="stretched-link" title="${label}">${link}</a>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>` : ''}
+        </div>
       </div>
     </div>
   </div>

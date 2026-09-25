@@ -51,7 +51,7 @@
    {
     "name": "comp-intestazione-fascia",
     "type": "INSTANCE",
-    "main": "comp-intestazione-fascia / alignment=left, type=full, title-level=h2",
+    "main": "comp-intestazione-fascia / alignment=left, title-level=h2",
     "props": {
      "section-caption": "Caption",
      "has-separator": true,
@@ -60,7 +60,6 @@
      "section-title": "Lorem ipsum dolet",
      "has-title": true,
      "alignment": "left",
-     "type": "full",
      "title-level": "h2"
     },
     "refs": {

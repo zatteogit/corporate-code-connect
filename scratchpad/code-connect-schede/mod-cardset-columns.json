@@ -79,7 +79,7 @@
        {
         "name": "comp-intestazione-fascia",
         "type": "INSTANCE",
-        "main": "comp-intestazione-fascia / alignment=left, type=full, title-level=h2",
+        "main": "comp-intestazione-fascia / alignment=left, title-level=h2",
         "props": {
          "section-caption": "Caption",
          "has-separator": true,
@@ -88,7 +88,6 @@
          "section-title": "Lorem ipsum dolet",
          "has-title": true,
          "alignment": "left",
-         "type": "full",
          "title-level": "h2"
         }
        }
@@ -105,16 +104,15 @@
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, title-level=h3",
           "props": {
-           "has-caption": true,
            "section-caption": "Caption",
-           "has-sub": false,
-           "has-separator": true,
            "section-title": "Titolo sezione",
+           "has-separator": false,
+           "has-caption": false,
            "has-title": true,
+           "has-sub": false,
            "alignment": "left",
-           "type": "mini",
            "title-level": "h3"
           }
          },
@@ -182,16 +180,15 @@
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, title-level=h3",
           "props": {
-           "has-caption": true,
            "section-caption": "Caption",
-           "has-sub": false,
-           "has-separator": true,
            "section-title": "Lorem ipsum dolet",
+           "has-separator": false,
+           "has-caption": false,
            "has-title": true,
+           "has-sub": false,
            "alignment": "left",
-           "type": "mini",
            "title-level": "h3"
           }
          },
@@ -259,16 +256,15 @@
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, title-level=h3",
           "props": {
-           "has-caption": true,
            "section-caption": "Caption",
-           "has-sub": false,
-           "has-separator": true,
            "section-title": "Lorem ipsum dolet",
+           "has-separator": false,
+           "has-caption": false,
            "has-title": true,
+           "has-sub": false,
            "alignment": "left",
-           "type": "mini",
            "title-level": "h3"
           }
          },
@@ -337,16 +333,15 @@
          {
           "name": "comp-intestazione-fascia",
           "type": "INSTANCE",
-          "main": "comp-intestazione-fascia / alignment=left, type=mini, title-level=h3",
+          "main": "comp-intestazione-fascia / alignment=left, title-level=h3",
           "props": {
-           "has-caption": true,
            "section-caption": "Caption",
-           "has-sub": false,
-           "has-separator": true,
            "section-title": "Lorem ipsum dolet",
+           "has-separator": false,
+           "has-caption": false,
            "has-title": true,
+           "has-sub": false,
            "alignment": "left",
-           "type": "mini",
            "title-level": "h3"
           }
          },

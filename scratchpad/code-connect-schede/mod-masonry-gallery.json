@@ -55,7 +55,7 @@
      {
       "name": "comp-intestazione-fascia",
       "type": "INSTANCE",
-      "main": "comp-intestazione-fascia / alignment=center, type=full, title-level=h2",
+      "main": "comp-intestazione-fascia / alignment=center, title-level=h2",
       "props": {
        "section-caption": "Caption",
        "has-separator": true,
@@ -64,7 +64,6 @@
        "section-title": "Lorem ipsum dolet",
        "has-title": true,
        "alignment": "center",
-       "type": "full",
        "title-level": "h2"
       }
      }
@@ -82,52 +81,24 @@
       },
       "children": [
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (16:9)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=4:5, content=default",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "4:5",
-         "content": "default"
-        }
+        "main": ".atom-16_9img-placeholder"
        },
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (16:9)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=1:1, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "1:1",
-         "content": "minimal"
-        }
+        "main": ".atom-16_9img-placeholder"
        },
        {
-        "name": ".atom-16_9img-placeholder",
+        "name": "img.img-fluid.rounded-3 (16:9)",
         "type": "INSTANCE",
-        "main": ".atom-16_9img-placeholder",
-        "hidden": true
+        "main": ".atom-16_9img-placeholder"
        },
        {
-        "name": ".atom-16_9img-placeholder",
+        "name": "img.img-fluid.rounded-3 (3:4)",
         "type": "INSTANCE",
-        "main": ".atom-16_9img-placeholder",
-        "hidden": true
-       },
-       {
-        "name": ".atom-16_9img-placeholder",
-        "type": "INSTANCE",
-        "main": ".atom-16_9img-placeholder",
-        "hidden": true
-       },
-       {
-        "name": "comp-card-portrait",
-        "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=16:9, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "16:9",
-         "content": "minimal"
-        }
+        "main": ".atom-4_3img-placeholder"
        }
       ]
      },
@@ -139,46 +110,19 @@
       },
       "children": [
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (4:3)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=2:3, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "2:3",
-         "content": "minimal"
-        }
+        "main": ".atom-4_3img-placeholder"
        },
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (4:3)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=4:3, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "4:3",
-         "content": "minimal"
-        }
+        "main": ".atom-4_3img-placeholder"
        },
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (16:9)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=4:5, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "4:5",
-         "content": "minimal"
-        }
-       },
-       {
-        "name": ".atom-1_1img-placeholder",
-        "type": "INSTANCE",
-        "main": ".atom-1_1img-placeholder",
-        "hidden": true
-       },
-       {
-        "name": ".atom-1_1img-placeholder",
-        "type": "INSTANCE",
-        "main": ".atom-1_1img-placeholder",
-        "hidden": true
+        "main": ".atom-16_9img-placeholder"
        }
       ]
      },
@@ -190,52 +134,19 @@
       },
       "children": [
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (3:4)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=16:9, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "16:9",
-         "content": "minimal"
-        }
+        "main": ".atom-4_3img-placeholder"
        },
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (3:4)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=4:5, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "4:5",
-         "content": "minimal"
-        }
+        "main": ".atom-4_3img-placeholder"
        },
        {
-        "name": "comp-card-portrait",
+        "name": "img.img-fluid.rounded-3 (1:1)",
         "type": "INSTANCE",
-        "main": "comp-card-portrait / img-ratio=1:1, content=minimal",
-        "props": {
-         "has-top-cta": false,
-         "img-ratio": "1:1",
-         "content": "minimal"
-        }
-       },
-       {
-        "name": ".atom-16_9img-placeholder",
-        "type": "INSTANCE",
-        "main": ".atom-16_9img-placeholder",
-        "hidden": true
-       },
-       {
-        "name": ".atom-1_1img-placeholder",
-        "type": "INSTANCE",
-        "main": ".atom-1_1img-placeholder",
-        "hidden": true
-       },
-       {
-        "name": ".atom-16_9img-placeholder",
-        "type": "INSTANCE",
-        "main": ".atom-16_9img-placeholder",
-        "hidden": true
+        "main": ".atom-1_1img-placeholder"
        }
       ]
      }

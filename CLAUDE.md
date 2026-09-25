@@ -1326,6 +1326,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   dell'istanza connessa: `findConnectedInstances(…, { traverseInstances: true })` → `executeTemplate().example` →
   `#001b-arrow-forward-m`. `findLayers` sui TEXT invece funziona. Si verifica sul render vero
   (`get_code_connect_map` su un nodo), non col `parse` né col collaudo delle proprietà.
+- **Prima lo scioglimento, poi il rastrello, e il rastrello per ultimo.** Sciogliere i `HUG` su un telaio con testi
+  congelati *fissa* le altezze sbagliate (`comunicati @1280` da 2292 a 2445); il rastrello dopo le riporta giuste.
+- **Una composizione già collaudata diventa un componente clonandola, non ridisegnandola.** `mod-visual-accent` è
+  nato dalle sei fasce 08 di `foglia-customerexp`: `clone()` → `createComponentFromNode` → dentro il set → larghezza
+  `FIXED` alla tela (il set in verticale le stira a `FILL`) → modo `Responsive` appuntato. Confronto figlio per figlio:
+  zero scarti. E un clone di variante si ricabla **dopo** averlo rimesso nel set: fuori, `componentPropertyReferences`
+  solleva «Could not find a component property» e annulla lo script.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
