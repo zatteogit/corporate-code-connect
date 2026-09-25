@@ -1,0 +1,58 @@
+[
+ {
+  "nome": "calendario-finanziario",
+  "url": "https://www.posteitaliane.it/it/investitori/calendario-finanziario",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4250.3438,
+  "header": 0,
+  "main": 3449.0156,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 370.2969
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 3046.7188
+   }
+  ]
+ },
+ {
+  "nome": "calendario-finanziario",
+  "url": "https://www.posteitaliane.it/it/investitori/calendario-finanziario",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3545.5156,
+  "header": 0,
+  "main": 3002.7188,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2500.7188
+   }
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+intro-s	https://www.media.poste.it/31eb4433-02e7-410f-ac33-08758463baf3/sm/webp/corpmoduleintrophoto-s-progettopolisevento@2x
+intro-m	https://www.media.poste.it/31eb4433-02e7-410f-ac33-08758463baf3/md/webp/corpmoduleintrophoto-m-progettopolisevento@2x
+intro-l	https://www.media.poste.it/31eb4433-02e7-410f-ac33-08758463baf3/lg/webp/corpmoduleintrophoto-l-progettopolisevento@2x
+card-0	https://www.media.poste.it/499d3541-7fbe-4e6a-a95f-34e318ea5460/lg/webp/cropcardsimplereacrive-sportellounico@2x
+card-1	https://www.media.poste.it/a0fb5b4b-4acd-46af-8f9b-d5e42fc1601e/lg/webp/cropcardsimplereacrive-spaziitalia@2x
+card-2	https://www.media.poste.it/823f6691-79cf-4bca-b518-fff80b524464/lg/webp/cropcardsimplereacrive-tgpostemattarella@2x
+card-3	https://www.media.poste.it/7bab3e2c-5322-4aae-8eba-e023b5400356/lg/webp/cropcardsimplereacrive-tgpostedelfante@2x
+card-4	https://www.media.poste.it/03fc7630-ee1e-437a-842b-b638cd516c4e/lg/webp/cropcardsimplereacrive-tgpostelasco@2x
+sdg	https://www.media.poste.it/ab4c71e5-d51e-49c6-9b1a-16732042b212/lg/webp/immagine-libera1@2x

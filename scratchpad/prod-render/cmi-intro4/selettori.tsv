@@ -1,0 +1,10 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	font-size	font-weight	line-height	margin	padding	letter-spacing
+comunicati-indice	375	main > section:nth-of-type(1) .module-heading > *	0	h2	heading	351	36.4063	12	128	Comunicati Stampa	28px	700	36.4px	0px 0px 8px	0px	normal
+comunicati-indice	375	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	351	52.375	12	180.4063	Le comunicazioni ufficiali di Poste Italiane	18px	400	25.2px	16px 0px 0px	0px	normal
+comunicati-indice	375	main > section:nth-of-type(1) img	0	img		374.9844	201.5156	0	264.7813		16px	400	24px	0px	0px	normal
+comunicati-indice	744	main > section:nth-of-type(1) .module-heading > *	0	h2	heading	516	36.4063	114	128	Comunicati Stampa	28px	700	36.4px	0px 0px 8px	0px	normal
+comunicati-indice	744	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	516	26.1875	114	180.4063	Le comunicazioni ufficiali di Poste Italiane	18px	400	25.2px	16px 0px 0px	0px	normal
+comunicati-indice	744	main > section:nth-of-type(1) img	0	img		539.9844	290.1875	102	238.5938		16px	400	24px	0px 0px 32px	0px	normal
+comunicati-indice	1024	main > section:nth-of-type(1) .module-heading > *	0	h2	heading	295.9844	83.1875	44	196	Comunicati Stampa	32px	700	41.6px	0px 0px 8px	0px	normal
+comunicati-indice	1024	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	295.9844	52.375	44	295.1875	Le comunicazioni ufficiali di Poste Italiane	18px	400	25.2px	16px 0px 0px	0px	normal
+comunicati-indice	1024	main > section:nth-of-type(1) img	0	img		912	390	351.9844	140		16px	400	24px	0px	0px	normal

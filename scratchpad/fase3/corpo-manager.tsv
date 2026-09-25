@@ -1,0 +1,115 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-manager	375	light	0	main > section.section:not(.section-module)	0	section	375	1253.8125	0	472.1094	
+foglia-manager	375	light	0	.row.flex-lg-row-reverse	0	row flex-lg-row-reverse gx-lg-6	375	1253.8125	0	472.1094	
+foglia-manager	375	light	0	.col-lg-4	0	col col-12 col-lg-4	375	63	0	472.1094	
+foglia-manager	375	light	0	.col-lg-4	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	375	72	0	1781.9219	
+foglia-manager	375	light	0	.col-lg-4	2	col-12 col-md-6 col-lg-4 col-xl-5	375	212.7969	0	1877.9219	
+foglia-manager	375	light	0	.col-lg-4	3	col-12 col-md-6 col-lg-4	375	92.7969	0	2114.7188	
+foglia-manager	375	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	351	39	12	472.1094	
+foglia-manager	375	light	0	.contextual-object	0	contextual-object contextual-share	351	39	12	472.1094	
+foglia-manager	375	light	0	.contextual-object	1	contextual-object d-none d-lg-block	0	0	0	0	
+foglia-manager	375	light	0	.col-lg-8	0	col col-lg-8	375	1190.8125	0	535.1094	
+foglia-manager	375	light	0	.col-lg-8 > .section	0	section	351	1158.8125	12	535.1094	
+foglia-manager	375	light	0	.content.lead	0	content lead	351	304	12	535.1094	
+foglia-manager	375	light	0	.content	0	content mt-3	351	26.1875	12	180.4063	
+foglia-manager	375	light	0	.content	1	content lead	351	304	12	535.1094	
+foglia-manager	375	light	0	.content	2	content	351	478.5625	12	863.1094	
+foglia-manager	375	light	0	.content	3	content	351	312.25	12	1365.6719	
+foglia-manager	375	light	0	figure.text-start	0	text-start	351	312.25	12	1365.6719	
+foglia-manager	375	light	0	blockquote.blockquote	0	blockquote	303	270	60	1365.6719	
+foglia-manager	375	light	0	.blockquote-footer	0	blockquote-footer	303	26.25	60	1651.6719	
+foglia-manager	744	light	0	main > section.section:not(.section-module)	0	section	744	928.6875	0	616.7813	
+foglia-manager	744	light	0	.row.flex-lg-row-reverse	0	row flex-lg-row-reverse gx-lg-6	540	928.6875	102	616.7813	
+foglia-manager	744	light	0	.col-lg-4	0	col col-12 col-lg-4	540	63	102	616.7813	
+foglia-manager	744	light	0	.col-lg-4	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	540	72	102	1601.4688	
+foglia-manager	744	light	0	.col-lg-4	2	col-12 col-md-6 col-lg-4 col-xl-5	540	188.7969	102	1697.4688	
+foglia-manager	744	light	0	.col-lg-4	3	col-12 col-md-6 col-lg-4	540	92.7969	102	1910.2656	
+foglia-manager	744	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	516	39	114	616.7813	
+foglia-manager	744	light	0	.contextual-object	0	contextual-object contextual-share	516	39	114	616.7813	
+foglia-manager	744	light	0	.contextual-object	1	contextual-object d-none d-lg-block	0	0	0	0	
+foglia-manager	744	light	0	.col-lg-8	0	col col-lg-8	540	865.6875	102	679.7813	
+foglia-manager	744	light	0	.col-lg-8 > .section	0	section	516	833.6875	114	679.7813	
+foglia-manager	744	light	0	.content.lead	0	content lead	516	220	114	679.7813	
+foglia-manager	744	light	0	.content	0	content mt-3	516	26.1875	114	236.4063	
+foglia-manager	744	light	0	.content	1	content lead	516	220	114	679.7813	
+foglia-manager	744	light	0	.content	2	content	516	327.4375	114	923.7813	
+foglia-manager	744	light	0	.content	3	content	516	222.25	114	1275.2188	
+foglia-manager	744	light	0	figure.text-start	0	text-start	516	222.25	114	1275.2188	
+foglia-manager	744	light	0	blockquote.blockquote	0	blockquote	468	180	162	1275.2188	
+foglia-manager	744	light	0	.blockquote-footer	0	blockquote-footer	468	26.25	162	1471.2188	
+foglia-manager	834	light	0	main > section.section:not(.section-module)	0	section	834	779.9375	0	668.7813	
+foglia-manager	834	light	0	.row.flex-lg-row-reverse	0	row flex-lg-row-reverse gx-lg-6	720	779.9375	57	668.7813	
+foglia-manager	834	light	0	.col-lg-4	0	col col-12 col-lg-4	720	87	57	668.7813	
+foglia-manager	834	light	0	.col-lg-4	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	720	80	57	1536.7188	
+foglia-manager	834	light	0	.col-lg-4	2	col-12 col-md-6 col-lg-4 col-xl-5	360	212.7969	57	1656.7188	
+foglia-manager	834	light	0	.col-lg-4	3	col-12 col-md-6 col-lg-4	360	212.7969	417	1656.7188	
+foglia-manager	834	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	696	63	69	668.7813	
+foglia-manager	834	light	0	.contextual-object	0	contextual-object contextual-share	696	63	69	668.7813	
+foglia-manager	834	light	0	.contextual-object	1	contextual-object d-none d-lg-block	0	0	0	0	
+foglia-manager	834	light	0	.col-lg-8	0	col col-lg-8	720	692.9375	57	755.7813	
+foglia-manager	834	light	0	.col-lg-8 > .section	0	section	696	644.9375	69	755.7813	
+foglia-manager	834	light	0	.content.lead	0	content lead	696	192	69	755.7813	
+foglia-manager	834	light	0	.content	0	content mt-3	696	26.1875	69	253.5938	
+foglia-manager	834	light	0	.content	1	content lead	696	192	69	755.7813	
+foglia-manager	834	light	0	.content	2	content	696	226.6875	69	971.7813	
+foglia-manager	834	light	0	.content	3	content	696	162.25	69	1222.4688	
+foglia-manager	834	light	0	figure.text-start	0	text-start	696	162.25	69	1222.4688	
+foglia-manager	834	light	0	blockquote.blockquote	0	blockquote	648	120	117	1222.4688	
+foglia-manager	834	light	0	.blockquote-footer	0	blockquote-footer	648	26.25	117	1358.4688	
+foglia-manager	1024	light	0	main > section.section:not(.section-module)	0	section	1024	773.3125	0	359.7813	
+foglia-manager	1024	light	0	.row.flex-lg-row-reverse	0	row flex-lg-row-reverse gx-lg-6	984	773.3125	20	359.7813	
+foglia-manager	1024	light	0	.col-lg-4	0	col col-12 col-lg-4	328	773.3125	676	359.7813	
+foglia-manager	1024	light	0	.col-lg-4	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	319.9844	196.7969	32	1221.0938	
+foglia-manager	1024	light	0	.col-lg-4	2	col-12 col-md-6 col-lg-4 col-xl-5	319.9844	212.7969	351.9844	1221.0938	
+foglia-manager	1024	light	0	.col-lg-4	3	col-12 col-md-6 col-lg-4	319.9844	212.7969	671.9688	1221.0938	
+foglia-manager	1024	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	280	453	700	359.7813	
+foglia-manager	1024	light	0	.contextual-object	0	contextual-object contextual-share	280	63	700	749.7813	
+foglia-manager	1024	light	0	.contextual-object	1	contextual-object d-none d-lg-block	280	366	700	359.7813	
+foglia-manager	1024	light	0	.col-lg-8	0	col col-lg-8	656	773.3125	20	359.7813	
+foglia-manager	1024	light	0	.col-lg-8 > .section	0	section	608	725.3125	44	359.7813	
+foglia-manager	1024	light	0	.content.lead	0	content lead	608	192	44	359.7813	
+foglia-manager	1024	light	0	.content	0	content mt-3	936	26.1875	44	253.5938	
+foglia-manager	1024	light	0	.content	1	content lead	608	192	44	359.7813	
+foglia-manager	1024	light	0	.content	2	content	608	277.0625	44	575.7813	
+foglia-manager	1024	light	0	.content	3	content	608	192.25	44	876.8438	
+foglia-manager	1024	light	0	figure.text-start	0	text-start	608	192.25	44	876.8438	
+foglia-manager	1024	light	0	blockquote.blockquote	0	blockquote	560	150	92	876.8438	
+foglia-manager	1024	light	0	.blockquote-footer	0	blockquote-footer	560	26.25	92	1042.8438	
+foglia-manager	1280	light	0	main > section.section:not(.section-module)	0	section	1280	692.9375	0	359.7813	
+foglia-manager	1280	light	0	.row.flex-lg-row-reverse	0	row flex-lg-row-reverse gx-lg-6	1164	692.9375	58	359.7813	
+foglia-manager	1280	light	0	.col-lg-4	0	col col-12 col-lg-4	388	692.9375	834	359.7813	
+foglia-manager	1280	light	0	.col-lg-4	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	285	172.7969	70	1140.7188	
+foglia-manager	1280	light	0	.col-lg-4	2	col-12 col-md-6 col-lg-4 col-xl-5	475	188.7969	355	1140.7188	
+foglia-manager	1280	light	0	.col-lg-4	3	col-12 col-md-6 col-lg-4	380	188.7969	830	1140.7188	
+foglia-manager	1280	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	340	528	858	359.7813	
+foglia-manager	1280	light	0	.contextual-object	0	contextual-object contextual-share	340	63	858	824.7813	
+foglia-manager	1280	light	0	.contextual-object	1	contextual-object d-none d-lg-block	340	441	858	359.7813	
+foglia-manager	1280	light	0	.col-lg-8	0	col col-lg-8	776	692.9375	58	359.7813	
+foglia-manager	1280	light	0	.col-lg-8 > .section	0	section	728	644.9375	82	359.7813	
+foglia-manager	1280	light	0	.content.lead	0	content lead	728	192	82	359.7813	
+foglia-manager	1280	light	0	.content	0	content mt-3	1116	26.1875	82	253.5938	
+foglia-manager	1280	light	0	.content	1	content lead	728	192	82	359.7813	
+foglia-manager	1280	light	0	.content	2	content	728	226.6875	82	575.7813	
+foglia-manager	1280	light	0	.content	3	content	728	162.25	82	826.4688	
+foglia-manager	1280	light	0	figure.text-start	0	text-start	728	162.25	82	826.4688	
+foglia-manager	1280	light	0	blockquote.blockquote	0	blockquote	680	120	130	826.4688	
+foglia-manager	1280	light	0	.blockquote-footer	0	blockquote-footer	680	26.25	130	962.4688	
+foglia-manager	1920	light	0	main > section.section:not(.section-module)	0	section	1920	627	0	359.7813	
+foglia-manager	1920	light	0	.row.flex-lg-row-reverse	0	row flex-lg-row-reverse gx-lg-6	1344	627	288	359.7813	
+foglia-manager	1920	light	0	.col-lg-4	0	col col-12 col-lg-4	448	627	1184	359.7813	
+foglia-manager	1920	light	0	.col-lg-4	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	330	172.7969	300	1074.7813	
+foglia-manager	1920	light	0	.col-lg-4	2	col-12 col-md-6 col-lg-4 col-xl-5	550	188.7969	630	1074.7813	
+foglia-manager	1920	light	0	.col-lg-4	3	col-12 col-md-6 col-lg-4	440	188.7969	1180	1074.7813	
+foglia-manager	1920	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	400	603	1208	359.7813	
+foglia-manager	1920	light	0	.contextual-object	0	contextual-object contextual-share	400	63	1208	899.7813	
+foglia-manager	1920	light	0	.contextual-object	1	contextual-object d-none d-lg-block	400	516	1208	359.7813	
+foglia-manager	1920	light	0	.col-lg-8	0	col col-lg-8	896	627	288	359.7813	
+foglia-manager	1920	light	0	.col-lg-8 > .section	0	section	848	561.75	312	359.7813	
+foglia-manager	1920	light	0	.content.lead	0	content lead	848	164	312	359.7813	
+foglia-manager	1920	light	0	.content	0	content mt-3	1296	26.1875	312	253.5938	
+foglia-manager	1920	light	0	.content	1	content lead	848	164	312	359.7813	
+foglia-manager	1920	light	0	.content	2	content	848	201.5	312	547.7813	
+foglia-manager	1920	light	0	.content	3	content	848	132.25	312	773.2813	
+foglia-manager	1920	light	0	figure.text-start	0	text-start	848	132.25	312	773.2813	
+foglia-manager	1920	light	0	blockquote.blockquote	0	blockquote	800	90	360	773.2813	
+foglia-manager	1920	light	0	.blockquote-footer	0	blockquote-footer	800	26.25	360	879.2813	

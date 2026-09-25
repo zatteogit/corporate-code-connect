@@ -1,0 +1,5 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	background-color	color	opacity	left	width
+carriere	1024	main > section:nth-of-type(4) .module-wrap::before	0	div	module-wrap pb-5 pb-md-0	424	400	20	1749.4063		rgb(255, 255, 255)	rgb(26, 28, 30)	0.7	-24px	424px
+carriere	1024	main > section:first-of-type .module-wrap::before	0	div	module-wrap pb-5 py-md-5	424	470	20	108		rgb(255, 255, 255)	rgb(26, 28, 30)	0.7	-24px	424px
+carriere	1024	main > section:nth-of-type(4) h2.carousel-text-heading	0	h2	carousel-text-heading	344	36.4063	60	1843.8281	Persone di Poste	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	1	auto	344px
+carriere	1024	main > section:nth-of-type(4) .content span	0	span	fs-9 fw-medium	311.7344	102.5625	60	1897.2344	Entra a far parte della squadra di Poste Italiane. Creatività, intraprendenza, passione e curiosità le qualità vincenti.	rgba(0, 0, 0, 0)	rgb(70, 71, 74)	1	auto	auto

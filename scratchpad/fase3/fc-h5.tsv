@@ -1,0 +1,16 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-weight	font-size	line-height	font-family	letter-spacing	text-transform	errore
+foglia-comunicati	1280	light	0	.content.fs-base h3	0	h5 text-uppercase	926	20.7969	177	2460.1563	600	16px	20.8px	Inter, sans-serif	0.048px	uppercase	
+foglia-comunicati	1280	light	0	.content.fs-base h3	1	h5 text-uppercase	926	36.7969	177	2548.9531	600	16px	20.8px	Inter, sans-serif	0.048px	uppercase	
+foglia-comunicati	1280	light	0	.content.fs-base h3	2	h5 text-uppercase	926	36.7969	177	2677.75	600	16px	20.8px	Inter, sans-serif	0.048px	uppercase	
+foglia-comunicati	1280	light	0	.content.fs-base h3	3	h5 text-uppercase	926	36.7969	177	2782.5469	600	16px	20.8px	Inter, sans-serif	0.048px	uppercase	
+foglia-comunicati	1280	light	0	.content.fs-base h3	4	h5 text-uppercase	926	36.7969	177	2987.3438	600	16px	20.8px	Inter, sans-serif	0.048px	uppercase	
+foglia-comunicati	1280	light	0	.content-heading h2.h5	0	h5	926	20.7969	177	2187.1094	600	16px	20.8px	Inter, sans-serif	normal	none	
+foglia-comunicati	1280	light	0	.figure-extra li	0		1116	21.6875	82	1984.6719	400	14px	21.7px	Inter, sans-serif	0.042px	none	
+foglia-comunicati	1280	light	0	.figure-extra li	1		1116	65.0625	82	2006.3594	400	14px	21.7px	Inter, sans-serif	0.042px	none	
+foglia-comunicati	1280	light	0	.figure-extra li	2		1116	21.6875	82	2071.4219	400	14px	21.7px	Inter, sans-serif	0.042px	none	
+foglia-comunicati	1280	light	0	.content.fs-base li	0		902	56	201	3088.1406	400	16px	24px	Inter, sans-serif	0.048px	none	
+foglia-comunicati	1280	light	0	.content.fs-base li	1		902	32	201	3144.1406	400	16px	24px	Inter, sans-serif	0.048px	none	
+foglia-comunicati	1280	light	0	.content.fs-base li	2		902	32	201	3176.1406	400	16px	24px	Inter, sans-serif	0.048px	none	
+foglia-comunicati	1280	light	0	.content.fs-base li	3		902	56	201	3208.1406	400	16px	24px	Inter, sans-serif	0.048px	none	
+foglia-comunicati	1280	light	0	.content.fs-base li	4		902	32	201	3264.1406	400	16px	24px	Inter, sans-serif	0.048px	none	
+foglia-comunicati	1280	light	0	.content.fs-base li	5		902	32	201	3296.1406	400	16px	24px	Inter, sans-serif	0.048px	none	

@@ -1,0 +1,30 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@currentSrc	@data-pi-overlay
+media	1024	main > section .content-heading	0	div	content-heading separator text-center	936	60.4063	44	626	Comunicati Stampa		
+media	1024	main > section .content-heading	1	div	content-heading separator	456	64.4063	524	1731.9375	Media Galley		
+media	1024	main > section .swiper	0	div	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden	984	467	20	686.4063	18 Set 2026 19:15 Price sensitivePoste Italiane S.p.A. comunica la variazione del capitale sociale a seguito dell’esecuzione dell’aumento di		
+media	1024	main > section .card	0	div	card equalizeHeightCard-moduli-it-lista-comunicati-homepage	296	419	44	710.4063	18 Set 2026 19:15 Price sensitivePoste Italiane S.p.A. comunica la variazione del capitale sociale a seguito dell’esecuzione dell’aumento di		
+media	1024	main > section .card	1	div	card equalizeHeightCard-moduli-it-lista-comunicati-homepage	296	419	364	710.4063	15 Set 2026 18:30 Price sensitiveRisultati definitivi dell’Offerta Scopri di più Scarica PDF		
+media	1024	main > section .card	2	div	card equalizeHeightCard-moduli-it-lista-comunicati-homepage	296	419	684	710.4063	11 Set 2026 19:40 Price sensitiveRisultati provvisori dell'Offerta: Poste Italiane S.p.A. conclude il periodo di adesione all'offerta sulle 		
+media	1024	main > section .card	3	div	card equalizeHeightCard-moduli-it-lista-comunicati-homepage	296	419	1004	710.4063	07 Set 2026 22:15 Price sensitiveIncremento del corrispettivo dell’Offerta Pubblica di Acquisto e Scambio volontaria totalitaria promossa da		
+media	1024	main > section .card	4	div	card equalizeHeightCard-moduli-it-lista-comunicati-homepage	296	419	1324	710.4063	31 Ago 2026 21:00 Price sensitivePoste Italiane: informativa sull’acquisto di azioni proprie nel periodo 25 agosto - 31 agosto 2026 e chiusu		
+media	1024	main > section .card	5	div	card equalizeHeightCard-moduli-it-lista-comunicati-homepage	296	419	1644	710.4063	24 Ago 2026 21:00 Price sensitivePoste Italiane: informativa sull’acquisto di azioni proprie nel periodo 18 agosto - 24 agosto 2026 Scopri d		
+media	1024	main > section .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-content-between row-gap-4 position-relativ	936	46	44	1157.4063	Vai ai comunicati Slide precendente Slide successiva		
+media	1024	main > section:first-of-type h1	0	h1	heading h2	376	41.5938	44	172	Media		
+media	1024	main > section:first-of-type .content	0	div	content mt-3	376	52.375	44	229.5938	Le informazioni dal mondo Poste Italiane		
+media	1024	main > section:first-of-type .btn										
+media	1024	main > section .module-wrap h2										
+media	1024	main > section .row > *	0	div	col-md-5 col-xxl-4	400	406	32	140	MediaLe informazioni dal mondo Poste Italiane		
+media	1024	main > section .row > *	1	div	col-12	400	109.9688	32	172	MediaLe informazioni dal mondo Poste Italiane		
+media	1024	main > section .row > *	2	div	col-md-7 col-xxl-8	560	406	432	140			
+media	1024	main > section .row > *	3	div	col-12 col-lg-12	960	60.4063	32	626	Comunicati Stampa		
+media	1024	main > section .row > *	4	div	col-12 col-lg-12	960	493	32	710.4063	18 Set 2026 19:15 Price sensitivePoste Italiane S.p.A. comunica la variazione del capitale sociale a seguito dell’esecuzione dell’aumento di		
+media	1024	main > section .row > *	5	div	col-12 col-md-6	512	400	0	1251.4063	TG Poste Scopri di più		
+media	1024	main > section .row > *	6	div	col-12 col-md-6	512	400	512	1251.4063	Dicono di noi Scopri di più		
+media	1024	main > section .row > *	7	div	col-12 col-lg-6 d-none d-lg-flex flex-column justify-content-center	480	256.6719	32	1699.4063			
+media	1024	main > section .row > *	8	div	col-12 col-lg-6 d-flex flex-column justify-content-center	480	256.6719	512	1699.4063	Media GalleyLa raccolta dei contributi multimediali ufficiali.Scopri di più		
+media	1024	main > section .row > *	9	div	col-12	480	64.4063	512	1731.9375	Media Galley		
+media	1024	main > section .row > *	10	div	col-12 d-lg-none	0	0	0	0			
+media	1024	main > section .row > *	11	div	col-12	480	41.1875	512	1820.3438	La raccolta dei contributi multimediali ufficiali.		
+media	1024	main img	0	img		2000	470	-488	108		https://www.media.poste.it/2f41cdf2-bfa3-4cb8-b522-f99439a317d5/lg/webp/corpmoduleintrophoto-l-mediahome@2x	
+media	1024	main img	1	img	img-fluid rounded-3	456	256.6719	44	1699.4063		https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x	
+media	1024	main img	2	img	img-fluid rounded-3	0	0	0	0		https://www.media.poste.it/a0e61e50-520c-450a-b7a4-98c60b0a5d66/lg/webp/corpcardsimplereactive-mediagallery@2x	

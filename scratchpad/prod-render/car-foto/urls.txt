@@ -1,0 +1,14 @@
+intro-l https://www.media.poste.it/9ec0a808-1e57-48bb-8a56-c8fa09d3b15c/lg/webp/corpmoduleintrophoto-l-carriere@2x
+intro-m https://www.media.poste.it/9ec0a808-1e57-48bb-8a56-c8fa09d3b15c/md/webp/corpmoduleintrophoto-m-carriere@2x
+intro-s https://www.media.poste.it/9ec0a808-1e57-48bb-8a56-c8fa09d3b15c/sm/webp/corpmoduleintrophoto-s-carriere@2x
+display-l https://www.media.poste.it/5ae6b357-ab90-47d3-8085-81d966f1196b/lg/webp/corpmoduledisplay-l-personediposte@2x
+display-m https://www.media.poste.it/5ae6b357-ab90-47d3-8085-81d966f1196b/md/webp/corpmoduledisplay-m-personediposte@2x
+display-s https://www.media.poste.it/5ae6b357-ab90-47d3-8085-81d966f1196b/sm/webp/corpmoduledisplay-s-personediposte@2x
+c1-perchescegliereposte https://www.media.poste.it/73358dad-55d5-483a-93ef-72ae88ad0965/lg/webp/corpcardsimplereactive-perchescegliereposte@2x
+c2-valorizziamolepersone https://www.media.poste.it/18e33238-7fbd-4018-9da0-c7dabef7f787/lg/webp/corpcardsimplereactive-valorizziamolepersone@2x
+c3-topemployer https://www.media.poste.it/ca85210a-2ce7-4130-9e77-07e214ecbcb0/lg/webp/corpcardsimplereactive-topemployer@2x
+c4-topcompanies https://www.media.poste.it/9e60e3f2-6351-45b9-88ed-0029455db616/lg/webp/corpcardsimplereactive-topemployer2026@2x
+c5-dyslexia https://www.media.poste.it/7d8ffcee-0dc4-44b2-a3fe-280215fc9cc5/lg/webp/corpcardsimplereactive-dislexiafiendly-company@2x
+c6-posizioniaperte https://www.media.poste.it/6326559c-9c03-4a01-8060-6922b736f787/lg/webp/corpcardsimplereactive-posizioniaperte@2x
+c7-candidaturaspontanea https://www.media.poste.it/bd0f65a2-d854-4680-a6b5-7e299ac7151b/lg/webp/corpcardsimplereactive-candidaturaspontanea@2x
+c8-comecandidarti https://www.media.poste.it/12e82c4d-9931-403f-86b7-43666b12ca9f/lg/webp/corpcardsimplereactive-lavoraconnoi-comecandidarti@2x

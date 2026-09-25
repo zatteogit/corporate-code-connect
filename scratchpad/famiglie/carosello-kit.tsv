@@ -1,0 +1,40 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	background-color	overflow	errore
+index	360	light	0	.swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	360	231.2031	0	729.8594	24px	24px	12px	rgba(0, 0, 0, 0)	hidden	
+index	360	light	0	.swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	12px	rgba(0, 0, 0, 0)	hidden	
+index	360	light	0	.swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	12px	rgba(0, 0, 0, 0)	hidden	
+index	360	light	0	.swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	12px	rgba(0, 0, 0, 0)	hidden	
+index	360	light	0	.swiper-wrapper	0	swiper-wrapper	336	183.2031	12	753.8594	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-wrapper	1	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-wrapper	2	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-wrapper	3	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	183.2031	12	753.8594	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-slide	1	swiper-slide swiper-slide-next	336	183.2031	372	753.8594	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-slide	2	swiper-slide	336	183.2031	732	753.8594	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-slide	3	swiper-slide	336	183.2031	1092	753.8594	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	360	light	0	.swiper-wrap-controls												nessun elemento
+index	1024	light	0	.swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	231.2031	20	770.7656	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1024	light	0	.swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1024	light	0	.swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1024	light	0	.swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1024	light	0	.swiper-wrapper	0	swiper-wrapper	936	183.2031	44	794.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-wrapper	1	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-wrapper	2	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-wrapper	3	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	183.2031	44	794.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	183.2031	364	794.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	183.2031	684	794.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-slide	3	swiper-slide	296	183.2031	1004	794.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1024	light	0	.swiper-wrap-controls												nessun elemento
+index	1368	light	0	.swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	974	255.2031	197	794.7656	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1368	light	0	.swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1368	light	0	.swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1368	light	0	.swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	24px	24px	24px	rgba(0, 0, 0, 0)	hidden	
+index	1368	light	0	.swiper-wrapper	0	swiper-wrapper	926	207.2031	221	818.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-wrapper	1	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-wrapper	2	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-wrapper	3	swiper-wrapper	0	0	0	0	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	207.2031	221	818.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	207.2031	537.6563	818.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	207.2031	854.3125	818.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-slide	3	swiper-slide	292.6563	207.2031	1170.9688	818.7656	0px	0px	0px	rgba(0, 0, 0, 0)	visible	
+index	1368	light	0	.swiper-wrap-controls												nessun elemento

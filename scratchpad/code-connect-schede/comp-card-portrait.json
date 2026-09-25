@@ -1,0 +1,110 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-card-portrait",
+ "nodeId": "2722:4903",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2722-4903",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-top-cta#17708:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "quote#18420:0": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue sed volutpat eu morbi."
+  },
+  "author#18420:7": {
+   "type": "TEXT",
+   "defaultValue": "Author name"
+  },
+  "img-ratio": {
+   "type": "VARIANT",
+   "defaultValue": "2:3",
+   "variantOptions": [
+    "4:5",
+    "2:3",
+    "9:10"
+   ]
+  },
+  "content": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "minimal",
+    "quote"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "img-ratio=2:3, content=default",
+  "img-ratio=2:3, content=minimal",
+  "img-ratio=4:5, content=default",
+  "img-ratio=4:5, content=minimal",
+  "img-ratio=9:10, content=default",
+  "img-ratio=9:10, content=minimal",
+  "img-ratio=4:5, content=quote",
+  "img-ratio=9:10, content=quote"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "img-ratio=2:3, content=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": ".atom-button",
+      "type": "INSTANCE",
+      "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+      "props": {
+       "label": "Button label",
+       "has-trailing-icon": true,
+       "icon-type": "12918:123343",
+       "show-label": true,
+       "has-leading-icon": false,
+       "type": "link",
+       "size": "default",
+       "state": "default",
+       "icon-only": "false"
+      }
+     },
+     {
+      "name": "text",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "p",
+        "type": "TEXT",
+        "text": "Lorem ipsum Lorem ipsum sum dolor sit amet aliqua.",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": ".atom-button",
+    "type": "INSTANCE",
+    "main": ".atom-button / type=primary, size=default, state=default, icon-only=true",
+    "props": {
+     "has-leading-icon": false,
+     "label": "Button label",
+     "show-label": false,
+     "has-trailing-icon": true,
+     "icon-type": "12918:125947",
+     "type": "primary",
+     "size": "default",
+     "state": "default",
+     "icon-only": "true"
+    },
+    "hidden": true,
+    "refs": {
+     "visible": "has-top-cta"
+    }
+   }
+  ]
+ }
+}

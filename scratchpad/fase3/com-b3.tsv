@@ -1,0 +1,121 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+comunicati	375	light	0	section.mb-3 .col-lg-10	0	col-lg-10 offset-lg-1	375	50	0	589	
+comunicati	375	light	0	.row.gap-6	0	row gap-6	375	1209.875	0	1070	
+comunicati	375	light	0	.row.gap-6 > .col-12	0	col-12	375	857.4688	0	1070	
+comunicati	375	light	0	.row.gap-6 > .col-12	1	col-12	375	304.4063	0	1975.4688	
+comunicati	375	light	0	.row.gap-6 .row.gap-4 > .col-12	0	col-12	375	60.4063	0	1070	
+comunicati	375	light	0	.row.gap-6 .row.gap-4 > .col-12	1	col-12	375	437.5	0	1154.4063	
+comunicati	375	light	0	.row.gap-6 .row.gap-4 > .col-12	2	col-12	375	311.5625	0	1615.9063	
+comunicati	375	light	0	.row.gap-6 .row.gap-4 > .col-12	3	col-12	375	60.4063	0	1975.4688	
+comunicati	375	light	0	.row.gap-6 .row.gap-4 > .col-12	4	col-12	375	220	0	2059.875	
+comunicati	375	light	0	.row.gap-6 .card	0	card shadow-none	351	437.5	12	1154.4063	
+comunicati	375	light	0	.row.gap-6 .card	1	card shadow-none	351	311.5625	12	1615.9063	
+comunicati	375	light	0	.row.gap-6 .card	2	card shadow-none	351	220	12	2059.875	
+comunicati	375	light	0	.row.gap-6 .card-body	0	card-body px-0	351	359.5	12	1154.4063	
+comunicati	375	light	0	.row.gap-6 .card-body	1	card-body px-0	351	233.5625	12	1615.9063	
+comunicati	375	light	0	.row.gap-6 .card-body	2	card-body px-0	351	142	12	2059.875	
+comunicati	375	light	0	.row.gap-6 .card-footer	0	card-footer px-0	351	78	12	1513.9063	
+comunicati	375	light	0	.row.gap-6 .card-footer	1	card-footer px-0	351	78	12	1849.4688	
+comunicati	375	light	0	.row.gap-6 .card-footer	2	card-footer px-0	351	78	12	2201.875	
+comunicati	375	light	0	.row.gap-6 .content-heading	0	content-heading separator	351	60.4063	12	1070	
+comunicati	375	light	0	.row.gap-6 .content-heading	1	content-heading separator	351	60.4063	12	1975.4688	
+comunicati	744	light	0	section.mb-3 .col-lg-10	0	col-lg-10 offset-lg-1	540	50	102	552.5938	
+comunicati	744	light	0	.row.gap-6	0	row gap-6	540	1031.125	102	1033.5938	
+comunicati	744	light	0	.row.gap-6 > .col-12	0	col-12	540	704.7188	102	1033.5938	
+comunicati	744	light	0	.row.gap-6 > .col-12	1	col-12	540	278.4063	102	1786.3125	
+comunicati	744	light	0	.row.gap-6 .row.gap-4 > .col-12	0	col-12	540	60.4063	102	1033.5938	
+comunicati	744	light	0	.row.gap-6 .row.gap-4 > .col-12	1	col-12	540	335.9375	102	1118	
+comunicati	744	light	0	.row.gap-6 .row.gap-4 > .col-12	2	col-12	540	260.375	102	1477.9375	
+comunicati	744	light	0	.row.gap-6 .row.gap-4 > .col-12	3	col-12	540	60.4063	102	1786.3125	
+comunicati	744	light	0	.row.gap-6 .row.gap-4 > .col-12	4	col-12	540	194	102	1870.7188	
+comunicati	744	light	0	.row.gap-6 .card	0	card shadow-none	516	335.9375	114	1118	
+comunicati	744	light	0	.row.gap-6 .card	1	card shadow-none	516	260.375	114	1477.9375	
+comunicati	744	light	0	.row.gap-6 .card	2	card shadow-none	516	194	114	1870.7188	
+comunicati	744	light	0	.row.gap-6 .card-body	0	card-body px-0	516	257.9375	114	1118	
+comunicati	744	light	0	.row.gap-6 .card-body	1	card-body px-0	516	182.375	114	1477.9375	
+comunicati	744	light	0	.row.gap-6 .card-body	2	card-body px-0	516	116	114	1870.7188	
+comunicati	744	light	0	.row.gap-6 .card-footer	0	card-footer px-0	516	78	114	1375.9375	
+comunicati	744	light	0	.row.gap-6 .card-footer	1	card-footer px-0	516	78	114	1660.3125	
+comunicati	744	light	0	.row.gap-6 .card-footer	2	card-footer px-0	516	78	114	1986.7188	
+comunicati	744	light	0	.row.gap-6 .content-heading	0	content-heading separator	516	60.4063	114	1033.5938	
+comunicati	744	light	0	.row.gap-6 .content-heading	1	content-heading separator	516	60.4063	114	1786.3125	
+comunicati	834	light	0	section.mb-3 .col-lg-10	0	col-lg-10 offset-lg-1	720	50	57	626	
+comunicati	834	light	0	.row.gap-6	0	row gap-6	720	1005.9375	57	941	
+comunicati	834	light	0	.row.gap-6 > .col-12	0	col-12	720	679.5313	57	941	
+comunicati	834	light	0	.row.gap-6 > .col-12	1	col-12	720	278.4063	57	1668.5313	
+comunicati	834	light	0	.row.gap-6 .row.gap-4 > .col-12	0	col-12	720	60.4063	57	941	
+comunicati	834	light	0	.row.gap-6 .row.gap-4 > .col-12	1	col-12	720	310.75	57	1025.4063	
+comunicati	834	light	0	.row.gap-6 .row.gap-4 > .col-12	2	col-12	720	260.375	57	1360.1563	
+comunicati	834	light	0	.row.gap-6 .row.gap-4 > .col-12	3	col-12	720	60.4063	57	1668.5313	
+comunicati	834	light	0	.row.gap-6 .row.gap-4 > .col-12	4	col-12	720	194	57	1752.9375	
+comunicati	834	light	0	.row.gap-6 .card	0	card shadow-none	696	310.75	69	1025.4063	
+comunicati	834	light	0	.row.gap-6 .card	1	card shadow-none	696	260.375	69	1360.1563	
+comunicati	834	light	0	.row.gap-6 .card	2	card shadow-none	696	194	69	1752.9375	
+comunicati	834	light	0	.row.gap-6 .card-body	0	card-body px-0	696	232.75	69	1025.4063	
+comunicati	834	light	0	.row.gap-6 .card-body	1	card-body px-0	696	182.375	69	1360.1563	
+comunicati	834	light	0	.row.gap-6 .card-body	2	card-body px-0	696	116	69	1752.9375	
+comunicati	834	light	0	.row.gap-6 .card-footer	0	card-footer px-0	696	78	69	1258.1563	
+comunicati	834	light	0	.row.gap-6 .card-footer	1	card-footer px-0	696	78	69	1542.5313	
+comunicati	834	light	0	.row.gap-6 .card-footer	2	card-footer px-0	696	78	69	1868.9375	
+comunicati	834	light	0	.row.gap-6 .content-heading	0	content-heading separator	696	60.4063	69	941	
+comunicati	834	light	0	.row.gap-6 .content-heading	1	content-heading separator	696	60.4063	69	1668.5313	
+comunicati	1024	light	0	section.mb-3 .col-lg-10	0	col-lg-10 offset-lg-1	800	50	111.9844	626	
+comunicati	1024	light	0	.row.gap-6	0	row gap-6	960	902.75	32	941	
+comunicati	1024	light	0	.row.gap-6 > .col-12	0	col-12	960	602.3438	32	941	
+comunicati	1024	light	0	.row.gap-6 > .col-12	1	col-12	960	252.4063	32	1591.3438	
+comunicati	1024	light	0	.row.gap-6 .row.gap-4 > .col-12	0	col-12	960	60.4063	32	941	
+comunicati	1024	light	0	.row.gap-6 .row.gap-4 > .col-12	1	col-12	960	259.5625	32	1025.4063	
+comunicati	1024	light	0	.row.gap-6 .row.gap-4 > .col-12	2	col-12	960	234.375	32	1308.9688	
+comunicati	1024	light	0	.row.gap-6 .row.gap-4 > .col-12	3	col-12	960	60.4063	32	1591.3438	
+comunicati	1024	light	0	.row.gap-6 .row.gap-4 > .col-12	4	col-12	960	168	32	1675.75	
+comunicati	1024	light	0	.row.gap-6 .card	0	card shadow-none	936	259.5625	44	1025.4063	
+comunicati	1024	light	0	.row.gap-6 .card	1	card shadow-none	936	234.375	44	1308.9688	
+comunicati	1024	light	0	.row.gap-6 .card	2	card shadow-none	936	168	44	1675.75	
+comunicati	1024	light	0	.row.gap-6 .card-body	0	card-body px-0	936	181.5625	44	1025.4063	
+comunicati	1024	light	0	.row.gap-6 .card-body	1	card-body px-0	936	156.375	44	1308.9688	
+comunicati	1024	light	0	.row.gap-6 .card-body	2	card-body px-0	936	90	44	1675.75	
+comunicati	1024	light	0	.row.gap-6 .card-footer	0	card-footer px-0	936	78	44	1206.9688	
+comunicati	1024	light	0	.row.gap-6 .card-footer	1	card-footer px-0	936	78	44	1465.3438	
+comunicati	1024	light	0	.row.gap-6 .card-footer	2	card-footer px-0	936	78	44	1765.75	
+comunicati	1024	light	0	.row.gap-6 .content-heading	0	content-heading separator	936	60.4063	44	941	
+comunicati	1024	light	0	.row.gap-6 .content-heading	1	content-heading separator	936	60.4063	44	1591.3438	
+comunicati	1280	light	0	section.mb-3 .col-lg-10	0	col-lg-10 offset-lg-1	950	50	165	626	
+comunicati	1280	light	0	.row.gap-6	0	row gap-6	1140	877.5625	70	941	
+comunicati	1280	light	0	.row.gap-6 > .col-12	0	col-12	1140	577.1563	70	941	
+comunicati	1280	light	0	.row.gap-6 > .col-12	1	col-12	1140	252.4063	70	1566.1563	
+comunicati	1280	light	0	.row.gap-6 .row.gap-4 > .col-12	0	col-12	1140	60.4063	70	941	
+comunicati	1280	light	0	.row.gap-6 .row.gap-4 > .col-12	1	col-12	1140	259.5625	70	1025.4063	
+comunicati	1280	light	0	.row.gap-6 .row.gap-4 > .col-12	2	col-12	1140	209.1875	70	1308.9688	
+comunicati	1280	light	0	.row.gap-6 .row.gap-4 > .col-12	3	col-12	1140	60.4063	70	1566.1563	
+comunicati	1280	light	0	.row.gap-6 .row.gap-4 > .col-12	4	col-12	1140	168	70	1650.5625	
+comunicati	1280	light	0	.row.gap-6 .card	0	card shadow-none	1116	259.5625	82	1025.4063	
+comunicati	1280	light	0	.row.gap-6 .card	1	card shadow-none	1116	209.1875	82	1308.9688	
+comunicati	1280	light	0	.row.gap-6 .card	2	card shadow-none	1116	168	82	1650.5625	
+comunicati	1280	light	0	.row.gap-6 .card-body	0	card-body px-0	1116	181.5625	82	1025.4063	
+comunicati	1280	light	0	.row.gap-6 .card-body	1	card-body px-0	1116	131.1875	82	1308.9688	
+comunicati	1280	light	0	.row.gap-6 .card-body	2	card-body px-0	1116	90	82	1650.5625	
+comunicati	1280	light	0	.row.gap-6 .card-footer	0	card-footer px-0	1116	78	82	1206.9688	
+comunicati	1280	light	0	.row.gap-6 .card-footer	1	card-footer px-0	1116	78	82	1440.1563	
+comunicati	1280	light	0	.row.gap-6 .card-footer	2	card-footer px-0	1116	78	82	1740.5625	
+comunicati	1280	light	0	.row.gap-6 .content-heading	0	content-heading separator	1116	60.4063	82	941	
+comunicati	1280	light	0	.row.gap-6 .content-heading	1	content-heading separator	1116	60.4063	82	1566.1563	
+comunicati	1920	light	0	section.mb-3 .col-lg-10	0	col-lg-10 offset-lg-1	1100	50	410	626	
+comunicati	1920	light	0	.row.gap-6	0	row gap-6	1320	852.375	300	941	
+comunicati	1920	light	0	.row.gap-6 > .col-12	0	col-12	1320	551.9688	300	941	
+comunicati	1920	light	0	.row.gap-6 > .col-12	1	col-12	1320	252.4063	300	1540.9688	
+comunicati	1920	light	0	.row.gap-6 .row.gap-4 > .col-12	0	col-12	1320	60.4063	300	941	
+comunicati	1920	light	0	.row.gap-6 .row.gap-4 > .col-12	1	col-12	1320	234.375	300	1025.4063	
+comunicati	1920	light	0	.row.gap-6 .row.gap-4 > .col-12	2	col-12	1320	209.1875	300	1283.7813	
+comunicati	1920	light	0	.row.gap-6 .row.gap-4 > .col-12	3	col-12	1320	60.4063	300	1540.9688	
+comunicati	1920	light	0	.row.gap-6 .row.gap-4 > .col-12	4	col-12	1320	168	300	1625.375	
+comunicati	1920	light	0	.row.gap-6 .card	0	card shadow-none	1296	234.375	312	1025.4063	
+comunicati	1920	light	0	.row.gap-6 .card	1	card shadow-none	1296	209.1875	312	1283.7813	
+comunicati	1920	light	0	.row.gap-6 .card	2	card shadow-none	1296	168	312	1625.375	
+comunicati	1920	light	0	.row.gap-6 .card-body	0	card-body px-0	1296	156.375	312	1025.4063	
+comunicati	1920	light	0	.row.gap-6 .card-body	1	card-body px-0	1296	131.1875	312	1283.7813	
+comunicati	1920	light	0	.row.gap-6 .card-body	2	card-body px-0	1296	90	312	1625.375	
+comunicati	1920	light	0	.row.gap-6 .card-footer	0	card-footer px-0	1296	78	312	1181.7813	
+comunicati	1920	light	0	.row.gap-6 .card-footer	1	card-footer px-0	1296	78	312	1414.9688	
+comunicati	1920	light	0	.row.gap-6 .card-footer	2	card-footer px-0	1296	78	312	1715.375	
+comunicati	1920	light	0	.row.gap-6 .content-heading	0	content-heading separator	1296	60.4063	312	941	
+comunicati	1920	light	0	.row.gap-6 .content-heading	1	content-heading separator	1296	60.4063	312	1540.9688	

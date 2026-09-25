@@ -1,0 +1,91 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-badge",
+ "nodeId": "4362:186252",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186252",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {
+  "label#18421:16": {
+   "type": "TEXT",
+   "defaultValue": "Transizione Green"
+  },
+  "link#18421:17": {
+   "type": "TEXT",
+   "defaultValue": "Scopri"
+  }
+ },
+ "description": "",
+ "layerTree": {
+  "name": ".atom-badge",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "bg",
+    "type": "ELLIPSE",
+    "children": []
+   },
+   {
+    "name": "link",
+    "type": "TEXT",
+    "text": "Scopri",
+    "refs": {
+     "characters": "link"
+    },
+    "children": []
+   },
+   {
+    "name": "label",
+    "type": "TEXT",
+    "text": "Transizione Green",
+    "refs": {
+     "characters": "label"
+    },
+    "children": []
+   },
+   {
+    "name": "icon-pilastri-green.svg",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "Clip path group",
+      "type": "GROUP",
+      "children": [
+       {
+        "name": "c",
+        "type": "GROUP",
+        "children": [
+         {
+          "name": "Vector",
+          "type": "VECTOR",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "Group",
+        "type": "GROUP",
+        "children": [
+         {
+          "name": "Vector",
+          "type": "VECTOR",
+          "children": []
+         },
+         {
+          "name": "Vector",
+          "type": "VECTOR",
+          "children": []
+         },
+         {
+          "name": "Vector",
+          "type": "VECTOR",
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

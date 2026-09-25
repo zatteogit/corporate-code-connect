@@ -1,0 +1,80 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-table-row",
+ "nodeId": "3189:14659",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=3189-14659",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "col": {
+   "type": "VARIANT",
+   "defaultValue": "3",
+   "variantOptions": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ]
+  },
+  "striped": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "false",
+    "true"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "col=3, striped=false",
+  "col=4, striped=false",
+  "col=5, striped=false",
+  "col=6, striped=false",
+  "col=3, striped=true",
+  "col=4, striped=true",
+  "col=5, striped=true",
+  "col=6, striped=true"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "col=3, striped=false",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row-header",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row-title",
+      "type": "TEXT",
+      "text": "Ricavi totali",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "cell-content",
+      "type": "TEXT",
+      "text": "12.345",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "cell-content",
+      "type": "TEXT",
+      "text": "12.345",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	margin-top	margin-bottom	errore
+foglia-comunicati	375	light	0	.content-heading.separator .d-flex.flex-column	0	d-flex flex-column	351	235.625	12	260.4063	0px	0px	
+foglia-comunicati	375	light	0	.content-heading.separator .caption	0	caption	263.7188	20	12	260.4063	0px	4px	
+foglia-comunicati	375	light	0	.content-heading.separator .caption	1	caption	351	20	12	5562.3594	0px	4px	
+foglia-comunicati	375	light	0	.content-heading.separator h1	0	heading h2 fw-medium	351	145.625	12	292.4063	0px	0px	
+foglia-comunicati	375	light	0	.content-heading.separator .order-md-2	0	d-flex order-md-2 flex-row justify-content-md-end mt-3 mt-md-n5	351	38	12	458.0313	16px	0px	
+foglia-comunicati	375	light	0	.figure-table > p	0	figure-description	351	81	12	2678.375	0px	0px	
+foglia-comunicati	375	light	0	.figure-table .table-wrap	0	table-wrap table-responsive table-overflow-end	351	529	12	2775.375	16px	0px	
+foglia-comunicati	375	light	0	.col-xl-10 .content figure.text-start	0	text-start	351	312.25	12	3732.5313	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base h3	0	h5 text-uppercase	351	62.3906	12	4092.7813	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base h3	1	h5 text-uppercase	351	36.7969	12	4223.1719	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base h3	2	h5 text-uppercase	351	36.7969	12	4399.9688	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base h3	3	h5 text-uppercase	351	36.7969	12	4504.7656	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base h3	4	h5 text-uppercase	351	36.7969	12	4709.5625	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base > p	0		351	24	12	4175.1719	20px	0px	
+foglia-comunicati	375	light	0	.content.fs-base > p	1		351	96	12	4279.9688	20px	0px	
+foglia-comunicati	375	light	0	.content.fs-base > p	2		351	24	12	4456.7656	20px	0px	
+foglia-comunicati	375	light	0	.content.fs-base > p	3		351	24	12	4766.3594	20px	0px	
+foglia-comunicati	375	light	0	.content.fs-base span.d-block	0	d-block	351	24	12	4541.5625	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base span.d-block	1	d-block	351	24	12	4565.5625	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base span.d-block	2	d-block	351	24	12	4589.5625	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base span.d-block	3	d-block	351	24	12	4637.5625	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base span.d-block	4	d-block	351	24	12	4661.5625	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base ul	0		351	632	12	4810.3594	20px	0px	
+foglia-comunicati	375	light	0	.content.fs-base li	0		327	128	36	4810.3594	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base li	1		327	56	36	4938.3594	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base li	2		327	56	36	4994.3594	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base li	3		327	152	36	5050.3594	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base li	4		327	56	36	5202.3594	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base li	5		327	56	36	5258.3594	0px	0px	
+foglia-comunicati	375	light	0	.content.fs-base li	6		327	128	36	5314.3594	0px	0px	
+foglia-comunicati	1024	light	0	.content-heading.separator .d-flex.flex-column	0	d-flex flex-column	936	122.8125	44	349.5938	0px	0px	
+foglia-comunicati	1024	light	0	.content-heading.separator .caption	0	caption	263.7188	20	44	349.5938	0px	4px	
+foglia-comunicati	1024	light	0	.content-heading.separator .caption	1	caption	936	20	44	3552.1406	0px	4px	
+foglia-comunicati	1024	light	0	.content-heading.separator h1	0	heading h2 fw-medium	936	72.8125	44	395.5938	0px	0px	
+foglia-comunicati	1024	light	0	.content-heading.separator .order-md-2	0	d-flex order-md-2 flex-row justify-content-md-end mt-3 mt-md-n5	936	38	44	341.5938	-32px	0px	
+foglia-comunicati	1024	light	0	.figure-table > p	0	figure-description	936	27	44	1614.6719	0px	0px	
+foglia-comunicati	1024	light	0	.figure-table .table-wrap	0	table-wrap table-responsive	936	313	44	1657.6719	16px	0px	
+foglia-comunicati	1024	light	0	.col-xl-10 .content figure.text-start	0	text-start	936	132.25	44	2263.9063	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base h3	0	h5 text-uppercase	936	20.7969	44	2460.1563	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base h3	1	h5 text-uppercase	936	36.7969	44	2548.9531	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base h3	2	h5 text-uppercase	936	36.7969	44	2677.75	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base h3	3	h5 text-uppercase	936	36.7969	44	2782.5469	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base h3	4	h5 text-uppercase	936	36.7969	44	2987.3438	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base > p	0		936	24	44	2500.9531	20px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base > p	1		936	48	44	2605.75	20px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base > p	2		936	24	44	2734.5469	20px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base > p	3		936	24	44	3044.1406	20px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base span.d-block	0	d-block	936	24	44	2819.3438	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base span.d-block	1	d-block	936	24	44	2843.3438	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base span.d-block	2	d-block	936	24	44	2867.3438	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base span.d-block	3	d-block	936	24	44	2915.3438	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base span.d-block	4	d-block	936	24	44	2939.3438	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base ul	0		936	296	44	3088.1406	20px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base li	0		912	56	68	3088.1406	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base li	1		912	32	68	3144.1406	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base li	2		912	32	68	3176.1406	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base li	3		912	56	68	3208.1406	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base li	4		912	32	68	3264.1406	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base li	5		912	32	68	3296.1406	0px	0px	
+foglia-comunicati	1024	light	0	.content.fs-base li	6		912	56	68	3328.1406	0px	0px	

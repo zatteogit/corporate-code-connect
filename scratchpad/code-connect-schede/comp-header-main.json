@@ -1,0 +1,78 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-header-main",
+ "nodeId": "4292:49005",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4292-49005",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "state": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "scroll"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "state=default",
+  "state=scroll"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "state=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "container",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "hamburger",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-main-menu-item",
+          "type": "INSTANCE",
+          "main": ".atom-main-menu-item / state=default",
+          "props": {
+           "label": "Menu",
+           "state": "default"
+          }
+         }
+        ]
+       },
+       {
+        "name": "Poste Italiane",
+        "type": "INSTANCE",
+        "main": "Poste Italiane / Type=transparent bg",
+        "props": {
+         "Type": "transparent bg"
+        }
+       },
+       {
+        "name": "search",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-main-menu-item",
+          "type": "INSTANCE",
+          "main": ".atom-main-menu-item / state=default",
+          "props": {
+           "label": "Cerca",
+           "state": "default"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

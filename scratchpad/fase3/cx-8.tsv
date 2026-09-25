@@ -1,0 +1,49 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	margin-top	position	top	errore
+foglia-customerexp	375	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	375	481.2188	0	8306.1094	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	375	light	0	.module-display .module-wrap	0	module-wrap pb-5 pb-md-0	351	149.2188	12	8338.1094	0px	32px	0px	0px	static	auto	
+foglia-customerexp	375	light	0	.module-display .module-heading	0	module-heading px-3	351	109.2188	12	8338.1094	0px	0px	16px	0px	static	auto	
+foglia-customerexp	375	light	0	.module-display .module-heading h2	0	heading fw-medium	319	109.2188	28	8338.1094	0px	0px	0px	0px	static	auto	
+foglia-customerexp	375	light	0	.module-display .img-module	0	img-module	351	300	12	8487.3281	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	375	light	0	.module-display .picture-wrap img	0		768	300	-196.5	8487.3281	0px	0px	0px	0px	absolute	150px	
+foglia-customerexp	375	light	0	.module-display .rack-module	0	rack-module mode-center	375	300	0	8487.3281	0px	0px	0px	0px	absolute	-300px	
+foglia-customerexp	375	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	103.5	8553.3281	8px	8px	8px	0px	relative	0px	
+foglia-customerexp	744	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	744	444.8125	0	6952.5313	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	744	light	0	.module-display .module-wrap	0	module-wrap pb-5 pb-md-0	516	112.8125	114	6984.5313	0px	32px	0px	0px	static	auto	
+foglia-customerexp	744	light	0	.module-display .module-heading	0	module-heading px-3	516	72.8125	114	6984.5313	0px	0px	16px	0px	static	auto	
+foglia-customerexp	744	light	0	.module-display .module-heading h2	0	heading fw-medium	484	72.8125	130	6984.5313	0px	0px	0px	0px	static	auto	
+foglia-customerexp	744	light	0	.module-display .img-module	0	img-module	516	300	114	7097.3438	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	744	light	0	.module-display .picture-wrap img	0		768	300	-12	7097.3438	0px	0px	0px	0px	absolute	150px	
+foglia-customerexp	744	light	0	.module-display .rack-module	0	rack-module mode-center	540	300	102	7097.3438	0px	0px	0px	0px	absolute	-300px	
+foglia-customerexp	744	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	288	7163.3438	8px	8px	8px	0px	relative	0px	
+foglia-customerexp	834	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	834	400	0	6138.3906	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	834	light	0	.module-display .module-wrap	0	module-wrap pb-5 pb-md-0	276	336	69	6170.3906	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	834	light	0	.module-display .module-heading	0	module-heading px-3	276	190.0313	69	6243.375	0px	0px	16px	0px	static	auto	
+foglia-customerexp	834	light	0	.module-display .module-heading h2	0	heading fw-medium	244	182.0313	85	6243.375	0px	0px	0px	0px	static	auto	
+foglia-customerexp	834	light	0	.module-display .img-module	0	img-module	396	300	369	6170.3906	0px	0px	0px	0px	static	auto	
+foglia-customerexp	834	light	0	.module-display .picture-wrap img	0		991	400	-78.5	6138.3906	0px	0px	0px	0px	absolute	200px	
+foglia-customerexp	834	light	0	.module-display .rack-module	0	rack-module mode-center	696	0	69	6506.3906	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	834	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	509	6354.3906	8px	8px	8px	0px	relative	0px	
+foglia-customerexp	1024	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	1024	400	0	6042.7344	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1024	light	0	.module-display .module-wrap	0	module-wrap pb-5 pb-md-0	376	336	44	6074.7344	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1024	light	0	.module-display .module-heading	0	module-heading px-3	376	117.2188	44	6184.125	0px	0px	16px	0px	static	auto	
+foglia-customerexp	1024	light	0	.module-display .module-heading h2	0	heading fw-medium	344	109.2188	60	6184.125	0px	0px	0px	0px	static	auto	
+foglia-customerexp	1024	light	0	.module-display .img-module	0	img-module	536	300	444	6074.7344	0px	0px	0px	0px	static	auto	
+foglia-customerexp	1024	light	0	.module-display .picture-wrap img	0		2000	400	-488	6042.7344	0px	0px	0px	0px	absolute	200px	
+foglia-customerexp	1024	light	0	.module-display .rack-module	0	rack-module mode-center	936	0	44	6410.7344	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1024	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	724	6258.7344	8px	8px	8px	0px	relative	0px	
+foglia-customerexp	1280	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	1280	400	0	5399.0469	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1280	light	0	.module-display .module-wrap	0	module-wrap pb-5 pb-md-0	451	336	82	5431.0469	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1280	light	0	.module-display .module-heading	0	module-heading px-3	451	117.2188	82	5540.4375	0px	0px	16px	0px	static	auto	
+foglia-customerexp	1280	light	0	.module-display .module-heading h2	0	heading fw-medium	419	109.2188	98	5540.4375	0px	0px	0px	0px	static	auto	
+foglia-customerexp	1280	light	0	.module-display .img-module	0	img-module	641	300	557	5431.0469	0px	0px	0px	0px	static	auto	
+foglia-customerexp	1280	light	0	.module-display .picture-wrap img	0		2000	400	-360	5399.0469	0px	0px	0px	0px	absolute	200px	
+foglia-customerexp	1280	light	0	.module-display .rack-module	0	rack-module mode-center	1116	0	82	5767.0469	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1280	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	942	5615.0469	8px	8px	8px	0px	relative	0px	
+foglia-customerexp	1920	light	0	.module-display	0	section section-module module-display concept-photo module-overlay	1920	400	0	5211.7969	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1920	light	0	.module-display .module-wrap	0	module-wrap pb-5 pb-md-0	416	336	312	5243.7969	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1920	light	0	.module-display .module-heading	0	module-heading px-3	416	117.2188	312	5353.1875	0px	0px	16px	0px	static	auto	
+foglia-customerexp	1920	light	0	.module-display .module-heading h2	0	heading fw-medium	384	109.2188	328	5353.1875	0px	0px	0px	0px	static	auto	
+foglia-customerexp	1920	light	0	.module-display .img-module	0	img-module	856	300	752	5243.7969	0px	0px	0px	0px	static	auto	
+foglia-customerexp	1920	light	0	.module-display .picture-wrap img	0		2000	400	-40	5211.7969	0px	0px	0px	0px	absolute	200px	
+foglia-customerexp	1920	light	0	.module-display .rack-module	0	rack-module mode-center	1296	0	312	5579.7969	0px	0px	0px	0px	relative	0px	
+foglia-customerexp	1920	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	1352	5427.7969	8px	8px	8px	0px	relative	0px	

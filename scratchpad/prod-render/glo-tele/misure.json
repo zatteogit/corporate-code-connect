@@ -1,0 +1,170 @@
+[
+ {
+  "nome": "glossario",
+  "url": "https://www.posteitaliane.it/it/education/educazione-finanziaria/glossario",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 27512.7969,
+  "header": 0,
+  "main": 26711.4688,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 162.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 26540.5
+   }
+  ]
+ },
+ {
+  "nome": "glossario",
+  "url": "https://www.posteitaliane.it/it/education/educazione-finanziaria/glossario",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 21466.3594,
+  "header": 0,
+  "main": 20715.625,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 136.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 20570.8438
+   }
+  ]
+ },
+ {
+  "nome": "glossario",
+  "url": "https://www.posteitaliane.it/it/education/educazione-finanziaria/glossario",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 18341.3125,
+  "header": 0,
+  "main": 17599.375,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 141.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 17433.4063
+   }
+  ]
+ },
+ {
+  "nome": "glossario",
+  "url": "https://www.posteitaliane.it/it/education/educazione-finanziaria/glossario",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 15925.8906,
+  "header": 0,
+  "main": 15383.0938,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 15155.3125
+   }
+  ]
+ },
+ {
+  "nome": "glossario",
+  "url": "https://www.posteitaliane.it/it/education/educazione-finanziaria/glossario",
+  "larghezza": 1280,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 14894.3906,
+  "header": 0,
+  "main": 14375.5938,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 14147.8125
+   }
+  ]
+ },
+ {
+  "nome": "glossario",
+  "url": "https://www.posteitaliane.it/it/education/educazione-finanziaria/glossario",
+  "larghezza": 1920,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 14315.0781,
+  "header": 0,
+  "main": 13796.2813,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 13568.5
+   }
+  ]
+ }
+]

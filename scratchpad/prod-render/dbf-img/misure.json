@@ -1,0 +1,114 @@
+[
+ {
+  "nome": "database-finanziario",
+  "url": "https://www.posteitaliane.it/it/investitori/database-finanziario",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1940.625,
+  "header": 0,
+  "main": 1139.2969,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 309.9219
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 821.375
+   }
+  ]
+ },
+ {
+  "nome": "database-finanziario",
+  "url": "https://www.posteitaliane.it/it/investitori/database-finanziario",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1978.7031,
+  "header": 0,
+  "main": 1227.9688,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 398.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 821.375
+   }
+  ]
+ },
+ {
+  "nome": "database-finanziario",
+  "url": "https://www.posteitaliane.it/it/investitori/database-finanziario",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2009.9063,
+  "header": 0,
+  "main": 1267.9688,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 422.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 821.375
+   }
+  ]
+ },
+ {
+  "nome": "database-finanziario",
+  "url": "https://www.posteitaliane.it/it/investitori/database-finanziario",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1842.1719,
+  "header": 0,
+  "main": 1299.375,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 821.375
+   }
+  ]
+ }
+]

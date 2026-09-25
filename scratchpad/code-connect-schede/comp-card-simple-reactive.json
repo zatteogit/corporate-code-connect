@@ -1,0 +1,127 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-card-simple-reactive",
+ "nodeId": "2637:389",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2637-389",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-abstract#17528:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "img-ratio": {
+   "type": "VARIANT",
+   "defaultValue": "16:9",
+   "variantOptions": [
+    "16:9",
+    "1:1",
+    "9:10",
+    "4:3",
+    "3:2"
+   ]
+  },
+  "layout": {
+   "type": "VARIANT",
+   "defaultValue": "v",
+   "variantOptions": [
+    "v"
+   ]
+  },
+  "CTA-position": {
+   "type": "VARIANT",
+   "defaultValue": "bottom",
+   "variantOptions": [
+    "bottom",
+    "title"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "img-ratio=16:9, layout=v, CTA-position=bottom",
+  "img-ratio=1:1, layout=v, CTA-position=bottom",
+  "img-ratio=1:1, layout=v, CTA-position=title",
+  "img-ratio=4:3, layout=v, CTA-position=title",
+  "img-ratio=3:2, layout=v, CTA-position=title",
+  "img-ratio=9:10, layout=v, CTA-position=title",
+  "img-ratio=16:9, layout=v, CTA-position=title"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "img-ratio=16:9, layout=v, CTA-position=bottom",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "img",
+    "type": "FRAME",
+    "children": []
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "body",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "title",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "Lorem ipsum sum dolor sit amet aliqua lorem dolor solor sit lorem dolor sit amet sint simpli de rerum novarum prosit ale",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "abstract",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-abstract"
+        },
+        "children": [
+         {
+          "name": "p",
+          "type": "TEXT",
+          "text": "Sicut amet de simplicitur haec definito semper lorem ipsum dolor sit amet aliqua lorem dolor sit amet dolor sit amet sim",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "bottom",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "cta-wrap",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+          "props": {
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "show-label": true,
+           "label": "Button label",
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "sm",
+           "state": "default",
+           "icon-only": "false"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

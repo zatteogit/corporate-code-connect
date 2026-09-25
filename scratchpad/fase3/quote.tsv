@@ -1,0 +1,8 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	font-weight	font-style	color	padding-left	errore
+foglia-manager	1024	light	0	figure.text-start	0	text-start	608	192.25	44	876.8438	20px	30px	300	italic	rgb(70, 71, 74)	48px	
+foglia-manager	1024	light	0	blockquote.blockquote	0	blockquote	560	150	92	876.8438	20px	30px	300	italic	rgb(70, 71, 74)	0px	
+foglia-manager	1024	light	0	blockquote.blockquote p	0		560	150	92	876.8438	20px	30px	300	italic	rgb(70, 71, 74)	0px	
+foglia-manager	1024	light	0	.blockquote-footer	0	blockquote-footer	560	26.25	92	1042.8438	17.5px	26.25px	300	italic	rgb(108, 117, 125)	0px	
+foglia-manager	1024	light	0	.blockquote-footer cite	0		89.0469	17	92	1047.8438	14px	21px	700	normal	rgb(26, 28, 30)	0px	
+foglia-manager	1024	light	0	.contextual-share .btn .icon	0	icon	24	24	700	756.7813	16px	24px	600	normal	rgb(3, 51, 143)	0px	
+foglia-manager	1024	light	0	.contextual-share .btn .icon	1	icon	24	24	821.7813	756.7813	16px	24px	600	normal	rgb(3, 51, 143)	0px	

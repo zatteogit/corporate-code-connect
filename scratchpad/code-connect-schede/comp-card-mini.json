@@ -1,0 +1,139 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-card-mini",
+ "nodeId": "7274:167329",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7274-167329",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "Title#9224:4": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum sum dolor"
+  },
+  "p#9224:8": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolor sit amet, sed adipiscing consectetur adipiscing elit de eloque."
+  },
+  "show-img#9362:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "variant": {
+   "type": "VARIANT",
+   "defaultValue": "icon",
+   "variantOptions": [
+    "icon",
+    "pic-border"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "variant=icon",
+  "variant=pic-border"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "variant=icon",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "body",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "col",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "card-body",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "title",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "title",
+              "type": "TEXT",
+              "text": "Lorem ipsum sum dolor",
+              "refs": {
+               "characters": "Title"
+              },
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "abstract",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "p",
+              "type": "TEXT",
+              "text": "Lorem ipsum dolor sit amet, sed adipiscing consectetur adipiscing elit de eloque.",
+              "refs": {
+               "characters": "p"
+              },
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "bottom",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "cta-wrap",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": ".atom-button",
+              "type": "INSTANCE",
+              "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+              "props": {
+               "has-trailing-icon": false,
+               "icon-type": "12918:123343",
+               "show-label": true,
+               "label": "CTA label",
+               "has-leading-icon": true,
+               "type": "link",
+               "size": "sm",
+               "state": "default",
+               "icon-only": "false"
+              }
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "col",
+        "type": "FRAME",
+        "refs": {
+         "visible": "show-img"
+        },
+        "children": [
+         {
+          "name": ".atom-1_1ico-placeholder",
+          "type": "INSTANCE",
+          "main": ".atom-1_1ico-placeholder / size=l",
+          "props": {
+           "size": "l"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

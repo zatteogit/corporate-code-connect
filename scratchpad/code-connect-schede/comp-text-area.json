@@ -1,0 +1,126 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-text-area",
+ "nodeId": "7530:4212",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7530-4212",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#7530:0": {
+   "type": "TEXT",
+   "defaultValue": "Field label"
+  },
+  "value#7530:4": {
+   "type": "TEXT",
+   "defaultValue": "value text"
+  },
+  "placeholder#7530:43": {
+   "type": "TEXT",
+   "defaultValue": "placeholder text"
+  },
+  "has-supporting-text#8920:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "supporting-text#18421:0": {
+   "type": "TEXT",
+   "defaultValue": "Supporting text"
+  },
+  "status": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "focus",
+    "error",
+    "valid",
+    "warning",
+    "read-only",
+    "disabled"
+   ]
+  },
+  "content": {
+   "type": "VARIANT",
+   "defaultValue": "placeholder",
+   "variantOptions": [
+    "value",
+    "placeholder"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "status=default, content=placeholder",
+  "status=default, content=value",
+  "status=focus, content=placeholder",
+  "status=focus, content=value",
+  "status=error, content=placeholder",
+  "status=error, content=value",
+  "status=valid, content=placeholder",
+  "status=valid, content=value",
+  "status=warning, content=placeholder",
+  "status=warning, content=value",
+  "status=disabled, content=value",
+  "status=read-only, content=value",
+  "status=disabled, content=placeholder"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "status=default, content=placeholder",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "label",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "label",
+      "type": "TEXT",
+      "text": "Field label",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "text-area",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "placeholder",
+        "type": "TEXT",
+        "text": "placeholder text",
+        "refs": {
+         "characters": "placeholder"
+        },
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "supporting-text",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-supporting-text"
+    },
+    "children": [
+     {
+      "name": "Supporting text",
+      "type": "TEXT",
+      "text": "Supporting text",
+      "refs": {
+       "characters": "supporting-text"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

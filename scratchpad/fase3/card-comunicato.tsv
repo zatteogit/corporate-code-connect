@@ -1,0 +1,13 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	margin-bottom	font-size	line-height	border-width	border-radius	box-shadow	errore
+sub-investitori	1024	light	0	#swiper003 .card	0	card	296	224	44	3979.6094	0px	0px	0px	0px	16px	24px	0px	16px	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	
+sub-investitori	1024	light	0	#swiper003 .card	1	card	296	224	364	3979.6094	0px	0px	0px	0px	16px	24px	0px	16px	rgba(0, 0, 0, 0.12) 0px 3px 24px 0px	
+sub-investitori	1024	light	0	#swiper003 .card-body	0	card-body	296	116	44	3979.6094	16px	8px	16px	0px	16px	24px	0px	0px	none	
+sub-investitori	1024	light	0	#swiper003 .card-body	1	card-body	296	116	364	3979.6094	16px	8px	16px	0px	16px	24px	0px	0px	none	
+sub-investitori	1024	light	0	#swiper003 .card-footer	0	card-footer	296	108	44	4095.6094	8px	16px	16px	0px	16px	24px	0px	0px 0px 16px 16px	none	
+sub-investitori	1024	light	0	#swiper003 .card-footer	1	card-footer	296	108	364	4095.6094	8px	16px	16px	0px	16px	24px	0px	0px 0px 16px 16px	none	
+sub-investitori	1024	light	0	#swiper003 .card-date	0	card-date	88.1719	20	60	3997.6094	0px	0px	0px	0px	16px	22.4px	0px	0px	none	
+sub-investitori	1024	light	0	#swiper003 .card-date	1	card-date	88.1719	20	380	3997.6094	0px	0px	0px	0px	16px	22.4px	0px	0px	none	
+sub-investitori	1024	light	0	#swiper003 .card-title	0	card-title h4 fw-medium	264	52	60	4035.6094	0px	0px	0px	0px	20px	26px	0px	0px	none	
+sub-investitori	1024	light	0	#swiper003 .card-title	1	card-title h4 fw-medium	264	52	380	4035.6094	0px	0px	0px	0px	20px	26px	0px	0px	none	
+sub-investitori	1024	light	0	#swiper003 .card .btn	0	btn btn-icon btn-sm btn-link	123.9688	38	60	4103.6094	6px	6px	0px	0px	16px	24px	0px	32px	none	
+sub-investitori	1024	light	0	#swiper003 .card .btn	1	btn btn-icon btn-sm btn-link	85.7813	38	60	4149.6094	6px	6px	0px	0px	16px	24px	0px	32px	none	

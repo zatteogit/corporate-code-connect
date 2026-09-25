@@ -1,0 +1,9 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	object-fit	object-position	@currentSrc
+home	375	main > section:nth-of-type(1) img	0	img		768	220	-196.5	472.4063		cover	50% 50%	https://www.media.poste.it/4adfcf9e-1917-4563-871c-79c91eafd660/sm/webp/corpmoduleintrophoto-s-fase_05@2x
+home	375	main > section:nth-of-type(10) img											
+home	744	main > section:nth-of-type(1) img	0	img		768	220	-12	409.8125		cover	50% 50%	https://www.media.poste.it/4adfcf9e-1917-4563-871c-79c91eafd660/sm/webp/corpmoduleintrophoto-s-fase_05@2x
+home	744	main > section:nth-of-type(10) img											
+home	834	main > section:nth-of-type(1) img	0	img		991	470	-78.5	108		cover	50% 50%	https://www.media.poste.it/4adfcf9e-1917-4563-871c-79c91eafd660/md/webp/corpmoduleintrophoto-m-fase_05@2x
+home	834	main > section:nth-of-type(10) img											
+home	1024	main > section:nth-of-type(1) img	0	img		2000	470	-488	108		cover	50% 50%	https://www.media.poste.it/4adfcf9e-1917-4563-871c-79c91eafd660/lg/webp/corpmoduleintrophoto-l-fase_05@2x
+home	1024	main > section:nth-of-type(10) img											

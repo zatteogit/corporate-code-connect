@@ -1,0 +1,36 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@currentSrc	@data-pi-overlay
+governance	1024	main > section .content-heading	0	div	content-heading text-center	776	36.4063	123.9844	2290.3125	Documenti		
+governance	1024	main > section .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	824	459	99.9844	850.3125	Sistema di GovernanceIl sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda. Scopri di piùConsigl		
+governance	1024	main > section .swiper	1	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	824	461	99.9844	1333.3125	RemunerazioneUn modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale. Scopri di p		
+governance	1024	main > section .card	0	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	242.6563	411	123.9844	874.3125	Sistema di GovernanceIl sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda. Scopri di più		
+governance	1024	main > section .card	1	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	242.6563	411	390.6406	874.3125	Consiglio di AmministrazioneL’organo responsabile della gestione strategica della società. Scopri di più		
+governance	1024	main > section .card	2	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	242.6563	411	657.2969	874.3125	Collegio sindacaleIl collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto. Scopri di più		
+governance	1024	main > section .card	3	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	242.6563	413	123.9844	1357.3125	RemunerazioneUn modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale. Scopri di p		
+governance	1024	main > section .card	4	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	242.6563	413	390.6406	1357.3125	Certificazioni del GruppoUn elemento essenziale dei nostri sistemi di gestione. Scopri di più		
+governance	1024	main > section .card	5	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	242.6563	413	657.2969	1357.3125	Sistema di segnalazione delle violazioniUn portale per segnalare violazioni di norme o comportamenti illeciti. Scopri di più		
+governance	1024	main > section .card	6	div	card	776	408	123.9844	2350.7188	Relazione sul governo societario e gli assetti proprietari 2025 (PDF) Relazione sul governo societario e gli assetti proprietari 2024 (PDF) 		
+governance	1024	main > section .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	776	0	123.9844	1309.3125	Slide precendente Slide successiva		
+governance	1024	main > section .swiper ~ *	1	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	776	0	123.9844	1794.3125	Slide precendente Slide successiva		
+governance	1024	main > section:first-of-type h1	0	h1	heading h2	376	41.5938	44	172	Governance		
+governance	1024	main > section:first-of-type .content	0	div	content mt-3	376	52.375	44	229.5938	Il sistema di governo societario di Poste Italiane		
+governance	1024	main > section:first-of-type .btn										
+governance	1024	main > section .module-wrap h2	0	h2	heading fw-medium	342.5313	36.4063	60	1972.0156	Assemblea degli Azionisti		
+governance	1024	main > section .row > *	0	div	col-md-5 col-xxl-4	400	406	32	140	GovernanceIl sistema di governo societario di Poste Italiane		
+governance	1024	main > section .row > *	1	div	col-12	400	109.9688	32	172	GovernanceIl sistema di governo societario di Poste Italiane		
+governance	1024	main > section .row > *	2	div	col-md-7 col-xxl-8	560	406	432	140			
+governance	1024	main > section .row > *	3	div	col-12 col-lg-10 offset-lg-1	800	200.3125	111.9844	626	Il sistema di governance di Poste Italiane è un modello tradizionale, solido e trasparente, basato sulla chiara separazione tra funzioni di 		
+governance	1024	main > section .row > *	4	div	col-12 col-lg-10 offset-lg-1	800	435	111.9844	874.3125	Sistema di GovernanceIl sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda. Scopri di piùConsigl		
+governance	1024	main > section .row > *	5	div	col-12 col-lg-10 offset-lg-1	800	437	111.9844	1357.3125	RemunerazioneUn modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale. Scopri di p		
+governance	1024	main > section .row > *	6	div	col-md-5 col-xxl-4	400	336	32	1874.3125	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci		
+governance	1024	main > section .row > *	7	div	col-12	398.5313	140.5938	32	1972.0156	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci		
+governance	1024	main > section .row > *	8	div	col-md-7 col-xxl-8	560	336	432	1874.3125			
+governance	1024	main > section .row > *	9	div	col-12 col-lg-10 offset-lg-1	800	36.4063	111.9844	2290.3125	Documenti		
+governance	1024	main > section .row > *	10	div	col-12 col-lg-10 offset-lg-1	800	408	111.9844	2350.7188	Relazione sul governo societario e gli assetti proprietari 2025 (PDF) Relazione sul governo societario e gli assetti proprietari 2024 (PDF) 		
+governance	1024	main img	0	img		2000	470	-488	108		https://www.media.poste.it/48a4d696-fb9e-462b-972a-fd3056376751/lg/webp/corpmoduleintrophoto-l-homegovernance@2x	
+governance	1024	main img	1	img	img-fluid	242.625	136.5781	123.9844	874.3125		https://www.media.poste.it/dc9cdb84-06d4-4c21-bd49-64bdcd9b1a03/lg/webp/corpcardsimplereactive-sistemagovernance@2x	
+governance	1024	main img	2	img	img-fluid	242.625	136.5781	390.6406	874.3125		https://www.media.poste.it/548bf9b7-04a1-4103-9901-eb92021c2894/lg/webp/corpcardsimplereactive-consigliodiamministrazione@2x	
+governance	1024	main img	3	img	img-fluid	242.625	136.5781	657.2969	874.3125		https://www.media.poste.it/eb618a10-eb2a-4bcd-bbd5-2ae1a7b4a430/lg/webp/corpcardsimplereactive-collegiosindacale@2x	
+governance	1024	main img	4	img	img-fluid	242.625	136.5781	123.9844	1357.3125		https://www.media.poste.it/c882ca9c-2206-45f0-974b-e138b1b826a1/lg/webp/corpcardsimplereactive-remunerazione@2x	
+governance	1024	main img	5	img	img-fluid	242.625	136.5781	390.6406	1357.3125		https://www.media.poste.it/0fc807e6-227c-4310-9ede-86a70a392ef5/lg/webp/corpcardsimplereactive-certificazionigruppo@2x	
+governance	1024	main img	6	img	img-fluid	242.625	136.5781	657.2969	1357.3125		https://www.media.poste.it/907822cb-6b68-4e18-90c6-6120ad5b2688/lg/webp/corpcardsimplereactive-sistemasegnalazioniviolazioni@2x	
+governance	1024	main img	7	img		2000	400	-488	1842.3125		https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/lg/webp/corpmoduledisplay-l-assembleaazionisti@2x	

@@ -1,0 +1,45 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	margin-top	margin-bottom	padding-top	errore
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row	0	row g-4	375	2858.9844	0	1229.1406	-24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row	1	row g-4	375	888.4531	0	5114.7813	-24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row	2	row g-4	375	414.4063	0	6043.2344	-24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row	3	row g-4	375	1776.4688	0	6497.6406	-24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row	4	row g-4	375	572	0	8795.3281	-24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	0	col-12	375	136.0156	0	1253.1406	24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	1	col-12	375	2674.9688	0	1413.1563	24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	2	col-12	375	63.2031	0	5138.7813	24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	3	col-12	375	777.25	0	5225.9844	24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	4	col-12 col-md-6	375	183.2031	0	6067.2344	24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	5	col-12 col-md-6	375	183.2031	0	6274.4375	24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	6	col-12	375	1752.4688	0	6521.6406	24px	0px	0px	
+foglia-customerexp	375	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	7	col-12	375	548	0	8819.3281	24px	0px	0px	
+foglia-customerexp	375	light	0	.content.fs-base	0	content fs-base	351	356	12	7524.7969	0px	24px	0px	
+foglia-customerexp	375	light	0	.content.fs-base	1	content fs-base	351	192	12	8839.3281	0px	24px	0px	
+foglia-customerexp	375	light	0	.content.fs-base	2	content fs-base	351	312	12	9055.3281	0px	0px	0px	
+foglia-customerexp	375	light	0	main > section.section:not(.section-module):not(.section-bg)	0	section	375	2834.9844	0	1253.1406	0px	64px	0px	
+foglia-customerexp	375	light	0	main > section.section:not(.section-module):not(.section-bg)	1	section section-context	375	922.6563	0	4152.125	0px	32px	0px	
+foglia-customerexp	375	light	0	main > section.section:not(.section-module):not(.section-bg)	2	section	375	390.4063	0	6067.2344	0px	64px	0px	
+foglia-customerexp	375	light	0	main > section.section:not(.section-module):not(.section-bg)	3	section	375	1752.4688	0	6521.6406	0px	32px	0px	
+foglia-customerexp	375	light	0	main > section.section:not(.section-module):not(.section-bg)	4	section	375	548	0	8819.3281	0px	64px	0px	
+foglia-customerexp	375	light	0	main > section.section:not(.section-module):not(.section-bg)	5	section swiper-container position-relative	375	537.5625	0	9407.3281	0px	32px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row	0	row g-4	880	1613.5781	520	1009.125	-24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row	1	row g-4	880	485.4531	520	3349.0469	-24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row	2	row g-4	880	207.2031	520	3906.5	-24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row	3	row g-4	880	978.0938	520	4185.7031	-24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row	4	row g-4	880	260	520	5635.7969	-24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	0	col-12	880	99.6094	520	1033.125	24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	1	col-12	880	1465.9688	520	1156.7344	24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	2	col-12	880	63.2031	520	3373.0469	24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	3	col-12	880	374.25	520	3460.25	24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	4	col-12 col-md-6	440	183.2031	520	3930.5	24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	5	col-12 col-md-6	440	183.2031	960	3930.5	24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	6	col-12	880	954.0938	520	4209.7031	24px	0px	0px	
+foglia-customerexp	1920	light	0	.col-lg-8.offset-lg-2 > .row > .col-12	7	col-12	880	236	520	5659.7969	24px	0px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base	0	content fs-base	856	188	532	4734.2969	0px	24px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base	1	content fs-base	856	72	532	5679.7969	0px	24px	0px	
+foglia-customerexp	1920	light	0	.content.fs-base	2	content fs-base	856	120	532	5775.7969	0px	0px	0px	
+foglia-customerexp	1920	light	0	main > section.section:not(.section-module):not(.section-bg)	0	section	1920	1589.5781	0	1033.125	0px	48px	0px	
+foglia-customerexp	1920	light	0	main > section.section:not(.section-module):not(.section-bg)	1	section section-context	1920	606.3438	0	2670.7031	0px	48px	0px	
+foglia-customerexp	1920	light	0	main > section.section:not(.section-module):not(.section-bg)	2	section	1920	183.2031	0	3930.5	0px	96px	0px	
+foglia-customerexp	1920	light	0	main > section.section:not(.section-module):not(.section-bg)	3	section	1920	954.0938	0	4209.7031	0px	48px	0px	
+foglia-customerexp	1920	light	0	main > section.section:not(.section-module):not(.section-bg)	4	section	1920	236	0	5659.7969	0px	96px	0px	
+foglia-customerexp	1920	light	0	main > section.section:not(.section-module):not(.section-bg)	5	section swiper-container position-relative	1920	510.875	0	5967.7969	0px	48px	0px	

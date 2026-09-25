@@ -1,0 +1,3 @@
+intro-s	https://www.media.poste.it/775b5d65-94bc-443d-876a-dc562df974ba/sm/webp/corpmoduleintrobox-s-furlan@2x
+intro-m	https://www.media.poste.it/775b5d65-94bc-443d-876a-dc562df974ba/md/webp/corpmoduleintrobox-m-furlan@2x
+rail	https://www.media.poste.it/84fda69c-5057-4a42-88f1-b6b946738124/lg/webp/formatolibero-furlan@2x

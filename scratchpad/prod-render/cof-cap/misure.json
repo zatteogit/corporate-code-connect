@@ -1,0 +1,30 @@
+[
+ {
+  "nome": "comunicato-foglia",
+  "url": "https://www.posteitaliane.it/it/comunicati-stampa/benetton-group-17-04-2026",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2036.4219,
+  "header": 0,
+  "main": 1493.625,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro",
+    "h": 155.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1314.4375
+   }
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "nome": "eventi",
+  "url": "https://www.posteitaliane.it/it/media/eventi",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5291.875,
+  "header": 0,
+  "main": 4490.5469,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 309.9219
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 4148.625
+   }
+  ]
+ },
+ {
+  "nome": "eventi",
+  "url": "https://www.posteitaliane.it/it/media/eventi",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4423.9844,
+  "header": 0,
+  "main": 3881.1875,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 3379.1875
+   }
+  ]
+ }
+]

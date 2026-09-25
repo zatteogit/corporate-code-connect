@@ -1,0 +1,122 @@
+[
+ {
+  "nome": "media",
+  "url": "https://www.posteitaliane.it/it/media",
+  "larghezza": 375,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3094.8594,
+  "header": 0,
+  "main": 2325.5313,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   32,
+   0
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 388.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 594.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual",
+    "h": 800
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-primary-light",
+    "h": 502.3438
+   }
+  ]
+ },
+ {
+  "nome": "media",
+  "url": "https://www.posteitaliane.it/it/media",
+  "larghezza": 834,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2893.7031,
+  "header": 0,
+  "main": 2199.7656,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24,
+   48,
+   0
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 554.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-primary-light",
+    "h": 703.3594
+   }
+  ]
+ },
+ {
+  "nome": "media",
+  "url": "https://www.posteitaliane.it/it/media",
+  "larghezza": 1024,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2390.875,
+  "header": 0,
+  "main": 1896.0781,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   48,
+   0
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 601.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-primary-light",
+    "h": 352.6719
+   }
+  ]
+ }
+]

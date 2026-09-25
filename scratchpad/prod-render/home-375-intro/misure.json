@@ -1,0 +1,84 @@
+[
+ {
+  "nome": "home",
+  "url": "https://www.posteitaliane.it/",
+  "larghezza": 375,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7847.4688,
+  "header": 0,
+  "main": 7046.1406,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   64,
+   8,
+   40,
+   32,
+   8,
+   32,
+   8,
+   32,
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 596.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 497.8438
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 834.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 874.0156
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 846.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 661.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 594.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 541
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 503.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-visual",
+    "h": 272
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 583.9688
+   }
+  ]
+ }
+]

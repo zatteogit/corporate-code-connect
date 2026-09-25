@@ -1,0 +1,30 @@
+[
+ {
+  "nome": "eventi",
+  "url": "https://www.posteitaliane.it/it/media/eventi",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4970.0156,
+  "header": 0,
+  "main": 4219.2813,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 398.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 3788.6875
+   }
+  ]
+ }
+]

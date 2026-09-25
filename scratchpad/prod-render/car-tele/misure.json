@@ -1,0 +1,278 @@
+[
+ {
+  "nome": "carriere",
+  "url": "https://www.posteitaliane.it/it/carriere",
+  "larghezza": 375,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3719.2031,
+  "header": 0,
+  "main": 2917.875,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   40,
+   32,
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 401.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 571.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 657.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 591.1563
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 607.9688
+   }
+  ]
+ },
+ {
+  "nome": "carriere",
+  "url": "https://www.posteitaliane.it/it/carriere",
+  "larghezza": 744,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3774.6406,
+  "header": 0,
+  "main": 3023.9063,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8,
+   40,
+   32,
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 364.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 636.4375
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 696.8438
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 564.9688
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 672.8438
+   }
+  ]
+ },
+ {
+  "nome": "carriere",
+  "url": "https://www.posteitaliane.it/it/carriere",
+  "larghezza": 834,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3434.125,
+  "header": 0,
+  "main": 2692.1875,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 509.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 621.5313
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 571.5313
+   }
+  ]
+ },
+ {
+  "nome": "carriere",
+  "url": "https://www.posteitaliane.it/it/carriere",
+  "larghezza": 1024,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3127.6094,
+  "header": 0,
+  "main": 2584.8125,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 508
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 567.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 519.4063
+   }
+  ]
+ },
+ {
+  "nome": "carriere",
+  "url": "https://www.posteitaliane.it/it/carriere",
+  "larghezza": 1280,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3175.6094,
+  "header": 0,
+  "main": 2656.8125,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 550
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 595.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 521.4063
+   }
+  ]
+ },
+ {
+  "nome": "carriere",
+  "url": "https://www.posteitaliane.it/it/carriere",
+  "larghezza": 1920,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3249.6875,
+  "header": 0,
+  "main": 2730.8906,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 592.0781
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 599.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 549.4063
+   }
+  ]
+ }
+]

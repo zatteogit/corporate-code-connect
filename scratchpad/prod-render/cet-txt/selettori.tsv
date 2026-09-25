@@ -1,0 +1,23 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+codice-etico	1024	main > section:nth-of-type(3) .content p	0	p		776	50.375	123.9844	742.4063	Il Codice Etico racchiude i principi fondamentali che ispirano la cultura, i comportamenti e le modalità di fare impresa del Gruppo.
+codice-etico	1024	main > section:nth-of-type(3) .content p	1	p		776	50.375	123.9844	816.7813	Il Codice si applica a tutte le persone coinvolte nel perseguimento degli obiettivi di Poste Italiane e tutti i destinatari devono conformarsi ai suoi principi.
+codice-etico	1024	main > section:nth-of-type(3) .content p	2	p		776	100.75	123.9844	891.1563	Definisce i principi e le regole di condotta da seguire nell’attività professionale e nella gestione dei rapporti con azionisti, colleghi, clienti, fornitori e partner, nonché con le istituzioni pubbliche, le organizzazioni politiche, i sindacati e tutti gli stakeholder dell’Azienda (vedere "Cosa tratta il Codice" di seguito).
+codice-etico	1024	main > section:nth-of-type(3) .content p	3	p		776	75.5625	123.9844	1015.9063	Il Codice Etico, insieme al Modello 231, integra il complessivo sistema di prevenzione degli illeciti e rappresenta un riferimento per tutte le specifiche politiche e gli strumenti normativi che disciplinano le attività potenzialmente esposte ai rischi di reato.
+codice-etico	1024	main > section:nth-of-type(3) .content p	4	p		776	25.1875	123.9844	1115.4688	
+codice-etico	1024	main > section:nth-of-type(3) .content p	5	p		776	25.1875	123.9844	1164.6563	
+codice-etico	1024	main > section:nth-of-type(3) h2	0	h2	heading fw-medium	776	36.4063	123.9844	682	Principi e finalità
+codice-etico	1024	main > section:nth-of-type(3) .btn	0	a	btn btn-sm btn-secondary btn-icon	201.3281	38	411.3125	1213.8438	Codice Etico (PDF)
+codice-etico	1024	main > section:nth-of-type(4) h2	0	h2	heading fw-medium	776	36.4063	123.9844	1323.8438	Ambiti e valori
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	0	button	accordion-button	776	48	123.9844	1384.25	Principi ispiratori
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	1	button	accordion-button collapsed	776	47	123.9844	2460.3125	Poste e le sue Persone
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	2	button	accordion-button collapsed	776	47	123.9844	2523.3125	Il rapporto con i fornitori e i partner
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	3	button	accordion-button collapsed	776	47	123.9844	2586.3125	Poste e i suoi clienti
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	4	button	accordion-button collapsed	776	47	123.9844	2649.3125	La comunicazione con gli investitori e il mercato
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	5	button	accordion-button collapsed	776	47	123.9844	2712.3125	Il dialogo con le comunità e altri soggetti esterni
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	6	button	accordion-button collapsed	776	47	123.9844	2775.3125	Il rapporto con la Pubblica Amministrazione e le Autorità
+codice-etico	1024	main > section:nth-of-type(4) .accordion-button	7	button	accordion-button collapsed	776	47	123.9844	2838.3125	Modalità di attuazione, diffusione e controllo
+codice-etico	1024	main > section:first-of-type h2	0	h2	heading	295.9844	41.5938	44	220	Codice Etico
+codice-etico	1024	main > section:first-of-type .fs-9	0	span	fs-9 fw-medium	257.5469	24	44	278.5938	I Valori che ci danno Valore
+codice-etico	1024	main > section:first-of-type .btn	0	a	btn btn-sm btn-secondary	143.2344	38	44	327.7813	Guarda il video
+codice-etico	1024	main > section:first-of-type li	0	li		130.4844	24	44	140	Governance
+codice-etico	1024	main > section:first-of-type li	1	li		198.0469	24	44	164	Sistema di Governance

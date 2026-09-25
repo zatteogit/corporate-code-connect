@@ -1,0 +1,9 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	color	fill	width	height	errore
+foglia-customerexp	1024	light	0	.section-context .icon-success	0	icon icon-success	24	24	559.0625	3263	rgb(0, 109, 54)	rgb(0, 109, 54)	24px	24px	
+foglia-customerexp	1024	light	0	.section-context .icon-success	1	icon icon-success	24	24	675.9375	3342	rgb(0, 109, 54)	rgb(0, 109, 54)	24px	24px	
+foglia-customerexp	1024	light	0	.section-context .icon-success	2	icon icon-success	24	24	675.9375	3421	rgb(0, 109, 54)	rgb(0, 109, 54)	24px	24px	
+foglia-customerexp	1024	light	0	.section-context .icon-success	3	icon icon-success	24	24	559.0625	3473.0938	rgb(0, 109, 54)	rgb(0, 109, 54)	24px	24px	
+foglia-customerexp	1024	light	0	.section-context .icon-error	0	icon icon-error	24	24	675.9375	3263	rgb(186, 27, 27)	rgb(186, 27, 27)	24px	24px	
+foglia-customerexp	1024	light	0	.section-context .icon-error	1	icon icon-error	24	24	559.0625	3342	rgb(186, 27, 27)	rgb(186, 27, 27)	24px	24px	
+foglia-customerexp	1024	light	0	.section-context .icon-error	2	icon icon-error	24	24	559.0625	3421	rgb(186, 27, 27)	rgb(186, 27, 27)	24px	24px	
+foglia-customerexp	1024	light	0	.section-context .icon-error	3	icon icon-error	24	24	675.9375	3473.0938	rgb(186, 27, 27)	rgb(186, 27, 27)	24px	24px	

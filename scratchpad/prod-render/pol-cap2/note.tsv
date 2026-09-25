@@ -1,0 +1,7 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	font-size	font-weight	line-height	letter-spacing	text-transform	margin-top	margin-bottom	color	font-style
+polis	375	main > section:nth-of-type(6) .caption .note	0	p	note	319	63	28	5266.5625	(il valore generato nel corso dei primi 6 anni di operatività a performance costante degli Uffici Postali)	14px	400	21px	0.042px	uppercase	0px	0px	rgb(93, 94, 97)	normal
+polis	375	main > section:nth-of-type(6) .caption .note	1	p	note	319	63	1153	5266.5625	(impatto generato nel periodo di investimento 2022-2026 e di operatività degli Uffici Postali fino al 2031)	14px	400	21px	0.042px	uppercase	0px	0px	rgb(93, 94, 97)	normal
+polis	375	main > section:nth-of-type(6) .caption p	0	p		319	20	28	5246.5625	impatto positivo totale stimato	16px	600	20px	0.16px	uppercase	0px	0px	rgb(93, 94, 97)	normal
+polis	375	main > section:nth-of-type(6) .caption p	1	p	note	319	63	28	5266.5625	(il valore generato nel corso dei primi 6 anni di operatività a performance costante degli Uffici Postali)	14px	400	21px	0.042px	uppercase	0px	0px	rgb(93, 94, 97)	normal
+polis	375	main > section:nth-of-type(6) .caption p	2	p		319	60	403	5246.5625	per la sicurezza stradale e la riduzione di traffico e tempi di attesa	16px	600	20px	0.16px	uppercase	0px	0px	rgb(93, 94, 97)	normal
+polis	375	main > section:nth-of-type(6) .caption p	3	p		319	40	778	5246.5625	per la riduzione di emissioni inquinanti	16px	600	20px	0.16px	uppercase	0px	0px	rgb(93, 94, 97)	normal

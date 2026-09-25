@@ -1,0 +1,18 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+investitori	1024	main > section:nth-of-type(2) .section-wrap > .container > .row > *	0	div	col-12 col-lg-12	960	808.1563	32	626	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect
+investitori	1024	main > section:nth-of-type(2) .section-wrap > .container > .row > * > *	0	div	content content-pills	936	746.1563	44	626	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect
+investitori	1024	main > section:nth-of-type(2) .section-wrap > .container > .row > * > *	1	div	content text-center	936	38	44	1396.1563	Approfondisci
+investitori	1024	main > section:nth-of-type(2) iframe	0	iframe	resizableIFrame	888	663.5625	68	686.4063	
+investitori	1024	main > section:nth-of-type(6) .section-wrap > .container > .row > *	0	div	col-12 col-lg-12	960	60.4063	32	3161.9688	Calendario finanziario
+investitori	1024	main > section:nth-of-type(6) .section-wrap > .container > .row > *	1	div	col-12 col-lg-12	960	660	32	3246.375	11 NOV 2026Approvazione del resoconto intermedio di gestione al 30 settembre 2026 Scopri di più12 NOV 2026Presentazione dei risultati di Gruppo Q3 & 9M-26 Scopr
+investitori	1024	main > section:nth-of-type(6) .card	0	div	card w-100 shadow-none	454	150	526	3262.375	11 NOV 2026Approvazione del resoconto intermedio di gestione al 30 settembre 2026 Scopri di più
+investitori	1024	main > section:nth-of-type(6) .card	1	div	card w-100 shadow-none	454	150	46	3436.375	12 NOV 2026Presentazione dei risultati di Gruppo Q3 & 9M-26 Scopri di più
+investitori	1024	main > section:nth-of-type(6) .card	2	div	card w-100 shadow-none	454	202	526	3610.375	25 NOV 2026Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novembre 202
+investitori	1024	main > section:nth-of-type(6) .card-title	0	h3	card-title h4 fw-medium	422	52	542	3290.375	Approvazione del resoconto intermedio di gestione al 30 settembre 2026
+investitori	1024	main > section:nth-of-type(6) .card-title	1	h3	card-title h4 fw-medium	422	52	62	3464.375	Presentazione dei risultati di Gruppo Q3 & 9M-26
+investitori	1024	main > section:nth-of-type(6) .card-title	2	h3	card-title h4 fw-medium	422	104	542	3638.375	Pagamento dell’acconto sul dividendo dell’esercizio 2026, con “data stacco” coincidente con il 23 novembre 2026 e record date in data 24 novembre 2026
+investitori	1024	main > section:nth-of-type(6) .card-date								
+investitori	1024	main > section:nth-of-type(6) .btn	0	a	btn btn-sm btn-link btn-icon	123.9688	38	542	3358.375	Scopri di più
+investitori	1024	main > section:nth-of-type(6) .btn	1	a	btn btn-sm btn-link btn-icon	123.9688	38	360.0313	3532.375	Scopri di più
+investitori	1024	main > section:nth-of-type(6) .btn	2	a	btn btn-sm btn-link btn-icon	123.9688	38	542	3758.375	Scopri di più
+investitori	1024	main > section:nth-of-type(6) .btn	3	a	btn btn-sm btn-primary btn-icon	220.5	38	401.75	3852.375	Mostra tutti gli eventi

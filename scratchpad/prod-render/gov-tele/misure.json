@@ -1,0 +1,314 @@
+[
+ {
+  "nome": "governance",
+  "url": "https://www.posteitaliane.it/it/governance",
+  "larghezza": 375,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4218.4531,
+  "header": 0,
+  "main": 3417.125,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   40,
+   40,
+   32,
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 388.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 425.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 523.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 549.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 541
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 860.4063
+   }
+  ]
+ },
+ {
+  "nome": "governance",
+  "url": "https://www.posteitaliane.it/it/governance",
+  "larghezza": 744,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4083.0781,
+  "header": 0,
+  "main": 3332.3438,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   8,
+   40,
+   40,
+   32,
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 362.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 299.875
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 612.4375
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 612.4375
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 504.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 812.4063
+   }
+  ]
+ },
+ {
+  "nome": "governance",
+  "url": "https://www.posteitaliane.it/it/governance",
+  "larghezza": 834,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3411.8438,
+  "header": 0,
+  "main": 2669.9063,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24,
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 249.5
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 444
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 492.4063
+   }
+  ]
+ },
+ {
+  "nome": "governance",
+  "url": "https://www.posteitaliane.it/it/governance",
+  "larghezza": 1024,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3193.5156,
+  "header": 0,
+  "main": 2650.7188,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 224.3125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 459
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 461
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 492.4063
+   }
+  ]
+ },
+ {
+  "nome": "governance",
+  "url": "https://www.posteitaliane.it/it/governance",
+  "larghezza": 1280,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3112.3281,
+  "header": 0,
+  "main": 2593.5313,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   24,
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 199.125
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 461
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 487
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 432.4063
+   }
+  ]
+ },
+ {
+  "nome": "governance",
+  "url": "https://www.posteitaliane.it/it/governance",
+  "larghezza": 1920,
+  "fermato": "ok 2 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3095.1406,
+  "header": 0,
+  "main": 2576.3438,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   24,
+   24,
+   24,
+   48,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 173.9375
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 465
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 491
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 400
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 432.4063
+   }
+  ]
+ }
+]

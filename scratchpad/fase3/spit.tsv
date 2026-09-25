@@ -1,0 +1,67 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	.section-spit	0	section section-bg section-spit bg-primary	375	692.8438	0	1854.2188	
+index	375	light	0	.section-spit > .section-wrap	0	section-wrap	375	652.8438	0	1862.2188	
+index	375	light	0	.section-spit .content-heading	0	content-heading separator	351	120.8125	12	1886.2188	
+index	375	light	0	.section-spit .content-heading .caption	0	caption	351	20	12	1910.2188	
+index	375	light	0	.section-spit .content-heading .heading	0	heading fw-medium	351	72.8125	12	1934.2188	
+index	375	light	0	.section-spit .content-evidence	0	content content-evidence	351	217.5	12	2235.5625	
+index	375	light	0	.section-spit .content-evidence p	0		317	201.5	30	2243.5625	
+index	375	light	0	.section-spit .btn-container	0	btn-container	351	38	12	2477.0625	
+index	375	light	0	.section-spit .btn	0	btn btn-icon btn-sm btn-primary-accent	155.6406	38	12	2477.0625	
+index	375	light	0	.section-spit img	0	img-fluid rounded-3	350.9688	180.5313	12	2031.0313	
+index	375	light	0	.section-spit img	1	img-fluid rounded-3	0	0	0	0	
+index	744	light	0	.section-spit	0	section section-bg section-spit bg-primary	744	665.75	0	1866.2813	
+index	744	light	0	.section-spit > .section-wrap	0	section-wrap	744	625.75	0	1874.2813	
+index	744	light	0	.section-spit .content-heading	0	content-heading separator	516	84.4063	114	1898.2813	
+index	744	light	0	.section-spit .content-heading .caption	0	caption	516	20	114	1922.2813	
+index	744	light	0	.section-spit .content-heading .heading	0	heading fw-medium	516	36.4063	114	1946.2813	
+index	744	light	0	.section-spit .content-evidence	0	content content-evidence	516	141.9375	114	2296.0938	
+index	744	light	0	.section-spit .content-evidence p	0		482	125.9375	132	2304.0938	
+index	744	light	0	.section-spit .btn-container	0	btn-container	516	38	114	2462.0313	
+index	744	light	0	.section-spit .btn	0	btn btn-icon btn-sm btn-primary-accent	155.6406	38	114	2462.0313	
+index	744	light	0	.section-spit img	0	img-fluid rounded-3	515.9844	265.4063	114	2006.6875	
+index	744	light	0	.section-spit img	1	img-fluid rounded-3	0	0	0	0	
+index	834	light	0	.section-spit	0	section section-bg section-spit bg-primary	834	765.1563	0	1817.4688	
+index	834	light	0	.section-spit > .section-wrap	0	section-wrap	834	693.1563	0	1841.4688	
+index	834	light	0	.section-spit .content-heading	0	content-heading separator	696	84.4063	69	1865.4688	
+index	834	light	0	.section-spit .content-heading .caption	0	caption	696	20	69	1889.4688	
+index	834	light	0	.section-spit .content-heading .heading	0	heading fw-medium	696	36.4063	69	1913.4688	
+index	834	light	0	.section-spit .content-evidence	0	content content-evidence	696	116.75	69	2355.875	
+index	834	light	0	.section-spit .content-evidence p	0		662	100.75	87	2363.875	
+index	834	light	0	.section-spit .btn-container	0	btn-container	696	38	69	2496.625	
+index	834	light	0	.section-spit .btn	0	btn btn-icon btn-sm btn-primary-accent	155.6406	38	69	2496.625	
+index	834	light	0	.section-spit img	0	img-fluid rounded-3	696	358	69	1973.875	
+index	834	light	0	.section-spit img	1	img-fluid rounded-3	0	0	0	0	
+index	1024	light	0	.section-spit	0	section section-bg section-spit bg-primary	1024	469.9375	0	1758.5469	
+index	1024	light	0	.section-spit > .section-wrap	0	section-wrap	1024	397.9375	0	1782.5469	
+index	1024	light	0	.section-spit .content-heading	0	content-heading separator	456	120.8125	44	1806.5469	
+index	1024	light	0	.section-spit .content-heading .caption	0	caption	456	20	44	1830.5469	
+index	1024	light	0	.section-spit .content-heading .heading	0	heading fw-medium	456	72.8125	44	1854.5469	
+index	1024	light	0	.section-spit .content-evidence	0	content content-evidence	456	167.125	44	1951.3594	
+index	1024	light	0	.section-spit .content-evidence p	0		422	151.125	62	1959.3594	
+index	1024	light	0	.section-spit .btn-container	0	btn-container	456	38	44	2142.4844	
+index	1024	light	0	.section-spit .btn	0	btn btn-icon btn-sm btn-primary-accent	155.6406	38	44	2142.4844	
+index	1024	light	0	.section-spit img	0	img-fluid rounded-3	0	0	0	0	
+index	1024	light	0	.section-spit img	1	img-fluid rounded-3	456	234.5469	524	1876.2344	
+index	1280	light	0	.section-spit	0	section section-bg section-spit bg-primary	1280	408.3438	0	1853.125	
+index	1280	light	0	.section-spit > .section-wrap	0	section-wrap	1280	336.3438	0	1877.125	
+index	1280	light	0	.section-spit .content-heading	0	content-heading separator	546	84.4063	82	1901.125	
+index	1280	light	0	.section-spit .content-heading .caption	0	caption	546	20	82	1925.125	
+index	1280	light	0	.section-spit .content-heading .heading	0	heading fw-medium	546	36.4063	82	1949.125	
+index	1280	light	0	.section-spit .content-evidence	0	content content-evidence	546	141.9375	82	2009.5313	
+index	1280	light	0	.section-spit .content-evidence p	0		512	125.9375	100	2017.5313	
+index	1280	light	0	.section-spit .btn-container	0	btn-container	546	38	82	2175.4688	
+index	1280	light	0	.section-spit .btn	0	btn btn-icon btn-sm btn-primary-accent	155.6406	38	82	2175.4688	
+index	1280	light	0	.section-spit img	0	img-fluid rounded-3	0	0	0	0	
+index	1280	light	0	.section-spit img	1	img-fluid rounded-3	546	280.8438	652	1916.875	
+index	1920	light	0	.section-spit	0	section section-bg section-spit bg-primary	1920	423.125	0	1886.9063	
+index	1920	light	0	.section-spit > .section-wrap	0	section-wrap	1920	351.125	0	1910.9063	
+index	1920	light	0	.section-spit .content-heading	0	content-heading separator	636	84.4063	312	1954.8906	
+index	1920	light	0	.section-spit .content-heading .caption	0	caption	636	20	312	1978.8906	
+index	1920	light	0	.section-spit .content-heading .heading	0	heading fw-medium	636	36.4063	312	2002.8906	
+index	1920	light	0	.section-spit .content-evidence	0	content content-evidence	636	116.75	312	2063.2969	
+index	1920	light	0	.section-spit .content-evidence p	0		602	100.75	330	2071.2969	
+index	1920	light	0	.section-spit .btn-container	0	btn-container	636	38	312	2204.0469	
+index	1920	light	0	.section-spit .btn	0	btn btn-icon btn-sm btn-primary-accent	155.6406	38	312	2204.0469	
+index	1920	light	0	.section-spit img	0	img-fluid rounded-3	0	0	0	0	
+index	1920	light	0	.section-spit img	1	img-fluid rounded-3	636	327.125	972	1934.9063	

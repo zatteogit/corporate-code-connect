@@ -1,0 +1,28 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	margin-bottom	errore
+sub-investitori	375	light	0	body	0		375	5103.6875	0	0	0px	
+sub-investitori	375	light	0	body > main > *	0	visually-hidden	1	1	-1	95	-1px	
+sub-investitori	375	light	0	body > main > *	1	section section-module module-intro concept-boxed	375	432.2969	0	96	32px	
+sub-investitori	375	light	0	body > main > *	2	section swiper-container position-relative	375	496.4219	0	536.2969	64px	
+sub-investitori	375	light	0	body > main > *	3	section	375	295.75	0	1072.7188	64px	
+sub-investitori	375	light	0	body > main > *	4	section swiper-container position-relative	375	924.4063	0	1408.4688	64px	
+sub-investitori	375	light	0	body > main > *	5	section	375	1384.8125	0	2372.875	64px	
+sub-investitori	375	light	0	body > main > *	6	section swiper-container position-relative	375	524.8125	0	3797.6875	32px	
+sub-investitori	375	light	0	body > footer	0		375	749.1875	0	4354.5	0px	
+sub-investitori	1280	light	0	body	0		1280	4884.4063	0	0	0px	
+sub-investitori	1280	light	0	body > main > *	0	visually-hidden	1	1	-1	107	-1px	
+sub-investitori	1280	light	0	body > main > *	1	section section-module module-intro concept-boxed	1280	454	0	108	48px	
+sub-investitori	1280	light	0	body > main > *	2	section swiper-container position-relative	1280	462.0156	0	586	96px	
+sub-investitori	1280	light	0	body > main > *	3	section	1280	606.375	0	1120.0156	96px	
+sub-investitori	1280	light	0	body > main > *	4	section swiper-container position-relative	1280	800.4063	0	1798.3906	96px	
+sub-investitori	1280	light	0	body > main > *	5	section	1280	1200.4063	0	2670.7969	96px	
+sub-investitori	1280	light	0	body > main > *	6	section swiper-container position-relative	1280	466.4063	0	3943.2031	48px	
+sub-investitori	1280	light	0	body > footer	0		1280	426.7969	0	4457.6094	0px	
+sub-investitori	1920	light	0	body	0		1920	4684.4063	0	0	0px	
+sub-investitori	1920	light	0	body > main > *	0	visually-hidden	1	1	-1	107	-1px	
+sub-investitori	1920	light	0	body > main > *	1	section section-module module-intro concept-boxed	1920	454	0	108	48px	
+sub-investitori	1920	light	0	body > main > *	2	section swiper-container position-relative	1920	438.0156	0	586	96px	
+sub-investitori	1920	light	0	body > main > *	3	section	1920	606.375	0	1096.0156	96px	
+sub-investitori	1920	light	0	body > main > *	4	section swiper-container position-relative	1920	624.4063	0	1774.3906	96px	
+sub-investitori	1920	light	0	body > main > *	5	section	1920	1200.4063	0	2470.7969	96px	
+sub-investitori	1920	light	0	body > main > *	6	section swiper-container position-relative	1920	466.4063	0	3743.2031	48px	
+sub-investitori	1920	light	0	body > footer	0		1920	426.7969	0	4257.6094	0px	

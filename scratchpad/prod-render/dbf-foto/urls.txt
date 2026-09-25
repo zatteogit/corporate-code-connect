@@ -1,0 +1,3 @@
+intro-s	https://www.media.poste.it/17698203-f59f-42f7-9411-6bd744f83dd8/sm/webp/corpmoduleintrobox-s-databasefinanziario@2x
+intro-m	https://www.media.poste.it/17698203-f59f-42f7-9411-6bd744f83dd8/md/webp/corpmoduleintrobox-m-databasefinanziario@2x
+intro-l	https://www.media.poste.it/17698203-f59f-42f7-9411-6bd744f83dd8/lg/webp/corpmoduleintrobox-l-databasefinanziario@2x

@@ -1,0 +1,127 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	margin-top	margin-bottom	row-gap	column-gap	errore
+foglia-educazione-finanziaria	375	light	0	.swiper-preview	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	375	293.4375	0	5437.9688	24px	24px	12px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	245.4375	12	5461.9688	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .swiper-slide	1	swiper-slide swiper-slide-next	351	245.4375	387	5461.9688	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .swiper-slide	2	swiper-slide	351	245.4375	762	5461.9688	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	351	197.4375	12	5461.9688	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	351	197.4375	387	5461.9688	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	351	197.4375	762	5461.9688	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .swiper-slide span	0	d-block text-center mt-4	217.3281	24	78.8281	5683.4063	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .swiper-slide span	1	d-block text-center mt-4	219.5781	24	452.7031	5683.4063	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-preview .swiper-slide span	2	d-block text-center mt-4	220.0781	24	827.4531	5683.4063	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-thumbs	0	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	0	0	0	0	24px	24px	12px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-thumbs .swiper-slide	0	swiper-slide	0	0	0	0	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-thumbs .swiper-slide	1	swiper-slide	0	0	0	0	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-thumbs .swiper-slide	2	swiper-slide	0	0	0	0	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-thumbs .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	0	0	0	0	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-thumbs .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	0	0	0	0	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-thumbs .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	0	0	0	0	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-media-gallery .flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	351	100	12	5755.4063	0px	0px	0px	0px	0px	24px	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-media-gallery .swiper-action	0	swiper-action d-flex justify-content-center	351	38	12	5817.4063	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	375	light	0	.swiper-media-gallery .swiper-action	1	swiper-action d-flex justify-content-end gap-2	351	38	12	5755.4063	0px	0px	0px	0px	0px	8px	8px	
+foglia-educazione-finanziaria	375	light	0	.swiper-media-gallery .swiper-scrollbar														nessun elemento
+foglia-educazione-finanziaria	744	light	0	.swiper-preview	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	564	386.25	90	5373.1875	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	338.25	114	5397.1875	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .swiper-slide	1	swiper-slide swiper-slide-next	516	338.25	654	5397.1875	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .swiper-slide	2	swiper-slide	516	338.25	1194	5397.1875	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	516	290.25	114	5397.1875	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	516	290.25	654	5397.1875	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	516	290.25	1194	5397.1875	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .swiper-slide span	0	d-block text-center mt-4	217.3281	24	263.3281	5711.4375	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .swiper-slide span	1	d-block text-center mt-4	219.5781	24	802.2031	5711.4375	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-preview .swiper-slide span	2	d-block text-center mt-4	220.0781	24	1341.9531	5711.4375	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-thumbs	0	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	0	0	0	0	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-thumbs .swiper-slide	0	swiper-slide	0	0	0	0	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-thumbs .swiper-slide	1	swiper-slide	0	0	0	0	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-thumbs .swiper-slide	2	swiper-slide	0	0	0	0	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-thumbs .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	0	0	0	0	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-thumbs .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	0	0	0	0	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-thumbs .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	0	0	0	0	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-media-gallery .flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	516	100	114	5783.4375	0px	0px	0px	0px	0px	24px	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-media-gallery .swiper-action	0	swiper-action d-flex justify-content-center	516	38	114	5845.4375	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	744	light	0	.swiper-media-gallery .swiper-action	1	swiper-action d-flex justify-content-end gap-2	516	38	114	5783.4375	0px	0px	0px	0px	0px	8px	8px	
+foglia-educazione-finanziaria	744	light	0	.swiper-media-gallery .swiper-scrollbar														nessun elemento
+foglia-educazione-finanziaria	834	light	0	.swiper-preview	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	744	471.5	45	3820.3125	8px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	696	439.5	69	3828.3125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .swiper-slide	1	swiper-slide swiper-slide-next	696	439.5	789	3828.3125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .swiper-slide	2	swiper-slide	696	439.5	1509	3828.3125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	696	391.5	69	3828.3125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	696	391.5	789	3828.3125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	696	391.5	1509	3828.3125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .swiper-slide span	0	d-block text-center mt-4	217.3281	24	308.3281	4243.8125	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .swiper-slide span	1	d-block text-center mt-4	219.5781	24	1027.2031	4243.8125	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-preview .swiper-slide span	2	d-block text-center mt-4	220.0781	24	1746.9531	4243.8125	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-thumbs	0	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	744	107.3594	45	4315.8125	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-thumbs .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	99.3281	59.3594	69	4339.8125	2px	2px	2px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-thumbs .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	99.3281	59.3594	188.3281	4339.8125	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-thumbs .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	99.3281	59.3594	307.6563	4339.8125	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-thumbs .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	91.3281	51.3594	73	4343.8125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-thumbs .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	91.3281	51.3594	192.3281	4343.8125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-thumbs .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	91.3281	51.3594	311.6563	4343.8125	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-media-gallery .flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	696	38	69	4447.1719	0px	0px	0px	0px	0px	24px	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-media-gallery .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	69	4447.1719	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.swiper-media-gallery .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	681	4447.1719	0px	0px	0px	0px	0px	8px	8px	
+foglia-educazione-finanziaria	834	light	0	.swiper-media-gallery .swiper-scrollbar														nessun elemento
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	656	422	348	3682.7188	8px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	608	390	372	3690.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .swiper-slide	1	swiper-slide swiper-slide-next	608	390	1004	3690.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .swiper-slide	2	swiper-slide	608	390	1636	3690.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	608	342	372	3690.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	608	342	1004	3690.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	608	342	1636	3690.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .swiper-slide span	0	d-block text-center mt-4	217.3281	24	567.3281	4056.7188	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .swiper-slide span	1	d-block text-center mt-4	219.5781	24	1198.2031	4056.7188	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-preview .swiper-slide span	2	d-block text-center mt-4	220.0781	24	1829.9531	4056.7188	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-thumbs	0	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	656	99.1094	348	4128.7188	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-thumbs .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	84.6563	51.1094	372	4152.7188	2px	2px	2px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-thumbs .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	84.6563	51.1094	476.6563	4152.7188	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-thumbs .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	84.6563	51.1094	581.3125	4152.7188	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-thumbs .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	76.6563	43.1094	376	4156.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-thumbs .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	76.6563	43.1094	480.6563	4156.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-thumbs .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	76.6563	43.1094	585.3125	4156.7188	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-media-gallery .flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	608	38	372	4251.8281	0px	0px	0px	0px	0px	24px	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-media-gallery .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	372	4251.8281	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.swiper-media-gallery .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	896	4251.8281	0px	0px	0px	0px	0px	8px	8px	
+foglia-educazione-finanziaria	1024	light	0	.swiper-media-gallery .swiper-scrollbar														nessun elemento
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	776	505.5	446	3496.75	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	728	457.5	470	3520.75	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .swiper-slide	1	swiper-slide swiper-slide-next	728	457.5	1222	3520.75	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .swiper-slide	2	swiper-slide	728	457.5	1974	3520.75	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	728	409.5	470	3520.75	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	728	409.5	1222	3520.75	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	728	409.5	1974	3520.75	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .swiper-slide span	0	d-block text-center mt-4	217.3281	24	725.3281	3954.25	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .swiper-slide span	1	d-block text-center mt-4	219.5781	24	1476.2031	3954.25	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-preview .swiper-slide span	2	d-block text-center mt-4	220.0781	24	2227.9531	3954.25	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-thumbs	0	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	776	110.3594	446	4026.25	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-thumbs .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	104.6563	62.3594	470	4050.25	2px	2px	2px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-thumbs .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	104.6563	62.3594	594.6563	4050.25	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-thumbs .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	104.6563	62.3594	719.3125	4050.25	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-thumbs .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	96.6563	54.3594	474	4054.25	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-thumbs .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	96.6563	54.3594	598.6563	4054.25	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-thumbs .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	96.6563	54.3594	723.3125	4054.25	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-media-gallery .flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	728	38	470	4160.6094	0px	0px	0px	0px	0px	24px	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-media-gallery .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	470	4160.6094	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1280	light	0	.swiper-media-gallery .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	1114	4160.6094	0px	0px	0px	0px	0px	8px	8px	
+foglia-educazione-finanziaria	1280	light	0	.swiper-media-gallery .swiper-scrollbar														nessun elemento
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	896	573	736	3463.5625	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	848	525	760	3487.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .swiper-slide	1	swiper-slide swiper-slide-next	848	525	1632	3487.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .swiper-slide	2	swiper-slide	848	525	2504	3487.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	848	477	760	3487.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	848	477	1632	3487.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	848	477	2504	3487.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .swiper-slide span	0	d-block text-center mt-4	217.3281	24	1075.3281	3988.5625	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .swiper-slide span	1	d-block text-center mt-4	219.5781	24	1946.2031	3988.5625	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-preview .swiper-slide span	2	d-block text-center mt-4	220.0781	24	2817.9531	3988.5625	0px	0px	0px	24px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-thumbs	0	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	896	121.6094	736	4060.5625	24px	24px	24px	0px	24px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-thumbs .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	124.6563	73.6094	760	4084.5625	2px	2px	2px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-thumbs .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	124.6563	73.6094	904.6563	4084.5625	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-thumbs .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	124.6563	73.6094	1049.3125	4084.5625	4px	4px	4px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-thumbs .ratio	0	ratio ratio-16x9 rounded-3 bg-neutral	116.6563	65.6094	764	4088.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-thumbs .ratio	1	ratio ratio-16x9 rounded-3 bg-neutral	116.6563	65.6094	908.6563	4088.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-thumbs .ratio	2	ratio ratio-16x9 rounded-3 bg-neutral	116.6563	65.6094	1053.3125	4088.5625	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-media-gallery .flex-column-reverse	0	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row justify-co	848	38	760	4206.1719	0px	0px	0px	0px	0px	24px	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-media-gallery .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	760	4206.1719	0px	0px	0px	0px	0px	normal	normal	
+foglia-educazione-finanziaria	1920	light	0	.swiper-media-gallery .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	1524	4206.1719	0px	0px	0px	0px	0px	8px	8px	
+foglia-educazione-finanziaria	1920	light	0	.swiper-media-gallery .swiper-scrollbar														nessun elemento

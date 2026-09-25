@@ -1,0 +1,71 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	font-size	font-weight	line-height	text-transform	margin	padding	@src
+polis	1024	main > section:nth-of-type(3) .card-body > *	0	div	card-wrap	344	26	139.9844	1076.7656	Sportello Unico	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(3) .card-body > *	1	div	card-wrap	344	96	139.9844	1118.7656	Per semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccoli centri.	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(3) .card-body > *	2	div	card-wrap	344	26	539.9844	1076.7656	Spazi per l'Italia	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(3) .card-body > *	3	div	card-wrap	344	72	539.9844	1118.7656	Per realizzare la più ampia rete nazionale di spazi per il co-working ed eventi di formazione destinati ai cittadini.	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	0	div	picture-wrap mb-3	263.9844	96	60	1545.5313		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	1	div	card-wrap	263.9844	31.2031	60	1657.5313	1,24 miliardi di €	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	2	div	card-wrap mt-3 caption	263.9844	80	60	1704.7344	valore del piano finanziario delle linee di investimento previste	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	3	div	picture-wrap mb-3	263.9844	96	379.9844	1545.5313		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	4	div	card-wrap	263.9844	62.4063	379.9844	1657.5313	6.933 Uffici Postali coinvolti	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	5	div	card-wrap mt-3 caption	263.9844	60	379.9844	1735.9375	nei Piccoli Comuni con meno di 15 mila abitanti	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	6	div	picture-wrap mb-3	263.9844	96	699.9688	1545.5313		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	7	div	card-wrap	263.9844	62.4063	699.9688	1657.5313	250 spazi di co-working	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	8	div	card-wrap mt-3 caption	263.9844	80	699.9688	1735.9375	luoghi fisici dove sperimentare soluzioni innovative supportati dalla banda larga	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	9	div	picture-wrap mb-3	263.9844	96	60	1879.9375		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	10	div	card-wrap	263.9844	62.4063	60	1991.9375	1.000 spazi esterni attrezzati	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	11	div	card-wrap mt-3 caption	263.9844	80	60	2070.3438	per accogliere iniziative culturali, di salute e benessere	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	12	div	picture-wrap mb-3	263.9844	96	379.9844	1879.9375		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	13	div	card-wrap	263.9844	62.4063	379.9844	1991.9375	5.000 colonnine di ricarica	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	14	div	card-wrap mt-3 caption	263.9844	60	379.9844	2070.3438	a disposizione della comunità per i veicoli elettrici	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	15	div	picture-wrap mb-3	263.9844	96	699.9688	1879.9375		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	16	div	card-wrap	263.9844	62.4063	699.9688	1991.9375	1.000 impianti fotovoltaici	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	17	div	card-wrap mt-3 caption	263.9844	60	699.9688	2070.3438	che contribuiranno all’abbattimento delle emissioni di CO2	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	18	div	picture-wrap mb-3	263.9844	96	60	2214.3438		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	19	div	card-wrap	263.9844	31.2031	60	2326.3438	7.000 ATM evoluti	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	20	div	card-wrap mt-3 caption	263.9844	40	60	2373.5469	per l’erogazione di servizi al cittadino	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	21	div	picture-wrap mb-3	263.9844	96	379.9844	2214.3438		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	22	div	card-wrap	263.9844	31.2031	379.9844	2326.3438	4.000 vetrine digitali	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	23	div	card-wrap mt-3 caption	263.9844	40	379.9844	2373.5469	per la comunicazione con i cittadini	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	24	div	picture-wrap mb-3	263.9844	96	699.9688	2214.3438		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	25	div	card-wrap	263.9844	62.4063	699.9688	2326.3438	4.000 totem self service	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card-body > *	26	div	card-wrap mt-3 caption	263.9844	40	699.9688	2404.75	per la fruizione di servizi di pubblica utilità	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	0	div	picture-wrap mb-3	264	96	60	3147.8125		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	1	div	card-wrap	264	31.2031	60	3259.8125	380 mln €	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	2	div	card-wrap mt-3 caption	264	124	60	3307.0156	impatto positivo totale stimato(il valore generato nel corso dei primi 6 anni di operatività a performance costante degli Uffici Postali)	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	3	div	picture-wrap mb-3	264	96	380	3147.8125		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	4	div	card-wrap	264	31.2031	380	3259.8125	348 mln €	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	5	div	card-wrap mt-3 caption	264	60	380	3307.0156	per la sicurezza stradale e la riduzione di traffico e tempi di attesa	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	6	div	picture-wrap mb-3	264	96	700	3147.8125		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	7	div	card-wrap	264	31.2031	700	3259.8125	32 mln €	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	8	div	card-wrap mt-3 caption	264	40	700	3307.0156	per la riduzione di emissioni inquinanti	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	9	div	picture-wrap mb-3	264	96	60	3487.0156		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	10	div	card-wrap	264	31.2031	60	3599.0156	1.061 mln €	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	11	div	card-wrap mt-3 caption	264	104	60	3646.2188	in termini di PIL(impatto generato nel periodo di investimento 2022-2026 e di operatività degli Uffici Postali fino al 2031)	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	12	div	picture-wrap mb-3	264	96	380	3487.0156		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	13	div	card-wrap	264	31.2031	380	3599.0156	18.600	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	14	div	card-wrap mt-3 caption	264	20	380	3646.2188	posti di lavoro creati	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	15	div	picture-wrap mb-3	264	96	700	3487.0156		16px	400	24px	none	0px 0px 16px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	16	div	card-wrap	264	31.2031	700	3599.0156	484 mln €	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(6) .card-body > *	17	div	card-wrap mt-3 caption	264	40	700	3646.2188	distribuzione di reddito da lavoro	16px	600	20px	uppercase	16px 0px 0px	0px	
+polis	1024	main > section:nth-of-type(8) .card-body > *	0	div	card-wrap	264	52	60	4696.2969	Polis, il racconto dell’evento per immagini	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(8) .card-body > *	1	div	card-wrap	264	144	60	4764.2969	È stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea di 5.000 sindaci: ecco gli scatti più significativi della giornata alla Nuvola dell’Eur.	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(8) .card-body > *	2	div	card-wrap	264	52	380	4696.2969	Il servizio del TGPoste dedicato all’evento	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(8) .card-body > *	3	div	card-wrap	264	192	380	4764.2969	Davanti ad oltre 5.000 sindaci provenienti da tutta Italia, la presidente Maria Bianca Farina e l’AD Matteo Del Fante hanno presentato ieri il progetto Polis al presidente della Repubblica Sergio Mattarella e al presidente del Consiglio Giorgia Meloni.	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(8) .card-body > *	4	div	card-wrap	264	78	700	4696.2969	Polis: al TG il Condirettore Lasco illustra tutti i numeri del progetto	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(8) .card-body > *	5	div	card-wrap	264	72	700	4790.2969	Progetto Polis, coinvolti 7 mila Uffici Postali: completati i lavori in 40, entro l'anno pronti i primi 1500.	16px	400	24px	none	0px	0px	
+polis	1024	main > section:nth-of-type(4) .card img	0	img	icon icon-xl	96	96	143.9844	1545.5313		16px	400	24px	none	0px	0px	https://www.media.poste.it/30c874a8-794b-46dd-9056-12ff3a087283/lg/svg/ico80x80-investimenti-polis@1x
+polis	1024	main > section:nth-of-type(4) .card img	1	img	icon icon-xl	96	96	463.9688	1545.5313		16px	400	24px	none	0px	0px	https://www.media.poste.it/f494da79-6960-45b7-ac4d-974e8733837d/lg/svg/ico80x80-ufficio-postale@1x
+polis	1024	main > section:nth-of-type(4) .card img	2	img	icon icon-xl	96	96	783.9531	1545.5313		16px	400	24px	none	0px	0px	https://www.media.poste.it/4e1d5a94-b7aa-4cde-b795-c7e6397c2ddd/lg/svg/ico80x80-spazi-coworking@1x
+polis	1024	main > section:nth-of-type(4) .card img	3	img	icon icon-xl	96	96	143.9844	1879.9375		16px	400	24px	none	0px	0px	https://www.media.poste.it/b5774f1d-5816-4967-a393-9e2825b99a11/lg/svg/ico80x80-spazi-verdi@1x
+polis	1024	main > section:nth-of-type(4) .card img	4	img	icon icon-xl	96	96	463.9688	1879.9375		16px	400	24px	none	0px	0px	https://www.media.poste.it/6820552f-c6d3-4416-ab5e-1155b1290e74/lg/svg/ico80x80-colonnine-ricarica@1x
+polis	1024	main > section:nth-of-type(4) .card img	5	img	icon icon-xl	96	96	783.9531	1879.9375		16px	400	24px	none	0px	0px	https://www.media.poste.it/af7c6f07-5061-4d73-9662-8af743d0679f/lg/svg/ico80x80-fotovoltaico@1x
+polis	1024	main > section:nth-of-type(4) .card img	6	img	icon icon-xl	96	96	143.9844	2214.3438		16px	400	24px	none	0px	0px	https://www.media.poste.it/73be2637-1df4-49d5-bb94-0905b268c2f6/lg/svg/ico80x80-atm-evoluto@1x
+polis	1024	main > section:nth-of-type(4) .card img	7	img	icon icon-xl	96	96	463.9688	2214.3438		16px	400	24px	none	0px	0px	https://www.media.poste.it/7a8fc4a1-c5ea-43e8-92c6-51eb07a91c3e/lg/svg/ico80x80-vetrine-digitali@1x
+polis	1024	main > section:nth-of-type(4) .card img	8	img	icon icon-xl	96	96	783.9531	2214.3438		16px	400	24px	none	0px	0px	https://www.media.poste.it/fdd76df6-0ab6-40fb-a76c-46488bc03166/lg/svg/ico80x80-totem-self@1x
+polis	1024	main > section:nth-of-type(6) .card img	0	img	icon icon-xl	96	96	144	3147.8125		16px	400	24px	none	0px	0px	https://www.media.poste.it/b145fb52-e6cb-44a6-93bf-dd2b52409073/lg/svg/ico80x80-impatto-positivo@1x
+polis	1024	main > section:nth-of-type(6) .card img	1	img	icon icon-xl	96	96	464	3147.8125		16px	400	24px	none	0px	0px	https://www.media.poste.it/1c77efb1-e4ae-4a8d-ab92-ee0c2c5ecfea/lg/svg/ico80x80-sicurezza-stradale@1x
+polis	1024	main > section:nth-of-type(6) .card img	2	img	icon icon-xl	96	96	784	3147.8125		16px	400	24px	none	0px	0px	https://www.media.poste.it/6efb1ad6-864e-4db9-a8ba-7c1060c5ad21/lg/svg/ico80x80-riduzione-co2@1x
+polis	1024	main > section:nth-of-type(6) .card img	3	img	icon icon-xl	96	96	144	3487.0156		16px	400	24px	none	0px	0px	https://www.media.poste.it/476707b9-47e2-4205-85eb-6de181f4cf0b/lg/svg/ico80x80-impatto-pil@1x
+polis	1024	main > section:nth-of-type(6) .card img	4	img	icon icon-xl	96	96	464	3487.0156		16px	400	24px	none	0px	0px	https://www.media.poste.it/792a18b2-27a7-40d9-8ca3-7cb2ec85e46c/lg/svg/ico80x80-posti-lavoro@1x
+polis	1024	main > section:nth-of-type(6) .card img	5	img	icon icon-xl	96	96	784	3487.0156		16px	400	24px	none	0px	0px	https://www.media.poste.it/a874c993-0ce1-47d3-a111-0214151471ea/lg/svg/ico80x80-reddito-lavoro@1x

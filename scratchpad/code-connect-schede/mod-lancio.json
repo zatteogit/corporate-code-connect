@@ -1,0 +1,235 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-lancio",
+ "nodeId": "4383:9046",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4383-9046",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "cards#15808:11": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "has-img-inline#17579:1": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-img-side#17579:4": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-more#18409:41": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "show-more#18409:44": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "right-content": {
+   "type": "VARIANT",
+   "defaultValue": "cards",
+   "variantOptions": [
+    "cards",
+    "image"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "right-content=cards",
+  "right-content=image"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "right-content=cards",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "col",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "comp-intestazione-fascia",
+        "type": "INSTANCE",
+        "main": "comp-intestazione-fascia / alignment=left, title-level=h2",
+        "props": {
+         "section-caption": "Caption",
+         "has-separator": true,
+         "has-caption": true,
+         "has-sub": false,
+         "section-title": "Lorem ipsum dolet",
+         "has-title": true,
+         "alignment": "left",
+         "title-level": "h2"
+        }
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "block-element",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "text",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "p",
+              "type": "TEXT",
+              "text": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue massa enim fringilla sed volutpat eu morbi. Bibendum",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "text",
+            "type": "FRAME",
+            "hidden": true,
+            "refs": {
+             "visible": "show-more"
+            },
+            "children": [
+             {
+              "name": "p",
+              "type": "TEXT",
+              "text": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue massa enim fringilla sed volutpat eu morbi. Bibendum",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "icon-type": "12918:125943",
+             "show-label": true,
+             "label": "mostra altro",
+             "has-leading-icon": true,
+             "type": "link",
+             "size": "sm",
+             "state": "default",
+             "icon-only": "false"
+            },
+            "hidden": true,
+            "refs": {
+             "visible": "has-more"
+            }
+           }
+          ]
+         },
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=primary-accent, size=sm, state=default, icon-only=false",
+          "props": {
+           "icon-type": "12918:123343",
+           "label": "Button label",
+           "show-label": true,
+           "has-trailing-icon": false,
+           "has-leading-icon": true,
+           "type": "primary-accent",
+           "size": "sm",
+           "state": "default",
+           "icon-only": "false"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "cards",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "cards"
+      },
+      "children": [
+       {
+        "name": "comp-card-simple-text",
+        "type": "INSTANCE",
+        "main": "comp-card-simple-text / elevation=default, margin=default, cta-direction=vertical",
+        "props": {
+         "tag": {
+          "guid": {
+           "sessionID": -1,
+           "localID": -1
+          }
+         },
+         "has-logo": false,
+         "has-meta": true,
+         "has-2nd-CTA": false,
+         "has-CTAs": true,
+         "has-1st-CTA": true,
+         "has-details": false,
+         "has-abstract": false,
+         "elevation": "default",
+         "margin": "default",
+         "cta-direction": "vertical"
+        }
+       },
+       {
+        "name": "comp-card-simple-text",
+        "type": "INSTANCE",
+        "main": "comp-card-simple-text / elevation=default, margin=default, cta-direction=vertical",
+        "props": {
+         "tag": {
+          "guid": {
+           "sessionID": -1,
+           "localID": -1
+          }
+         },
+         "has-logo": false,
+         "has-meta": true,
+         "has-2nd-CTA": false,
+         "has-CTAs": true,
+         "has-1st-CTA": true,
+         "has-details": false,
+         "has-abstract": false,
+         "elevation": "default",
+         "margin": "default",
+         "cta-direction": "vertical"
+        }
+       },
+       {
+        "name": "comp-card-simple-text",
+        "type": "INSTANCE",
+        "main": "comp-card-simple-text / elevation=default, margin=default, cta-direction=vertical",
+        "props": {
+         "tag": {
+          "guid": {
+           "sessionID": -1,
+           "localID": -1
+          }
+         },
+         "has-logo": false,
+         "has-meta": true,
+         "has-2nd-CTA": false,
+         "has-CTAs": true,
+         "has-1st-CTA": true,
+         "has-details": false,
+         "has-abstract": false,
+         "elevation": "default",
+         "margin": "default",
+         "cta-direction": "vertical"
+        },
+        "hidden": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

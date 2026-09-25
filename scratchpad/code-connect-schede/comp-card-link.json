@@ -1,0 +1,124 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-card-link",
+ "nodeId": "7654:128781",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7654-128781",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-1st-col#7656:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-2nd-col#7656:2": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "column-1#12918:51": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "column-2#12918:53": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "variant": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "variant=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "variant=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "body",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "title",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "Lorem ipsum",
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bottom",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "column-1",
+      "type": "SLOT",
+      "refs": {
+       "visible": "has-1st-col",
+       "slotContentId": "column-1"
+      },
+      "children": [
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+        "props": {
+         "has-trailing-icon": false,
+         "icon-type": "12918:125907",
+         "show-label": true,
+         "label": "Scarica il documento",
+         "has-leading-icon": true,
+         "type": "link",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       }
+      ]
+     },
+     {
+      "name": "column-2",
+      "type": "SLOT",
+      "refs": {
+       "visible": "has-2nd-col",
+       "slotContentId": "column-2"
+      },
+      "children": [
+       {
+        "name": "size",
+        "type": "TEXT",
+        "text": "1.2 MB - PDF",
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

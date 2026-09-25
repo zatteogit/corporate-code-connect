@@ -1,0 +1,46 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@currentSrc	@data-pi-overlay	@data-bs-theme	@class
+home	1024	main > section	0	section	section section-module module-intro concept-photo module-overlay	1024	470	0	108	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.Sc		light		section section-module module-intro concept-photo module-overlay
+home	1024	main > section	1	section	section	1024	329.5313	0	602	Chi siamoSin dall’unità della nostra Nazione, la storia di Poste Italiane coincide con quella dell’Italia. Da sempre siamo al fianco del Paese, con la missione 				section
+home	1024	main > section	2	section	section position-relative	1024	808.1563	0	1027.5313	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect				section position-relative
+home	1024	main > section	3	section	section	1024	379.6094	0	1859.6875	Highlights 2025€ 13,1 mldRicavi totali€ 3,2 mldEBIT Adjusted€ 2,2 mldUtile netto				section
+home	1024	main > section	4	section	section position-relative	1024	768.4063	0	2311.2969	Calendario finanziario11 NOV 2026Approvazione del resoconto intermedio di gestione al 30 settembre 2026 Scopri di più12 NOV 2026Presentazione dei risultati di G				section position-relative
+home	1024	main > section	5	section	section section-bg section-split bg-neutral	1024	402	0	3127.7031	Bilanci e relazioniI bilanci e i documenti relativi alle Relazioni Finanziarie periodiche di Poste Italiane. Consulta l'archivioRelazione Finanziaria Semestrale			light	section section-bg section-split bg-neutral
+home	1024	main > section	6	section	section swiper-container swiper-card position-relative	1024	601.4063	0	3553.7031	Comunicati Stampa18 Set 2026 19:15 Price sensitivePoste Italiane S.p.A. comunica la variazione del capitale sociale a seguito dell’esecuzione dell’aumento di ca				section swiper-container swiper-card position-relative
+home	1024	main > section	7	section	section section-module module-display concept-photo module-overlay	1024	400	0	4203.1094	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci		primary-accent	light	section section-module module-display concept-photo module-overlay
+home	1024	main > section	8	section	section swiper-container swiper-fascia position-relative	1024	417	0	4627.1094	Piano Strategico 2024-2028: "The Connecting Platform" Scopri di piùProgetto Polis Scopri di piùAvviso di gara per la vendita di un immobile a Teramo in via Pann				section swiper-container swiper-fascia position-relative
+home	1024	main > section	9	section	section section-visual	1024	272	0	5092.1094	Entra a far parte della squadra di Poste Italiane Scopri di più				section section-visual
+home	1024	main > section	10	section	section swiper-container swiper-fascia position-relative	1024	495.4063	0	5388.1094	In evidenzaIl nostro approccio alla sostenibilità Scopri di piùTGPoste premia il tuo talentoSe hai fiuto per le notizie, questa è l’opportunità per te! Scopri d				section swiper-container swiper-fascia position-relative
+home	1024	main > section img	0	img		2000	470	-488	108		https://www.media.poste.it/4adfcf9e-1917-4563-871c-79c91eafd660/lg/webp/corpmoduleintrophoto-l-fase_05@2x			
+home	1024	main > section img	1	img	icon icon-xl	96	96	143.9844	2024.0938		https://www.media.poste.it/30434ae6-d974-470b-8a05-d34e21392a2d/lg/svg/ico-ricavi-totali@1x			icon icon-xl
+home	1024	main > section img	2	img	icon icon-xl	96	96	463.9688	2024.0938		https://www.media.poste.it/6a75a110-5010-4ed2-945f-80cc36dc6da4/lg/svg/ico-ebit@1x			icon icon-xl
+home	1024	main > section img	3	img	icon icon-xl	96	96	783.9531	2024.0938		https://www.media.poste.it/725d1020-5b36-45c0-a416-ecfdc7a5024f/lg/svg/ico-utile-netto@1x			icon icon-xl
+home	1024	main > section img	4	img		2000	400	-488	4203.1094		https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/lg/webp/corpmoduledisplay-l-assembleaazionisti@2x			
+home	1024	main > section img	5	img	img-fluid	242.625	136.5781	123.9844	4651.1094		https://www.media.poste.it/733acf14-b7f0-4d0f-b6e2-730c3df339b3/lg/webp/corpcardsimplereactive-pianostrategico2428@2x			img-fluid
+home	1024	main > section img	6	img	img-fluid	242.625	136.5781	390.6406	4651.1094		https://www.media.poste.it/3c033ad9-f606-43cf-9799-f0e47e318bdc/lg/webp/cardsimplereactive-polis@2x			img-fluid
+home	1024	main > section img	7	img	img-fluid	242.625	136.5781	657.2969	4651.1094		https://www.media.poste.it/13c2836f-9e8d-484c-937c-a09f9f883490/lg/webp/corpcardsimplereactive-egi@2x			img-fluid
+home	1024	main > section img	8	img	img-fluid	242.625	136.5781	123.9844	5496.5156		https://www.media.poste.it/a928a85f-435f-4f35-ac1b-046271153c3d/lg/webp/corpcardsimplereactive-ilnostroapproccioallasostenibilita@2x			img-fluid
+home	1024	main > section img	9	img	img-fluid	242.625	136.5781	390.6406	5496.5156		https://www.media.poste.it/523527a7-61e2-472b-9c01-45d89ae0573f/lg/webp/corpcardsimplereactive-concorsopremiotgposte2026@2x			img-fluid
+home	1024	main > section img	10	img	img-fluid	242.625	136.5781	657.2969	5496.5156		https://www.media.poste.it/05913155-3198-4a6f-bab6-4e8131889e19/lg/webp/corpcardsimplereactive-casinaposte@2x			img-fluid
+home	1024	main > section .module-wrap	0	div	module-wrap pb-5 py-md-5	376	406	44	140	Offerta Pubblica di Acquisto e Scambio volontaria totalitaria sulle azioni ordinarie Telecom Italia S.p.A. (TIM)L'OPAS è riaperta ed è ancora più vantaggiosa.Sc				module-wrap pb-5 py-md-5
+home	1024	main > section .module-wrap	1	div	module-wrap pb-5 pb-md-0	376	336	44	4235.1094	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci				module-wrap pb-5 pb-md-0
+home	1024	main > section .visual-object	0	div	visual-object visual-overlay	1024	272	0	5092.1094	Entra a far parte della squadra di Poste Italiane Scopri di più		dark	dark	visual-object visual-overlay
+home	1024	main > section .icon	0	span	icon	24	24	438.0313	896.5313	mostra tutto				icon
+home	1024	main > section .icon	1	span	icon	24	24	443.5313	1804.6875					icon
+home	1024	main > section .icon	2	img	icon icon-xl	96	96	143.9844	2024.0938		https://www.media.poste.it/30434ae6-d974-470b-8a05-d34e21392a2d/lg/svg/ico-ricavi-totali@1x			icon icon-xl
+home	1024	main > section .icon	3	img	icon icon-xl	96	96	463.9688	2024.0938		https://www.media.poste.it/6a75a110-5010-4ed2-945f-80cc36dc6da4/lg/svg/ico-ebit@1x			icon icon-xl
+home	1024	main > section .icon	4	img	icon icon-xl	96	96	783.9531	2024.0938		https://www.media.poste.it/725d1020-5b36-45c0-a416-ecfdc7a5024f/lg/svg/ico-utile-netto@1x			icon icon-xl
+home	1024	main > section .icon	5	span	icon	24	24	542	2538.7031					icon
+home	1024	main > section .icon	6	span	icon	24	24	360.0313	2712.7031					icon
+home	1024	main > section .icon	7	span	icon	24	24	542	2938.7031					icon
+home	1024	main > section .icon	8	span	icon	24	24	415.75	3032.7031					icon
+home	1024	main > section .icon	9	span	icon	24	24	58	3406.0938					icon
+home	1024	main > section .icon	10	span	icon	24	24	540	3282.7031					icon
+home	1024	main > section .icon	11	span	icon	24	24	540	3434.7031					icon
+home	1024	main > section .icon	12	span	icon	24	24	60	3996.1094					icon
+home	1024	main > section .icon	13	span	icon	24	24	60	4034.1094					icon
+home	1024	main > section .icon	14	span	icon	24	24	380	3996.1094					icon
+home	1024	main > section .icon	15	span	icon	24	24	380	4034.1094					icon
+home	1024	main > section .icon	16	span	icon	24	24	700	3996.1094					icon
+home	1024	main > section .icon	17	span	icon	24	24	700	4034.1094					icon
+home	1024	main > section .icon	18	span	icon	24	24	1020	3996.1094					icon
+home	1024	main > section .icon	19	span	icon	24	24	1020	4034.1094					icon

@@ -1,0 +1,118 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-v-steps",
+ "nodeId": "4838:141375",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4838-141375",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-CTA#4863:6": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "date#17420:0": {
+   "type": "TEXT",
+   "defaultValue": "12 set 2024"
+  },
+  "title#17420:7": {
+   "type": "TEXT",
+   "defaultValue": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti."
+  },
+  "has-date#17420:14": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "h-position": {
+   "type": "VARIANT",
+   "defaultValue": "right",
+   "variantOptions": [
+    "right",
+    "left"
+   ]
+  },
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "md",
+   "variantOptions": [
+    "md",
+    "xs"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "h-position=right, breakpoint=md",
+  "h-position=left, breakpoint=md",
+  "h-position=left, breakpoint=xs",
+  "h-position=right, breakpoint=xs"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "h-position=right, breakpoint=md",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "half-empty",
+    "type": "FRAME",
+    "children": []
+   },
+   {
+    "name": "half-card",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "card",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "date",
+        "type": "TEXT",
+        "text": "12 set 2024",
+        "refs": {
+         "visible": "has-date",
+         "characters": "date"
+        },
+        "children": []
+       },
+       {
+        "name": "title",
+        "type": "TEXT",
+        "text": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+        "refs": {
+         "characters": "title"
+        },
+        "children": []
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+        "props": {
+         "has-trailing-icon": false,
+         "icon-type": "12918:125873",
+         "show-label": true,
+         "label": "Salva in agenda",
+         "has-leading-icon": true,
+         "type": "link",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        },
+        "refs": {
+         "visible": "has-CTA"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": ".atom-v-steps-indicator",
+    "type": "INSTANCE",
+    "main": ".atom-v-steps-indicator / status=default, v-position=top",
+    "props": {
+     "status": "default",
+     "v-position": "top"
+    }
+   }
+  ]
+ }
+}

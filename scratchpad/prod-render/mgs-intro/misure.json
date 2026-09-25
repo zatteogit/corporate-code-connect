@@ -1,0 +1,170 @@
+[
+ {
+  "nome": "manager-scheda",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager/laura-furlan",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2448.9375,
+  "header": 0,
+  "main": 1647.6094,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 344.1094
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1271.5
+   }
+  ]
+ },
+ {
+  "nome": "manager-scheda",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager/laura-furlan",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2209.9531,
+  "header": 0,
+  "main": 1459.2188,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 432.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 994.4375
+   }
+  ]
+ },
+ {
+  "nome": "manager-scheda",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager/laura-furlan",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 2138.0313,
+  "header": 0,
+  "main": 1396.0938,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 456.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 891.3125
+   }
+  ]
+ },
+ {
+  "nome": "manager-scheda",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager/laura-furlan",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1687.0781,
+  "header": 0,
+  "main": 1144.2813,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 892.5
+   }
+  ]
+ },
+ {
+  "nome": "manager-scheda",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager/laura-furlan",
+  "larghezza": 1280,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1612.7031,
+  "header": 0,
+  "main": 1093.9063,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 842.125
+   }
+  ]
+ },
+ {
+  "nome": "manager-scheda",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager/laura-furlan",
+  "larghezza": 1920,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1461.5781,
+  "header": 0,
+  "main": 942.7813,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 691
+   }
+  ]
+ }
+]

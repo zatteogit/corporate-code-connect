@@ -1,0 +1,30 @@
+[
+ {
+  "nome": "glossario",
+  "url": "https://www.posteitaliane.it/it/education/educazione-finanziaria/glossario",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 15925.8906,
+  "header": 0,
+  "main": 15383.0938,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 203.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 15155.3125
+   }
+  ]
+ }
+]

@@ -1,0 +1,13 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	display	position	height	errore
+sub-investitori	360	light	0	#swiper003 .swiper + div > *	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	140	4221.0625	block	absolute	16px	
+sub-investitori	360	light	0	#swiper003 .swiper + div > *	1	swiper-action d-flex justify-content-center	336	38	12	4267.0625	flex	static	38px	
+sub-investitori	360	light	0	#swiper003 .swiper + div > *	2	swiper-action d-flex justify-content-end gap-2	336	38	12	4205.0625	flex	static	38px	
+sub-investitori	360	light	0	#swiper003 .swiper-btn	0	swiper-btn swiper-btn-prev btn btn-cta btn-sm btn-primary-accent swiper-button-d	38	38	264	4205.0625	flex	relative	38px	
+sub-investitori	360	light	0	#swiper003 .swiper-btn	1	swiper-btn swiper-btn-next btn btn-cta btn-sm btn-primary-accent	38	38	310	4205.0625	flex	relative	38px	
+sub-investitori	360	light	0	#swiper003 .swiper-nav										nessun elemento
+sub-investitori	1024	light	0	#swiper003 .swiper + div > *	0	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-	80	16	472	4247.6094	block	absolute	16px	
+sub-investitori	1024	light	0	#swiper003 .swiper + div > *	1	swiper-action d-flex justify-content-center	164.9219	38	44	4231.6094	flex	static	38px	
+sub-investitori	1024	light	0	#swiper003 .swiper + div > *	2	swiper-action d-flex justify-content-end gap-2	84	38	896	4231.6094	flex	static	38px	
+sub-investitori	1024	light	0	#swiper003 .swiper-btn	0	swiper-btn swiper-btn-prev btn btn-cta btn-sm btn-primary-accent swiper-button-d	38	38	896	4231.6094	flex	relative	38px	
+sub-investitori	1024	light	0	#swiper003 .swiper-btn	1	swiper-btn swiper-btn-next btn btn-cta btn-sm btn-primary-accent	38	38	942	4231.6094	flex	relative	38px	
+sub-investitori	1024	light	0	#swiper003 .swiper-nav										nessun elemento

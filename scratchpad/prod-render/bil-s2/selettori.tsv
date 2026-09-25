@@ -1,0 +1,137 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	@src	@href
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	0	div	col-lg-10 offset-lg-1	375	50	0	524.4844	Avvia la ricerca	0px 12px	24px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	1	div	col-12	0	0	0	0	Filtri Ultimi 12 mesi 2026 2025 2024	0px 12px	24px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	2	div	col-12	0	0	0	0	Effettua una ricercaTipologia-- Tutte le tipologie --TrimestraleSemestraleNovestraleAnnualeDalAl	0px 12px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	3	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	630.4844	2026	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	4	div	col-12 col-lg-10 offset-lg-1	375	154	0	722.8906	Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF) File pdf File pdf	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	5	div	col-12 col-lg-10 offset-lg-1	375	154	0	908.8906	Resoconto intermedio di gestione al 31 marzo 2026 (PDF) File pdf File pdf	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	6	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	1118.8906	2025	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	7	div	col-12 col-lg-10 offset-lg-1	375	154	0	1211.2969	Relazione Finanziaria Annuale 2025 (html) File code File code	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	8	div	col-12 col-lg-10 offset-lg-1	375	154	0	1397.2969	Relazione Finanziaria Annuale 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	9	div	col-12 col-lg-10 offset-lg-1	375	154	0	1583.2969	Relazione Finanziaria Annuale 2025 (zip.ESEF) File archivio File archivio	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	10	div	col-12 col-lg-10 offset-lg-1	375	180	0	1769.2969	Resoconto Intermedio di Gestione al 30 settembre 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	11	div	col-12 col-lg-10 offset-lg-1	375	154	0	1981.2969	Relazione Finanziaria Semestrale al 30 giugno 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	12	div	col-12 col-lg-10 offset-lg-1	375	154	0	2167.2969	Resoconto Intermedio di Gestione al 31 marzo 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	13	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	2377.2969	2024	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	14	div	col-12 col-lg-10 offset-lg-1	375	154	0	2469.7031	Relazione Finanziaria Annuale 2024 (html) File code File code	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	15	div	col-12 col-lg-10 offset-lg-1	375	154	0	2655.7031	Relazione Finanziaria Annuale 2024 (zip.ESEF) File archivio File archivio	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .container > .row > *	16	div	col-12 col-lg-10 offset-lg-1	375	54	0	2865.7031	«‹123›»	0px 12px	32px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	0	div	card-body	351	92	12	722.8906	Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	1	div	card-body	351	92	12	908.8906	Resoconto intermedio di gestione al 31 marzo 2026 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	2	div	card-body	351	92	12	1211.2969	Relazione Finanziaria Annuale 2025 (html)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	3	div	card-body	351	92	12	1397.2969	Relazione Finanziaria Annuale 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	4	div	card-body	351	92	12	1583.2969	Relazione Finanziaria Annuale 2025 (zip.ESEF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	5	div	card-body	351	118	12	1769.2969	Resoconto Intermedio di Gestione al 30 settembre 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	6	div	card-body	351	92	12	1981.2969	Relazione Finanziaria Semestrale al 30 giugno 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	7	div	card-body	351	92	12	2167.2969	Resoconto Intermedio di Gestione al 31 marzo 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	8	div	card-body	351	92	12	2469.7031	Relazione Finanziaria Annuale 2024 (html)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-body	9	div	card-body	351	92	12	2655.7031	Relazione Finanziaria Annuale 2024 (zip.ESEF)	16px 16px 8px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	0	h3	card-title h4 fw-medium	319	52	28	754.8906	Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	1	h3	card-title h4 fw-medium	319	52	28	940.8906	Resoconto intermedio di gestione al 31 marzo 2026 (PDF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	2	h3	card-title h4 fw-medium	319	52	28	1243.2969	Relazione Finanziaria Annuale 2025 (html)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	3	h3	card-title h4 fw-medium	319	52	28	1429.2969	Relazione Finanziaria Annuale 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	4	h3	card-title h4 fw-medium	319	52	28	1615.2969	Relazione Finanziaria Annuale 2025 (zip.ESEF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	5	h3	card-title h4 fw-medium	319	78	28	1801.2969	Resoconto Intermedio di Gestione al 30 settembre 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	6	h3	card-title h4 fw-medium	319	52	28	2013.2969	Relazione Finanziaria Semestrale al 30 giugno 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	7	h3	card-title h4 fw-medium	319	52	28	2199.2969	Resoconto Intermedio di Gestione al 31 marzo 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	8	h3	card-title h4 fw-medium	319	52	28	2501.7031	Relazione Finanziaria Annuale 2024 (html)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-title	9	h3	card-title h4 fw-medium	319	52	28	2687.7031	Relazione Finanziaria Annuale 2024 (zip.ESEF)	0px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	0	div	card-footer	351	62	12	814.8906	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	1	div	card-footer	351	62	12	1000.8906	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	2	div	card-footer	351	62	12	1303.2969	File code File code	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	3	div	card-footer	351	62	12	1489.2969	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	4	div	card-footer	351	62	12	1675.2969	File archivio File archivio	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	5	div	card-footer	351	62	12	1887.2969	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	6	div	card-footer	351	62	12	2073.2969	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	7	div	card-footer	351	62	12	2259.2969	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	8	div	card-footer	351	62	12	2561.7031	File code File code	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer	9	div	card-footer	351	62	12	2747.7031	File archivio File archivio	8px 16px 16px	0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	0	use	[object SVGAnimatedString]	15.95	19.9	32	831.8906		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	1	use	[object SVGAnimatedString]	15.95	19.9	32	1017.8906		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	2	use	[object SVGAnimatedString]	15.95	19.9	32	1320.2969		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	3	use	[object SVGAnimatedString]	15.95	19.9	32	1506.2969		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	4	use	[object SVGAnimatedString]	20.7975	15.975	30	1694.2969		0px	0px		/dist/assets/core/images/iconset/sprite.svg#022a-folder-open-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	5	use	[object SVGAnimatedString]	15.95	19.9	32	1904.2969		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	6	use	[object SVGAnimatedString]	15.95	19.8999	32	2090.2969		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	7	use	[object SVGAnimatedString]	15.95	19.8999	32	2276.2969		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	8	use	[object SVGAnimatedString]	15.95	19.8999	32	2578.7031		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .card-footer use	9	use	[object SVGAnimatedString]	20.7975	15.9751	30	2766.7031		0px	0px		/dist/assets/core/images/iconset/sprite.svg#022a-folder-open-m
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .pagination li	0	li	pagination-first page-item disabled	38	38	15.5	2865.7031	«	0px	0px 7px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .pagination li	1	li	pagination-prev page-item disabled	37	38	67.5	2865.7031	‹	0px	0px 7px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .pagination li	2	li	pagination-page page-item active	37	38	118.5	2865.7031	1	0px	0px 7px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .pagination li	3	li	pagination-page page-item	37	38	169.5	2865.7031	2	0px	0px 7px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .pagination li	4	li	pagination-page page-item	37	38	220.5	2865.7031	3	0px	0px 7px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .pagination li	5	li	pagination-next page-item	37	38	271.5	2865.7031	›	0px	0px 7px		
+bilanci-e-relazioni	375	main > section:nth-of-type(2) .pagination li	6	li	pagination-last page-item	37	38	322.5	2865.7031	»	0px	0px 7px		
+bilanci-e-relazioni	375	main > section:nth-of-type(1) .module-heading > *	0	h2	heading	351	36.4063	12	128	Risultati e Bilanci	0px	0px 0px 8px		
+bilanci-e-relazioni	375	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	351	78.5625	12	180.4063	Archivio bilanci e relazioni finanziarie periodiche di Poste Italiane.	0px	16px 0px 0px		
+bilanci-e-relazioni	375	main > section:nth-of-type(1) img	0	img		374.9844	201.5156	0	290.9688		0px	0px	https://www.media.poste.it/e64ed23f-7c1b-4a8b-ac49-ed9ca587c17b/lg/webp/corpmoduleintrobox-l-bilancierelazioni@2x	
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	0	div	col-lg-10 offset-lg-1	800	50	111.9844	610	Avvia la ricerca	0px 12px	24px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	1	div	col-12	0	0	0	0	Filtri Ultimi 12 mesi 2026 2025 2024	0px 12px	24px 0px 0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	2	div	col-12	0	0	0	0	Effettua una ricercaTipologia-- Tutte le tipologie --TrimestraleSemestraleNovestraleAnnualeDalAl	0px 12px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	3	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	716	2026	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	4	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	808.4063	Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF) File pdf File pdf	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	5	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	968.4063	Resoconto intermedio di gestione al 31 marzo 2026 (PDF) File pdf File pdf	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	6	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	1152.4063	2025	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	7	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	1244.8125	Relazione Finanziaria Annuale 2025 (html) File code File code	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	8	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	1404.8125	Relazione Finanziaria Annuale 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	9	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	1564.8125	Relazione Finanziaria Annuale 2025 (zip.ESEF) File archivio File archivio	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	10	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	1724.8125	Resoconto Intermedio di Gestione al 30 settembre 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	11	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	1884.8125	Relazione Finanziaria Semestrale al 30 giugno 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	12	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	2044.8125	Resoconto Intermedio di Gestione al 31 marzo 2025 (PDF) File pdf File pdf	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	13	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	2228.8125	2024	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	14	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	2321.2188	Relazione Finanziaria Annuale 2024 (html) File code File code	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	15	div	col-12 col-lg-10 offset-lg-1	800	128	111.9844	2481.2188	Relazione Finanziaria Annuale 2024 (zip.ESEF) File archivio File archivio	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .container > .row > *	16	div	col-12 col-lg-10 offset-lg-1	800	54	111.9844	2665.2188	«‹12345›»	0px 12px	32px 0px 0px 79.9844px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	0	div	card-body	776	66	123.9844	808.4063	Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	1	div	card-body	776	66	123.9844	968.4063	Resoconto intermedio di gestione al 31 marzo 2026 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	2	div	card-body	776	66	123.9844	1244.8125	Relazione Finanziaria Annuale 2025 (html)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	3	div	card-body	776	66	123.9844	1404.8125	Relazione Finanziaria Annuale 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	4	div	card-body	776	66	123.9844	1564.8125	Relazione Finanziaria Annuale 2025 (zip.ESEF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	5	div	card-body	776	66	123.9844	1724.8125	Resoconto Intermedio di Gestione al 30 settembre 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	6	div	card-body	776	66	123.9844	1884.8125	Relazione Finanziaria Semestrale al 30 giugno 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	7	div	card-body	776	66	123.9844	2044.8125	Resoconto Intermedio di Gestione al 31 marzo 2025 (PDF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	8	div	card-body	776	66	123.9844	2321.2188	Relazione Finanziaria Annuale 2024 (html)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-body	9	div	card-body	776	66	123.9844	2481.2188	Relazione Finanziaria Annuale 2024 (zip.ESEF)	16px 16px 8px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	0	h3	card-title h4 fw-medium	744	26	139.9844	840.4063	Relazione Finanziaria Semestrale al 30 giugno 2026 (PDF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	1	h3	card-title h4 fw-medium	744	26	139.9844	1000.4063	Resoconto intermedio di gestione al 31 marzo 2026 (PDF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	2	h3	card-title h4 fw-medium	744	26	139.9844	1276.8125	Relazione Finanziaria Annuale 2025 (html)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	3	h3	card-title h4 fw-medium	744	26	139.9844	1436.8125	Relazione Finanziaria Annuale 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	4	h3	card-title h4 fw-medium	744	26	139.9844	1596.8125	Relazione Finanziaria Annuale 2025 (zip.ESEF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	5	h3	card-title h4 fw-medium	744	26	139.9844	1756.8125	Resoconto Intermedio di Gestione al 30 settembre 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	6	h3	card-title h4 fw-medium	744	26	139.9844	1916.8125	Relazione Finanziaria Semestrale al 30 giugno 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	7	h3	card-title h4 fw-medium	744	26	139.9844	2076.8125	Resoconto Intermedio di Gestione al 31 marzo 2025 (PDF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	8	h3	card-title h4 fw-medium	744	26	139.9844	2353.2188	Relazione Finanziaria Annuale 2024 (html)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-title	9	h3	card-title h4 fw-medium	744	26	139.9844	2513.2188	Relazione Finanziaria Annuale 2024 (zip.ESEF)	0px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	0	div	card-footer	776	62	123.9844	874.4063	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	1	div	card-footer	776	62	123.9844	1034.4063	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	2	div	card-footer	776	62	123.9844	1310.8125	File code File code	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	3	div	card-footer	776	62	123.9844	1470.8125	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	4	div	card-footer	776	62	123.9844	1630.8125	File archivio File archivio	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	5	div	card-footer	776	62	123.9844	1790.8125	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	6	div	card-footer	776	62	123.9844	1950.8125	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	7	div	card-footer	776	62	123.9844	2110.8125	File pdf File pdf	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	8	div	card-footer	776	62	123.9844	2387.2188	File code File code	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer	9	div	card-footer	776	62	123.9844	2547.2188	File archivio File archivio	8px 16px 16px	0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	0	use	[object SVGAnimatedString]	15.95	19.9	143.9844	891.4063		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	1	use	[object SVGAnimatedString]	15.95	19.9	143.9844	1051.4063		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	2	use	[object SVGAnimatedString]	15.95	19.9	143.9844	1327.8125		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	3	use	[object SVGAnimatedString]	15.95	19.9	143.9844	1487.8125		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	4	use	[object SVGAnimatedString]	20.7975	15.975	141.9844	1649.8125		0px	0px		/dist/assets/core/images/iconset/sprite.svg#022a-folder-open-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	5	use	[object SVGAnimatedString]	15.95	19.9	143.9844	1807.8125		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	6	use	[object SVGAnimatedString]	15.95	19.9	143.9844	1967.8125		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	7	use	[object SVGAnimatedString]	15.95	19.8999	143.9844	2127.8125		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	8	use	[object SVGAnimatedString]	15.95	19.8999	143.9844	2404.2188		0px	0px		/dist/assets/core/images/iconset/sprite.svg#076a-description-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .card-footer use	9	use	[object SVGAnimatedString]	20.7975	15.9751	141.9844	2566.2188		0px	0px		/dist/assets/core/images/iconset/sprite.svg#022a-folder-open-m
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	0	li	pagination-first page-item disabled	38	38	288.9844	2665.2188	«	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	1	li	pagination-prev page-item disabled	37	38	340.9844	2665.2188	‹	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	2	li	pagination-page page-item active	37	38	391.9844	2665.2188	1	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	3	li	pagination-page page-item	37	38	442.9844	2665.2188	2	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	4	li	pagination-page page-item	37	38	493.9844	2665.2188	3	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	5	li	pagination-page page-item	37	38	544.9844	2665.2188	4	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	6	li	pagination-page page-item	37	38	595.9844	2665.2188	5	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	7	li	pagination-next page-item	37	38	646.9844	2665.2188	›	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(2) .pagination li	8	li	pagination-last page-item	37	38	697.9844	2665.2188	»	0px	0px 7px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(1) .module-heading > *	0	h2	heading	295.9844	41.5938	44	196	Risultati e Bilanci	0px	0px 0px 8px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	295.9844	78.5625	44	253.5938	Archivio bilanci e relazioni finanziarie periodiche di Poste Italiane.	0px	16px 0px 0px		
+bilanci-e-relazioni	1024	main > section:nth-of-type(1) img	0	img		912	390	351.9844	140		0px	0px	https://www.media.poste.it/e64ed23f-7c1b-4a8b-ac49-ed9ca587c17b/lg/webp/corpmoduleintrobox-l-bilancierelazioni@2x	

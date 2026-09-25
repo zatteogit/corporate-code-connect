@@ -1,0 +1,11 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	font-size	line-height	letter-spacing	font-weight	text-decoration-line
+home	834	footer ul.list-unstyled.flex-wrap a	0	a	d-block fw-normal	48.4844	21	69	7020.9688	Privacy	14px	21px	normal	400	underline
+home	834	footer ul.list-unstyled.flex-wrap a	1	a	d-block fw-normal	190.5625	21	133.4844	7020.9688	Dichiarazione di accessibilità	14px	21px	normal	400	underline
+home	834	footer ul.list-unstyled.flex-wrap a	2	a	truste_cursor_pointer	121.6563	21	340.0469	7020.9688	Preferenze Cookie	14px	21px	normal	400	underline
+home	834	footer .text-nowrap	0	span	text-nowrap	164.875	24	69	6980.9688	© Poste Italiane 2026	16px	24px	normal	400	none
+home	834	footer ul.list-unstyled.flex-wrap	0	ul	list-unstyled d-flex flex-row flex-wrap gap-3 align-items-center justify-content-center justify-content-md-start m-0	392.7031	21	69	7020.9688	PrivacyDichiarazione di accessibilitàPreferenze Cookie	16px	24px	normal	400	none
+home	1280	footer ul.list-unstyled.flex-wrap a	0	a	d-block fw-normal	48.4844	21	82	6036.6563	Privacy	14px	21px	normal	400	underline
+home	1280	footer ul.list-unstyled.flex-wrap a	1	a	d-block fw-normal	190.5625	21	146.4844	6036.6563	Dichiarazione di accessibilità	14px	21px	normal	400	underline
+home	1280	footer ul.list-unstyled.flex-wrap a	2	a	truste_cursor_pointer	121.6563	21	353.0469	6036.6563	Preferenze Cookie	14px	21px	normal	400	underline
+home	1280	footer .text-nowrap	0	span	text-nowrap	164.875	24	82	5996.6563	© Poste Italiane 2026	16px	24px	normal	400	none
+home	1280	footer ul.list-unstyled.flex-wrap	0	ul	list-unstyled d-flex flex-row flex-wrap gap-3 align-items-center justify-content-center justify-content-md-start m-0	392.7031	21	82	6036.6563	PrivacyDichiarazione di accessibilitàPreferenze Cookie	16px	24px	normal	400	none

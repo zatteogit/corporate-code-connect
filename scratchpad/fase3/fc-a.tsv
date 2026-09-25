@@ -1,0 +1,52 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-comunicati	375	light	0	.content-heading.separator	0	content-heading separator	351	259.625	12	236.4063	
+foglia-comunicati	375	light	0	.content-heading.separator	1	content-heading separator text-center	351	120.8125	12	5538.3594	
+foglia-comunicati	375	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	0	col-12	375	259.625	0	236.4063	
+foglia-comunicati	375	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	1	col-12	375	2071.5625	0	520.0313	
+foglia-comunicati	375	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	2	col-12	375	49.5938	0	3634.9375	
+foglia-comunicati	375	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	3	col-12	375	352.25	0	3708.5313	
+foglia-comunicati	375	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	4	col-12	375	1349.5781	0	4092.7813	
+foglia-comunicati	375	light	0	.col-xl-10 .content > p	0		351	226.6875	12	520.0313	
+foglia-comunicati	375	light	0	.col-xl-10 .content > p	1		351	75.5625	12	770.7188	
+foglia-comunicati	375	light	0	.col-xl-10 .content > p	2		351	125.9375	12	886.2813	
+foglia-comunicati	375	light	0	.col-xl-10 .content > p	3		351	100.75	12	1052.2188	
+foglia-comunicati	375	light	0	.col-xl-10 .content > p	4		351	125.9375	12	1192.9688	
+foglia-comunicati	375	light	0	.col-xl-10 .content > p	5		351	151.125	12	1358.9063	
+foglia-comunicati	375	light	0	.content-heading.separator .caption	0	caption	263.7188	20	12	260.4063	
+foglia-comunicati	375	light	0	.content-heading.separator .caption	1	caption	351	20	12	5562.3594	
+foglia-comunicati	375	light	0	.content-heading.separator h1	0	heading h2 fw-medium	351	145.625	12	292.4063	
+foglia-comunicati	375	light	0	.content-heading.separator .order-md-2	0	d-flex order-md-2 flex-row justify-content-md-end mt-3 mt-md-n5	351	38	12	458.0313	
+foglia-comunicati	744	light	0	.content-heading.separator	0	content-heading separator	516	223.2188	114	292.4063	
+foglia-comunicati	744	light	0	.content-heading.separator	1	content-heading separator text-center	516	120.8125	114	4557.9688	
+foglia-comunicati	744	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	0	col-12	540	223.2188	102	292.4063	
+foglia-comunicati	744	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	1	col-12	540	1517.4375	102	539.625	
+foglia-comunicati	744	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	2	col-12	540	49.5938	102	2981.3438	
+foglia-comunicati	744	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	3	col-12	540	262.25	102	3054.9375	
+foglia-comunicati	744	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	4	col-12	540	1112.7813	102	3349.1875	
+foglia-comunicati	744	light	0	.col-xl-10 .content > p	0		516	151.125	114	539.625	
+foglia-comunicati	744	light	0	.col-xl-10 .content > p	1		516	50.375	114	714.75	
+foglia-comunicati	744	light	0	.col-xl-10 .content > p	2		516	75.5625	114	805.125	
+foglia-comunicati	744	light	0	.col-xl-10 .content > p	3		516	75.5625	114	920.6875	
+foglia-comunicati	744	light	0	.col-xl-10 .content > p	4		516	100.75	114	1036.25	
+foglia-comunicati	744	light	0	.col-xl-10 .content > p	5		516	100.75	114	1177	
+foglia-comunicati	744	light	0	.content-heading.separator .caption	0	caption	263.7188	20	114	316.4063	
+foglia-comunicati	744	light	0	.content-heading.separator .caption	1	caption	516	20	114	4581.9688	
+foglia-comunicati	744	light	0	.content-heading.separator h1	0	heading h2 fw-medium	516	109.2188	114	348.4063	
+foglia-comunicati	744	light	0	.content-heading.separator .order-md-2	0	d-flex order-md-2 flex-row justify-content-md-end mt-3 mt-md-n5	516	38	114	477.625	
+foglia-comunicati	834	light	0	.content-heading.separator	0	content-heading separator	696	146.8125	69	325.5938	
+foglia-comunicati	834	light	0	.content-heading.separator	1	content-heading separator text-center	696	84.4063	69	3979.8125	
+foglia-comunicati	834	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	0	col-12	720	146.8125	57	325.5938	
+foglia-comunicati	834	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	1	col-12	720	1240.375	57	496.4063	
+foglia-comunicati	834	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	2	col-12	720	28.7969	57	2539.9844	
+foglia-comunicati	834	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	3	col-12	720	202.25	57	2592.7813	
+foglia-comunicati	834	light	0	.col-xl-10 > section > .section-wrap > .row > .col-12 > .row.g-4 > .col-12	4	col-12	720	992.7813	57	2843.0313	
+foglia-comunicati	834	light	0	.col-xl-10 .content > p	0		696	100.75	69	496.4063	
+foglia-comunicati	834	light	0	.col-xl-10 .content > p	1		696	50.375	69	621.1563	
+foglia-comunicati	834	light	0	.col-xl-10 .content > p	2		696	75.5625	69	711.5313	
+foglia-comunicati	834	light	0	.col-xl-10 .content > p	3		696	50.375	69	827.0938	
+foglia-comunicati	834	light	0	.col-xl-10 .content > p	4		696	75.5625	69	917.4688	
+foglia-comunicati	834	light	0	.col-xl-10 .content > p	5		696	75.5625	69	1033.0313	
+foglia-comunicati	834	light	0	.content-heading.separator .caption	0	caption	263.7188	20	69	349.5938	
+foglia-comunicati	834	light	0	.content-heading.separator .caption	1	caption	696	20	69	4003.8125	
+foglia-comunicati	834	light	0	.content-heading.separator h1	0	heading h2 fw-medium	696	72.8125	69	395.5938	
+foglia-comunicati	834	light	0	.content-heading.separator .order-md-2	0	d-flex order-md-2 flex-row justify-content-md-end mt-3 mt-md-n5	696	38	69	341.5938	

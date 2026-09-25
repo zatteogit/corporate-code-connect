@@ -1,0 +1,43 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	#swiper004 .container							nessun elemento
+index	375	light	0	#swiper004 .content-heading							nessun elemento
+index	375	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	375	708	0	4899.5938	
+index	375	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	660	12	4923.5938	
+index	375	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	351	660	387	4923.5938	
+index	375	light	0	#swiper004 .card	0	card h-100	351	204	12	4923.5938	
+index	375	light	0	#swiper004 .card	1	card h-100	351	204	12	5151.5938	
+index	744	light	0	#swiper004 .container							nessun elemento
+index	744	light	0	#swiper004 .content-heading							nessun elemento
+index	744	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	564	630	90	4821.6563	
+index	744	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	582	114	4845.6563	
+index	744	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	516	582	654	4845.6563	
+index	744	light	0	#swiper004 .card	0	card h-100	516	178	114	4845.6563	
+index	744	light	0	#swiper004 .card	1	card h-100	516	178	114	5047.6563	
+index	834	light	0	#swiper004 .container							nessun elemento
+index	834	light	0	#swiper004 .content-heading							nessun elemento
+index	834	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	744	708	45	4393.8438	
+index	834	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	660	69	4417.8438	
+index	834	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	660	429	4417.8438	
+index	834	light	0	#swiper004 .card	0	card h-100	336	204	69	4417.8438	
+index	834	light	0	#swiper004 .card	1	card h-100	336	204	69	4645.8438	
+index	1024	light	0	#swiper004 .container							nessun elemento
+index	1024	light	0	#swiper004 .content-heading							nessun elemento
+index	1024	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	984	630	20	3943.2969	
+index	1024	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	456	582	44	3967.2969	
+index	1024	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	456	582	524	3967.2969	
+index	1024	light	0	#swiper004 .card	0	card h-100	456	178	44	3967.2969	
+index	1024	light	0	#swiper004 .card	1	card h-100	456	178	44	4169.2969	
+index	1280	light	0	#swiper004 .container							nessun elemento
+index	1280	light	0	#swiper004 .content-heading							nessun elemento
+index	1280	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1164	630	58	4154.2813	
+index	1280	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	546	582	82	4178.2813	
+index	1280	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	546	582	652	4178.2813	
+index	1280	light	0	#swiper004 .card	0	card h-100	546	178	82	4178.2813	
+index	1280	light	0	#swiper004 .card	1	card h-100	546	178	82	4380.2813	
+index	1920	light	0	#swiper004 .container							nessun elemento
+index	1920	light	0	#swiper004 .content-heading							nessun elemento
+index	1920	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1344	454	288	4127.8438	
+index	1920	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	636	406	312	4151.8438	
+index	1920	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	636	406	972	4151.8438	
+index	1920	light	0	#swiper004 .card	0	card h-100	306	204	312	4151.8438	
+index	1920	light	0	#swiper004 .card	1	card h-100	306	204	642	4151.8438	

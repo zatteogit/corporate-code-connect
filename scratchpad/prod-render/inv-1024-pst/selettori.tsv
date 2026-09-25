@@ -1,0 +1,5 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	font-size	font-weight	line-height
+home	1024	main > section:nth-of-type(2) .content-pills > *													
+investitori	1024	main > section:nth-of-type(2) .content-pills > *	0	h2	heading fw-medium text-center	888	36.4063	68	642	Poste Italiane - PST	0px	0px 0px 8px	28px	500	36.4px
+investitori	1024	main > section:nth-of-type(2) .content-pills > *	1	iframe	resizableIFrame	888	663.5625	68	686.4063		0px	0px	18px	400	25.2px
+investitori	1024	main > section:nth-of-type(2) .content-pills > *	2	script		0	0	0	0	window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelectorAll("iframe");for(l	0px	0px	18px	400	25.2px

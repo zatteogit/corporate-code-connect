@@ -1,0 +1,41 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-intro-boxed",
+ "nodeId": "4347:181241",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-181241",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "mode": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "minimal"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "mode=default",
+  "mode=minimal"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "mode=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".atom-intro-boxed-element",
+    "type": "INSTANCE",
+    "main": ".atom-intro-boxed-element / breakpoint=lg, has-img=true, bg-color=alt",
+    "props": {
+     "has-breadcrumbs": false,
+     "is-carousel": false,
+     "has-abstract": false,
+     "breakpoint": "lg",
+     "has-img": "true",
+     "bg-color": "alt"
+    }
+   }
+  ]
+ }
+}

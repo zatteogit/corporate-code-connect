@@ -1,0 +1,15 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+comunicati	375	light	0	.module-intro .module-wrap > *	0	module	351	177	12	128	
+comunicati	375	light	0	.module-intro .module-heading > *	0	heading	351	72.8125	12	128	
+comunicati	375	light	0	.module-intro .module-heading > *	1	content mt-3 mb-4	351	26.1875	12	216.8125	
+comunicati	375	light	0	.module-intro h1							nessun elemento
+comunicati	375	light	0	.module-intro .content	0	content mt-3 mb-4	351	26.1875	12	216.8125	
+comunicati	375	light	0	.module-intro .btn-container	0	btn-container	351	38	12	267	
+comunicati	375	light	0	.module-intro .module-heading .h1							nessun elemento
+comunicati	744	light	0	.module-intro .module-wrap > *	0	module	516	140.5938	114	128	
+comunicati	744	light	0	.module-intro .module-heading > *	0	heading	516	36.4063	114	128	
+comunicati	744	light	0	.module-intro .module-heading > *	1	content mt-3 mb-4	516	26.1875	114	180.4063	
+comunicati	744	light	0	.module-intro h1							nessun elemento
+comunicati	744	light	0	.module-intro .content	0	content mt-3 mb-4	516	26.1875	114	180.4063	
+comunicati	744	light	0	.module-intro .btn-container	0	btn-container	516	38	114	230.5938	
+comunicati	744	light	0	.module-intro .module-heading .h1							nessun elemento

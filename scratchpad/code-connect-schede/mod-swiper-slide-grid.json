@@ -1,0 +1,97 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-swiper-slide-grid",
+ "nodeId": "17383:2132",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=17383-2132",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "xs",
+   "variantOptions": [
+    "xs",
+    "xxl"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "breakpoint=xs",
+  "breakpoint=xxl"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "breakpoint=xs",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "comp-card-simple-text",
+    "type": "INSTANCE",
+    "main": "comp-card-simple-text / elevation=default, margin=default, cta-direction=vertical",
+    "props": {
+     "tag": {
+      "guid": {
+       "sessionID": 17383,
+       "localID": 2044
+      }
+     },
+     "has-logo": false,
+     "has-meta": true,
+     "has-2nd-CTA": false,
+     "has-CTAs": true,
+     "has-1st-CTA": true,
+     "has-details": false,
+     "has-abstract": false,
+     "elevation": "default",
+     "margin": "default",
+     "cta-direction": "vertical"
+    }
+   },
+   {
+    "name": "comp-card-simple-text",
+    "type": "INSTANCE",
+    "main": "comp-card-simple-text / elevation=default, margin=default, cta-direction=vertical",
+    "props": {
+     "tag": {
+      "guid": {
+       "sessionID": 17383,
+       "localID": 2046
+      }
+     },
+     "has-logo": false,
+     "has-meta": true,
+     "has-2nd-CTA": false,
+     "has-CTAs": true,
+     "has-1st-CTA": true,
+     "has-details": false,
+     "has-abstract": false,
+     "elevation": "default",
+     "margin": "default",
+     "cta-direction": "vertical"
+    }
+   },
+   {
+    "name": "comp-card-simple-text",
+    "type": "INSTANCE",
+    "main": "comp-card-simple-text / elevation=default, margin=default, cta-direction=vertical",
+    "props": {
+     "tag": {
+      "guid": {
+       "sessionID": 17383,
+       "localID": 2048
+      }
+     },
+     "has-logo": false,
+     "has-meta": true,
+     "has-2nd-CTA": false,
+     "has-CTAs": true,
+     "has-1st-CTA": true,
+     "has-details": false,
+     "has-abstract": false,
+     "elevation": "default",
+     "margin": "default",
+     "cta-direction": "vertical"
+    }
+   }
+  ]
+ }
+}

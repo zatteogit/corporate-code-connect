@@ -1,0 +1,61 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-widget-foto",
+ "nodeId": "4429:57149",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4429-57149",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "img.img-fluid.rounded-3 (4:5)",
+    "type": "INSTANCE",
+    "main": ".atom-4_5img-placeholder"
+   },
+   {
+    "name": "text-wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "name",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "name",
+        "type": "TEXT",
+        "text": "Anna Rita Aversano",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "detail",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "name",
+        "type": "TEXT",
+        "text": "Amministratore delegato",
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	padding-top	padding-bottom	errore
+index	375	light	0	#swiper001 .card	0	card	351	375.9375	12	1314.2813	16px	24px	0px	0px	
+index	375	light	0	#swiper001 .picture-wrap	0	picture-wrap	351	197.5625	12	1314.2813	16px	24px	0px	0px	
+index	375	light	0	#swiper001 .card img	0	img-fluid	350.9688	197.5625	12	1314.2813	16px	24px	0px	0px	
+index	375	light	0	#swiper001 .card-body	0	card-body	351	116.375	12	1511.8438	16px	24px	16px	8px	
+index	375	light	0	#swiper001 .card-title	0	card-title h4 fw-medium	319	26	28	1527.8438	20px	26px	0px	0px	
+index	375	light	0	#swiper001 .card-text	0	card-text	319	50.375	28	1569.8438	18px	25.2px	0px	0px	
+index	375	light	0	#swiper001 .card-footer	0	card-footer	351	62	12	1628.2188	16px	24px	8px	16px	
+index	744	light	0	#swiper001 .card	0	card	516	468.8125	114	1237.4688	16px	24px	0px	0px	
+index	744	light	0	#swiper001 .picture-wrap	0	picture-wrap	516	290.4375	114	1237.4688	16px	24px	0px	0px	
+index	744	light	0	#swiper001 .card img	0	img-fluid	515.9688	290.4375	114	1237.4688	16px	24px	0px	0px	
+index	744	light	0	#swiper001 .card-body	0	card-body	516	116.375	114	1527.9063	16px	24px	16px	8px	
+index	744	light	0	#swiper001 .card-title	0	card-title h4 fw-medium	484	26	130	1543.9063	20px	26px	0px	0px	
+index	744	light	0	#swiper001 .card-text	0	card-text	484	50.375	130	1585.9063	18px	25.2px	0px	0px	
+index	744	light	0	#swiper001 .card-footer	0	card-footer	516	62	114	1644.2813	16px	24px	8px	16px	
+index	834	light	0	#swiper001 .card	0	card	336	418.6875	69	1284.7813	16px	24px	0px	0px	
+index	834	light	0	#swiper001 .picture-wrap	0	picture-wrap	336	189.125	69	1284.7813	16px	24px	0px	0px	
+index	834	light	0	#swiper001 .card img	0	img-fluid	335.9844	189.125	69	1284.7813	16px	24px	0px	0px	
+index	834	light	0	#swiper001 .card-body	0	card-body	336	167.5625	69	1473.9063	16px	24px	16px	8px	
+index	834	light	0	#swiper001 .card-title	0	card-title h4 fw-medium	304	52	85	1489.9063	20px	26px	0px	0px	
+index	834	light	0	#swiper001 .card-text	0	card-text	304	75.5625	85	1557.9063	18px	25.2px	0px	0px	
+index	834	light	0	#swiper001 .card-footer	0	card-footer	336	62	69	1641.4688	16px	24px	8px	16px	
+index	1024	light	0	#swiper001 .card	0	card	296	396.1719	44	1248.375	16px	24px	0px	0px	
+index	1024	light	0	#swiper001 .picture-wrap	0	picture-wrap	296	166.6094	44	1248.375	16px	24px	0px	0px	
+index	1024	light	0	#swiper001 .card img	0	img-fluid	295.9844	166.6094	44	1248.375	16px	24px	0px	0px	
+index	1024	light	0	#swiper001 .card-body	0	card-body	296	167.5625	44	1414.9844	16px	24px	16px	8px	
+index	1024	light	0	#swiper001 .card-title	0	card-title h4 fw-medium	264	52	60	1430.9844	20px	26px	0px	0px	
+index	1024	light	0	#swiper001 .card-text	0	card-text	264	75.5625	60	1498.9844	18px	25.2px	0px	0px	
+index	1024	light	0	#swiper001 .card-footer	0	card-footer	296	62	44	1582.5469	16px	24px	8px	16px	
+index	1280	light	0	#swiper001 .card	0	card	356	378.75	82	1340.375	16px	24px	0px	0px	
+index	1280	light	0	#swiper001 .picture-wrap	0	picture-wrap	356	200.375	82	1340.375	16px	24px	0px	0px	
+index	1280	light	0	#swiper001 .card img	0	img-fluid	355.9688	200.375	82	1340.375	16px	24px	0px	0px	
+index	1280	light	0	#swiper001 .card-body	0	card-body	356	116.375	82	1540.75	16px	24px	16px	8px	
+index	1280	light	0	#swiper001 .card-title	0	card-title h4 fw-medium	324	26	98	1556.75	20px	26px	0px	0px	
+index	1280	light	0	#swiper001 .card-text	0	card-text	324	50.375	98	1598.75	18px	25.2px	0px	0px	
+index	1280	light	0	#swiper001 .card-footer	0	card-footer	356	62	82	1657.125	16px	24px	8px	16px	
+index	1920	light	0	#swiper001 .card	0	card	416	412.5313	312	1340.375	16px	24px	0px	0px	
+index	1920	light	0	#swiper001 .picture-wrap	0	picture-wrap	416	234.1563	312	1340.375	16px	24px	0px	0px	
+index	1920	light	0	#swiper001 .card img	0	img-fluid	415.9844	234.1563	312	1340.375	16px	24px	0px	0px	
+index	1920	light	0	#swiper001 .card-body	0	card-body	416	116.375	312	1574.5313	16px	24px	16px	8px	
+index	1920	light	0	#swiper001 .card-title	0	card-title h4 fw-medium	384	26	328	1590.5313	20px	26px	0px	0px	
+index	1920	light	0	#swiper001 .card-text	0	card-text	384	50.375	328	1632.5313	18px	25.2px	0px	0px	
+index	1920	light	0	#swiper001 .card-footer	0	card-footer	416	62	312	1690.9063	16px	24px	8px	16px	

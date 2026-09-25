@@ -1,0 +1,3 @@
+intro-s	https://www.media.poste.it/e64ed23f-7c1b-4a8b-ac49-ed9ca587c17b/sm/webp/corpmoduleintrobox-s-bilancierelazioni@2x
+intro-m	https://www.media.poste.it/e64ed23f-7c1b-4a8b-ac49-ed9ca587c17b/md/webp/corpmoduleintrobox-m-bilancierelazioni@2x
+intro-l	https://www.media.poste.it/e64ed23f-7c1b-4a8b-ac49-ed9ca587c17b/lg/webp/corpmoduleintrobox-l-bilancierelazioni@2x

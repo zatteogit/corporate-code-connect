@@ -1,0 +1,127 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	background-color	color	border	border-radius
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	0	label	btn btn-icon btn-secondary btn-sm btn-filtri	90.3125	38	12	899.9219	Filtri	6px 12px 6px 40px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	1	label	btn btn-secondary btn-sm	135.0781	38	110.3125	899.9219	Ultimi 12 mesi	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	2	label	btn btn-secondary btn-sm	68.9375	38	253.3906	899.9219	2026	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	3	label	btn btn-secondary btn-sm	68.6875	38	330.3281	899.9219	2025	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	4	label	btn btn-secondary btn-sm	68.9688	38	407.0156	899.9219	2024	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	5	label	form-label	0	0	0	0	Tipologia	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	6	label	form-label	0	0	0	0	Dal	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	375	main > section:nth-of-type(3) fieldset label	7	label	form-label	0	0	0	0	Al	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination li	0	li	pagination-first page-item disabled	38	38	15.5	5049.7344	«	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination li	1	li	pagination-prev page-item disabled	37	38	67.5	5049.7344	‹	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination li	2	li	pagination-page page-item active	37	38	118.5	5049.7344	1	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination li	3	li	pagination-page page-item	37	38	169.5	5049.7344	2	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination li	4	li	pagination-page page-item	37	38	220.5	5049.7344	3	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination li	5	li	pagination-next page-item	37	38	271.5	5049.7344	›	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination li	6	li	pagination-last page-item	37	38	322.5	5049.7344	»	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	375	main > section:nth-of-type(3) .pagination a	0	a	page-link	38	38	15.5	5049.7344	«	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	375	main > section:nth-of-type(3) .pagination a	1	a	page-link	38	38	66.5	5049.7344	‹	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	375	main > section:nth-of-type(3) .pagination a	2	a	page-link	38	38	117.5	5049.7344	1	6px 12px	0px 0px 0px -1px	rgb(3, 51, 143)	rgb(255, 255, 255)	0px none rgb(3, 51, 143)	50%
+comunicati-indice	375	main > section:nth-of-type(3) .pagination a	3	a	page-link	38	38	168.5	5049.7344	2	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	375	main > section:nth-of-type(3) .pagination a	4	a	page-link	38	38	219.5	5049.7344	3	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	375	main > section:nth-of-type(3) .pagination a	5	a	page-link	38	38	270.5	5049.7344	›	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	375	main > section:nth-of-type(3) .pagination a	6	a	page-link	38	38	321.5	5049.7344	»	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	0	label	btn btn-icon btn-secondary btn-sm btn-filtri	90.3125	38	114	958	Filtri	6px 12px 6px 40px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	1	label	btn btn-secondary btn-sm	135.0781	38	212.3125	958	Ultimi 12 mesi	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	2	label	btn btn-secondary btn-sm	68.9375	38	355.3906	958	2026	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	3	label	btn btn-secondary btn-sm	68.6875	38	432.3281	958	2025	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	4	label	btn btn-secondary btn-sm	68.9688	38	509.0156	958	2024	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	5	label	form-label	0	0	0	0	Tipologia	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	6	label	form-label	0	0	0	0	Dal	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	744	main > section:nth-of-type(3) fieldset label	7	label	form-label	0	0	0	0	Al	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	0	li	pagination-first page-item disabled	38	38	149	4697.125	«	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	1	li	pagination-prev page-item disabled	37	38	201	4697.125	‹	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	2	li	pagination-page page-item active	37	38	252	4697.125	1	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	3	li	pagination-page page-item	37	38	303	4697.125	2	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	4	li	pagination-page page-item	37	38	354	4697.125	3	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	5	li	pagination-page page-item	37	38	405	4697.125	4	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	6	li	pagination-page page-item	37	38	456	4697.125	5	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	7	li	pagination-next page-item	37	38	507	4697.125	›	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination li	8	li	pagination-last page-item	37	38	558	4697.125	»	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	0	a	page-link	38	38	149	4697.125	«	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	1	a	page-link	38	38	200	4697.125	‹	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	2	a	page-link	38	38	251	4697.125	1	6px 12px	0px 0px 0px -1px	rgb(3, 51, 143)	rgb(255, 255, 255)	0px none rgb(3, 51, 143)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	3	a	page-link	38	38	302	4697.125	2	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	4	a	page-link	38	38	353	4697.125	3	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	5	a	page-link	38	38	404	4697.125	4	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	6	a	page-link	38	38	455	4697.125	5	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	7	a	page-link	38	38	506	4697.125	›	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	744	main > section:nth-of-type(3) .pagination a	8	a	page-link	38	38	557	4697.125	»	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	0	label	btn btn-icon btn-secondary btn-sm btn-filtri	90.3125	38	185	1005.5938	Filtri	6px 12px 6px 40px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	1	label	btn btn-secondary btn-sm	135.0781	38	283.3125	1005.5938	Ultimi 12 mesi	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	2	label	btn btn-secondary btn-sm	68.9375	38	426.3906	1005.5938	2026	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	3	label	btn btn-secondary btn-sm	68.6875	38	503.3281	1005.5938	2025	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	4	label	btn btn-secondary btn-sm	68.9688	38	580.0156	1005.5938	2024	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	5	label	form-label	0	0	0	0	Tipologia	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	6	label	form-label	0	0	0	0	Dal	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	834	main > section:nth-of-type(3) fieldset label	7	label	form-label	0	0	0	0	Al	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	0	li	pagination-first page-item disabled	38	38	194	4510.7188	«	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	1	li	pagination-prev page-item disabled	37	38	246	4510.7188	‹	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	2	li	pagination-page page-item active	37	38	297	4510.7188	1	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	3	li	pagination-page page-item	37	38	348	4510.7188	2	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	4	li	pagination-page page-item	37	38	399	4510.7188	3	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	5	li	pagination-page page-item	37	38	450	4510.7188	4	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	6	li	pagination-page page-item	37	38	501	4510.7188	5	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	7	li	pagination-next page-item	37	38	552	4510.7188	›	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination li	8	li	pagination-last page-item	37	38	603	4510.7188	»	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	0	a	page-link	38	38	194	4510.7188	«	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	1	a	page-link	38	38	245	4510.7188	‹	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	2	a	page-link	38	38	296	4510.7188	1	6px 12px	0px 0px 0px -1px	rgb(3, 51, 143)	rgb(255, 255, 255)	0px none rgb(3, 51, 143)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	3	a	page-link	38	38	347	4510.7188	2	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	4	a	page-link	38	38	398	4510.7188	3	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	5	a	page-link	38	38	449	4510.7188	4	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	6	a	page-link	38	38	500	4510.7188	5	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	7	a	page-link	38	38	551	4510.7188	›	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	834	main > section:nth-of-type(3) .pagination a	8	a	page-link	38	38	602	4510.7188	»	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	0	label	btn btn-icon btn-secondary btn-sm btn-filtri	90.3125	38	280	970.8125	Filtri	6px 12px 6px 40px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	1	label	btn btn-secondary btn-sm	135.0781	38	378.3125	970.8125	Ultimi 12 mesi	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	2	label	btn btn-secondary btn-sm	68.9375	38	521.3906	970.8125	2026	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	3	label	btn btn-secondary btn-sm	68.6875	38	598.3281	970.8125	2025	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	4	label	btn btn-secondary btn-sm	68.9688	38	675.0156	970.8125	2024	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	5	label	form-label	0	0	0	0	Tipologia	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	6	label	form-label	0	0	0	0	Dal	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) fieldset label	7	label	form-label	0	0	0	0	Al	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	0	li	pagination-first page-item disabled	38	38	288.9844	4449.9375	«	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	1	li	pagination-prev page-item disabled	37	38	340.9844	4449.9375	‹	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	2	li	pagination-page page-item active	37	38	391.9844	4449.9375	1	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	3	li	pagination-page page-item	37	38	442.9844	4449.9375	2	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	4	li	pagination-page page-item	37	38	493.9844	4449.9375	3	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	5	li	pagination-page page-item	37	38	544.9844	4449.9375	4	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	6	li	pagination-page page-item	37	38	595.9844	4449.9375	5	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	7	li	pagination-next page-item	37	38	646.9844	4449.9375	›	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination li	8	li	pagination-last page-item	37	38	697.9844	4449.9375	»	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	0	a	page-link	38	38	288.9844	4449.9375	«	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	1	a	page-link	38	38	339.9844	4449.9375	‹	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	2	a	page-link	38	38	390.9844	4449.9375	1	6px 12px	0px 0px 0px -1px	rgb(3, 51, 143)	rgb(255, 255, 255)	0px none rgb(3, 51, 143)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	3	a	page-link	38	38	441.9844	4449.9375	2	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	4	a	page-link	38	38	492.9844	4449.9375	3	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	5	a	page-link	38	38	543.9844	4449.9375	4	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	6	a	page-link	38	38	594.9844	4449.9375	5	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	7	a	page-link	38	38	645.9844	4449.9375	›	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1024	main > section:nth-of-type(3) .pagination a	8	a	page-link	38	38	696.9844	4449.9375	»	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	0	label	btn btn-icon btn-secondary btn-sm btn-filtri	90.3125	38	728	970.8125	Filtri	6px 12px 6px 40px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	1	label	btn btn-secondary btn-sm	135.0781	38	826.3125	970.8125	Ultimi 12 mesi	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	2	label	btn btn-secondary btn-sm	68.9375	38	969.3906	970.8125	2026	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	3	label	btn btn-secondary btn-sm	68.6875	38	1046.3281	970.8125	2025	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	4	label	btn btn-secondary btn-sm	68.9688	38	1123.0156	970.8125	2024	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgb(3, 51, 143)	32px
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	5	label	form-label	0	0	0	0	Tipologia	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	6	label	form-label	0	0	0	0	Dal	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) fieldset label	7	label	form-label	0	0	0	0	Al	0px	0px 0px 4px	rgba(0, 0, 0, 0)	rgb(93, 94, 97)	0px none rgb(93, 94, 97)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	0	li	pagination-first page-item disabled	38	38	737	4142.8125	«	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	1	li	pagination-prev page-item disabled	37	38	789	4142.8125	‹	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	2	li	pagination-page page-item active	37	38	840	4142.8125	1	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	3	li	pagination-page page-item	37	38	891	4142.8125	2	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	4	li	pagination-page page-item	37	38	942	4142.8125	3	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	5	li	pagination-page page-item	37	38	993	4142.8125	4	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	6	li	pagination-page page-item	37	38	1044	4142.8125	5	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	7	li	pagination-next page-item	37	38	1095	4142.8125	›	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination li	8	li	pagination-last page-item	37	38	1146	4142.8125	»	0px	0px 7px	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	0px none rgb(26, 28, 30)	0px
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	0	a	page-link	38	38	737	4142.8125	«	6px 12px	0px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	1	a	page-link	38	38	788	4142.8125	‹	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(198, 198, 201)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	2	a	page-link	38	38	839	4142.8125	1	6px 12px	0px 0px 0px -1px	rgb(3, 51, 143)	rgb(255, 255, 255)	0px none rgb(3, 51, 143)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	3	a	page-link	38	38	890	4142.8125	2	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	4	a	page-link	38	38	941	4142.8125	3	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	5	a	page-link	38	38	992	4142.8125	4	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	6	a	page-link	38	38	1043	4142.8125	5	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	7	a	page-link	38	38	1094	4142.8125	›	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%
+comunicati-indice	1920	main > section:nth-of-type(3) .pagination a	8	a	page-link	38	38	1145	4142.8125	»	6px 12px	0px 0px 0px -1px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	2px solid rgba(0, 0, 0, 0)	50%

@@ -1,0 +1,5 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-manager	375	light	0	body	0		375	2507.1094	0	0	
+foglia-manager	375	light	0	body > main > *	0	section section-module module-intro concept-boxed mode-minimal	375	344.1094	0	96	
+foglia-manager	375	light	0	body > main > *	1	section	375	1253.8125	0	472.1094	
+foglia-manager	375	light	0	body > footer	0		375	749.1875	0	1757.9219	

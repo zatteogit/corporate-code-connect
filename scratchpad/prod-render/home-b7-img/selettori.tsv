@@ -1,0 +1,5 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	object-fit	object-position	position	@currentSrc
+home	375	main > section:nth-of-type(8) img	0	img		768	300	-196.5	5434.6094		cover	50% 50%	absolute	https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/sm/webp/corpmoduledisplay-s-assembleaazionisti@2x
+home	744	main > section:nth-of-type(8) img	0	img		768	300	-12	4998.4844		cover	50% 50%	absolute	https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/sm/webp/corpmoduledisplay-s-assembleaazionisti@2x
+home	834	main > section:nth-of-type(8) img	0	img		991	400	-78.5	4714.5		cover	50% 50%	absolute	https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/md/webp/corpmoduledisplay-m-assembleaazionisti@2x
+home	1024	main > section:nth-of-type(8) img	0	img		2000	400	-488	4203.1094		cover	50% 50%	absolute	https://www.media.poste.it/968862c8-cada-4daa-b39f-4d5792d87ec6/lg/webp/corpmoduledisplay-l-assembleaazionisti@2x

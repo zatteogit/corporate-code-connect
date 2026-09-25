@@ -1,0 +1,127 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-intestazione-fascia",
+ "nodeId": "2572:2491",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2572-2491",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-sub#2572:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-title#2572:2": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-caption#2886:139": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-separator#2886:150": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "section-title#3896:13": {
+   "type": "TEXT",
+   "defaultValue": "Lorem ipsum dolet"
+  },
+  "section-caption#3896:21": {
+   "type": "TEXT",
+   "defaultValue": "Caption"
+  },
+  "alignment": {
+   "type": "VARIANT",
+   "defaultValue": "center",
+   "variantOptions": [
+    "left",
+    "center"
+   ]
+  },
+  "title-level": {
+   "type": "VARIANT",
+   "defaultValue": "h2",
+   "variantOptions": [
+    "h2",
+    "h3"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "alignment=center, title-level=h2",
+  "alignment=left, title-level=h2",
+  "alignment=center, title-level=h3",
+  "alignment=left, title-level=h3"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "alignment=center, title-level=h2",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "separator",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-separator"
+    },
+    "children": [
+     {
+      "name": "separator",
+      "type": "RECTANGLE",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "text",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "caption",
+        "type": "TEXT",
+        "text": "Caption",
+        "refs": {
+         "visible": "has-caption",
+         "characters": "section-caption"
+        },
+        "children": []
+       },
+       {
+        "name": "title",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-title"
+        },
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "Lorem ipsum dolet",
+          "refs": {
+           "visible": "has-title",
+           "characters": "section-title"
+          },
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "sub",
+      "type": "TEXT",
+      "text": "Eventuale sottotitolo o abstract",
+      "hidden": true,
+      "refs": {
+       "visible": "has-sub"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

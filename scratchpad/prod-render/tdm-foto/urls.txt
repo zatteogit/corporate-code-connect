@@ -1,0 +1,5 @@
+intro-s	https://www.media.poste.it/83e275da-eee3-49b9-89e8-89880a01d1cd/sm/webp/corpmoduleintrobox-s-trendimercato@2x
+intro-m	https://www.media.poste.it/83e275da-eee3-49b9-89e8-89880a01d1cd/md/webp/corpmoduleintrobox-m-trendimercato@2x
+intro-l	https://www.media.poste.it/83e275da-eee3-49b9-89e8-89880a01d1cd/lg/webp/corpmoduleintrobox-l-trendimercato@2x
+card-aree	https://www.media.poste.it/dcbeb2d4-f7f3-4fab-b2bd-31b269939476/lg/webp/corpcardsimplereactive-areedibusiness@2x
+card-bilanci	https://www.media.poste.it/05f4ad50-38e4-4c49-9cc9-4376a59b6431/lg/webp/corpcardsimplereactive-bilancierelazioni@2x

@@ -1,0 +1,136 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-accordion",
+ "nodeId": "4429:56851",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4429-56851",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "section#12918:60": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "hidden": true,
+    "children": [
+     {
+      "name": "comp-intestazione-fascia",
+      "type": "INSTANCE",
+      "main": "comp-intestazione-fascia / alignment=left, title-level=h2",
+      "props": {
+       "section-caption": "Caption",
+       "has-separator": true,
+       "has-caption": false,
+       "has-sub": false,
+       "section-title": "Lorem ipsum dolet",
+       "has-title": true,
+       "alignment": "left",
+       "title-level": "h2"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "SLOT",
+    "refs": {
+     "slotContentId": "section"
+    },
+    "children": [
+     {
+      "name": ".atom-accordion-element",
+      "type": "INSTANCE",
+      "main": ".atom-accordion-element / status=closed",
+      "props": {
+       "content": {
+        "guid": {
+         "sessionID": -1,
+         "localID": -1
+        }
+       },
+       "status": "closed"
+      }
+     },
+     {
+      "name": ".atom-accordion-element",
+      "type": "INSTANCE",
+      "main": ".atom-accordion-element / status=open",
+      "props": {
+       "content": {
+        "guid": {
+         "sessionID": 12950,
+         "localID": 33619
+        }
+       },
+       "status": "open"
+      }
+     },
+     {
+      "name": ".atom-accordion-element",
+      "type": "INSTANCE",
+      "main": ".atom-accordion-element / status=closed",
+      "props": {
+       "content": {
+        "guid": {
+         "sessionID": -1,
+         "localID": -1
+        }
+       },
+       "status": "closed"
+      }
+     },
+     {
+      "name": ".atom-accordion-element",
+      "type": "INSTANCE",
+      "main": ".atom-accordion-element / status=closed",
+      "props": {
+       "content": {
+        "guid": {
+         "sessionID": -1,
+         "localID": -1
+        }
+       },
+       "status": "closed"
+      }
+     },
+     {
+      "name": ".atom-accordion-element",
+      "type": "INSTANCE",
+      "main": ".atom-accordion-element / status=closed",
+      "props": {
+       "content": {
+        "guid": {
+         "sessionID": -1,
+         "localID": -1
+        }
+       },
+       "status": "closed"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

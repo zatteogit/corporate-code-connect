@@ -1,0 +1,60 @@
+[
+ {
+  "nome": "sostenibilita",
+  "url": "https://www.posteitaliane.it/it/sostenibilita",
+  "larghezza": 375,
+  "fermato": "ok 3 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4891.875,
+  "header": 0,
+  "main": 4090.5469,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   8,
+   32,
+   8,
+   40,
+   40,
+   40
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 388.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 449.6094
+   },
+   {
+    "tag": "section",
+    "cls": "section section-module module-display concept-photo module-overlay",
+    "h": 506.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 824.9375
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 597.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context swiper-container swiper-fascia position-relative",
+    "h": 597.5625
+   },
+   {
+    "tag": "section",
+    "cls": "section section-split",
+    "h": 557.2813
+   }
+  ]
+ }
+]

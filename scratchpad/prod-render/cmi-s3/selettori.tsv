@@ -1,0 +1,50 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	0	div	col-lg-10 offset-lg-1	800	50	111.9844	888.8125	Avvia la ricerca	0px 12px	24px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	1	div	col-12	960	54	32	962.8125	Filtri Ultimi 12 mesi 2026 2025 2024	0px 12px	24px 0px 0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	2	div	col-12	0	0	0	0	Effettua una ricercaTipologia-- Tutte le tipologie	0px 12px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	3	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	1072.8125	Settembre 2026	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	4	div	col-12 col-lg-10 offset-lg-1	800	267.1406	111.9844	1165.2188	Roma - 22 Settembre 2026 - 10:46 Filatelia: Presen	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	5	div	col-12 col-lg-10 offset-lg-1	800	320.75	111.9844	1464.3594	Roma - 18 Settembre 2026 - 19:15 Price sensitive P	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	6	div	col-12 col-lg-10 offset-lg-1	800	268.75	111.9844	1817.1094	Roma - 15 Settembre 2026 - 18:30 Price sensitive R	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	7	div	col-12 col-lg-10 offset-lg-1	800	320.75	111.9844	2117.8594	Roma - 11 Settembre 2026 - 19:40 Price sensitive R	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	8	div	col-12 col-lg-10 offset-lg-1	800	267.1406	111.9844	2470.6094	Roma - 11 Settembre 2026 - 10:46 Filatelia: presen	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	9	div	col-12 col-lg-10 offset-lg-1	800	204	111.9844	2769.75	Roma - 07 Settembre 2026 - 22:15 Price sensitive I	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	10	div	col-12 col-lg-10 offset-lg-1	800	293.1406	111.9844	3005.75	Roma - 03 Settembre 2026 - 09:00 Filatelia: Emessi	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	11	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	3354.8906	Agosto 2026	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	12	div	col-12 col-lg-10 offset-lg-1	800	320.75	111.9844	3447.2969	Roma - 31 Agosto 2026 - 21:00 Price sensitive Post	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	13	div	col-12 col-lg-10 offset-lg-1	800	267.1406	111.9844	3800.0469	Roma - 28 Agosto 2026 - 14:40 Filatelia: Presentat	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	14	div	col-12 col-lg-10 offset-lg-1	800	294.75	111.9844	4099.1875	Roma - 24 Agosto 2026 - 21:00 Price sensitive Post	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > *	15	div	col-12 col-lg-10 offset-lg-1	800	54	111.9844	4449.9375	«‹12345›»	0px 12px	32px 0px 0px 79.9844px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	0	div	input-cerca input-group align-items-center	776	50	123.9844	888.8125	Avvia la ricerca	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	1	fieldset		936	54	44	962.8125	Filtri Ultimi 12 mesi 2026 2025 2024	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	2	form	ng-untouched ng-pristine ng-valid	0	0	0	0	Effettua una ricercaTipologia-- Tutte le tipologie	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	3	div	content-heading separator text-left	776	60.4063	123.9844	1072.8125	Settembre 2026	24px 0px 0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	4	app-card		776	267.1406	123.9844	1165.2188	Roma - 22 Settembre 2026 - 10:46 Filatelia: Presen	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	5	app-card		776	320.75	123.9844	1464.3594	Roma - 18 Settembre 2026 - 19:15 Price sensitive P	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	6	app-card		776	268.75	123.9844	1817.1094	Roma - 15 Settembre 2026 - 18:30 Price sensitive R	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	7	app-card		776	320.75	123.9844	2117.8594	Roma - 11 Settembre 2026 - 19:40 Price sensitive R	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	8	app-card		776	267.1406	123.9844	2470.6094	Roma - 11 Settembre 2026 - 10:46 Filatelia: presen	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	9	app-card		776	204	123.9844	2769.75	Roma - 07 Settembre 2026 - 22:15 Price sensitive I	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	10	app-card		776	293.1406	123.9844	3005.75	Roma - 03 Settembre 2026 - 09:00 Filatelia: Emessi	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	11	div	content-heading separator text-left	776	60.4063	123.9844	3354.8906	Agosto 2026	24px 0px 0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	12	app-card		776	320.75	123.9844	3447.2969	Roma - 31 Agosto 2026 - 21:00 Price sensitive Post	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	13	app-card		776	267.1406	123.9844	3800.0469	Roma - 28 Agosto 2026 - 14:40 Filatelia: Presentat	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	14	app-card		776	294.75	123.9844	4099.1875	Roma - 24 Agosto 2026 - 21:00 Price sensitive Post	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > *	15	pagination	custom-pagination ng-untouched ng-pristine ng-valid	776	38	123.9844	4449.9375	«‹12345›»	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	776	50	123.9844	888.8125		6px 48px 6px 16px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	1	div	input-group-append	46	46	851.9844	890.8125	Avvia la ricerca	0px	0px 0px 0px -1px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	2	div	row	960	54	32	962.8125	Filtri Ultimi 12 mesi 2026 2025 2024	0px	0px -12px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	3	fieldset		0	0	0	0	Effettua una ricercaTipologia-- Tutte le tipologie	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	4	h2	heading fw-bold	776	36.4063	123.9844	1096.8125	Settembre 2026	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	5	div	card	776	267.1406	123.9844	1165.2188	Roma - 22 Settembre 2026 - 10:46 Filatelia: Presen	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	6	div	card	776	320.75	123.9844	1464.3594	Roma - 18 Settembre 2026 - 19:15 Price sensitive P	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	7	div	card	776	268.75	123.9844	1817.1094	Roma - 15 Settembre 2026 - 18:30 Price sensitive R	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	8	div	card	776	320.75	123.9844	2117.8594	Roma - 11 Settembre 2026 - 19:40 Price sensitive R	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	9	div	card	776	267.1406	123.9844	2470.6094	Roma - 11 Settembre 2026 - 10:46 Filatelia: presen	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	10	div	card	776	204	123.9844	2769.75	Roma - 07 Settembre 2026 - 22:15 Price sensitive I	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	11	div	card	776	293.1406	123.9844	3005.75	Roma - 03 Settembre 2026 - 09:00 Filatelia: Emessi	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	12	h2	heading fw-bold	776	36.4063	123.9844	3378.8906	Agosto 2026	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	13	div	card	776	320.75	123.9844	3447.2969	Roma - 31 Agosto 2026 - 21:00 Price sensitive Post	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	14	div	card	776	267.1406	123.9844	3800.0469	Roma - 28 Agosto 2026 - 14:40 Filatelia: Presentat	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	15	div	card	776	294.75	123.9844	4099.1875	Roma - 24 Agosto 2026 - 21:00 Price sensitive Post	0px	0px
+comunicati-indice	1024	main > section:nth-of-type(3) .container > .row > * > * > *	16	ul	pagination custom-pagination	776	38	123.9844	4449.9375	«‹12345›»	0px	0px 0px 16px

@@ -1,0 +1,36 @@
+[
+ {
+  "nome": "codice-etico",
+  "url": "https://www.posteitaliane.it/it/governance/sistema-di-governance/codice-etico",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 3683.5938,
+  "header": 0,
+  "main": 2941.6563,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   72,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 518.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 643.0313
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context",
+    "h": 1683.8438
+   }
+  ]
+ }
+]

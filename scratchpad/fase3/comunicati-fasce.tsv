@@ -1,0 +1,12 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	margin-bottom	gap	background-color	errore
+comunicati	1024	light	0	main > section.mb-3 > *	0	section-wrap	1024	136	0	626	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > .collapse.show > *	0	section bg-neutral-97 py-4	1024	115	0	778	24px	24px	48px	normal	rgb(245, 245, 247)	
+comunicati	1024	light	0	main > section:last-of-type > *	0	section-wrap	1024	902.75	0	941	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section:last-of-type .row > *	0	col-12	960	602.3438	32	941	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section:last-of-type .row > *	1	col-12	960	60.4063	32	941	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section:last-of-type .row > *	2	col-12	960	259.5625	32	1025.4063	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section:last-of-type .row > *	3	col-12	960	234.375	32	1308.9688	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section:last-of-type .row > *	4	col-12	960	252.4063	32	1591.3438	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section:last-of-type .row > *	5	col-12	960	60.4063	32	1591.3438	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section:last-of-type .row > *	6	col-12	960	168	32	1675.75	0px	0px	0px	normal	rgba(0, 0, 0, 0)	
+comunicati	1024	light	0	main > section.mb-3 .section-wrap > *	0	container	960	136	32	626	0px	0px	0px	normal	rgba(0, 0, 0, 0)	

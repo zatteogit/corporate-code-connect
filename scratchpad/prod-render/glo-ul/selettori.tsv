@@ -1,0 +1,39 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	font-size	line-height
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	0	div	content-heading separator	351	60.4063	12	11803.4688	Anticipazione	24px 0px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	1	h2	heading fw-medium	351	36.4063	12	11827.4688	Anticipazione	0px	0px	28px	36.4px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	2	div	card shadow-none	351	557.375	12	11863.875	Erogazione di una parte della posizione 	0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	3	div	card-body px-0 py-2	351	557.375	12	11863.875	Erogazione di una parte della posizione 	8px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	4	div	card-wrap my-3	351	501.375	12	11895.875	Erogazione di una parte della posizione 	0px	16px 0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	5	p		351	125.9375	12	11895.875	Erogazione di una parte della posizione 	0px	24px 0px 0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	6	ul		351	351.4375	12	12045.8125	in ogni momento e fino a un massimo del 	0px 0px 0px 24px	24px 0px 0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	7	li		327	133.9375	36	12045.8125	in ogni momento e fino a un massimo del 	4px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	8	li		327	133.9375	36	12179.75	decorsi otto anni dall’iscrizione e fino	4px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(28) *	9	li		327	83.5625	36	12313.6875	decorsi otto anni dall’iscrizione, per a	4px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	0	div	content-heading separator	351	133.2188	12	8691	Ammissione alla quotazione ed alla negoz	24px 0px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	1	h2	heading fw-medium	351	109.2188	12	8715	Ammissione alla quotazione ed alla negoz	0px	0px	28px	36.4px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	2	div	card shadow-none	351	349.0625	12	8824.2188	Ammissione alla quotazione: procedura at	0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	3	div	card-body px-0 py-2	351	349.0625	12	8824.2188	Ammissione alla quotazione: procedura at	8px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	4	div	card-wrap my-3	351	293.0625	12	8856.2188	Ammissione alla quotazione: procedura at	0px	16px 0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	5	ul		351	293.0625	12	8856.2188	Ammissione alla quotazione: procedura at	0px 0px 0px 24px	24px 0px 0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	6	li		327	133.9375	36	8856.2188	Ammissione alla quotazione: procedura at	4px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(20) *	7	li		327	159.125	36	8990.1563	Ammissione alla negoziazione: procedura 	4px 0px	0px	18px	25.2px
+glossario	375	main .tab-pane.active .row.py-5 > *:nth-child(37) .card-wrap	0	div	card-wrap my-3	351	449.8125	12	16177.2813	Categoria d’investimento, ossia un insie	0px	16px 0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	0	div	content-heading separator	936	60.4063	44	7318.625	Anticipazione	24px 0px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	1	h2	heading fw-medium	936	36.4063	44	7342.625	Anticipazione	0px	0px	28px	36.4px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	2	div	card shadow-none	936	280.3125	44	7379.0313	Erogazione di una parte della posizione 	0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	3	div	card-body px-0 py-2	936	280.3125	44	7379.0313	Erogazione di una parte della posizione 	8px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	4	div	card-wrap my-3	936	224.3125	44	7411.0313	Erogazione di una parte della posizione 	0px	16px 0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	5	p		936	50.375	44	7411.0313	Erogazione di una parte della posizione 	0px	24px 0px 0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	6	ul		936	149.9375	44	7485.4063	in ogni momento e fino a un massimo del 	0px 0px 0px 24px	24px 0px 0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	7	li		912	58.375	68	7485.4063	in ogni momento e fino a un massimo del 	4px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	8	li		912	58.375	68	7543.7813	decorsi otto anni dall’iscrizione e fino	4px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(28) *	9	li		912	33.1875	68	7602.1563	decorsi otto anni dall’iscrizione, per a	4px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	0	div	content-heading separator	936	60.4063	44	5443.3125	Ammissione alla quotazione ed alla negoz	24px 0px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	1	h2	heading fw-medium	936	36.4063	44	5467.3125	Ammissione alla quotazione ed alla negoz	0px	0px	28px	36.4px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	2	div	card shadow-none	936	172.75	44	5503.7188	Ammissione alla quotazione: procedura at	0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	3	div	card-body px-0 py-2	936	172.75	44	5503.7188	Ammissione alla quotazione: procedura at	8px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	4	div	card-wrap my-3	936	116.75	44	5535.7188	Ammissione alla quotazione: procedura at	0px	16px 0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	5	ul		936	116.75	44	5535.7188	Ammissione alla quotazione: procedura at	0px 0px 0px 24px	24px 0px 0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	6	li		912	58.375	68	5535.7188	Ammissione alla quotazione: procedura at	4px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(20) *	7	li		912	58.375	68	5594.0938	Ammissione alla negoziazione: procedura 	4px 0px	0px	18px	25.2px
+glossario	1024	main .tab-pane.active .row.py-5 > *:nth-child(37) .card-wrap	0	div	card-wrap my-3	936	248.3125	44	9929.3125	Categoria d’investimento, ossia un insie	0px	16px 0px	18px	25.2px

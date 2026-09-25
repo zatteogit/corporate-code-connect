@@ -1,0 +1,67 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	font-weight	font-style	letter-spacing	color	margin-bottom	row-gap	errore
+menu	375	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	351	39	12	472.1094	16px	24px	400	normal	normal	rgb(26, 28, 30)	0px	8px	
+menu	375	light	0	.contextual-share	0	contextual-object contextual-share	351	39	12	472.1094	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	375	light	0	.contextual-object.d-none.d-lg-block	0	contextual-object d-none d-lg-block	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	375	light	0	.contextual-object.d-none.d-lg-block img	0	img-fluid rounded-3 mb-3	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	16px	normal	
+menu	375	light	0	.contextual-object.d-none.d-lg-block .d-flex	0	d-flex flex-column gap-2	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	8px	
+menu	375	light	0	.contextual-object.d-none.d-lg-block .caption	0	caption	0	0	0	0	16px	20px	600	normal	0.16px	rgb(93, 94, 97)	0px	normal	
+menu	375	light	0	.align-self-start.mb-4	0	align-self-start mb-4	351	39	12	472.1094	16px	24px	400	normal	normal	rgb(26, 28, 30)	24px	normal	
+menu	375	light	0	blockquote.blockquote	0	blockquote	303	270	60	1365.6719	20px	30px	300	italic	normal	rgb(70, 71, 74)	16px	normal	
+menu	375	light	0	.blockquote-footer	0	blockquote-footer	303	26.25	60	1651.6719	17.5px	26.25px	300	italic	normal	rgb(108, 117, 125)	16px	normal	
+menu	375	light	0	.blockquote-footer cite	0		89.0469	17	60	1656.6719	14px	21px	700	normal	normal	rgb(26, 28, 30)	0px	normal	
+menu	375	light	0	figure.text-start	0	text-start	351	312.25	12	1365.6719	20px	30px	300	italic	normal	rgb(70, 71, 74)	0px	normal	
+menu	744	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	516	39	114	616.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	0px	8px	
+menu	744	light	0	.contextual-share	0	contextual-object contextual-share	516	39	114	616.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	744	light	0	.contextual-object.d-none.d-lg-block	0	contextual-object d-none d-lg-block	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	744	light	0	.contextual-object.d-none.d-lg-block img	0	img-fluid rounded-3 mb-3	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	16px	normal	
+menu	744	light	0	.contextual-object.d-none.d-lg-block .d-flex	0	d-flex flex-column gap-2	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	8px	
+menu	744	light	0	.contextual-object.d-none.d-lg-block .caption	0	caption	0	0	0	0	16px	20px	600	normal	0.16px	rgb(93, 94, 97)	0px	normal	
+menu	744	light	0	.align-self-start.mb-4	0	align-self-start mb-4	516	39	114	616.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	24px	normal	
+menu	744	light	0	blockquote.blockquote	0	blockquote	468	180	162	1275.2188	20px	30px	300	italic	normal	rgb(70, 71, 74)	16px	normal	
+menu	744	light	0	.blockquote-footer	0	blockquote-footer	468	26.25	162	1471.2188	17.5px	26.25px	300	italic	normal	rgb(108, 117, 125)	16px	normal	
+menu	744	light	0	.blockquote-footer cite	0		89.0469	17	162	1476.2188	14px	21px	700	normal	normal	rgb(26, 28, 30)	0px	normal	
+menu	744	light	0	figure.text-start	0	text-start	516	222.25	114	1275.2188	20px	30px	300	italic	normal	rgb(70, 71, 74)	0px	normal	
+menu	834	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	696	63	69	668.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	0px	8px	
+menu	834	light	0	.contextual-share	0	contextual-object contextual-share	696	63	69	668.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	834	light	0	.contextual-object.d-none.d-lg-block	0	contextual-object d-none d-lg-block	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	834	light	0	.contextual-object.d-none.d-lg-block img	0	img-fluid rounded-3 mb-3	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	16px	normal	
+menu	834	light	0	.contextual-object.d-none.d-lg-block .d-flex	0	d-flex flex-column gap-2	0	0	0	0	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	8px	
+menu	834	light	0	.contextual-object.d-none.d-lg-block .caption	0	caption	0	0	0	0	16px	20px	600	normal	0.16px	rgb(93, 94, 97)	0px	normal	
+menu	834	light	0	.align-self-start.mb-4	0	align-self-start mb-4	696	63	69	668.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	24px	normal	
+menu	834	light	0	blockquote.blockquote	0	blockquote	648	120	117	1222.4688	20px	30px	300	italic	normal	rgb(70, 71, 74)	16px	normal	
+menu	834	light	0	.blockquote-footer	0	blockquote-footer	648	26.25	117	1358.4688	17.5px	26.25px	300	italic	normal	rgb(108, 117, 125)	16px	normal	
+menu	834	light	0	.blockquote-footer cite	0		89.0469	17	117	1363.4688	14px	21px	700	normal	normal	rgb(26, 28, 30)	0px	normal	
+menu	834	light	0	figure.text-start	0	text-start	696	162.25	69	1222.4688	20px	30px	300	italic	normal	rgb(70, 71, 74)	0px	normal	
+menu	1024	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	280	505	700	359.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	0px	24px	
+menu	1024	light	0	.contextual-share	0	contextual-object contextual-share	280	63	700	801.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	1024	light	0	.contextual-object.d-none.d-lg-block	0	contextual-object d-none d-lg-block	280	418	700	359.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	1024	light	0	.contextual-object.d-none.d-lg-block img	0	img-fluid rounded-3 mb-3	280	350	700	359.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	16px	normal	
+menu	1024	light	0	.contextual-object.d-none.d-lg-block .d-flex	0	d-flex flex-column gap-2	280	52	700	725.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	8px	
+menu	1024	light	0	.contextual-object.d-none.d-lg-block .caption	0	caption	280	20	700	725.7813	16px	20px	600	normal	0.16px	rgb(93, 94, 97)	0px	normal	
+menu	1024	light	0	.align-self-start.mb-4	0	align-self-start mb-4	280	505	700	359.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	24px	normal	
+menu	1024	light	0	blockquote.blockquote	0	blockquote	560	150	92	876.8438	20px	30px	300	italic	normal	rgb(70, 71, 74)	16px	normal	
+menu	1024	light	0	.blockquote-footer	0	blockquote-footer	560	26.25	92	1042.8438	17.5px	26.25px	300	italic	normal	rgb(108, 117, 125)	16px	normal	
+menu	1024	light	0	.blockquote-footer cite	0		89.0469	17	92	1047.8438	14px	21px	700	normal	normal	rgb(26, 28, 30)	0px	normal	
+menu	1024	light	0	figure.text-start	0	text-start	608	192.25	44	876.8438	20px	30px	300	italic	normal	rgb(70, 71, 74)	0px	normal	
+menu	1280	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	340	580	858	359.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	0px	24px	
+menu	1280	light	0	.contextual-share	0	contextual-object contextual-share	340	63	858	876.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	1280	light	0	.contextual-object.d-none.d-lg-block	0	contextual-object d-none d-lg-block	340	493	858	359.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	1280	light	0	.contextual-object.d-none.d-lg-block img	0	img-fluid rounded-3 mb-3	340	425	858	359.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	16px	normal	
+menu	1280	light	0	.contextual-object.d-none.d-lg-block .d-flex	0	d-flex flex-column gap-2	340	52	858	800.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	8px	
+menu	1280	light	0	.contextual-object.d-none.d-lg-block .caption	0	caption	340	20	858	800.7813	16px	20px	600	normal	0.16px	rgb(93, 94, 97)	0px	normal	
+menu	1280	light	0	.align-self-start.mb-4	0	align-self-start mb-4	340	580	858	359.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	24px	normal	
+menu	1280	light	0	blockquote.blockquote	0	blockquote	680	120	130	826.4688	20px	30px	300	italic	normal	rgb(70, 71, 74)	16px	normal	
+menu	1280	light	0	.blockquote-footer	0	blockquote-footer	680	26.25	130	962.4688	17.5px	26.25px	300	italic	normal	rgb(108, 117, 125)	16px	normal	
+menu	1280	light	0	.blockquote-footer cite	0		89.0469	17	130	967.4688	14px	21px	700	normal	normal	rgb(26, 28, 30)	0px	normal	
+menu	1280	light	0	figure.text-start	0	text-start	728	162.25	82	826.4688	20px	30px	300	italic	normal	rgb(70, 71, 74)	0px	normal	
+menu	1920	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	400	655	1208	359.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	0px	24px	
+menu	1920	light	0	.contextual-share	0	contextual-object contextual-share	400	63	1208	951.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	1920	light	0	.contextual-object.d-none.d-lg-block	0	contextual-object d-none d-lg-block	400	568	1208	359.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	normal	
+menu	1920	light	0	.contextual-object.d-none.d-lg-block img	0	img-fluid rounded-3 mb-3	400	500	1208	359.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	16px	normal	
+menu	1920	light	0	.contextual-object.d-none.d-lg-block .d-flex	0	d-flex flex-column gap-2	400	52	1208	875.7813	16px	24px	400	normal	normal	rgb(70, 71, 74)	0px	8px	
+menu	1920	light	0	.contextual-object.d-none.d-lg-block .caption	0	caption	400	20	1208	875.7813	16px	20px	600	normal	0.16px	rgb(93, 94, 97)	0px	normal	
+menu	1920	light	0	.align-self-start.mb-4	0	align-self-start mb-4	400	655	1208	359.7813	16px	24px	400	normal	normal	rgb(26, 28, 30)	24px	normal	
+menu	1920	light	0	blockquote.blockquote	0	blockquote	800	90	360	773.2813	20px	30px	300	italic	normal	rgb(70, 71, 74)	16px	normal	
+menu	1920	light	0	.blockquote-footer	0	blockquote-footer	800	26.25	360	879.2813	17.5px	26.25px	300	italic	normal	rgb(108, 117, 125)	16px	normal	
+menu	1920	light	0	.blockquote-footer cite	0		89.0469	17	360	884.2813	14px	21px	700	normal	normal	rgb(26, 28, 30)	0px	normal	
+menu	1920	light	0	figure.text-start	0	text-start	848	132.25	312	773.2813	20px	30px	300	italic	normal	rgb(70, 71, 74)	0px	normal	

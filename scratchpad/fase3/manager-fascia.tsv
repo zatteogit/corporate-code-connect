@@ -1,0 +1,33 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	margin-bottom	gap	font-size	line-height	column-gap	errore
+foglia-manager	1024	light	0	main > section > .container > .row > .col-12 > .row	0	row flex-lg-row-reverse gx-lg-6	984	773.3125	20	359.7813	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	1024	light	0	main > section .col-lg-4	0	col col-12 col-lg-4	328	773.3125	676	359.7813	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	1024	light	0	main > section .col-lg-8	0	col col-lg-8	656	773.3125	20	359.7813	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	1024	light	0	main > section .contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	280	453	700	359.7813	0px	0px	0px	24px	16px	24px	24px	
+foglia-manager	1024	light	0	main > section .contextual-share	0	contextual-object contextual-share	280	63	700	749.7813	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	1024	light	0	main > section .contextual-object	0	contextual-object contextual-share	280	63	700	749.7813	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	1024	light	0	main > section .contextual-object	1	contextual-object d-none d-lg-block	280	366	700	359.7813	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	1024	light	0	main > section .col-lg-8 > section	0	section	608	725.3125	44	359.7813	0px	0px	48px	normal	16px	24px	normal	
+foglia-manager	1024	light	0	main > section .content	0	content mt-3	936	26.1875	44	253.5938	0px	0px	0px	normal	18px	25.2px	normal	
+foglia-manager	1024	light	0	main > section .content	1	content lead	608	192	44	359.7813	0px	0px	24px	normal	20px	28px	normal	
+foglia-manager	1024	light	0	main > section .content	2	content	608	277.0625	44	575.7813	0px	0px	24px	normal	18px	25.2px	normal	
+foglia-manager	1024	light	0	main > section .content	3	content	608	192.25	44	876.8438	0px	0px	0px	normal	18px	25.2px	normal	
+foglia-manager	1024	light	0	main > section .content.lead	0	content lead	608	192	44	359.7813	0px	0px	24px	normal	20px	28px	normal	
+foglia-manager	1024	light	0	main > section figure	0	text-start	608	192.25	44	876.8438	0px	0px	0px	normal	20px	30px	normal	
+foglia-manager	1024	light	0	main > section blockquote	0	blockquote	560	150	92	876.8438	0px	0px	16px	normal	20px	30px	normal	
+foglia-manager	1024	light	0	main > section .content-heading	0	content-heading	1	36.4063	31	358.7813	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section > .container > .row > .col-12 > .row	0	row flex-lg-row-reverse gx-lg-6	360	1332.1875	0	464.0469	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section .col-lg-4	0	col col-12 col-lg-4	360	63	0	464.0469	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section .col-lg-8	0	col col-lg-8	360	1269.1875	0	527.0469	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section .contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	336	39	12	464.0469	0px	0px	0px	8px	16px	24px	8px	
+foglia-manager	360	light	0	main > section .contextual-share	0	contextual-object contextual-share	336	39	12	464.0469	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section .contextual-object	0	contextual-object contextual-share	336	39	12	464.0469	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section .contextual-object	1	contextual-object d-none d-lg-block	0	0	0	0	0px	0px	0px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section .col-lg-8 > section	0	section	336	1237.1875	12	527.0469	0px	0px	32px	normal	16px	24px	normal	
+foglia-manager	360	light	0	main > section .content	0	content mt-3	336	26.1875	12	180.4063	0px	0px	0px	normal	18px	25.2px	normal	
+foglia-manager	360	light	0	main > section .content	1	content lead	336	332	12	527.0469	0px	0px	24px	normal	20px	28px	normal	
+foglia-manager	360	light	0	main > section .content	2	content	336	528.9375	12	883.0469	0px	0px	24px	normal	18px	25.2px	normal	
+foglia-manager	360	light	0	main > section .content	3	content	336	312.25	12	1435.9844	0px	0px	0px	normal	18px	25.2px	normal	
+foglia-manager	360	light	0	main > section .content.lead	0	content lead	336	332	12	527.0469	0px	0px	24px	normal	20px	28px	normal	
+foglia-manager	360	light	0	main > section figure	0	text-start	336	312.25	12	1435.9844	0px	0px	0px	normal	20px	30px	normal	
+foglia-manager	360	light	0	main > section blockquote	0	blockquote	288	270	60	1435.9844	0px	0px	16px	normal	20px	30px	normal	
+foglia-manager	360	light	0	main > section .content-heading	0	content-heading	1	36.4063	-1	526.0469	0px	0px	0px	normal	16px	24px	normal	

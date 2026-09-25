@@ -1,39 +1,25 @@
 // url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4429-57031
-// source=knowledge/core_knowledge/02-layout/footer.md
+// source=html kit/dist/pages/index.shtml (footer: include footer/footer-section-info.html e footer/footer-section-extra.html)
 // component=mod-footer
+//
+// Il `footer#footer` delle pagine del kit: la section info e la section extra, dai template di
+// comp-footer-main e comp-footer-bottom. `has-info` spegne la section info.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
-const variant = instance.getEnum('variant', {
-  'default': 'default',
-  'mini': 'mini',
-})
+
+const hasInfo = instance.getBoolean('has-info')
+// `variant` ha la sola opzione `default`: nessuna classe.
+const variant = instance.getEnum('variant', { default: '' })
+
+const info = instance.findConnectedInstance('comp-footer-main')
+const extra = instance.findConnectedInstance('comp-footer-bottom')
 
 export default {
-  example: figma.code`
-    <footer className="footer-corporate ${variant === 'mini' ? 'footer-mini' : 'footer-default'}">
-      <div className="container">
-        <div className="row">
-          <div className="col-12 col-md-4">
-            <img src="/assets/logo-poste-italiane.svg" alt="Poste Italiane" className="footer-logo" />
-            <p className="footer-copyright">© Poste Italiane 2026 - Tutti i diritti riservati</p>
-          </div>
-          ${variant === 'default' ? figma.code`
-            <div className="col-12 col-md-8">
-              <nav className="footer-links">
-                <a href="#privacy">Privacy Policy</a>
-                <a href="#note-legali">Note Legali</a>
-                <a href="#accessibilita">Accessibilità</a>
-              </nav>
-            </div>
-          ` : ''}
-        </div>
-      </div>
-    </footer>
-  `,
-  imports: ['import { Footer } from "corporate-ui"'],
+  example: figma.code`<footer id="footer"${variant}>
+  ${hasInfo && info && info.type === 'INSTANCE' ? info.executeTemplate().example : ''}
+  ${extra && extra.type === 'INSTANCE' ? extra.executeTemplate().example : ''}
+</footer>`,
   id: 'mod-footer',
-  metadata: {
-    nestable: true,
-  },
+  metadata: { nestable: false },
 }

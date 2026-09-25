@@ -1,0 +1,589 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	.swiper-container	0	section section-bg bg-neutral swiper-container position-relative	375	544.0625	0	557	
+index	375	light	0	.swiper-container	1	section swiper-container position-relative	375	713.1563	0	1109.0625	
+index	375	light	0	.swiper-container	2	section swiper-container position-relative	375	863.7188	0	2555.0625	
+index	375	light	0	.swiper-container	3	section swiper-container position-relative	375	524.8125	0	4258.7813	
+index	375	light	0	.swiper-container	4	swiper-container position-relative	351	816	12	4899.5938	
+index	375	light	0	.swiper-container .container	0	container	375	504.0625	0	565	
+index	375	light	0	.swiper-container .container	1	container	375	713.1563	0	1109.0625	
+index	375	light	0	.swiper-container .container	2	container	375	863.7188	0	2555.0625	
+index	375	light	0	.swiper-container .container	3	container	375	524.8125	0	4258.7813	
+index	375	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	231.2031	0	729.8594	
+index	375	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	375	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	375	light	0	.swiper-container .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	375	light	0	.swiper-container .swiper	4	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	423.9375	0	1290.2813	
+index	375	light	0	.swiper-container .swiper	5	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	574.5	0	2736.2813	
+index	375	light	0	.swiper-container .swiper	6	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	272	0	4403.5938	
+index	375	light	0	.swiper-container .swiper	7	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	375	708	0	4899.5938	
+index	375	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	183.2031	12	753.8594	
+index	375	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	351	183.2031	387	753.8594	
+index	375	light	0	.swiper-container .swiper-slide	2	swiper-slide	351	183.2031	762	753.8594	
+index	375	light	0	.swiper-container .swiper-slide	3	swiper-slide	351	183.2031	1137	753.8594	
+index	375	light	0	.swiper-container .swiper-slide	4	swiper-slide	0	0	0	0	
+index	375	light	0	.swiper-container .swiper-slide	5	swiper-slide	0	0	0	0	
+index	375	light	0	.swiper-container .swiper-slide	6	swiper-slide	0	0	0	0	
+index	375	light	0	.swiper-container .swiper-slide	7	swiper-slide	0	0	0	0	
+index	375	light	0	.swiper-container .content-heading	0	content-heading separator text-center	351	60.4063	12	589	
+index	375	light	0	.swiper-container .content-heading	1	content-heading separator text-center	351	157.2188	12	1133.0625	
+index	375	light	0	.swiper-container .content-heading	2	content-heading separator text-center	351	157.2188	12	2579.0625	
+index	375	light	0	.swiper-container .content-heading	3	content-heading separator text-center	351	120.8125	12	4282.7813	
+index	744	light	0	.swiper-container	0	section section-bg bg-neutral swiper-container position-relative	744	540.0625	0	520.5938	
+index	744	light	0	.swiper-container	1	section swiper-container position-relative	744	765.625	0	1068.6563	
+index	744	light	0	.swiper-container	2	section swiper-container position-relative	744	830.8125	0	2540.0313	
+index	744	light	0	.swiper-container	3	section swiper-container position-relative	744	494.8125	0	4210.8438	
+index	744	light	0	.swiper-container	4	swiper-container position-relative	516	734	114	4821.6563	
+index	744	light	0	.swiper-container .container	0	container	540	500.0625	102	528.5938	
+index	744	light	0	.swiper-container .container	1	container	540	765.625	102	1068.6563	
+index	744	light	0	.swiper-container .container	2	container	540	830.8125	102	2540.0313	
+index	744	light	0	.swiper-container .container	3	container	540	494.8125	102	4210.8438	
+index	744	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	231.2031	90	693.4531	
+index	744	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	744	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	744	light	0	.swiper-container .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	744	light	0	.swiper-container .swiper	4	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	516.8125	90	1213.4688	
+index	744	light	0	.swiper-container .swiper	5	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	582	90	2684.8438	
+index	744	light	0	.swiper-container .swiper	6	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	246	90	4355.6563	
+index	744	light	0	.swiper-container .swiper	7	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	564	630	90	4821.6563	
+index	744	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	183.2031	114	717.4531	
+index	744	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	516	183.2031	654	717.4531	
+index	744	light	0	.swiper-container .swiper-slide	2	swiper-slide	516	183.2031	1194	717.4531	
+index	744	light	0	.swiper-container .swiper-slide	3	swiper-slide	516	183.2031	1734	717.4531	
+index	744	light	0	.swiper-container .swiper-slide	4	swiper-slide	0	0	0	0	
+index	744	light	0	.swiper-container .swiper-slide	5	swiper-slide	0	0	0	0	
+index	744	light	0	.swiper-container .swiper-slide	6	swiper-slide	0	0	0	0	
+index	744	light	0	.swiper-container .swiper-slide	7	swiper-slide	0	0	0	0	
+index	744	light	0	.swiper-container .content-heading	0	content-heading separator text-center	516	60.4063	114	552.5938	
+index	744	light	0	.swiper-container .content-heading	1	content-heading separator text-center	516	120.8125	114	1092.6563	
+index	744	light	0	.swiper-container .content-heading	2	content-heading separator text-center	516	120.8125	114	2564.0313	
+index	744	light	0	.swiper-container .content-heading	3	content-heading separator text-center	516	120.8125	114	4234.8438	
+index	834	light	0	.swiper-container	0	section section-bg bg-neutral swiper-container position-relative	834	513.9688	0	578	
+index	834	light	0	.swiper-container	1	section swiper-container position-relative	834	653.5	0	1115.9688	
+index	834	light	0	.swiper-container	2	section swiper-container position-relative	834	738.8125	0	2606.625	
+index	834	light	0	.swiper-container	3	section swiper-container position-relative	834	422.4063	0	3817.4375	
+index	834	light	0	.swiper-container	4	swiper-container position-relative	696	750	69	4393.8438	
+index	834	light	0	.swiper-container .container	0	container	720	441.9688	57	602	
+index	834	light	0	.swiper-container .container	1	container	720	653.5	57	1115.9688	
+index	834	light	0	.swiper-container .container	2	container	720	738.8125	57	2606.625	
+index	834	light	0	.swiper-container .container	3	container	720	422.4063	57	3817.4375	
+index	834	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	231.2031	45	770.7656	
+index	834	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	834	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	834	light	0	.swiper-container .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	834	light	0	.swiper-container .swiper	4	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	466.6875	45	1260.7813	
+index	834	light	0	.swiper-container .swiper	5	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	552	45	2751.4375	
+index	834	light	0	.swiper-container .swiper	6	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	272	45	3925.8438	
+index	834	light	0	.swiper-container .swiper	7	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	744	708	45	4393.8438	
+index	834	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	183.2031	69	794.7656	
+index	834	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	183.2031	429	794.7656	
+index	834	light	0	.swiper-container .swiper-slide	2	swiper-slide	336	183.2031	789	794.7656	
+index	834	light	0	.swiper-container .swiper-slide	3	swiper-slide	336	183.2031	1149	794.7656	
+index	834	light	0	.swiper-container .swiper-slide	4	swiper-slide	0	0	0	0	
+index	834	light	0	.swiper-container .swiper-slide	5	swiper-slide	0	0	0	0	
+index	834	light	0	.swiper-container .swiper-slide	6	swiper-slide	0	0	0	0	
+index	834	light	0	.swiper-container .swiper-slide	7	swiper-slide	0	0	0	0	
+index	834	light	0	.swiper-container .content-heading	0	content-heading separator text-center	696	60.4063	69	626	
+index	834	light	0	.swiper-container .content-heading	1	content-heading separator text-center	696	120.8125	69	1139.9688	
+index	834	light	0	.swiper-container .content-heading	2	content-heading separator text-center	696	120.8125	69	2630.625	
+index	834	light	0	.swiper-container .content-heading	3	content-heading separator text-center	696	84.4063	69	3841.4375	
+index	1024	light	0	.swiper-container	0	section section-bg bg-neutral swiper-container position-relative	1024	513.9688	0	578	
+index	1024	light	0	.swiper-container	1	section swiper-container position-relative	1024	594.5781	0	1115.9688	
+index	1024	light	0	.swiper-container	2	section swiper-container position-relative	1024	642.4063	0	2252.4844	
+index	1024	light	0	.swiper-container	3	section swiper-container position-relative	1024	422.4063	0	3366.8906	
+index	1024	light	0	.swiper-container	4	swiper-container position-relative	936	672	44	3943.2969	
+index	1024	light	0	.swiper-container .container	0	container	960	441.9688	32	602	
+index	1024	light	0	.swiper-container .container	1	container	960	594.5781	32	1115.9688	
+index	1024	light	0	.swiper-container .container	2	container	960	642.4063	32	2252.4844	
+index	1024	light	0	.swiper-container .container	3	container	960	422.4063	32	3366.8906	
+index	1024	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	231.2031	20	770.7656	
+index	1024	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1024	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1024	light	0	.swiper-container .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1024	light	0	.swiper-container .swiper	4	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	444.1719	20	1224.375	
+index	1024	light	0	.swiper-container .swiper	5	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	492	20	2360.8906	
+index	1024	light	0	.swiper-container .swiper	6	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	272	20	3475.2969	
+index	1024	light	0	.swiper-container .swiper	7	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	984	630	20	3943.2969	
+index	1024	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	183.2031	44	794.7656	
+index	1024	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	183.2031	364	794.7656	
+index	1024	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	183.2031	684	794.7656	
+index	1024	light	0	.swiper-container .swiper-slide	3	swiper-slide	296	183.2031	1004	794.7656	
+index	1024	light	0	.swiper-container .swiper-slide	4	swiper-slide	0	0	0	0	
+index	1024	light	0	.swiper-container .swiper-slide	5	swiper-slide	0	0	0	0	
+index	1024	light	0	.swiper-container .swiper-slide	6	swiper-slide	0	0	0	0	
+index	1024	light	0	.swiper-container .swiper-slide	7	swiper-slide	0	0	0	0	
+index	1024	light	0	.swiper-container .content-heading	0	content-heading separator text-center	936	60.4063	44	626	
+index	1024	light	0	.swiper-container .content-heading	1	content-heading separator text-center	936	84.4063	44	1139.9688	
+index	1024	light	0	.swiper-container .content-heading	2	content-heading separator text-center	936	84.4063	44	2276.4844	
+index	1024	light	0	.swiper-container .content-heading	3	content-heading separator text-center	936	84.4063	44	3390.8906	
+index	1280	light	0	.swiper-container	0	section section-bg bg-neutral swiper-container position-relative	1280	581.9688	0	578	
+index	1280	light	0	.swiper-container	1	section swiper-container position-relative	1280	621.1563	0	1183.9688	
+index	1280	light	0	.swiper-container	2	section swiper-container position-relative	1280	776.4063	0	2285.4688	
+index	1280	light	0	.swiper-container	3	section swiper-container position-relative	1280	466.4063	0	3533.875	
+index	1280	light	0	.swiper-container	4	swiper-container position-relative	1116	692	82	4154.2813	
+index	1280	light	0	.swiper-container .container	0	container	1140	509.9688	70	602	
+index	1280	light	0	.swiper-container .container	1	container	1140	621.1563	70	1183.9688	
+index	1280	light	0	.swiper-container .container	2	container	1140	776.4063	70	2285.4688	
+index	1280	light	0	.swiper-container .container	3	container	1140	466.4063	70	3533.875	
+index	1280	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	974	255.2031	153	794.7656	
+index	1280	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1280	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1280	light	0	.swiper-container .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1280	light	0	.swiper-container .swiper	4	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	426.75	58	1316.375	
+index	1280	light	0	.swiper-container .swiper	5	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	582	58	2417.875	
+index	1280	light	0	.swiper-container .swiper	6	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	272	58	3666.2813	
+index	1280	light	0	.swiper-container .swiper	7	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1164	630	58	4154.2813	
+index	1280	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	207.2031	177	818.7656	
+index	1280	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	207.2031	493.6563	818.7656	
+index	1280	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	207.2031	810.3125	818.7656	
+index	1280	light	0	.swiper-container .swiper-slide	3	swiper-slide	292.6563	207.2031	1126.9688	818.7656	
+index	1280	light	0	.swiper-container .swiper-slide	4	swiper-slide	0	0	0	0	
+index	1280	light	0	.swiper-container .swiper-slide	5	swiper-slide	0	0	0	0	
+index	1280	light	0	.swiper-container .swiper-slide	6	swiper-slide	0	0	0	0	
+index	1280	light	0	.swiper-container .swiper-slide	7	swiper-slide	0	0	0	0	
+index	1280	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1116	60.4063	82	626	
+index	1280	light	0	.swiper-container .content-heading	1	content-heading separator text-center	1116	84.4063	82	1207.9688	
+index	1280	light	0	.swiper-container .content-heading	2	content-heading separator text-center	1116	84.4063	82	2309.4688	
+index	1280	light	0	.swiper-container .content-heading	3	content-heading separator text-center	1116	84.4063	82	3557.875	
+index	1920	light	0	.swiper-container	0	section section-bg bg-neutral swiper-container position-relative	1920	581.9688	0	578	
+index	1920	light	0	.swiper-container	1	section swiper-container position-relative	1920	654.9375	0	1183.9688	
+index	1920	light	0	.swiper-container	2	section swiper-container position-relative	1920	701.4063	0	2334.0313	
+index	1920	light	0	.swiper-container	3	section swiper-container position-relative	1920	466.4063	0	3507.4375	
+index	1920	light	0	.swiper-container	4	swiper-container position-relative	1296	516	312	4127.8438	
+index	1920	light	0	.swiper-container .container	0	container	1320	509.9688	300	602	
+index	1920	light	0	.swiper-container .container	1	container	1320	654.9375	300	1183.9688	
+index	1920	light	0	.swiper-container .container	2	container	1320	701.4063	300	2334.0313	
+index	1920	light	0	.swiper-container .container	3	container	1320	466.4063	300	3507.4375	
+index	1920	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1124	255.2031	398	794.7656	
+index	1920	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1920	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1920	light	0	.swiper-container .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1920	light	0	.swiper-container .swiper	4	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	460.5313	288	1316.375	
+index	1920	light	0	.swiper-container .swiper	5	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	507	288	2466.4375	
+index	1920	light	0	.swiper-container .swiper	6	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	272	288	3639.8438	
+index	1920	light	0	.swiper-container .swiper	7	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1344	454	288	4127.8438	
+index	1920	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	251	207.2031	422	818.7656	
+index	1920	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	251	207.2031	697	818.7656	
+index	1920	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	251	207.2031	972	818.7656	
+index	1920	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible	251	207.2031	1247	818.7656	
+index	1920	light	0	.swiper-container .swiper-slide	4	swiper-slide	0	0	0	0	
+index	1920	light	0	.swiper-container .swiper-slide	5	swiper-slide	0	0	0	0	
+index	1920	light	0	.swiper-container .swiper-slide	6	swiper-slide	0	0	0	0	
+index	1920	light	0	.swiper-container .swiper-slide	7	swiper-slide	0	0	0	0	
+index	1920	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1296	60.4063	312	626	
+index	1920	light	0	.swiper-container .content-heading	1	content-heading separator text-center	1296	84.4063	312	1207.9688	
+index	1920	light	0	.swiper-container .content-heading	2	content-heading separator text-center	1296	84.4063	312	2358.0313	
+index	1920	light	0	.swiper-container .content-heading	3	content-heading separator text-center	1296	84.4063	312	3531.4375	
+sub-investitori	375	light	0	.swiper-container	0	section swiper-container position-relative	375	496.4219	0	536.2969	
+sub-investitori	375	light	0	.swiper-container	1	section swiper-container position-relative	375	924.4063	0	1408.4688	
+sub-investitori	375	light	0	.swiper-container	2	section swiper-container position-relative	375	524.8125	0	3797.6875	
+sub-investitori	375	light	0	.swiper-container .container	0	container	375	496.4219	0	536.2969	
+sub-investitori	375	light	0	.swiper-container .container	1	container	375	924.4063	0	1408.4688	
+sub-investitori	375	light	0	.swiper-container .container	2	container	375	524.8125	0	3797.6875	
+sub-investitori	375	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	231.2031	0	693.5156	
+sub-investitori	375	light	0	.swiper-container .swiper	1	swiper bg-track bg-track-over swiper-cover01 card-set swiper-initialized swiper-	375	708	0	1516.875	
+sub-investitori	375	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	272	0	3942.5	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	183.2031	12	717.5156	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	351	183.2031	387	717.5156	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	2	swiper-slide	351	183.2031	762	717.5156	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	660	12	1540.875	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-next	351	660	387	1540.875	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	224	12	3966.5	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-next	351	224	387	3966.5	
+sub-investitori	375	light	0	.swiper-container .swiper-slide	7	swiper-slide	351	224	762	3966.5	
+sub-investitori	375	light	0	.swiper-container .content-heading	0	content-heading separator text-center	351	133.2188	12	560.2969	
+sub-investitori	375	light	0	.swiper-container .content-heading	1	content-heading separator	351	60.4063	12	1432.4688	
+sub-investitori	375	light	0	.swiper-container .content-heading	2	content-heading separator text-center	351	120.8125	12	3821.6875	
+sub-investitori	744	light	0	.swiper-container	0	section swiper-container position-relative	744	456.0156	0	598.7813	
+sub-investitori	744	light	0	.swiper-container	1	section swiper-container position-relative	744	842.4063	0	1533.6719	
+sub-investitori	744	light	0	.swiper-container	2	section swiper-container position-relative	744	494.8125	0	3648.4844	
+sub-investitori	744	light	0	.swiper-container .container	0	container	540	456.0156	102	598.7813	
+sub-investitori	744	light	0	.swiper-container .container	1	container	540	842.4063	102	1533.6719	
+sub-investitori	744	light	0	.swiper-container .container	2	container	540	494.8125	102	3648.4844	
+sub-investitori	744	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	231.2031	90	719.5938	
+sub-investitori	744	light	0	.swiper-container .swiper	1	swiper bg-track bg-track-over swiper-cover01 card-set swiper-initialized swiper-	564	630	90	1642.0781	
+sub-investitori	744	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	246	90	3793.2969	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	183.2031	114	743.5938	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	516	183.2031	654	743.5938	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	2	swiper-slide	516	183.2031	1194	743.5938	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	582	114	1666.0781	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-next	516	582	654	1666.0781	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	198	114	3817.2969	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-next	516	198	654	3817.2969	
+sub-investitori	744	light	0	.swiper-container .swiper-slide	7	swiper-slide	516	198	1194	3817.2969	
+sub-investitori	744	light	0	.swiper-container .content-heading	0	content-heading separator text-center	516	96.8125	114	622.7813	
+sub-investitori	744	light	0	.swiper-container .content-heading	1	content-heading separator	516	60.4063	114	1557.6719	
+sub-investitori	744	light	0	.swiper-container .content-heading	2	content-heading separator text-center	516	120.8125	114	3672.4844	
+sub-investitori	834	light	0	.swiper-container	0	section swiper-container position-relative	834	394.0156	0	650.7813	
+sub-investitori	834	light	0	.swiper-container	1	section swiper-container position-relative	834	858.4063	0	1700.1719	
+sub-investitori	834	light	0	.swiper-container	2	section swiper-container position-relative	834	422.4063	0	4050.9844	
+sub-investitori	834	light	0	.swiper-container .container	0	container	720	394.0156	57	650.7813	
+sub-investitori	834	light	0	.swiper-container .container	1	container	720	858.4063	57	1700.1719	
+sub-investitori	834	light	0	.swiper-container .container	2	container	720	422.4063	57	4050.9844	
+sub-investitori	834	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	231.2031	45	771.5938	
+sub-investitori	834	light	0	.swiper-container .swiper	1	swiper bg-track bg-track-over swiper-cover01 card-set swiper-initialized swiper-	744	708	45	1808.5781	
+sub-investitori	834	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	272	45	4159.3906	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	183.2031	69	795.5938	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	183.2031	429	795.5938	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	2	swiper-slide	336	183.2031	789	795.5938	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	660	69	1832.5781	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	660	429	1832.5781	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	224	69	4183.3906	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	224	429	4183.3906	
+sub-investitori	834	light	0	.swiper-container .swiper-slide	7	swiper-slide	336	224	789	4183.3906	
+sub-investitori	834	light	0	.swiper-container .content-heading	0	content-heading separator text-center	696	96.8125	69	674.7813	
+sub-investitori	834	light	0	.swiper-container .content-heading	1	content-heading separator	696	60.4063	69	1724.1719	
+sub-investitori	834	light	0	.swiper-container .content-heading	2	content-heading separator text-center	696	84.4063	69	4074.9844	
+sub-investitori	1024	light	0	.swiper-container	0	section swiper-container position-relative	1024	394.0156	0	586	
+sub-investitori	1024	light	0	.swiper-container	1	section swiper-container position-relative	1024	780.4063	0	1730.3906	
+sub-investitori	1024	light	0	.swiper-container	2	section swiper-container position-relative	1024	422.4063	0	3847.2031	
+sub-investitori	1024	light	0	.swiper-container .container	0	container	960	394.0156	32	586	
+sub-investitori	1024	light	0	.swiper-container .container	1	container	960	780.4063	32	1730.3906	
+sub-investitori	1024	light	0	.swiper-container .container	2	container	960	422.4063	32	3847.2031	
+sub-investitori	1024	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	231.2031	20	706.8125	
+sub-investitori	1024	light	0	.swiper-container .swiper	1	swiper bg-track bg-track-over swiper-cover01 card-set swiper-initialized swiper-	984	630	20	1838.7969	
+sub-investitori	1024	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	272	20	3955.6094	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	183.2031	44	730.8125	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	183.2031	364	730.8125	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	183.2031	684	730.8125	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	456	582	44	1862.7969	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	456	582	524	1862.7969	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	224	44	3979.6094	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	224	364	3979.6094	
+sub-investitori	1024	light	0	.swiper-container .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	224	684	3979.6094	
+sub-investitori	1024	light	0	.swiper-container .content-heading	0	content-heading separator text-center	936	96.8125	44	610	
+sub-investitori	1024	light	0	.swiper-container .content-heading	1	content-heading separator	936	60.4063	44	1754.3906	
+sub-investitori	1024	light	0	.swiper-container .content-heading	2	content-heading separator text-center	936	84.4063	44	3871.2031	
+sub-investitori	1280	light	0	.swiper-container	0	section swiper-container position-relative	1280	462.0156	0	586	
+sub-investitori	1280	light	0	.swiper-container	1	section swiper-container position-relative	1280	800.4063	0	1798.3906	
+sub-investitori	1280	light	0	.swiper-container	2	section swiper-container position-relative	1280	466.4063	0	3943.2031	
+sub-investitori	1280	light	0	.swiper-container .container	0	container	1140	462.0156	70	586	
+sub-investitori	1280	light	0	.swiper-container .container	1	container	1140	800.4063	70	1798.3906	
+sub-investitori	1280	light	0	.swiper-container .container	2	container	1140	466.4063	70	3943.2031	
+sub-investitori	1280	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	974	255.2031	153	730.8125	
+sub-investitori	1280	light	0	.swiper-container .swiper	1	swiper bg-track bg-track-over swiper-cover01 card-set swiper-initialized swiper-	1164	630	58	1906.7969	
+sub-investitori	1280	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	272	58	4075.6094	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	207.2031	177	754.8125	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	207.2031	493.6563	754.8125	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	207.2031	810.3125	754.8125	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	546	582	82	1930.7969	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	546	582	652	1930.7969	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	356	224	82	4099.6094	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	356	224	462	4099.6094	
+sub-investitori	1280	light	0	.swiper-container .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	356	224	842	4099.6094	
+sub-investitori	1280	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1116	96.8125	82	610	
+sub-investitori	1280	light	0	.swiper-container .content-heading	1	content-heading separator	1116	60.4063	82	1822.3906	
+sub-investitori	1280	light	0	.swiper-container .content-heading	2	content-heading separator text-center	1116	84.4063	82	3967.2031	
+sub-investitori	1920	light	0	.swiper-container	0	section swiper-container position-relative	1920	438.0156	0	586	
+sub-investitori	1920	light	0	.swiper-container	1	section swiper-container position-relative	1920	624.4063	0	1774.3906	
+sub-investitori	1920	light	0	.swiper-container	2	section swiper-container position-relative	1920	466.4063	0	3743.2031	
+sub-investitori	1920	light	0	.swiper-container .container	0	container	1320	438.0156	300	586	
+sub-investitori	1920	light	0	.swiper-container .container	1	container	1320	624.4063	300	1774.3906	
+sub-investitori	1920	light	0	.swiper-container .container	2	container	1320	466.4063	300	3743.2031	
+sub-investitori	1920	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1124	231.2031	398	730.8125	
+sub-investitori	1920	light	0	.swiper-container .swiper	1	swiper bg-track bg-track-over swiper-cover01 card-set swiper-initialized swiper-	1344	454	288	1882.7969	
+sub-investitori	1920	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	272	288	3875.6094	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	342.6563	183.2031	422	754.8125	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	342.6563	183.2031	788.6563	754.8125	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	183.2031	1155.3125	754.8125	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	636	406	312	1906.7969	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	636	406	972	1906.7969	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	306	224	312	3899.6094	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	306	224	642	3899.6094	
+sub-investitori	1920	light	0	.swiper-container .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	306	224	972	3899.6094	
+sub-investitori	1920	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1296	96.8125	312	610	
+sub-investitori	1920	light	0	.swiper-container .content-heading	1	content-heading separator	1296	60.4063	312	1798.3906	
+sub-investitori	1920	light	0	.swiper-container .content-heading	2	content-heading separator text-center	1296	84.4063	312	3767.2031	
+sub-sostenibilita	375	light	0	.swiper-container	0	section swiper-container position-relative	375	435.625	0	536.2969	
+sub-sostenibilita	375	light	0	.swiper-container	1	section swiper-container position-relative	375	508.8125	0	1712.9844	
+sub-sostenibilita	375	light	0	.swiper-container .container	0	container	375	435.625	0	536.2969	
+sub-sostenibilita	375	light	0	.swiper-container .container	1	container	375	508.8125	0	1712.9844	
+sub-sostenibilita	375	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	219.2188	0	644.7031	
+sub-sostenibilita	375	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	292.4063	0	1821.3906	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	171.2188	12	668.7031	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	351	171.2188	387	668.7031	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	2	swiper-slide	351	171.2188	762	668.7031	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	244.4063	12	1845.3906	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-next	351	244.4063	387	1845.3906	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	5	swiper-slide	351	244.4063	762	1845.3906	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	6	swiper-slide	351	244.4063	1137	1845.3906	
+sub-sostenibilita	375	light	0	.swiper-container .swiper-slide	7	swiper-slide	351	244.4063	1512	1845.3906	
+sub-sostenibilita	375	light	0	.swiper-container .content-heading	0	content-heading separator text-center	351	84.4063	12	560.2969	
+sub-sostenibilita	375	light	0	.swiper-container .content-heading	1	content-heading separator text-center	351	84.4063	12	1736.9844	
+sub-sostenibilita	744	light	0	.swiper-container	0	section swiper-container position-relative	744	431.625	0	598.7813	
+sub-sostenibilita	744	light	0	.swiper-container	1	section swiper-container position-relative	744	480.8125	0	1617.0625	
+sub-sostenibilita	744	light	0	.swiper-container .container	0	container	540	431.625	102	598.7813	
+sub-sostenibilita	744	light	0	.swiper-container .container	1	container	540	480.8125	102	1617.0625	
+sub-sostenibilita	744	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	219.2188	90	707.1875	
+sub-sostenibilita	744	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	268.4063	90	1725.4688	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	171.2188	114	731.1875	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	516	171.2188	654	731.1875	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	2	swiper-slide	516	171.2188	1194	731.1875	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	220.4063	114	1749.4688	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-next	516	220.4063	654	1749.4688	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	5	swiper-slide	516	220.4063	1194	1749.4688	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	6	swiper-slide	516	220.4063	1734	1749.4688	
+sub-sostenibilita	744	light	0	.swiper-container .swiper-slide	7	swiper-slide	516	220.4063	2274	1749.4688	
+sub-sostenibilita	744	light	0	.swiper-container .content-heading	0	content-heading separator text-center	516	84.4063	114	622.7813	
+sub-sostenibilita	744	light	0	.swiper-container .content-heading	1	content-heading separator text-center	516	84.4063	114	1641.0625	
+sub-sostenibilita	834	light	0	.swiper-container	0	section swiper-container position-relative	834	394.8125	0	650.7813	
+sub-sostenibilita	834	light	0	.swiper-container	1	section swiper-container position-relative	834	442.8125	0	1608.25	
+sub-sostenibilita	834	light	0	.swiper-container .container	0	container	720	394.8125	57	650.7813	
+sub-sostenibilita	834	light	0	.swiper-container .container	1	container	720	442.8125	57	1608.25	
+sub-sostenibilita	834	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	244.4063	45	759.1875	
+sub-sostenibilita	834	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	292.4063	45	1716.6563	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	196.4063	69	783.1875	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	196.4063	429	783.1875	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	2	swiper-slide	336	196.4063	789	783.1875	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	244.4063	69	1740.6563	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	244.4063	429	1740.6563	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	5	swiper-slide	336	244.4063	789	1740.6563	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	6	swiper-slide	336	244.4063	1149	1740.6563	
+sub-sostenibilita	834	light	0	.swiper-container .swiper-slide	7	swiper-slide	336	244.4063	1509	1740.6563	
+sub-sostenibilita	834	light	0	.swiper-container .content-heading	0	content-heading separator text-center	696	84.4063	69	674.7813	
+sub-sostenibilita	834	light	0	.swiper-container .content-heading	1	content-heading separator text-center	696	84.4063	69	1632.25	
+sub-sostenibilita	1024	light	0	.swiper-container	0	section swiper-container position-relative	1024	394.8125	0	586	
+sub-sostenibilita	1024	light	0	.swiper-container	1	section swiper-container position-relative	1024	979.625	0	1573.4688	
+sub-sostenibilita	1024	light	0	.swiper-container .container	0	container	960	394.8125	32	586	
+sub-sostenibilita	1024	light	0	.swiper-container .container	1	container	960	979.625	32	1573.4688	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	244.4063	20	694.4063	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-grid swiper-initialized swiper-horizontal swiper	984	829.2188	20	1681.875	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	196.4063	44	718.4063	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	196.4063	364	718.4063	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	196.4063	684	718.4063	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	244.4063	44	1705.875	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	244.4063	364	1705.875	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	684	1705.875	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	44	1974.2813	
+sub-sostenibilita	1024	light	0	.swiper-container .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	244.4063	364	1974.2813	
+sub-sostenibilita	1024	light	0	.swiper-container .content-heading	0	content-heading separator text-center	936	84.4063	44	610	
+sub-sostenibilita	1024	light	0	.swiper-container .content-heading	1	content-heading separator text-center	936	84.4063	44	1597.4688	
+sub-sostenibilita	1280	light	0	.swiper-container	0	section swiper-container position-relative	1280	438.8125	0	586	
+sub-sostenibilita	1280	light	0	.swiper-container	1	section swiper-container position-relative	1280	1023.625	0	1587.4688	
+sub-sostenibilita	1280	light	0	.swiper-container .container	0	container	1140	438.8125	70	586	
+sub-sostenibilita	1280	light	0	.swiper-container .container	1	container	1140	1023.625	70	1587.4688	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	974	244.4063	153	718.4063	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-grid swiper-initialized swiper-horizontal swiper	974	829.2188	153	1719.875	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	196.4063	177	742.4063	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	196.4063	493.6563	742.4063	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	196.4063	810.3125	742.4063	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	244.4063	177.0156	1743.875	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	244.4063	493.6719	1743.875	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	810.3281	1743.875	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	177.0156	2012.2813	
+sub-sostenibilita	1280	light	0	.swiper-container .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	244.4063	493.6719	2012.2813	
+sub-sostenibilita	1280	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1116	84.4063	82	610	
+sub-sostenibilita	1280	light	0	.swiper-container .content-heading	1	content-heading separator text-center	1116	84.4063	82	1611.4688	
+sub-sostenibilita	1920	light	0	.swiper-container	0	section swiper-container position-relative	1920	413.625	0	586	
+sub-sostenibilita	1920	light	0	.swiper-container	1	section swiper-container position-relative	1920	1023.625	0	1504.2813	
+sub-sostenibilita	1920	light	0	.swiper-container .container	0	container	1320	413.625	300	586	
+sub-sostenibilita	1920	light	0	.swiper-container .container	1	container	1320	1023.625	300	1504.2813	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1124	219.2188	398	718.4063	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper	1	swiper bg-track card-set swiper-grid swiper-initialized swiper-horizontal swiper	1124	829.2188	398	1636.6875	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	342.6563	171.2188	422	742.4063	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	342.6563	171.2188	788.6563	742.4063	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	171.2188	1155.3125	742.4063	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	342.6563	244.4063	422.0156	1660.6875	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	4	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	342.6563	244.4063	788.6719	1660.6875	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	5	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	1155.3281	1660.6875	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	6	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	422.0156	1929.0938	
+sub-sostenibilita	1920	light	0	.swiper-container .swiper-slide	7	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	244.4063	788.6719	1929.0938	
+sub-sostenibilita	1920	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1296	84.4063	312	610	
+sub-sostenibilita	1920	light	0	.swiper-container .content-heading	1	content-heading separator text-center	1296	84.4063	312	1528.2813	
+foglia-comunicati	375	light	0	.swiper-container	0	section section-bg bg-neutral mb-0 swiper-container position-relative	375	542.8125	0	5506.3594	
+foglia-comunicati	375	light	0	.swiper-container .container	0	container	375	502.8125	0	5514.3594	
+foglia-comunicati	375	light	0	.swiper-container .swiper	0	swiper card-set swiper-initialized swiper-horizontal swiper-watch-progress swipe	375	272	0	5683.1719	
+foglia-comunicati	375	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	224	12	5707.1719	
+foglia-comunicati	375	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	351	224	387	5707.1719	
+foglia-comunicati	375	light	0	.swiper-container .swiper-slide	2	swiper-slide	351	224	762	5707.1719	
+foglia-comunicati	375	light	0	.swiper-container .swiper-slide	3	swiper-slide	351	224	1137	5707.1719	
+foglia-comunicati	375	light	0	.swiper-container .swiper-slide	4	swiper-slide	351	224	1512	5707.1719	
+foglia-comunicati	375	light	0	.swiper-container .swiper-slide	5	swiper-slide	351	224	1887	5707.1719	
+foglia-comunicati	375	light	0	.swiper-container .content-heading	0	content-heading separator text-center	351	120.8125	12	5538.3594	
+foglia-comunicati	744	light	0	.swiper-container	0	section section-bg bg-neutral mb-0 swiper-container position-relative	744	516.8125	0	4525.9688	
+foglia-comunicati	744	light	0	.swiper-container .container	0	container	540	476.8125	102	4533.9688	
+foglia-comunicati	744	light	0	.swiper-container .swiper	0	swiper card-set swiper-initialized swiper-horizontal swiper-watch-progress swipe	564	246	90	4702.7813	
+foglia-comunicati	744	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	198	114	4726.7813	
+foglia-comunicati	744	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	516	198	654	4726.7813	
+foglia-comunicati	744	light	0	.swiper-container .swiper-slide	2	swiper-slide	516	198	1194	4726.7813	
+foglia-comunicati	744	light	0	.swiper-container .swiper-slide	3	swiper-slide	516	198	1734	4726.7813	
+foglia-comunicati	744	light	0	.swiper-container .swiper-slide	4	swiper-slide	516	198	2274	4726.7813	
+foglia-comunicati	744	light	0	.swiper-container .swiper-slide	5	swiper-slide	516	198	2814	4726.7813	
+foglia-comunicati	744	light	0	.swiper-container .content-heading	0	content-heading separator text-center	516	120.8125	114	4557.9688	
+foglia-comunicati	834	light	0	.swiper-container	0	section section-bg bg-neutral mb-0 swiper-container position-relative	834	538.4063	0	3931.8125	
+foglia-comunicati	834	light	0	.swiper-container .container	0	container	720	466.4063	57	3955.8125	
+foglia-comunicati	834	light	0	.swiper-container .swiper	0	swiper card-set swiper-initialized swiper-horizontal swiper-watch-progress swipe	744	272	45	4088.2188	
+foglia-comunicati	834	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	224	69	4112.2188	
+foglia-comunicati	834	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	224	429	4112.2188	
+foglia-comunicati	834	light	0	.swiper-container .swiper-slide	2	swiper-slide	336	224	789	4112.2188	
+foglia-comunicati	834	light	0	.swiper-container .swiper-slide	3	swiper-slide	336	224	1149	4112.2188	
+foglia-comunicati	834	light	0	.swiper-container .swiper-slide	4	swiper-slide	336	224	1509	4112.2188	
+foglia-comunicati	834	light	0	.swiper-container .swiper-slide	5	swiper-slide	336	224	1869	4112.2188	
+foglia-comunicati	834	light	0	.swiper-container .content-heading	0	content-heading separator text-center	696	84.4063	69	3979.8125	
+foglia-comunicati	1024	light	0	.swiper-container	0	section section-bg bg-neutral mb-0 swiper-container position-relative	1024	538.4063	0	3480.1406	
+foglia-comunicati	1024	light	0	.swiper-container .container	0	container	960	466.4063	32	3504.1406	
+foglia-comunicati	1024	light	0	.swiper-container .swiper	0	swiper card-set swiper-initialized swiper-horizontal swiper-watch-progress swipe	984	272	20	3636.5469	
+foglia-comunicati	1024	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	224	44	3660.5469	
+foglia-comunicati	1024	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	224	364	3660.5469	
+foglia-comunicati	1024	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	224	684	3660.5469	
+foglia-comunicati	1024	light	0	.swiper-container .swiper-slide	3	swiper-slide	296	224	1004	3660.5469	
+foglia-comunicati	1024	light	0	.swiper-container .swiper-slide	4	swiper-slide	296	224	1324	3660.5469	
+foglia-comunicati	1024	light	0	.swiper-container .swiper-slide	5	swiper-slide	296	224	1644	3660.5469	
+foglia-comunicati	1024	light	0	.swiper-container .content-heading	0	content-heading separator text-center	936	84.4063	44	3528.1406	
+foglia-comunicati	1280	light	0	.swiper-container	0	section section-bg bg-neutral mb-0 swiper-container position-relative	1280	538.4063	0	3480.1406	
+foglia-comunicati	1280	light	0	.swiper-container .container	0	container	1140	466.4063	70	3504.1406	
+foglia-comunicati	1280	light	0	.swiper-container .swiper	0	swiper card-set swiper-initialized swiper-horizontal swiper-watch-progress swipe	1164	272	58	3636.5469	
+foglia-comunicati	1280	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	356	224	82	3660.5469	
+foglia-comunicati	1280	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	356	224	462	3660.5469	
+foglia-comunicati	1280	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	356	224	842	3660.5469	
+foglia-comunicati	1280	light	0	.swiper-container .swiper-slide	3	swiper-slide	356	224	1222	3660.5469	
+foglia-comunicati	1280	light	0	.swiper-container .swiper-slide	4	swiper-slide	356	224	1602	3660.5469	
+foglia-comunicati	1280	light	0	.swiper-container .swiper-slide	5	swiper-slide	356	224	1982	3660.5469	
+foglia-comunicati	1280	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1116	84.4063	82	3528.1406	
+foglia-comunicati	1920	light	0	.swiper-container	0	section section-bg bg-neutral mb-0 swiper-container position-relative	1920	538.4063	0	3433.2656	
+foglia-comunicati	1920	light	0	.swiper-container .container	0	container	1320	466.4063	300	3457.2656	
+foglia-comunicati	1920	light	0	.swiper-container .swiper	0	swiper card-set swiper-initialized swiper-horizontal swiper-watch-progress swipe	1344	272	288	3589.6719	
+foglia-comunicati	1920	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	306	224	312	3613.6719	
+foglia-comunicati	1920	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	306	224	642	3613.6719	
+foglia-comunicati	1920	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	306	224	972	3613.6719	
+foglia-comunicati	1920	light	0	.swiper-container .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible	306	224	1302	3613.6719	
+foglia-comunicati	1920	light	0	.swiper-container .swiper-slide	4	swiper-slide	306	224	1632	3613.6719	
+foglia-comunicati	1920	light	0	.swiper-container .swiper-slide	5	swiper-slide	306	224	1962	3613.6719	
+foglia-comunicati	1920	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1296	84.4063	312	3481.2656	
+foglia-customerexp	375	light	0	.swiper-container	0	section swiper-container position-relative	375	537.5625	0	9407.3281	
+foglia-customerexp	375	light	0	.swiper-container .container	0	container	375	537.5625	0	9407.3281	
+foglia-customerexp	375	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	357.5625	0	9479.3281	
+foglia-customerexp	375	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	309.5625	12	9503.3281	
+foglia-customerexp	375	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	351	309.5625	387	9503.3281	
+foglia-customerexp	375	light	0	.swiper-container .swiper-slide	2	swiper-slide	351	309.5625	762	9503.3281	
+foglia-customerexp	375	light	0	.swiper-container .content-heading	0	content-heading separator text-center	351	44	12	9431.3281	
+foglia-customerexp	744	light	0	.swiper-container	0	section swiper-container position-relative	744	626.4375	0	7849.3438	
+foglia-customerexp	744	light	0	.swiper-container .container	0	container	540	626.4375	102	7849.3438	
+foglia-customerexp	744	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	450.4375	90	7921.3438	
+foglia-customerexp	744	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	402.4375	114	7945.3438	
+foglia-customerexp	744	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	516	402.4375	654	7945.3438	
+foglia-customerexp	744	light	0	.swiper-container .swiper-slide	2	swiper-slide	516	402.4375	1194	7945.3438	
+foglia-customerexp	744	light	0	.swiper-container .content-heading	0	content-heading separator text-center	516	44	114	7873.3438	
+foglia-customerexp	834	light	0	.swiper-container	0	section swiper-container position-relative	834	463.125	0	6966.3906	
+foglia-customerexp	834	light	0	.swiper-container .container	0	container	720	463.125	57	6966.3906	
+foglia-customerexp	834	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	349.125	45	7038.3906	
+foglia-customerexp	834	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	301.125	69	7062.3906	
+foglia-customerexp	834	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	301.125	429	7062.3906	
+foglia-customerexp	834	light	0	.swiper-container .swiper-slide	2	swiper-slide	336	301.125	789	7062.3906	
+foglia-customerexp	834	light	0	.swiper-container .content-heading	0	content-heading separator text-center	696	44	69	6990.3906	
+foglia-customerexp	1024	light	0	.swiper-container	0	section swiper-container position-relative	1024	440.6094	0	6918.7344	
+foglia-customerexp	1024	light	0	.swiper-container .container	0	container	960	440.6094	32	6918.7344	
+foglia-customerexp	1024	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	326.6094	20	6990.7344	
+foglia-customerexp	1024	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	278.6094	44	7014.7344	
+foglia-customerexp	1024	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	278.6094	364	7014.7344	
+foglia-customerexp	1024	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	278.6094	684	7014.7344	
+foglia-customerexp	1024	light	0	.swiper-container .content-heading	0	content-heading separator text-center	936	44	44	6942.7344	
+foglia-customerexp	1280	light	0	.swiper-container	0	section swiper-container position-relative	1280	482.7188	0	6203.0469	
+foglia-customerexp	1280	light	0	.swiper-container .container	0	container	1140	482.7188	70	6203.0469	
+foglia-customerexp	1280	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	974	324.7188	153	6299.0469	
+foglia-customerexp	1280	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	276.7188	177	6323.0469	
+foglia-customerexp	1280	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	276.7188	493.6563	6323.0469	
+foglia-customerexp	1280	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	276.7188	810.3125	6323.0469	
+foglia-customerexp	1280	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1116	44	82	6227.0469	
+foglia-customerexp	1920	light	0	.swiper-container	0	section swiper-container position-relative	1920	510.875	0	5967.7969	
+foglia-customerexp	1920	light	0	.swiper-container .container	0	container	1320	510.875	300	5967.7969	
+foglia-customerexp	1920	light	0	.swiper-container .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1124	352.875	398	6063.7969	
+foglia-customerexp	1920	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	342.6563	304.875	422	6087.7969	
+foglia-customerexp	1920	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	342.6563	304.875	788.6563	6087.7969	
+foglia-customerexp	1920	light	0	.swiper-container .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	304.875	1155.3125	6087.7969	
+foglia-customerexp	1920	light	0	.swiper-container .content-heading	0	content-heading separator text-center	1296	44	312	5991.7969	
+foglia-educazione-finanziaria	375	light	0	.swiper-container	0	section swiper-container swiper-media-gallery position-relative	351	525.8438	12	5329.5625	
+foglia-educazione-finanziaria	375	light	0	.swiper-container	1	section swiper-container position-relative	375	652.75	0	6199.4063	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .container	0	container	375	652.75	0	6199.4063	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	375	293.4375	0	5437.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper	1	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	0	0	0	0	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	423.9375	0	6320.2188	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	245.4375	12	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	351	245.4375	387	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	2	swiper-slide	351	245.4375	762	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	3	swiper-slide	351	245.4375	1137	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	4	swiper-slide	351	245.4375	1512	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	5	swiper-slide	351	245.4375	1887	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	6	swiper-slide	351	245.4375	2262	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .swiper-slide	7	swiper-slide	351	245.4375	2637	5461.9688	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .content-heading	0	content-heading separator text-center	351	60.4063	12	5353.5625	
+foglia-educazione-finanziaria	375	light	0	.swiper-container .content-heading	1	content-heading separator text-center	351	96.8125	12	6223.4063	
+foglia-educazione-finanziaria	744	light	0	.swiper-container	0	section swiper-container swiper-media-gallery position-relative	516	618.6563	114	5264.7813	
+foglia-educazione-finanziaria	744	light	0	.swiper-container	1	section swiper-container position-relative	744	705.2188	0	6227.4375	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .container	0	container	540	705.2188	102	6227.4375	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	564	386.25	90	5373.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper	1	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	0	0	0	0	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	516.8125	90	6311.8438	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	338.25	114	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	516	338.25	654	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	2	swiper-slide	516	338.25	1194	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	3	swiper-slide	516	338.25	1734	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	4	swiper-slide	516	338.25	2274	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	5	swiper-slide	516	338.25	2814	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	6	swiper-slide	516	338.25	3354	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .swiper-slide	7	swiper-slide	516	338.25	3894	5397.1875	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .content-heading	0	content-heading separator text-center	516	60.4063	114	5288.7813	
+foglia-educazione-finanziaria	744	light	0	.swiper-container .content-heading	1	content-heading separator text-center	516	60.4063	114	6251.4375	
+foglia-educazione-finanziaria	834	light	0	.swiper-container	0	section swiper-container swiper-media-gallery position-relative	696	773.2656	69	3711.9063	
+foglia-educazione-finanziaria	834	light	0	.swiper-container	1	section swiper-container position-relative	834	593.0938	0	4877.1719	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .container	0	container	720	593.0938	57	4877.1719	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	744	471.5	45	3820.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper	1	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	744	107.3594	45	4315.8125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	466.6875	45	4961.5781	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	696	439.5	69	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	696	439.5	789	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	2	swiper-slide	696	439.5	1509	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	3	swiper-slide	696	439.5	2229	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	4	swiper-slide	696	439.5	2949	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	5	swiper-slide	696	439.5	3669	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	6	swiper-slide	696	439.5	4389	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .swiper-slide	7	swiper-slide	696	439.5	5109	3828.3125	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .content-heading	0	content-heading separator text-center	696	60.4063	69	3735.9063	
+foglia-educazione-finanziaria	834	light	0	.swiper-container .content-heading	1	content-heading separator text-center	696	60.4063	69	4901.1719	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container	0	section swiper-container swiper-media-gallery position-relative	608	715.5156	372	3574.3125	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container	1	section swiper-container position-relative	1024	570.5781	0	4681.8281	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .container	0	container	960	570.5781	32	4681.8281	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	656	422	348	3682.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper	1	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	656	99.1094	348	4128.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	444.1719	20	4766.2344	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	608	390	372	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	608	390	1004	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	2	swiper-slide	608	390	1636	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	3	swiper-slide	608	390	2268	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	4	swiper-slide	608	390	2900	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	5	swiper-slide	608	390	3532	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	6	swiper-slide	608	390	4164	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .swiper-slide	7	swiper-slide	608	390	4796	3690.7188	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .content-heading	0	content-heading separator text-center	608	60.4063	372	3598.3125	
+foglia-educazione-finanziaria	1024	light	0	.swiper-container .content-heading	1	content-heading separator text-center	936	60.4063	44	4705.8281	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container	0	section swiper-container swiper-media-gallery position-relative	728	810.2656	470	3388.3438	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container	1	section swiper-container position-relative	1280	597.1563	0	4590.6094	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .container	0	container	1140	597.1563	70	4590.6094	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	776	505.5	446	3496.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper	1	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	776	110.3594	446	4026.25	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1164	426.75	58	4699.0156	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	728	457.5	470	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	728	457.5	1222	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	2	swiper-slide	728	457.5	1974	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	3	swiper-slide	728	457.5	2726	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	4	swiper-slide	728	457.5	3478	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	5	swiper-slide	728	457.5	4230	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	6	swiper-slide	728	457.5	4982	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .swiper-slide	7	swiper-slide	728	457.5	5734	3520.75	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .content-heading	0	content-heading separator text-center	728	60.4063	470	3412.3438	
+foglia-educazione-finanziaria	1280	light	0	.swiper-container .content-heading	1	content-heading separator text-center	1116	60.4063	82	4614.6094	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container	0	section swiper-container swiper-media-gallery position-relative	848	889.0156	760	3355.1563	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container	1	section swiper-container position-relative	1920	630.9375	0	4636.1719	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .container	0	container	1320	630.9375	300	4636.1719	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper	0	swiper swiper-preview card-set swiper-initialized swiper-horizontal swiper-watch	896	573	736	3463.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper	1	d-none d-md-flex swiper swiper-thumbs swiper-initialized swiper-horizontal swipe	896	121.6094	736	4060.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1344	460.5313	288	4744.5781	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	848	525	760	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	1	swiper-slide swiper-slide-next	848	525	1632	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	2	swiper-slide	848	525	2504	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	3	swiper-slide	848	525	3376	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	4	swiper-slide	848	525	4248	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	5	swiper-slide	848	525	5120	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	6	swiper-slide	848	525	5992	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .swiper-slide	7	swiper-slide	848	525	6864	3487.5625	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .content-heading	0	content-heading separator text-center	848	60.4063	760	3379.1563	
+foglia-educazione-finanziaria	1920	light	0	.swiper-container .content-heading	1	content-heading separator text-center	1296	60.4063	312	4660.1719	

@@ -1,0 +1,52 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-main-menu-item",
+ "nodeId": "3717:43652",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=3717-43652",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#18421:13": {
+   "type": "TEXT",
+   "defaultValue": "label"
+  },
+  "state": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "hover"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "state=default",
+  "state=hover"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "state=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "menu-icon",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "base/034a-menu-m",
+      "type": "INSTANCE",
+      "main": "base/034a-menu-m"
+     }
+    ]
+   },
+   {
+    "name": "label",
+    "type": "TEXT",
+    "text": "label",
+    "refs": {
+     "characters": "label"
+    },
+    "children": []
+   }
+  ]
+ }
+}

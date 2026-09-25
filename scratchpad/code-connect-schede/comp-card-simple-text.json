@@ -1,0 +1,279 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-card-simple-text",
+ "nodeId": "4428:56110",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4428-56110",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-details#4428:75": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-CTAs#4428:76": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-abstract#4428:78": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "tag#12918:75": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "has-2nd-CTA#17447:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-meta#17609:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-1st-CTA#18406:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-logo#18406:7": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "elevation": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "none"
+   ]
+  },
+  "margin": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "none"
+   ]
+  },
+  "cta-direction": {
+   "type": "VARIANT",
+   "defaultValue": "vertical",
+   "variantOptions": [
+    "vertical",
+    "horizontal"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "elevation=default, margin=default, cta-direction=vertical",
+  "elevation=none, margin=default, cta-direction=vertical",
+  "elevation=none, margin=none, cta-direction=vertical",
+  "elevation=default, margin=default, cta-direction=horizontal",
+  "elevation=none, margin=default, cta-direction=horizontal",
+  "elevation=none, margin=none, cta-direction=horizontal"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "elevation=default, margin=default, cta-direction=vertical",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "top",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-meta"
+    },
+    "children": [
+     {
+      "name": "logo",
+      "type": "FRAME",
+      "hidden": true,
+      "refs": {
+       "visible": "has-logo"
+      },
+      "children": [
+       {
+        "name": "tgposte",
+        "type": "INSTANCE",
+        "main": "tgposte / Color=Default",
+        "props": {
+         "Color": "Default"
+        }
+       }
+      ]
+     },
+     {
+      "name": "meta",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "date",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "text-wrap",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "19 dicembre 2025",
+            "type": "TEXT",
+            "text": "19 dicembre 2025",
+            "children": []
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "tag",
+        "type": "SLOT",
+        "refs": {
+         "slotContentId": "tag"
+        },
+        "children": [
+         {
+          "name": ".atom-pill",
+          "type": "INSTANCE",
+          "main": ".atom-pill / type=tag",
+          "props": {
+           "label": "Tag",
+           "type": "tag"
+          }
+         },
+         {
+          "name": ".atom-pill",
+          "type": "INSTANCE",
+          "main": ".atom-pill / type=tag",
+          "props": {
+           "label": "Tag",
+           "type": "tag"
+          },
+          "hidden": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "body",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "title",
+        "type": "TEXT",
+        "text": "Lorem ipsum sum dolor sit amet aliqua lorem dolor solor sit lorem dolor sit amet sint simpli de rerum novarum prosit ale",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "abstract",
+      "type": "FRAME",
+      "refs": {
+       "visible": "has-abstract"
+      },
+      "children": [
+       {
+        "name": "p",
+        "type": "TEXT",
+        "text": "Sicut amet de simplicitur haec definito semper lorem ipsum dolor sit amet aliqua lorem dolor sit amet dolor sit amet sim",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "bottom",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "cta-wrap",
+      "type": "FRAME",
+      "refs": {
+       "visible": "has-CTAs"
+      },
+      "children": [
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+        "props": {
+         "has-trailing-icon": false,
+         "icon-type": "12918:123343",
+         "show-label": true,
+         "label": "Button label",
+         "has-leading-icon": true,
+         "type": "link",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        },
+        "refs": {
+         "visible": "has-1st-CTA"
+        }
+       },
+       {
+        "name": "download-row",
+        "type": "FRAME",
+        "hidden": true,
+        "refs": {
+         "visible": "has-2nd-CTA"
+        },
+        "children": [
+         {
+          "name": ".atom-button",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+          "props": {
+           "has-trailing-icon": false,
+           "icon-type": "12918:125907",
+           "show-label": true,
+           "label": "Scarica",
+           "has-leading-icon": true,
+           "type": "link",
+           "size": "sm",
+           "state": "default",
+           "icon-only": "false"
+          }
+         },
+         {
+          "name": "wrap",
+          "type": "FRAME",
+          "hidden": true,
+          "refs": {
+           "visible": "has-details"
+          },
+          "children": [
+           {
+            "name": "label",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "Label",
+              "type": "TEXT",
+              "text": "1.2 MB - PDF",
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

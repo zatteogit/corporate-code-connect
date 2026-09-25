@@ -1,0 +1,26 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+home	375	main > section:nth-of-type(3) .content	0	div	content content-pills	351	772.5625	12	1262.25	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect
+home	375	main > section:nth-of-type(3) .content	1	div	content text-center	351	38	12	2058.8125	Approfondisci
+home	375	main > section:nth-of-type(3) iframe	0	iframe	resizableIFrame	303	689.9688	36	1322.6563	
+home	375	main > section:nth-of-type(3) h2	0	h2	heading fw-medium text-center	303	36.4063	36	1278.25	Poste Italiane - PST
+home	375	main > section:nth-of-type(3) .btn	0	a	btn btn-sm btn-secondary btn-icon	164.9219	38	105.0313	2058.8125	Approfondisci
+home	744	main > section:nth-of-type(3) .content	0	div	content content-pills	516	772.5625	114	1073.7188	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect
+home	744	main > section:nth-of-type(3) .content	1	div	content text-center	516	38	114	1870.2813	Approfondisci
+home	744	main > section:nth-of-type(3) iframe	0	iframe	resizableIFrame	468	689.9688	138	1134.125	
+home	744	main > section:nth-of-type(3) h2	0	h2	heading fw-medium text-center	468	36.4063	138	1089.7188	Poste Italiane - PST
+home	744	main > section:nth-of-type(3) .btn	0	a	btn btn-sm btn-secondary btn-icon	164.9219	38	289.5313	1870.2813	Approfondisci
+home	834	main > section:nth-of-type(3) .content	0	div	content content-pills	696	772.5625	69	1019.5313	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect
+home	834	main > section:nth-of-type(3) .content	1	div	content text-center	696	38	69	1816.0938	Approfondisci
+home	834	main > section:nth-of-type(3) iframe	0	iframe	resizableIFrame	648	689.9688	93	1079.9375	
+home	834	main > section:nth-of-type(3) h2	0	h2	heading fw-medium text-center	648	36.4063	93	1035.5313	Poste Italiane - PST
+home	834	main > section:nth-of-type(3) .btn	0	a	btn btn-sm btn-secondary btn-icon	164.9219	38	334.5313	1816.0938	Approfondisci
+home	1280	main > section:nth-of-type(3) .content	0	div	content content-pills	1116	576.1875	82	1002.3438	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect
+home	1280	main > section:nth-of-type(3) .content	1	div	content text-center	1116	38	82	1602.5313	Approfondisci
+home	1280	main > section:nth-of-type(3) iframe	0	iframe	resizableIFrame	1068	493.5938	106	1062.75	
+home	1280	main > section:nth-of-type(3) h2	0	h2	heading fw-medium text-center	1068	36.4063	106	1018.3438	Poste Italiane - PST
+home	1280	main > section:nth-of-type(3) .btn	0	a	btn btn-sm btn-secondary btn-icon	164.9219	38	557.5313	1602.5313	Approfondisci
+home	1920	main > section:nth-of-type(3) .content	0	div	content content-pills	1296	576.1875	312	977.1563	Poste Italiane - PST window.addEventListener("message",e=>{if(!e||!e.data||!e.data.height)return;console.warn("Message Iframe: ",e);const t=document.querySelect
+home	1920	main > section:nth-of-type(3) .content	1	div	content text-center	1296	38	312	1577.3438	Approfondisci
+home	1920	main > section:nth-of-type(3) iframe	0	iframe	resizableIFrame	1248	493.5938	336	1037.5625	
+home	1920	main > section:nth-of-type(3) h2	0	h2	heading fw-medium text-center	1248	36.4063	336	993.1563	Poste Italiane - PST
+home	1920	main > section:nth-of-type(3) .btn	0	a	btn btn-sm btn-secondary btn-icon	164.9219	38	877.5313	1577.3438	Approfondisci

@@ -1,0 +1,195 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-masonry-gallery",
+ "nodeId": "7127:17378",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7127-17378",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "imgs#12918:69": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "imgs 2#12918:71": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "imgs 3#12918:73": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "has-headings#18418:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-CTA#18418:2": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-headings"
+    },
+    "children": [
+     {
+      "name": "comp-intestazione-fascia",
+      "type": "INSTANCE",
+      "main": "comp-intestazione-fascia / alignment=center, title-level=h2",
+      "props": {
+       "section-caption": "Caption",
+       "has-separator": true,
+       "has-caption": true,
+       "has-sub": false,
+       "section-title": "Lorem ipsum dolet",
+       "has-title": true,
+       "alignment": "center",
+       "title-level": "h2"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "col",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "imgs"
+      },
+      "children": [
+       {
+        "name": "img.img-fluid.rounded-3 (16:9)",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder"
+       },
+       {
+        "name": "img.img-fluid.rounded-3 (16:9)",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder"
+       },
+       {
+        "name": "img.img-fluid.rounded-3 (16:9)",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder"
+       },
+       {
+        "name": "img.img-fluid.rounded-3 (3:4)",
+        "type": "INSTANCE",
+        "main": ".atom-4_3img-placeholder"
+       }
+      ]
+     },
+     {
+      "name": "col",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "imgs 2"
+      },
+      "children": [
+       {
+        "name": "img.img-fluid.rounded-3 (4:3)",
+        "type": "INSTANCE",
+        "main": ".atom-4_3img-placeholder"
+       },
+       {
+        "name": "img.img-fluid.rounded-3 (4:3)",
+        "type": "INSTANCE",
+        "main": ".atom-4_3img-placeholder"
+       },
+       {
+        "name": "img.img-fluid.rounded-3 (16:9)",
+        "type": "INSTANCE",
+        "main": ".atom-16_9img-placeholder"
+       }
+      ]
+     },
+     {
+      "name": "col",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "imgs 3"
+      },
+      "children": [
+       {
+        "name": "img.img-fluid.rounded-3 (3:4)",
+        "type": "INSTANCE",
+        "main": ".atom-4_3img-placeholder"
+       },
+       {
+        "name": "img.img-fluid.rounded-3 (3:4)",
+        "type": "INSTANCE",
+        "main": ".atom-4_3img-placeholder"
+       },
+       {
+        "name": "img.img-fluid.rounded-3 (1:1)",
+        "type": "INSTANCE",
+        "main": ".atom-1_1img-placeholder"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-CTA"
+    },
+    "children": [
+     {
+      "name": ".atom-button",
+      "type": "INSTANCE",
+      "main": ".atom-button / type=primary, size=sm, state=default, icon-only=false",
+      "props": {
+       "label": "Vedi altre",
+       "has-trailing-icon": false,
+       "icon-type": "12918:123343",
+       "show-label": true,
+       "has-leading-icon": true,
+       "type": "primary",
+       "size": "sm",
+       "state": "default",
+       "icon-only": "false"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

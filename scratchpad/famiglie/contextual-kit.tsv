@@ -1,0 +1,89 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	gap	row-gap	margin-top	margin-bottom	padding-left	border-left-width	border-left-color	color	display	errore
+foglia-educazione-finanziaria	360	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	336	206	12	589	8px	8px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-educazione-finanziaria	360	light	0	.contextual-object	0	contextual-object contextual-menu-items	336	71	12	589	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	360	light	0	.contextual-object	1	contextual-object contextual-share	336	127	12	668	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	360	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	0	0	0	0	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	none	
+foglia-educazione-finanziaria	360	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	normal	normal	0px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	360	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	360	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	360	light	0	.contextual-menu-items h2	0	h4 fw-medium d-none d-lg-block	0	0	0	0	normal	normal	0px	8px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	none	
+foglia-educazione-finanziaria	360	light	0	.contextual-share p	0	my-4 border-bottom	336	39	12	732	normal	normal	24px	24px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	360	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	12	732	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	360	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	133.7813	732	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	360	light	0	.contextual-object .content																nessun elemento
+foglia-educazione-finanziaria	834	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	696	206	69	626	8px	8px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-educazione-finanziaria	834	light	0	.contextual-object	0	contextual-object contextual-menu-items	696	71	69	626	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	834	light	0	.contextual-object	1	contextual-object contextual-share	696	127	69	705	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	834	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	0	0	0	0	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	none	
+foglia-educazione-finanziaria	834	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	normal	normal	0px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	834	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	834	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	834	light	0	.contextual-menu-items h2	0	h4 fw-medium d-none d-lg-block	0	0	0	0	normal	normal	0px	8px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	none	
+foglia-educazione-finanziaria	834	light	0	.contextual-share p	0	my-4 border-bottom	696	39	69	769	normal	normal	24px	24px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	834	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	69	769	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	834	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	190.7813	769	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	834	light	0	.contextual-object .content																nessun elemento
+foglia-educazione-finanziaria	1024	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	280	633	44	626	24px	24px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-educazione-finanziaria	1024	light	0	.contextual-object	0	contextual-object contextual-menu-items	280	482	44	777	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1024	light	0	.contextual-object	1	contextual-object contextual-share	280	127	44	626	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	280	408	44	827	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	827	normal	normal	0px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	875	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	923	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items h2	0	h4 fw-medium d-none d-lg-block	280	26	44	777	normal	normal	0px	8px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1024	light	0	.contextual-share p	0	my-4 border-bottom	280	39	44	690	normal	normal	24px	24px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1024	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	44	690	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	1024	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	165.7813	690	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	1024	light	0	.contextual-object .content																nessun elemento
+foglia-educazione-finanziaria	1728	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	400	633	216	626	24px	24px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-educazione-finanziaria	1728	light	0	.contextual-object	0	contextual-object contextual-menu-items	400	482	216	777	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1728	light	0	.contextual-object	1	contextual-object contextual-share	400	127	216	626	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1728	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	400	408	216	827	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1728	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	216	827	normal	normal	0px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	1728	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	216	875	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	1728	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	216	923	normal	normal	24px	24px	16px	2px	rgb(255, 255, 255)	rgb(70, 71, 74)	list-item	
+foglia-educazione-finanziaria	1728	light	0	.contextual-menu-items h2	0	h4 fw-medium d-none d-lg-block	400	26	216	777	normal	normal	0px	8px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1728	light	0	.contextual-share p	0	my-4 border-bottom	400	39	216	690	normal	normal	24px	24px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-educazione-finanziaria	1728	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	216	690	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	1728	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	337.7813	690	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-educazione-finanziaria	1728	light	0	.contextual-object .content																nessun elemento
+foglia-manager	360	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	336	39	12	464.0469	8px	8px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-manager	360	light	0	.contextual-object	0	contextual-object contextual-share	336	39	12	464.0469	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	360	light	0	.contextual-object	1	contextual-object d-none d-lg-block	0	0	0	0	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	none	
+foglia-manager	360	light	0	.contextual-menu-items ul																nessun elemento
+foglia-manager	360	light	0	.contextual-menu-items li																nessun elemento
+foglia-manager	360	light	0	.contextual-menu-items h2																nessun elemento
+foglia-manager	360	light	0	.contextual-share p	0	mb-md-4 border-bottom	336	39	12	464.0469	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	360	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	12	464.0469	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	360	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	133.7813	464.0469	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	360	light	0	.contextual-object .content																nessun elemento
+foglia-manager	834	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	696	63	69	668.7813	8px	8px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-manager	834	light	0	.contextual-object	0	contextual-object contextual-share	696	63	69	668.7813	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	834	light	0	.contextual-object	1	contextual-object d-none d-lg-block	0	0	0	0	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	none	
+foglia-manager	834	light	0	.contextual-menu-items ul																nessun elemento
+foglia-manager	834	light	0	.contextual-menu-items li																nessun elemento
+foglia-manager	834	light	0	.contextual-menu-items h2																nessun elemento
+foglia-manager	834	light	0	.contextual-share p	0	mb-md-4 border-bottom	696	39	69	668.7813	normal	normal	0px	24px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	834	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	69	668.7813	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	834	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	190.7813	668.7813	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	834	light	0	.contextual-object .content																nessun elemento
+foglia-manager	1024	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	280	453	700	359.7813	24px	24px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-manager	1024	light	0	.contextual-object	0	contextual-object contextual-share	280	63	700	749.7813	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	1024	light	0	.contextual-object	1	contextual-object d-none d-lg-block	280	366	700	359.7813	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	1024	light	0	.contextual-menu-items ul																nessun elemento
+foglia-manager	1024	light	0	.contextual-menu-items li																nessun elemento
+foglia-manager	1024	light	0	.contextual-menu-items h2																nessun elemento
+foglia-manager	1024	light	0	.contextual-share p	0	mb-md-4 border-bottom	280	39	700	749.7813	normal	normal	0px	24px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	1024	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	700	749.7813	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	1024	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	821.7813	749.7813	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	1024	light	0	.contextual-object .content																nessun elemento
+foglia-manager	1728	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	400	603	1112	359.7813	24px	24px	0px	0px	0px	0px	rgb(26, 28, 30)	rgb(26, 28, 30)	flex	
+foglia-manager	1728	light	0	.contextual-object	0	contextual-object contextual-share	400	63	1112	899.7813	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	1728	light	0	.contextual-object	1	contextual-object d-none d-lg-block	400	516	1112	359.7813	normal	normal	0px	0px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	1728	light	0	.contextual-menu-items ul																nessun elemento
+foglia-manager	1728	light	0	.contextual-menu-items li																nessun elemento
+foglia-manager	1728	light	0	.contextual-menu-items h2																nessun elemento
+foglia-manager	1728	light	0	.contextual-share p	0	mb-md-4 border-bottom	400	39	1112	899.7813	normal	normal	0px	24px	0px	0px	rgb(70, 71, 74)	rgb(70, 71, 74)	block	
+foglia-manager	1728	light	0	.contextual-share .btn	0	btn btn-icon btn-sm btn-link me-3	101.2813	38	1112	899.7813	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	1728	light	0	.contextual-share .btn	1	btn btn-icon btn-sm btn-link	70.7344	38	1233.7813	899.7813	4px	4px	0px	0px	0px	0px	rgba(0, 0, 0, 0)	rgb(3, 51, 143)	inline-flex	
+foglia-manager	1728	light	0	.contextual-object .content																nessun elemento

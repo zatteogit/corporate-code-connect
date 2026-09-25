@@ -1,0 +1,173 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-v-steps",
+ "nodeId": "7127:15808",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7127-15808",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "steps#12918:67": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "has-CTA#17452:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "comp-intestazione-fascia",
+      "type": "INSTANCE",
+      "main": "comp-intestazione-fascia / alignment=center, title-level=h2",
+      "props": {
+       "section-caption": "Caption",
+       "has-separator": true,
+       "has-caption": true,
+       "has-sub": false,
+       "section-title": "Lorem ipsum dolet",
+       "has-title": true,
+       "alignment": "center",
+       "title-level": "h2"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "SLOT",
+    "refs": {
+     "slotContentId": "steps"
+    },
+    "children": [
+     {
+      "name": ".atom-v-steps",
+      "type": "INSTANCE",
+      "main": ".atom-v-steps / h-position=right, breakpoint=md",
+      "props": {
+       "has-date": true,
+       "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+       "date": "12 set 2024",
+       "has-CTA": true,
+       "h-position": "right",
+       "breakpoint": "md"
+      }
+     },
+     {
+      "name": ".atom-v-steps",
+      "type": "INSTANCE",
+      "main": ".atom-v-steps / h-position=left, breakpoint=md",
+      "props": {
+       "has-date": true,
+       "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+       "date": "12 set 2024",
+       "has-CTA": true,
+       "h-position": "left",
+       "breakpoint": "md"
+      }
+     },
+     {
+      "name": ".atom-v-steps",
+      "type": "INSTANCE",
+      "main": ".atom-v-steps / h-position=right, breakpoint=md",
+      "props": {
+       "has-date": true,
+       "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+       "date": "12 set 2024",
+       "has-CTA": true,
+       "h-position": "right",
+       "breakpoint": "md"
+      }
+     },
+     {
+      "name": ".atom-v-steps",
+      "type": "INSTANCE",
+      "main": ".atom-v-steps / h-position=left, breakpoint=md",
+      "props": {
+       "has-date": true,
+       "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+       "date": "12 set 2024",
+       "has-CTA": true,
+       "h-position": "left",
+       "breakpoint": "md"
+      }
+     },
+     {
+      "name": ".atom-v-steps",
+      "type": "INSTANCE",
+      "main": ".atom-v-steps / h-position=right, breakpoint=md",
+      "props": {
+       "has-date": true,
+       "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+       "date": "12 set 2024",
+       "has-CTA": true,
+       "h-position": "right",
+       "breakpoint": "md"
+      }
+     },
+     {
+      "name": ".atom-v-steps",
+      "type": "INSTANCE",
+      "main": ".atom-v-steps / h-position=left, breakpoint=md",
+      "props": {
+       "has-date": true,
+       "title": "Card Simple Eventi 01. Id deserunt doloremque optio inventore corrupti.",
+       "date": "12 set 2024",
+       "has-CTA": true,
+       "h-position": "left",
+       "breakpoint": "md"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-CTA"
+    },
+    "children": [
+     {
+      "name": ".atom-button",
+      "type": "INSTANCE",
+      "main": ".atom-button / type=primary, size=sm, state=default, icon-only=false",
+      "props": {
+       "icon-type": "12918:123343",
+       "label": "Button label",
+       "has-trailing-icon": false,
+       "show-label": true,
+       "has-leading-icon": true,
+       "type": "primary",
+       "size": "sm",
+       "state": "default",
+       "icon-only": "false"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

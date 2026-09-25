@@ -1,0 +1,137 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-footer-bottom",
+ "nodeId": "4292:50269",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4292-50269",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "link#12918:48": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "logos#15806:6": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "has-partner-badges#17497:3": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "xs",
+   "variantOptions": [
+    "xs",
+    "md",
+    "lg",
+    "xxl"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "breakpoint=xs",
+  "breakpoint=md",
+  "breakpoint=lg",
+  "breakpoint=xxl"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "breakpoint=xs",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "container",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "logos",
+        "type": "SLOT",
+        "refs": {
+         "visible": "has-partner-badges",
+         "slotContentId": "logos"
+        },
+        "children": [
+         {
+          "name": "webranking-badge@2x (dal kit)",
+          "type": "RECTANGLE",
+          "children": []
+         },
+         {
+          "name": "top-employer-badge@2x 1",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "col-testi",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "col",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "wrap",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "© Poste Italiane 2026",
+              "type": "TEXT",
+              "text": "© Poste Italiane 2026",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "link",
+          "type": "SLOT",
+          "refs": {
+           "slotContentId": "link"
+          },
+          "children": [
+           {
+            "name": "Privacy",
+            "type": "TEXT",
+            "text": "Privacy",
+            "children": []
+           },
+           {
+            "name": "Dichiarazione di accessibilità",
+            "type": "TEXT",
+            "text": "Dichiarazione di accessibilità",
+            "children": []
+           },
+           {
+            "name": "Preferenze Cookie",
+            "type": "TEXT",
+            "text": "Preferenze Cookie",
+            "children": []
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

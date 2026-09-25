@@ -1,0 +1,355 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-drilldown-menu",
+ "nodeId": "18344:10789",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=18344-10789",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "layout": {
+   "type": "VARIANT",
+   "defaultValue": "columns",
+   "variantOptions": [
+    "columns",
+    "single"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "layout=columns",
+  "layout=single"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "layout=columns",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".drilldown-menu",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "#layer-01",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".drilldown-section-obj",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-nav-menu-heading",
+          "type": "INSTANCE",
+          "main": ".atom-nav-menu-heading / state=default",
+          "props": {
+           "state": "default"
+          }
+         },
+         {
+          "name": "ul",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=open, level=I, has-son=true",
+            "props": {
+             "label": "Azienda",
+             "state": "open",
+             "level": "I",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=I, has-son=true",
+            "props": {
+             "label": "Investitori",
+             "state": "default",
+             "level": "I",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=I, has-son=true",
+            "props": {
+             "label": "Governance",
+             "state": "default",
+             "level": "I",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=I, has-son=true",
+            "props": {
+             "label": "Media",
+             "state": "default",
+             "level": "I",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=I, has-son=true",
+            "props": {
+             "label": "Contratti trasparenti",
+             "state": "default",
+             "level": "I",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=I, has-son=true",
+            "props": {
+             "label": "Sostenibilità",
+             "state": "default",
+             "level": "I",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=I, has-son=true",
+            "props": {
+             "label": "Carriere",
+             "state": "default",
+             "level": "I",
+             "has-son": "true"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": ".drilldown-section-obj",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "comp-card-mini",
+          "type": "INSTANCE",
+          "main": "comp-card-mini / variant=icon",
+          "props": {
+           "show-img": true,
+           "p": "Lorem ipsum dolor sit amet consectetur dumeda.",
+           "Title": "Temporibus facere quid amet",
+           "variant": "icon"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "#layer-02",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".drilldown-section-obj",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-nav-menu-heading",
+          "type": "INSTANCE",
+          "main": ".atom-nav-menu-heading / state=linked",
+          "props": {
+           "state": "linked"
+          }
+         },
+         {
+          "name": "ul",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=open, level=II, has-son=true",
+            "props": {
+             "label": "Chi siamo",
+             "state": "open",
+             "level": "II",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=false",
+            "props": {
+             "label": "Società del gruppo",
+             "state": "default",
+             "level": "II",
+             "has-son": "false"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=false",
+            "props": {
+             "label": "Modello di Business",
+             "state": "default",
+             "level": "II",
+             "has-son": "false"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=false",
+            "props": {
+             "label": "Area di Business",
+             "state": "default",
+             "level": "II",
+             "has-son": "false"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=true",
+            "props": {
+             "label": "Fornitori",
+             "state": "default",
+             "level": "II",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=true",
+            "props": {
+             "label": "Vetrina immobiliare",
+             "state": "default",
+             "level": "II",
+             "has-son": "true"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=false",
+            "props": {
+             "label": "Progetto Polis",
+             "state": "default",
+             "level": "II",
+             "has-son": "false"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=false",
+            "props": {
+             "label": "La nostra storia",
+             "state": "default",
+             "level": "II",
+             "has-son": "false"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=II, has-son=true",
+            "props": {
+             "label": "Casina",
+             "state": "default",
+             "level": "II",
+             "has-son": "true"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "#layer-03",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".drilldown-section-obj",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-nav-menu-heading",
+          "type": "INSTANCE",
+          "main": ".atom-nav-menu-heading / state=linked",
+          "props": {
+           "state": "linked"
+          }
+         },
+         {
+          "name": "ul",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=III, has-son=false",
+            "props": {
+             "label": "Organizzazione",
+             "state": "default",
+             "level": "III",
+             "has-son": "false"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=active, level=III, has-son=false",
+            "props": {
+             "label": "I nostri manager",
+             "state": "active",
+             "level": "III",
+             "has-son": "false"
+            }
+           },
+           {
+            "name": ".atom-nav-v-li",
+            "type": "INSTANCE",
+            "main": ".atom-nav-v-li / state=default, level=III, has-son=false",
+            "props": {
+             "label": "Strategia omnicanale",
+             "state": "default",
+             "level": "III",
+             "has-son": "false"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": ".drilldown-section-obj",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "comp-card-mini",
+          "type": "INSTANCE",
+          "main": "comp-card-mini / variant=pic-border",
+          "props": {
+           "p": "Lorem ipsum dolor sit amet consectetur dumeda.",
+           "show-img": false,
+           "Title": "",
+           "variant": "pic-border"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

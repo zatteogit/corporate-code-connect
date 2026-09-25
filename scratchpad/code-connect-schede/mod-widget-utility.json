@@ -1,0 +1,114 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-widget-utility",
+ "nodeId": "7127:75748",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7127-75748",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-p#7127:1": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-caption#7127:2": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "Property 1": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "Property 1=Default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "Property 1=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "row",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-caption"
+        },
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "Caption Lorem",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-p"
+        },
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "indirizzo@posteitaliane.it",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+        "props": {
+         "label": "Condividi",
+         "has-trailing-icon": false,
+         "icon-type": "12918:125919",
+         "show-label": true,
+         "has-leading-icon": true,
+         "type": "link",
+         "size": "default",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=link, size=default, state=default, icon-only=false",
+        "props": {
+         "label": "Lorem",
+         "has-trailing-icon": false,
+         "icon-type": "12918:125947",
+         "show-label": true,
+         "has-leading-icon": true,
+         "type": "link",
+         "size": "default",
+         "state": "default",
+         "icon-only": "false"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

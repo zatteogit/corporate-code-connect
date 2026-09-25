@@ -1,0 +1,4 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+sub-sostenibilita	744	light	0	.module-intro .picture-wrap	0	picture-wrap	540	290.1875	102	300.5938	
+sub-sostenibilita	744	light	0	.module-intro .picture-wrap > picture	0		539.9844	20	102	434.0469	
+sub-sostenibilita	744	light	0	.module-intro .picture-wrap img	0		539.9844	290.1875	102	300.5938	

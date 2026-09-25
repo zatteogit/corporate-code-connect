@@ -1,0 +1,82 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-checkbox-item",
+ "nodeId": "7527:10771",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7527-10771",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "value#7527:8": {
+   "type": "TEXT",
+   "defaultValue": "Value text"
+  },
+  "selected": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "false",
+    "true"
+   ]
+  },
+  "status": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "error",
+    "warning",
+    "valid",
+    "disabled"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "selected=false, status=default",
+  "selected=false, status=error",
+  "selected=false, status=warning",
+  "selected=false, status=valid",
+  "selected=false, status=disabled",
+  "selected=true, status=default",
+  "selected=true, status=error",
+  "selected=true, status=warning",
+  "selected=true, status=valid",
+  "selected=true, status=disabled"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "selected=false, status=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "Container",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".atom-selection-element",
+        "type": "INSTANCE",
+        "main": ".atom-selection-element / type=checkbox, selected=false, status=default",
+        "props": {
+         "type": "checkbox",
+         "selected": "false",
+         "status": "default"
+        }
+       }
+      ]
+     },
+     {
+      "name": "Label → Dicta eum architecto magni cumque ipsum.",
+      "type": "TEXT",
+      "text": "Value text",
+      "refs": {
+       "characters": "value"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

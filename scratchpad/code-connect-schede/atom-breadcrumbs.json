@@ -1,0 +1,114 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-breadcrumbs",
+ "nodeId": "2644:3487",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2644-3487",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {
+  "Root#3896:0": {
+   "type": "TEXT",
+   "defaultValue": "LIVELLO"
+  },
+  "has-level-II#3896:3": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-level-III#4223:12": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-level-IV#17700:0": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  }
+ },
+ "description": "",
+ "layerTree": {
+  "name": ".atom-breadcrumbs",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "root",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "base/008b-navigate-before-m",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "Vector",
+        "type": "VECTOR",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "LIVELLO",
+      "type": "TEXT",
+      "text": "LIVELLO",
+      "refs": {
+       "characters": "Root"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "II",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-level-II"
+    },
+    "children": [
+     {
+      "name": ".atom-pill",
+      "type": "INSTANCE",
+      "main": ".atom-pill / type=crumb",
+      "props": {
+       "label": "Livello",
+       "type": "crumb"
+      }
+     }
+    ]
+   },
+   {
+    "name": "III",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-level-III"
+    },
+    "children": [
+     {
+      "name": ".atom-pill",
+      "type": "INSTANCE",
+      "main": ".atom-pill / type=crumb",
+      "props": {
+       "label": "Livello",
+       "type": "crumb"
+      }
+     }
+    ]
+   },
+   {
+    "name": "IV",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-level-IV"
+    },
+    "children": [
+     {
+      "name": ".atom-pill",
+      "type": "INSTANCE",
+      "main": ".atom-pill / type=crumb",
+      "props": {
+       "label": "Livello",
+       "type": "crumb"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

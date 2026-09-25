@@ -1,0 +1,4 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	background-color	color	border-left-color	errore
+sub-sostenibilita	1024	light	0	.section-spit	0	section section-bg section-spit bg-neutral mb-0	1024	408.3438	0	2601.0938	rgb(245, 245, 247)	rgb(26, 28, 30)	rgb(26, 28, 30)	
+sub-sostenibilita	1024	light	0	.section-spit .content-evidence	0	content content-evidence	456	141.9375	44	2757.5	rgba(0, 0, 0, 0)	rgb(70, 71, 74)	rgb(3, 51, 143)	
+sub-sostenibilita	1024	light	0	.section-spit .btn-container .btn	0	btn btn-icon btn-sm btn-primary-accent	155.6406	38	44	2923.4375	rgb(238, 220, 0)	rgb(3, 51, 143)	rgb(238, 220, 0)	

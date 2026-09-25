@@ -1,0 +1,271 @@
+{
+ "intro_img": [
+  "https://www.media.poste.it/31eb4433-02e7-410f-ac33-08758463baf3/lg/webp/corpmoduleintrophoto-l-progettopolisevento@2x",
+  "https://www.media.poste.it/31eb4433-02e7-410f-ac33-08758463baf3/md/webp/corpmoduleintrophoto-m-progettopolisevento@2x",
+  "https://www.media.poste.it/31eb4433-02e7-410f-ac33-08758463baf3/sm/webp/corpmoduleintrophoto-s-progettopolisevento@2x"
+ ],
+ "p1": {
+  "title": "",
+  "blocks": [
+   {
+    "t": "p",
+    "cls": "",
+    "runs": [
+     [
+      "Poste Italiane partecipa al Piano Complementare al PNRR con il Progetto Polis – Case dei servizi di cittadinanza digitale, promosso dal Governo. L’obiettivo del Progetto Polis è favorire la coesione economica, sociale e territoriale del Paese e il superamento del digital divide nei piccoli centri e nelle aree interne.",
+      false,
+      false
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "cls": "",
+    "runs": [
+     [
+      "Il Progetto Polis prevede due principali linee di intervento: \"Sportello Unico\" e \"Spazi per l'Italia\". ",
+      false,
+      false
+     ]
+    ]
+   }
+  ]
+ },
+ "c1": [
+  {
+   "img": "https://www.media.poste.it/499d3541-7fbe-4e6a-a95f-34e318ea5460/lg/webp/cropcardsimplereacrive-sportellounico@2x",
+   "title": "Sportello Unico",
+   "text": "Sportello UnicoPer semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccoli centri.",
+   "caption": "",
+   "btn": "Scopri di più"
+  },
+  {
+   "img": "https://www.media.poste.it/a0fb5b4b-4acd-46af-8f9b-d5e42fc1601e/lg/webp/cropcardsimplereacrive-spaziitalia@2x",
+   "title": "Spazi per l'Italia",
+   "text": "Spazi per l'ItaliaPer realizzare la più ampia rete nazionale di spazi per il co-working ed eventi di formazione destinati ai cittadini.",
+   "caption": "",
+   "btn": "Scopri di più"
+  }
+ ],
+ "h1": "Principali obiettivi",
+ "i1": [
+  {
+   "img": "https://www.media.poste.it/30c874a8-794b-46dd-9056-12ff3a087283/lg/svg/ico80x80-investimenti-polis@1x",
+   "title": "",
+   "text": "",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/f494da79-6960-45b7-ac4d-974e8733837d/lg/svg/ico80x80-ufficio-postale@1x",
+   "title": "",
+   "text": "",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/4e1d5a94-b7aa-4cde-b795-c7e6397c2ddd/lg/svg/ico80x80-spazi-coworking@1x",
+   "title": "",
+   "text": "luoghi fisici dove sperimentare soluzioni innovative supportati dalla banda larga",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/b5774f1d-5816-4967-a393-9e2825b99a11/lg/svg/ico80x80-spazi-verdi@1x",
+   "title": "",
+   "text": "",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/6820552f-c6d3-4416-ab5e-1155b1290e74/lg/svg/ico80x80-colonnine-ricarica@1x",
+   "title": "",
+   "text": "a disposizione della comunità per i veicoli elettrici",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/af7c6f07-5061-4d73-9662-8af743d0679f/lg/svg/ico80x80-fotovoltaico@1x",
+   "title": "",
+   "text": "che contribuiranno all’abbattimento delle emissioni di CO2",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/73be2637-1df4-49d5-bb94-0905b268c2f6/lg/svg/ico80x80-atm-evoluto@1x",
+   "title": "",
+   "text": "per l’erogazione di servizi al cittadino",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/7a8fc4a1-c5ea-43e8-92c6-51eb07a91c3e/lg/svg/ico80x80-vetrine-digitali@1x",
+   "title": "",
+   "text": "per la comunicazione con i cittadini",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/fdd76df6-0ab6-40fb-a76c-46488bc03166/lg/svg/ico80x80-totem-self@1x",
+   "title": "",
+   "text": "per la fruizione di servizi di pubblica utilità",
+   "caption": "",
+   "btn": "Gli interventi già realizzati"
+  }
+ ],
+ "p2": {
+  "title": "Gli impatti derivanti dal Progetto Polis",
+  "blocks": [
+   {
+    "t": "p",
+    "cls": "",
+    "runs": [
+     [
+      "Con il Progetto Polis, Poste Italiane è protagonista della ripresa del Paese a beneficio dei cittadini e della loro partecipazione alla vita pubblica adottando un approccio responsabile al fine di diminuire la propria impronta ambientale e contribuire alla transizione low-carbon dell'economia e dell'intero Paese. L'iniziativa è coerente con la più ampia strategia di Poste Italiane finalizzata allo sviluppo sostenibile, digitale e inclusivo.",
+      false,
+      false
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "cls": "",
+    "runs": [
+     [
+      "Poste Italiane sosterrà investimenti per la trasformazione e innovazione degli Uffici Postali e per la realizzazione di spazi di co-working. Tali investimenti permetteranno di generare impatti sia lungo la catena di fornitura che all'interno del Sistema Paese.",
+      false,
+      false
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "cls": "",
+    "runs": [
+     [
+      "Le caratteristiche innovative dei nuovi Uffici Postali permetteranno di generare impatti sia sulla collettività (es. tempo di attesa risparmiato) che sull'ambiente (es. emissioni di CO2 risparmiate). ",
+      false,
+      false
+     ]
+    ]
+   }
+  ]
+ },
+ "h2": "",
+ "i2": [
+  {
+   "img": "https://www.media.poste.it/b145fb52-e6cb-44a6-93bf-dd2b52409073/lg/svg/ico80x80-impatto-positivo@1x",
+   "title": "",
+   "text": "impatto positivo totale stimato",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/1c77efb1-e4ae-4a8d-ab92-ee0c2c5ecfea/lg/svg/ico80x80-sicurezza-stradale@1x",
+   "title": "",
+   "text": "per la sicurezza stradale e la riduzione di traffico e tempi di attesa",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/6efb1ad6-864e-4db9-a8ba-7c1060c5ad21/lg/svg/ico80x80-riduzione-co2@1x",
+   "title": "",
+   "text": "per la riduzione di emissioni inquinanti",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/476707b9-47e2-4205-85eb-6de181f4cf0b/lg/svg/ico80x80-impatto-pil@1x",
+   "title": "",
+   "text": "in termini di PIL",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/792a18b2-27a7-40d9-8ca3-7cb2ec85e46c/lg/svg/ico80x80-posti-lavoro@1x",
+   "title": "",
+   "text": "posti di lavoro creati",
+   "caption": "",
+   "btn": ""
+  },
+  {
+   "img": "https://www.media.poste.it/a874c993-0ce1-47d3-a111-0214151471ea/lg/svg/ico80x80-reddito-lavoro@1x",
+   "title": "",
+   "text": "distribuzione di reddito da lavoro",
+   "caption": "",
+   "btn": ""
+  }
+ ],
+ "p3": {
+  "title": "",
+  "blocks": [
+   {
+    "t": "p",
+    "cls": "",
+    "runs": [
+     [
+      "Tutta l'iniziativa è valorizzata secondo la metodologia innovativa True Value, che consente di coniugare la prospettiva finanziaria a quella della sostenibilità, per misurare l'efficacia dei progetti in termini di benefici, principalmente per la collettività.",
+      false,
+      false
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "text": "Obiettivi per lo Sviluppo Sostenibile"
+   },
+   {
+    "t": "p",
+    "cls": "",
+    "runs": [
+     [
+      "Con il Progetto Polis, Poste Italiane è protagonista della ripresa del Paese a beneficio dei cittadini e della loro partecipazione alla vita pubblica, adottando un approccio responsabile al fine di diminuire la propria impronta ambientale e contribuire alla transizione low-carbon dell’economia e dell’intero Paese. L’iniziativa è coerente con la più ampia strategia di Poste Italiane finalizzata allo Sviluppo Sostenibile, digitale e inclusivo.",
+      false,
+      false
+     ],
+     [
+      " ",
+      false,
+      false
+     ],
+     [
+      "ll Progetto Polis genera impatti significativi su tutto il territorio, anche in ottica di raggiungimento degli Obiettivi di Sviluppo Sostenibile (SDGs).",
+      false,
+      false
+     ]
+    ]
+   }
+  ]
+ },
+ "p3img": [
+  "https://www.media.poste.it/ab4c71e5-d51e-49c6-9b1a-16732042b212/lg/webp/immagine-libera1@2x"
+ ],
+ "h3": "L’evento di presentazione",
+ "c3": [
+  {
+   "img": "https://www.media.poste.it/823f6691-79cf-4bca-b518-fff80b524464/lg/webp/cropcardsimplereacrive-tgpostemattarella@2x",
+   "title": "Polis, il racconto dell’evento per immagini",
+   "text": "Polis, il racconto dell’evento per immaginiÈ stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea di 5.000 sindaci: ecco gli scatti più significativi della giornata alla Nuvola dell’Eur.",
+   "caption": "",
+   "btn": "Guarda le foto"
+  },
+  {
+   "img": "https://www.media.poste.it/7bab3e2c-5322-4aae-8eba-e023b5400356/lg/webp/cropcardsimplereacrive-tgpostedelfante@2x",
+   "title": "Il servizio del TGPoste dedicato all’evento",
+   "text": "Il servizio del TGPoste dedicato all’eventoDavanti ad oltre 5.000 sindaci provenienti da tutta Italia, la presidente Maria Bianca Farina e l’AD Matteo Del Fante hanno presentato ieri il progetto Polis al presidente della Repubblica Sergio Mattarella e al presidente del Consiglio Giorgia Meloni.",
+   "caption": "",
+   "btn": "Vai al servizio"
+  },
+  {
+   "img": "https://www.media.poste.it/03fc7630-ee1e-437a-842b-b638cd516c4e/lg/webp/cropcardsimplereacrive-tgpostelasco@2x",
+   "title": "Polis: al TG il Condirettore Lasco illustra tutti i numeri del progetto",
+   "text": "Polis: al TG il Condirettore Lasco illustra tutti i numeri del progettoProgetto Polis, coinvolti 7 mila Uffici Postali: completati i lavori in 40, entro l'anno pronti i primi 1500.",
+   "caption": "",
+   "btn": "Guarda il video"
+  }
+ ],
+ "btns": [
+  "Gli interventi già realizzati",
+  "Leggi le ultime news dal territorio"
+ ]
+}

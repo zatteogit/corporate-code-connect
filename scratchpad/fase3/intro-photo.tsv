@@ -1,0 +1,22 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	height	min-height	errore
+comunicati	360	light	0	main > .module-intro	0	section section-module module-intro concept-photo module-overlay	360	461	0	96	461px	0px	
+comunicati	360	light	0	main > .module-intro .img-module	0	img-module	336	220	12	337	220px	220px	
+comunicati	360	light	0	main > .module-intro .module-wrap	0	module-wrap pb-5 py-md-5	336	209	12	128	209px	0px	
+comunicati	414	light	0	main > .module-intro	0	section section-module module-intro concept-photo module-overlay	414	424.5938	0	96	424.594px	0px	
+comunicati	414	light	0	main > .module-intro .img-module	0	img-module	390	220	12	300.5938	220px	220px	
+comunicati	414	light	0	main > .module-intro .module-wrap	0	module-wrap pb-5 py-md-5	390	172.5938	12	128	172.594px	0px	
+comunicati	744	light	0	main > .module-intro	0	section section-module module-intro concept-photo module-overlay	744	424.5938	0	96	424.594px	0px	
+comunicati	744	light	0	main > .module-intro .img-module	0	img-module	516	220	114	300.5938	220px	220px	
+comunicati	744	light	0	main > .module-intro .module-wrap	0	module-wrap pb-5 py-md-5	516	172.5938	114	128	172.594px	0px	
+comunicati	834	light	0	main > .module-intro	0	section section-module module-intro concept-photo module-overlay	834	470	0	108	470px	0px	
+comunicati	834	light	0	main > .module-intro .img-module	0	img-module	396	220	369	140	220px	220px	
+comunicati	834	light	0	main > .module-intro .module-wrap	0	module-wrap pb-5 py-md-5	276	406	69	140	406px	0px	
+comunicati	1024	light	0	main > .module-intro	0	section section-module module-intro concept-photo module-overlay	1024	470	0	108	470px	0px	
+comunicati	1024	light	0	main > .module-intro .img-module	0	img-module	536	220	444	140	220px	220px	
+comunicati	1024	light	0	main > .module-intro .module-wrap	0	module-wrap pb-5 py-md-5	376	406	44	140	406px	0px	
+comunicati	1368	light	0	main > .module-intro	0	section section-module module-intro concept-photo module-overlay	1368	470	0	108	470px	0px	
+comunicati	1368	light	0	main > .module-intro .img-module	0	img-module	641	220	601	140	220px	220px	
+comunicati	1368	light	0	main > .module-intro .module-wrap	0	module-wrap pb-5 py-md-5	451	406	126	140	406px	0px	
+comunicati	1728	light	0	main > .module-intro	0	section section-module module-intro concept-photo module-overlay	1728	470	0	108	470px	0px	
+comunicati	1728	light	0	main > .module-intro .img-module	0	img-module	856	220	656	140	220px	220px	
+comunicati	1728	light	0	main > .module-intro .module-wrap	0	module-wrap pb-5 py-md-5	416	406	216	140	406px	0px	

@@ -1,0 +1,28 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	#swiper004	0	swiper-container position-relative	351	816	12	4899.5938	
+index	375	light	0	#swiper004 .container							nessun elemento
+index	375	light	0	#swiper004 .row > *	0	col-12 col-xxl-6	375	204	0	4923.5938	
+index	375	light	0	#swiper004 .row > *	1	col-12 col-xxl-6	375	204	0	5151.5938	
+index	375	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	375	708	0	4899.5938	
+index	375	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	660	12	4923.5938	
+index	375	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	351	660	387	4923.5938	
+index	375	light	0	#swiper004 .swiper-action	0	swiper-action d-flex justify-content-center	351	38	12	5677.5938	
+index	375	light	0	#swiper004 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	351	38	12	5615.5938	
+index	834	light	0	#swiper004	0	swiper-container position-relative	696	750	69	4393.8438	
+index	834	light	0	#swiper004 .container							nessun elemento
+index	834	light	0	#swiper004 .row > *	0	col-12 col-xxl-6	360	204	57	4417.8438	
+index	834	light	0	#swiper004 .row > *	1	col-12 col-xxl-6	360	204	57	4645.8438	
+index	834	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	744	708	45	4393.8438	
+index	834	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	660	69	4417.8438	
+index	834	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	660	429	4417.8438	
+index	834	light	0	#swiper004 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	69	5105.8438	
+index	834	light	0	#swiper004 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	0	38	765	5105.8438	
+index	1920	light	0	#swiper004	0	swiper-container position-relative	1296	516	312	4127.8438	
+index	1920	light	0	#swiper004 .container							nessun elemento
+index	1920	light	0	#swiper004 .row > *	0	col-12 col-xxl-6	330	204	300	4151.8438	
+index	1920	light	0	#swiper004 .row > *	1	col-12 col-xxl-6	330	204	630	4151.8438	
+index	1920	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1344	454	288	4127.8438	
+index	1920	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	636	406	312	4151.8438	
+index	1920	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	636	406	972	4151.8438	
+index	1920	light	0	#swiper004 .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	312	4605.8438	
+index	1920	light	0	#swiper004 .swiper-action	1	swiper-action d-flex justify-content-end gap-2	0	38	1608	4605.8438	

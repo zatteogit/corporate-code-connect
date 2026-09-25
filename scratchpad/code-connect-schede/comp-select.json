@@ -1,0 +1,114 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-select",
+ "nodeId": "7530:43279",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7530-43279",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#7525:5": {
+   "type": "TEXT",
+   "defaultValue": "Field label"
+  },
+  "supporting-text#7525:15": {
+   "type": "TEXT",
+   "defaultValue": "Supporting text"
+  },
+  "has-supporting-text#7525:20": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "value#7525:25": {
+   "type": "TEXT",
+   "defaultValue": "value text"
+  },
+  "status": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "focus",
+    "error",
+    "valid",
+    "warning",
+    "read-only",
+    "disabled"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "status=default",
+  "status=focus",
+  "status=error",
+  "status=valid",
+  "status=warning",
+  "status=disabled",
+  "status=read-only"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "status=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "label",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "label",
+      "type": "TEXT",
+      "text": "Field label",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "field",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "value text",
+        "type": "TEXT",
+        "text": "value text",
+        "refs": {
+         "characters": "value"
+        },
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "base/007a-expand-more-m",
+      "type": "INSTANCE",
+      "main": "base/007a-expand-more-m"
+     }
+    ]
+   },
+   {
+    "name": "supporting-text",
+    "type": "FRAME",
+    "refs": {
+     "visible": "has-supporting-text"
+    },
+    "children": [
+     {
+      "name": "Supporting text",
+      "type": "TEXT",
+      "text": "Supporting text",
+      "refs": {
+       "visible": "has-supporting-text",
+       "characters": "supporting-text"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

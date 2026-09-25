@@ -1,0 +1,46 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	border-width	font-size	line-height	background-color	text-align	font-weight	errore
+foglia-customerexp	360	light	0	.figure-table	0	figure-table figure-table-bordered	336	906.6563	12	4237.0938	0px	0px	0px	0px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	360	light	0	.figure-table table	0	table table-bordered	604.5313	527.0938	12	4361.875	0px	0px	0px	1px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	360	light	0	.figure-table caption																nessun elemento
+foglia-customerexp	360	light	0	.figure-table thead th	0	text-center w-25	140.625	52	12.5	4362.375	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	360	light	0	.figure-table thead th	1	text-center w-25	156.375	52	153.125	4362.375	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	360	light	0	.figure-table thead th	2	text-center	75.1563	52	309.5	4362.375	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	360	light	0	.figure-table thead th	3	text-center	73.5313	52	384.6563	4362.375	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	360	light	0	.figure-table thead th	4	text-center w-25	157.8438	52	458.1875	4362.375	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	360	light	0	.figure-table tbody td	0		156.375	79	153.125	4414.375	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	360	light	0	.figure-table tbody td	1	text-center	75.1563	79	309.5	4414.375	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	360	light	0	.figure-table tbody td	2	text-center	73.5313	79	384.6563	4414.375	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	360	light	0	.figure-table tbody td	3		157.8438	79	458.1875	4414.375	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	360	light	0	.figure-table tbody td	4		156.375	79	153.125	4493.375	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	360	light	0	.figure-table tbody td	5	text-center	75.1563	79	309.5	4493.375	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	360	light	0	.table-wrap	0	table-wrap table-responsive table-hover table-overflow-end	336	527.0938	12	4361.875	0px	0px	0px	0px 2px 0px 0px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	1024	light	0	.figure-table	0	figure-table figure-table-bordered	936	697.9688	44	3120.5156	0px	0px	0px	0px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	1024	light	0	.figure-table table	0	table table-bordered	936	473.1875	44	3194.9063	0px	0px	0px	1px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	1024	light	0	.figure-table caption																nessun elemento
+foglia-customerexp	1024	light	0	.figure-table thead th	0	text-center w-25	233.75	52	44.5	3195.4063	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1024	light	0	.figure-table thead th	1	text-center w-25	233.75	52	278.25	3195.4063	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1024	light	0	.figure-table thead th	2	text-center	118.1406	52	512	3195.4063	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1024	light	0	.figure-table thead th	3	text-center	115.6094	52	630.1406	3195.4063	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1024	light	0	.figure-table thead th	4	text-center w-25	233.75	52	745.75	3195.4063	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1024	light	0	.figure-table tbody td	0		233.75	79	278.25	3247.4063	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	1024	light	0	.figure-table tbody td	1	text-center	118.1406	79	512	3247.4063	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	1024	light	0	.figure-table tbody td	2	text-center	115.6094	79	630.1406	3247.4063	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	1024	light	0	.figure-table tbody td	3		233.75	79	745.75	3247.4063	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	1024	light	0	.figure-table tbody td	4		233.75	79	278.25	3326.4063	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	1024	light	0	.figure-table tbody td	5	text-center	118.1406	79	512	3326.4063	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	1024	light	0	.table-wrap	0	table-wrap table-responsive table-hover	936	473.1875	44	3194.9063	0px	0px	0px	0px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	1728	light	0	.figure-table	0	figure-table figure-table-bordered	1296	590.3438	216	2670.7031	0px	0px	0px	0px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	1728	light	0	.figure-table table	0	table table-bordered	1296	365.5625	216	2745.0938	0px	0px	0px	1px	18px	27px	rgba(0, 0, 0, 0)	start	400	
+foglia-customerexp	1728	light	0	.figure-table caption																nessun elemento
+foglia-customerexp	1728	light	0	.figure-table thead th	0	text-center w-25	323.75	52	216.5	2745.5938	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1728	light	0	.figure-table thead th	1	text-center w-25	323.75	52	540.25	2745.5938	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1728	light	0	.figure-table thead th	2	text-center	163.6406	52	864	2745.5938	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1728	light	0	.figure-table thead th	3	text-center	160.1094	52	1027.6406	2745.5938	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1728	light	0	.figure-table thead th	4	text-center w-25	323.75	52	1187.75	2745.5938	12px	12px	12px	1px	18px	27px	rgb(243, 243, 243)	center	700	
+foglia-customerexp	1728	light	0	.figure-table tbody td	0		323.75	52.0938	540.25	2797.5938	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	1728	light	0	.figure-table tbody td	1	text-center	163.6406	52.0938	864	2797.5938	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	1728	light	0	.figure-table tbody td	2	text-center	160.1094	52.0938	1027.6406	2797.5938	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	1728	light	0	.figure-table tbody td	3		323.75	52.0938	1187.75	2797.5938	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	1728	light	0	.figure-table tbody td	4		323.75	52.0938	540.25	2849.6875	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	start	400	
+foglia-customerexp	1728	light	0	.figure-table tbody td	5	text-center	163.6406	52.0938	864	2849.6875	12px	12px	12px	1px	18px	27px	rgb(255, 255, 255)	center	400	
+foglia-customerexp	1728	light	0	.table-wrap	0	table-wrap table-responsive table-hover	1296	365.5625	216	2745.0938	0px	0px	0px	0px	18px	27px	rgba(0, 0, 0, 0)	start	400	

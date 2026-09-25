@@ -1,0 +1,6 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	margin-bottom	errore
+foglia-manager	360	light	0	body	0		360	2572.9531	0	0	96px	0px	
+foglia-manager	360	light	0	body > main > *	0	section section-module module-intro concept-boxed mode-minimal	360	336.0469	0	96	0px	32px	
+foglia-manager	360	light	0	body > main > *	1	section	360	1332.1875	0	464.0469	0px	32px	
+foglia-manager	360	light	0	body > footer	0		360	744.7188	0	1828.2344	0px	0px	
+foglia-manager	360	light	0	body > main .module-intro	0	section section-module module-intro concept-boxed mode-minimal	360	336.0469	0	96	0px	32px	

@@ -1,0 +1,159 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-ul",
+ "nodeId": "5704:55767",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=5704-55767",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "ul#12913:38": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "element": {
+   "type": "VARIANT",
+   "defaultValue": "list",
+   "variantOptions": [
+    "list"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "element=list"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "element=list",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "ul",
+    "type": "SLOT",
+    "refs": {
+     "slotContentId": "ul"
+    },
+    "children": [
+     {
+      "name": "bullet",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "Lorem ipsum dolet sicut amet sint simplicitur",
+        "type": "TEXT",
+        "text": "Lorem ipsum dolet sicut amet sint simplicitur non ",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "bullet",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "Lorem ipsum dolet sicut amet sint simplicitur",
+        "type": "TEXT",
+        "text": "Lorem ipsum dolet sicut amet sint simplicitur non scasa ",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "bullet",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "Lorem ipsum dolet sicut amet sint simplicitur",
+        "type": "TEXT",
+        "text": "Lorem ipsum dolet sicut amet sint simplicitur non dabello ",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "bullet",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "Lorem ipsum dolet sicut amet sint simplicitur",
+        "type": "TEXT",
+        "text": "Lorem ipsum dolet sicut amet sint simplicitur non lorem",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "bullet",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "li::before",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "marker",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "Lorem ipsum dolet sicut amet sint simplicitur",
+        "type": "TEXT",
+        "text": "Lorem ipsum dolet sicut amet sint simplicitur non ",
+        "children": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	font-weight	line-height	color	padding-bottom	gap	display	text-decoration-line	errore
+uipaths0001	360	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	0	0	0	0	16px	400	24px	rgb(26, 28, 30)	32px	normal	none	none	
+uipaths0001	360	light	0	.breadcrumb	1	breadcrumb d-none d-sm-block breadcrumb-sm-trim-a	0	0	0	0	16px	400	24px	rgb(26, 28, 30)	32px	normal	none	none	
+uipaths0001	360	light	0	.breadcrumb li	0		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li	1		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li	2		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li	3		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li a	0		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li a	1		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li a	2		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li a	3		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	360	light	0	.breadcrumb li span:not(.icon)	0		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	360	light	0	.breadcrumb li span:not(.icon)	1		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	360	light	0	.breadcrumb li span:not(.icon)	2		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	360	light	0	.breadcrumb li span:not(.icon)	3		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	360	light	0	.breadcrumb li.active															nessun elemento
+uipaths0001	414	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	0	0	0	0	16px	400	24px	rgb(26, 28, 30)	32px	normal	none	none	
+uipaths0001	414	light	0	.breadcrumb	1	breadcrumb d-none d-sm-block breadcrumb-sm-trim-a	0	0	0	0	16px	400	24px	rgb(26, 28, 30)	32px	normal	none	none	
+uipaths0001	414	light	0	.breadcrumb li	0		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li	1		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li	2		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li	3		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li a	0		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li a	1		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li a	2		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li a	3		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	414	light	0	.breadcrumb li span:not(.icon)	0		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	414	light	0	.breadcrumb li span:not(.icon)	1		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	414	light	0	.breadcrumb li span:not(.icon)	2		0	0	0	0	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	414	light	0	.breadcrumb li span:not(.icon)	3		0	0	0	0	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	414	light	0	.breadcrumb li.active															nessun elemento
+uipaths0001	744	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	516	56	114	16	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	744	light	0	.breadcrumb	1	breadcrumb d-none d-sm-block breadcrumb-sm-trim-a	516	56	114	72	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	744	light	0	.breadcrumb li	0		134.4688	24	114	16	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li	1		195.9219	24	252.9688	16	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li	2		92.5313	24	114	72	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li	3		37.2344	24	211.0313	72	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li a	0		134.4688	24	114	16	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li a	1		171.9219	24	276.9688	16	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li a	2		92.5313	24	114	72	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li a	3		13.2344	24	235.0313	72	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	744	light	0	.breadcrumb li span:not(.icon)	0		112.4844	20	135.9844	18	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	744	light	0	.breadcrumb li span:not(.icon)	1		171.9219	20	276.9688	18	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	744	light	0	.breadcrumb li span:not(.icon)	2		70.5469	20	135.9844	74	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	744	light	0	.breadcrumb li span:not(.icon)	3		37.2344	24	221.0313	72	16px	400	24px	rgb(93, 94, 97)	0px	normal	block	none	
+uipaths0001	744	light	0	.breadcrumb li.active															nessun elemento
+uipaths0001	834	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	696	56	69	24	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	834	light	0	.breadcrumb	1	breadcrumb d-none d-sm-block breadcrumb-sm-trim-a	696	56	69	80	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	834	light	0	.breadcrumb li	0		134.4688	24	69	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li	1		195.9219	24	207.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li	2		92.5313	24	69	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li	3		37.2344	24	166.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li a	0		134.4688	24	69	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li a	1		171.9219	24	231.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li a	2		92.5313	24	69	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li a	3		13.2344	24	190.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	834	light	0	.breadcrumb li span:not(.icon)	0		112.4844	20	90.9844	26	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	834	light	0	.breadcrumb li span:not(.icon)	1		171.9219	20	231.9688	26	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	834	light	0	.breadcrumb li span:not(.icon)	2		70.5469	20	90.9844	82	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	834	light	0	.breadcrumb li span:not(.icon)	3		37.2344	24	176.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	block	none	
+uipaths0001	834	light	0	.breadcrumb li.active															nessun elemento
+uipaths0001	1024	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	936	56	44	24	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	1024	light	0	.breadcrumb	1	breadcrumb d-none d-sm-block breadcrumb-sm-trim-a	936	56	44	80	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	1024	light	0	.breadcrumb li	0		134.4688	24	44	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li	1		195.9219	24	182.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li	2		92.5313	24	44	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li	3		37.2344	24	141.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li a	0		134.4688	24	44	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li a	1		171.9219	24	206.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li a	2		92.5313	24	44	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li a	3		13.2344	24	165.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1024	light	0	.breadcrumb li span:not(.icon)	0		112.4844	20	65.9844	26	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1024	light	0	.breadcrumb li span:not(.icon)	1		171.9219	20	206.9688	26	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1024	light	0	.breadcrumb li span:not(.icon)	2		70.5469	20	65.9844	82	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1024	light	0	.breadcrumb li span:not(.icon)	3		37.2344	24	151.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	block	none	
+uipaths0001	1024	light	0	.breadcrumb li.active															nessun elemento
+uipaths0001	1368	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	1116	56	126	24	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	1368	light	0	.breadcrumb	1	breadcrumb d-none d-sm-block breadcrumb-sm-trim-a	1116	56	126	80	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	1368	light	0	.breadcrumb li	0		134.4688	24	126	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li	1		195.9219	24	264.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li	2		92.5313	24	126	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li	3		37.2344	24	223.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li a	0		134.4688	24	126	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li a	1		171.9219	24	288.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li a	2		92.5313	24	126	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li a	3		13.2344	24	247.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1368	light	0	.breadcrumb li span:not(.icon)	0		112.4844	20	147.9844	26	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1368	light	0	.breadcrumb li span:not(.icon)	1		171.9219	20	288.9688	26	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1368	light	0	.breadcrumb li span:not(.icon)	2		70.5469	20	147.9844	82	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1368	light	0	.breadcrumb li span:not(.icon)	3		37.2344	24	233.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	block	none	
+uipaths0001	1368	light	0	.breadcrumb li.active															nessun elemento
+uipaths0001	1728	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	1296	56	216	24	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	1728	light	0	.breadcrumb	1	breadcrumb d-none d-sm-block breadcrumb-sm-trim-a	1296	56	216	80	16px	400	24px	rgb(26, 28, 30)	32px	normal	block	none	
+uipaths0001	1728	light	0	.breadcrumb li	0		134.4688	24	216	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li	1		195.9219	24	354.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li	2		92.5313	24	216	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li	3		37.2344	24	313.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li a	0		134.4688	24	216	24	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li a	1		171.9219	24	378.9688	24	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li a	2		92.5313	24	216	80	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li a	3		13.2344	24	337.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline-block	none	
+uipaths0001	1728	light	0	.breadcrumb li span:not(.icon)	0		112.4844	20	237.9844	26	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1728	light	0	.breadcrumb li span:not(.icon)	1		171.9219	20	378.9688	26	16px	400	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1728	light	0	.breadcrumb li span:not(.icon)	2		70.5469	20	237.9844	82	16px	600	24px	rgb(93, 94, 97)	0px	normal	inline	none	
+uipaths0001	1728	light	0	.breadcrumb li span:not(.icon)	3		37.2344	24	323.0313	80	16px	400	24px	rgb(93, 94, 97)	0px	normal	block	none	
+uipaths0001	1728	light	0	.breadcrumb li.active															nessun elemento

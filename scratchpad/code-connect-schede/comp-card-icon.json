@@ -1,0 +1,87 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-card-icon",
+ "nodeId": "2572:2459",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2572-2459",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "icon#17845:0": {
+   "type": "INSTANCE_SWAP",
+   "defaultValue": "9230:9318"
+  },
+  "size": {
+   "type": "VARIANT",
+   "defaultValue": "medium",
+   "variantOptions": [
+    "medium",
+    "large",
+    "small"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "size=medium",
+  "size=large",
+  "size=small"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "size=medium",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "img",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": ".atom-1_1ico-placeholder",
+      "type": "INSTANCE",
+      "main": ".atom-1_1ico-placeholder / size=l",
+      "props": {
+       "size": "l"
+      },
+      "refs": {
+       "mainComponent": "icon"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "body",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "title",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "title",
+          "type": "TEXT",
+          "text": "29,6 milioni",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "abstract",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "p",
+          "type": "TEXT",
+          "text": "Lorem ipsum dolor",
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding-top	padding-bottom	margin-top	margin-bottom
+polis	1280	main > section:nth-of-type(8)	0	section	section swiper-container swiper-fascia position-relative	1280	740.7813	0	4245.1406	L’evento di presentazionePolis, il racconto dell’evento per immaginiÈ stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea d	0px	0px	0px	96px
+polis	1280	main > section:nth-of-type(8) .content-heading	0	div	content-heading separator text-center	1116	60.4063	82	4269.1406	L’evento di presentazione	24px	0px	0px	0px
+polis	1280	main > section:nth-of-type(8) .swiper	0	div	swiper card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	1164	570.375	58	4353.5469	Polis, il racconto dell’evento per immaginiÈ stato presentato il Progetto Polis davanti alle massime cariche dello Stato e una platea di 5.000 sindaci: ecco gli	24px	24px	0px	24px
+polis	1280	main > section:nth-of-type(8) .swiper + div	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	1116	38	82	4947.9219	Leggi le ultime news dal territorio Slide precendente Slide successiva	0px	0px	0px	0px
+polis	1280	main > section:nth-of-type(8) .btn-container												
+polis	1280	main > section:nth-of-type(8) .btn-secondary	0	a	btn btn-sm btn-secondary btn-icon	313.3594	38	483.3125	4947.9219	Leggi le ultime news dal territorio	6px	6px	0px	0px

@@ -1,0 +1,109 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	margin-top	margin-left	gap	font-size	line-height	font-weight	color	background-color	border-radius	border-width	height	width	display	errore
+uitabs0001	360	light	0	.nav.nav-tabs	0	nav nav-tabs	310	55	25	13	3.008px	16px	3.008px	-3.008px	-3.008px	48px	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	55px	310px	flex	
+uitabs0001	360	light	0	.nav-tabs .nav-item	0	nav-item	130.0781	35	28	16	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	35px	130.078px	flex	
+uitabs0001	360	light	0	.nav-tabs .nav-item	1	nav-item	148.6406	35	206.0781	16	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	35px	148.641px	flex	
+uitabs0001	360	light	0	.nav-tabs .nav-item	2	nav-item	70.9375	35	402.7188	16	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	35px	70.9375px	flex	
+uitabs0001	360	light	0	.nav-tabs .nav-item	3	nav-item	99.9219	35	521.6563	16	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	35px	99.9219px	flex	
+uitabs0001	360	light	0	.nav-tabs .nav-link	0	nav-link active	130.0781	36	28	16	0px	0px	0px	0px	0px	normal	24px	36px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	36px	130.078px	block	
+uitabs0001	360	light	0	.nav-tabs .nav-link	1	nav-link	148.6406	36	206.0781	16	0px	0px	0px	0px	0px	normal	24px	36px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	36px	148.641px	block	
+uitabs0001	360	light	0	.nav-tabs .nav-link	2	nav-link	70.9375	36	402.7188	16	0px	0px	0px	0px	0px	normal	24px	36px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	36px	70.9375px	block	
+uitabs0001	360	light	0	.nav-tabs .nav-link	3	nav-link	99.9219	36	521.6563	16	0px	0px	0px	0px	0px	normal	24px	36px	500	rgb(144, 145, 148)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	36px	99.9219px	block	
+uitabs0001	360	light	0	.nav-tabs .nav-link.active	0	nav-link active	130.0781	36	28	16	0px	0px	0px	0px	0px	normal	24px	36px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	36px	130.078px	block	
+uitabs0001	360	light	0	.nav-tabs .nav-link.active::after	0	nav-link active	130.078	3	28	49	0px	0px	0px	0px	0px	normal	24px	36px	500	rgb(3, 51, 143)	rgb(3, 51, 143)	0px	0px	3px	130.078px	block	
+uitabs0001	360	light	0	.tab-content	0	tab-content	304	151.125	28	68	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	151.125px	304px	block	
+uitabs0001	360	light	0	.tab-pane.active	0	tab-pane fade show active	304	151.125	28	68	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	151.125px	304px	block	
+uitabs0001	360	light	0	.scroll-content-x	0	scroll-content-x mode-center mobile-hide-scroll	304	52	28	16	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	52px	304px	block	
+uitabs0001	360	light	0	.list-toggle																							nessun elemento
+uitabs0001	768	light	0	.nav.nav-tabs	0	nav nav-tabs	702	61	33	21	3.008px	16px	3.008px	-3.008px	-3.008px	48px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	61px	702px	flex	
+uitabs0001	768	light	0	.nav-tabs .nav-item	0	nav-item	151.7656	41	36	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	151.766px	flex	
+uitabs0001	768	light	0	.nav-tabs .nav-item	1	nav-item	173.4219	41	235.7656	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	173.422px	flex	
+uitabs0001	768	light	0	.nav-tabs .nav-item	2	nav-item	82.7656	41	457.1875	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	82.7656px	flex	
+uitabs0001	768	light	0	.nav-tabs .nav-item	3	nav-item	116.5781	41	587.9531	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	116.578px	flex	
+uitabs0001	768	light	0	.nav-tabs .nav-link	0	nav-link active	151.7656	42	36	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	151.766px	block	
+uitabs0001	768	light	0	.nav-tabs .nav-link	1	nav-link	173.4219	42	235.7656	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	173.422px	block	
+uitabs0001	768	light	0	.nav-tabs .nav-link	2	nav-link	82.7656	42	457.1875	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	82.7656px	block	
+uitabs0001	768	light	0	.nav-tabs .nav-link	3	nav-link	116.5781	42	587.9531	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(144, 145, 148)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	116.578px	block	
+uitabs0001	768	light	0	.nav-tabs .nav-link.active	0	nav-link active	151.7656	42	36	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	151.766px	block	
+uitabs0001	768	light	0	.nav-tabs .nav-link.active::after	0	nav-link active	151.766	3	36	63	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgb(3, 51, 143)	0px	0px	3px	151.766px	block	
+uitabs0001	768	light	0	.tab-content	0	tab-content	696	75.5625	36	82	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	75.5625px	696px	block	
+uitabs0001	768	light	0	.tab-pane.active	0	tab-pane fade show active	696	75.5625	36	82	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	75.5625px	696px	block	
+uitabs0001	768	light	0	.scroll-content-x	0	scroll-content-x mode-center mobile-hide-scroll	696	58	36	24	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	58px	696px	block	
+uitabs0001	768	light	0	.list-toggle																							nessun elemento
+uitabs0001	1024	light	0	.nav.nav-tabs	0	nav nav-tabs	942	61	41	21	3.008px	16px	3.008px	-3.008px	-3.008px	60px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	61px	942px	flex	
+uitabs0001	1024	light	0	.nav-tabs .nav-item	0	nav-item	151.7656	41	44	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	151.766px	flex	
+uitabs0001	1024	light	0	.nav-tabs .nav-item	1	nav-item	173.4219	41	255.7656	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	173.422px	flex	
+uitabs0001	1024	light	0	.nav-tabs .nav-item	2	nav-item	82.7656	41	489.1875	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	82.7656px	flex	
+uitabs0001	1024	light	0	.nav-tabs .nav-item	3	nav-item	116.5781	41	631.9531	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	116.578px	flex	
+uitabs0001	1024	light	0	.nav-tabs .nav-link	0	nav-link active	151.7656	42	44	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	151.766px	block	
+uitabs0001	1024	light	0	.nav-tabs .nav-link	1	nav-link	173.4219	42	255.7656	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	173.422px	block	
+uitabs0001	1024	light	0	.nav-tabs .nav-link	2	nav-link	82.7656	42	489.1875	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	82.7656px	block	
+uitabs0001	1024	light	0	.nav-tabs .nav-link	3	nav-link	116.5781	42	631.9531	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(144, 145, 148)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	116.578px	block	
+uitabs0001	1024	light	0	.nav-tabs .nav-link.active	0	nav-link active	151.7656	42	44	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	151.766px	block	
+uitabs0001	1024	light	0	.nav-tabs .nav-link.active::after	0	nav-link active	151.766	3	44	63	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgb(3, 51, 143)	0px	0px	3px	151.766px	block	
+uitabs0001	1024	light	0	.tab-content	0	tab-content	936	50.375	44	82	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	50.375px	936px	block	
+uitabs0001	1024	light	0	.tab-pane.active	0	tab-pane fade show active	936	50.375	44	82	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	50.375px	936px	block	
+uitabs0001	1024	light	0	.scroll-content-x	0	scroll-content-x mode-center mobile-hide-scroll	936	58	44	24	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	58px	936px	block	
+uitabs0001	1024	light	0	.list-toggle																							nessun elemento
+uitabs0001	1728	light	0	.nav.nav-tabs	0	nav nav-tabs	1302	61	213	21	3.008px	16px	3.008px	-3.008px	-3.008px	60px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	61px	1302px	flex	
+uitabs0001	1728	light	0	.nav-tabs .nav-item	0	nav-item	151.7656	41	216	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	151.766px	flex	
+uitabs0001	1728	light	0	.nav-tabs .nav-item	1	nav-item	173.4219	41	427.7656	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	173.422px	flex	
+uitabs0001	1728	light	0	.nav-tabs .nav-item	2	nav-item	82.7656	41	661.1875	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	82.7656px	flex	
+uitabs0001	1728	light	0	.nav-tabs .nav-item	3	nav-item	116.5781	41	803.9531	24	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	41px	116.578px	flex	
+uitabs0001	1728	light	0	.nav-tabs .nav-link	0	nav-link active	151.7656	42	216	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	151.766px	block	
+uitabs0001	1728	light	0	.nav-tabs .nav-link	1	nav-link	173.4219	42	427.7656	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	173.422px	block	
+uitabs0001	1728	light	0	.nav-tabs .nav-link	2	nav-link	82.7656	42	661.1875	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(93, 94, 97)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	82.7656px	block	
+uitabs0001	1728	light	0	.nav-tabs .nav-link	3	nav-link	116.5781	42	803.9531	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(144, 145, 148)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	116.578px	block	
+uitabs0001	1728	light	0	.nav-tabs .nav-link.active	0	nav-link active	151.7656	42	216	24	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgba(0, 0, 0, 0)	4px 4px 0px 0px	0px	42px	151.766px	block	
+uitabs0001	1728	light	0	.nav-tabs .nav-link.active::after	0	nav-link active	151.766	3	216	63	0px	0px	0px	0px	0px	normal	28px	42px	500	rgb(3, 51, 143)	rgb(3, 51, 143)	0px	0px	3px	151.766px	block	
+uitabs0001	1728	light	0	.tab-content	0	tab-content	1296	50.375	216	82	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	50.375px	1296px	block	
+uitabs0001	1728	light	0	.tab-pane.active	0	tab-pane fade show active	1296	50.375	216	82	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	50.375px	1296px	block	
+uitabs0001	1728	light	0	.scroll-content-x	0	scroll-content-x mode-center mobile-hide-scroll	1296	58	216	24	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	58px	1296px	block	
+uitabs0001	1728	light	0	.list-toggle																							nessun elemento
+uitabs0002	360	light	0	.nav.nav-tabs	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	304	59.4531	25	13	4px	16px	4px	-3.008px	-3.008px	8px	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	59.4531px	304px	block	
+uitabs0002	360	light	0	.nav-tabs .nav-item	0	nav-item	241.5156	38.4531	29	17	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	38.4531px	241.516px	inline-block	
+uitabs0002	360	light	0	.nav-tabs .nav-item	1	nav-item	125.7031	38.4531	277.2813	17	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	38.4531px	125.703px	inline-block	
+uitabs0002	360	light	0	.nav-tabs .nav-item	2	nav-item	74.8906	38.4531	409.75	17	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	38.4531px	74.8906px	inline-block	
+uitabs0002	360	light	0	.nav-tabs .nav-item	3	nav-item	121.6875	38.4531	491.4063	17	0px	0px	0px	0px	0px	normal	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	38.4531px	121.688px	inline-block	
+uitabs0002	360	light	0	.nav-tabs .nav-link																							nessun elemento
+uitabs0002	360	light	0	.nav-tabs .nav-link.active																							nessun elemento
+uitabs0002	360	light	0	.nav-tabs .nav-link.active::after																							nessun elemento
+uitabs0002	360	light	0	.tab-content	0	tab-content	304	192	28	96.4531	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	192px	304px	block	
+uitabs0002	360	light	0	.tab-pane.active	0	tab-pane fade show active	304	192	28	96.4531	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	192px	304px	block	
+uitabs0002	360	light	0	.scroll-content-x	0	scroll-content-x scroll-content-center mode-center mobile-hide-scroll	304	56.4531	28	16	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	56.4531px	304px	block	
+uitabs0002	360	light	0	.list-toggle	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	304	59.4531	25	13	4px	16px	4px	-3.008px	-3.008px	8px	24px	36px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	59.4531px	304px	block	
+uitabs0002	768	light	0	.nav.nav-tabs	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	696	63.3594	33	21	4px	16px	4px	-3.008px	-3.008px	8px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	63.3594px	696px	block	
+uitabs0002	768	light	0	.nav-tabs .nav-item	0	nav-item	241.5156	42.3594	87.2656	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	241.516px	inline-block	
+uitabs0002	768	light	0	.nav-tabs .nav-item	1	nav-item	125.7031	42.3594	336.6719	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	125.703px	inline-block	
+uitabs0002	768	light	0	.nav-tabs .nav-item	2	nav-item	74.8906	42.3594	470.2656	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	74.8906px	inline-block	
+uitabs0002	768	light	0	.nav-tabs .nav-item	3	nav-item	121.6875	42.3594	553.0469	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	121.688px	inline-block	
+uitabs0002	768	light	0	.nav-tabs .nav-link																							nessun elemento
+uitabs0002	768	light	0	.nav-tabs .nav-link.active																							nessun elemento
+uitabs0002	768	light	0	.nav-tabs .nav-link.active::after																							nessun elemento
+uitabs0002	768	light	0	.tab-content	0	tab-content	696	72	36	108.3594	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	72px	696px	block	
+uitabs0002	768	light	0	.tab-pane.active	0	tab-pane fade show active	696	72	36	108.3594	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	72px	696px	block	
+uitabs0002	768	light	0	.scroll-content-x	0	scroll-content-x scroll-content-center mode-center mobile-hide-scroll	696	60.3594	36	24	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	60.3594px	696px	block	
+uitabs0002	768	light	0	.list-toggle	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	696	63.3594	33	21	4px	16px	4px	-3.008px	-3.008px	8px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	63.3594px	696px	block	
+uitabs0002	1024	light	0	.nav.nav-tabs	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	936	63.3594	41	21	4px	16px	4px	-3.008px	-3.008px	8px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	63.3594px	936px	block	
+uitabs0002	1024	light	0	.nav-tabs .nav-item	0	nav-item	241.5156	42.3594	215.2656	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	241.516px	inline-block	
+uitabs0002	1024	light	0	.nav-tabs .nav-item	1	nav-item	125.7031	42.3594	464.6719	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	125.703px	inline-block	
+uitabs0002	1024	light	0	.nav-tabs .nav-item	2	nav-item	74.8906	42.3594	598.2656	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	74.8906px	inline-block	
+uitabs0002	1024	light	0	.nav-tabs .nav-item	3	nav-item	121.6875	42.3594	681.0469	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	121.688px	inline-block	
+uitabs0002	1024	light	0	.nav-tabs .nav-link																							nessun elemento
+uitabs0002	1024	light	0	.nav-tabs .nav-link.active																							nessun elemento
+uitabs0002	1024	light	0	.nav-tabs .nav-link.active::after																							nessun elemento
+uitabs0002	1024	light	0	.tab-content	0	tab-content	936	72	44	108.3594	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	72px	936px	block	
+uitabs0002	1024	light	0	.tab-pane.active	0	tab-pane fade show active	936	72	44	108.3594	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	72px	936px	block	
+uitabs0002	1024	light	0	.scroll-content-x	0	scroll-content-x scroll-content-center mode-center mobile-hide-scroll	936	60.3594	44	24	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	60.3594px	936px	block	
+uitabs0002	1024	light	0	.list-toggle	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	936	63.3594	41	21	4px	16px	4px	-3.008px	-3.008px	8px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	63.3594px	936px	block	
+uitabs0002	1728	light	0	.nav.nav-tabs	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	1296	63.3594	213	21	4px	16px	4px	-3.008px	-3.008px	8px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	63.3594px	1296px	block	
+uitabs0002	1728	light	0	.nav-tabs .nav-item	0	nav-item	241.5156	42.3594	567.2656	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	241.516px	inline-block	
+uitabs0002	1728	light	0	.nav-tabs .nav-item	1	nav-item	125.7031	42.3594	816.6719	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	125.703px	inline-block	
+uitabs0002	1728	light	0	.nav-tabs .nav-item	2	nav-item	74.8906	42.3594	950.2656	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	74.8906px	inline-block	
+uitabs0002	1728	light	0	.nav-tabs .nav-item	3	nav-item	121.6875	42.3594	1033.0469	25	0px	0px	0px	0px	0px	normal	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	42.3594px	121.688px	inline-block	
+uitabs0002	1728	light	0	.nav-tabs .nav-link																							nessun elemento
+uitabs0002	1728	light	0	.nav-tabs .nav-link.active																							nessun elemento
+uitabs0002	1728	light	0	.nav-tabs .nav-link.active::after																							nessun elemento
+uitabs0002	1728	light	0	.tab-content	0	tab-content	1076	48	326	108.3594	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	48px	1076px	block	
+uitabs0002	1728	light	0	.tab-pane.active	0	tab-pane fade show active	1076	48	326	108.3594	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	48px	1076px	block	
+uitabs0002	1728	light	0	.scroll-content-x	0	scroll-content-x scroll-content-center mode-center mobile-hide-scroll	1296	60.3594	216	24	0px	0px	0px	0px	0px	normal	16px	24px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px	60.3594px	1296px	block	
+uitabs0002	1728	light	0	.list-toggle	0	nav nav-tabs list-toggle list-toggle-evidence gap-2 p-1 pb-3 mb-0	1296	63.3594	213	21	4px	16px	4px	-3.008px	-3.008px	8px	28px	42px	400	rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	0px 0px 1px	63.3594px	1296px	block	

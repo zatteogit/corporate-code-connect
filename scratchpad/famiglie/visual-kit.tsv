@@ -1,0 +1,109 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	min-height	background-color	justify-content	align-items	errore
+index	360	light	0	.section-visual	0	section section-visual	360	800	0	3463.3125	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.section-visual .visual	0	visual	360	800	0	3463.3125	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.section-visual .row > div	0	col-12 col-md-6	360	400	0	3463.3125	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.section-visual .row > div	1	col-12 col-md-6	360	400	0	3863.3125	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-object	0	visual-object visual-overlay	360	400	0	3463.3125	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	360	light	0	.visual-object	1	visual-object visual-overlay	360	400	0	3863.3125	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	360	light	0	.visual-body	0	visual-body	360	227.2188	0	3636.0938	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-body	1	visual-body	360	227.2188	0	4036.0938	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-body .container														nessun elemento
+index	360	light	0	.visual-wrap	0	visual-wrap	264	109.2188	48	3660.0938	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-wrap	1	visual-wrap	264	38	48	3785.3125	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-wrap	2	visual-wrap	264	109.2188	48	4060.0938	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-title	0	visual-title h2 fw-semibold	264	109.2188	48	3660.0938	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-title	1	visual-title h2 fw-semibold	264	109.2188	48	4060.0938	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	360	light	0	.visual-body .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3785.3125	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+index	360	light	0	.visual-body .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	48	4185.3125	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+index	834	light	0	.section-visual	0	section section-visual	834	400	0	3393.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.section-visual .visual	0	visual	834	400	0	3393.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.section-visual .row > div	0	col-12 col-md-6	417	400	0	3393.4375	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.section-visual .row > div	1	col-12 col-md-6	417	400	417	3393.4375	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-object	0	visual-object visual-overlay	417	400	0	3393.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	834	light	0	.visual-object	1	visual-object visual-overlay	417	400	417	3393.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	834	light	0	.visual-body	0	visual-body	417	227.2188	0	3566.2188	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-body	1	visual-body	417	190.8125	417	3602.625	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-body .container														nessun elemento
+index	834	light	0	.visual-wrap	0	visual-wrap	321	109.2188	48	3590.2188	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-wrap	1	visual-wrap	321	38	48	3715.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-wrap	2	visual-wrap	321	72.8125	465	3626.625	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-title	0	visual-title h2 fw-semibold	321	109.2188	48	3590.2188	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-title	1	visual-title h2 fw-semibold	321	72.8125	465	3626.625	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	834	light	0	.visual-body .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3715.4375	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+index	834	light	0	.visual-body .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	465	3715.4375	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+index	1024	light	0	.section-visual	0	section section-visual	1024	400	0	2942.8906	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.section-visual .visual	0	visual	1024	400	0	2942.8906	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.section-visual .row > div	0	col-12 col-md-6	512	400	0	2942.8906	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.section-visual .row > div	1	col-12 col-md-6	512	400	512	2942.8906	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-object	0	visual-object visual-overlay	512	400	0	2942.8906	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	1024	light	0	.visual-object	1	visual-object visual-overlay	512	400	512	2942.8906	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	1024	light	0	.visual-body	0	visual-body	512	190.8125	0	3152.0781	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-body	1	visual-body	512	190.8125	512	3152.0781	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-body .container														nessun elemento
+index	1024	light	0	.visual-wrap	0	visual-wrap	416	72.8125	48	3176.0781	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-wrap	1	visual-wrap	416	38	48	3264.8906	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-wrap	2	visual-wrap	416	72.8125	560	3176.0781	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-title	0	visual-title h2 fw-semibold	416	72.8125	48	3176.0781	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-title	1	visual-title h2 fw-semibold	416	72.8125	560	3176.0781	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1024	light	0	.visual-body .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3264.8906	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+index	1024	light	0	.visual-body .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	560	3264.8906	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+index	1728	light	0	.section-visual	0	section section-visual	1728	400	0	3083.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.section-visual .visual	0	visual	1728	400	0	3083.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.section-visual .row > div	0	col-12 col-md-6	864	400	0	3083.4375	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.section-visual .row > div	1	col-12 col-md-6	864	400	864	3083.4375	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-object	0	visual-object visual-overlay	864	400	0	3083.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	1728	light	0	.visual-object	1	visual-object visual-overlay	864	400	864	3083.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	end	
+index	1728	light	0	.visual-body	0	visual-body	745.7031	154.4063	0	3329.0313	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-body	1	visual-body	666.3281	154.4063	864	3329.0313	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-body .container														nessun elemento
+index	1728	light	0	.visual-wrap	0	visual-wrap	649.7031	36.4063	48	3353.0313	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-wrap	1	visual-wrap	649.7031	38	48	3405.4375	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-wrap	2	visual-wrap	570.3281	36.4063	912	3353.0313	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-title	0	visual-title h2 fw-semibold	649.7031	36.4063	48	3353.0313	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-title	1	visual-title h2 fw-semibold	570.3281	36.4063	912	3353.0313	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+index	1728	light	0	.visual-body .btn	0	btn btn-sm btn-icon btn-primary	214.0469	38	48	3405.4375	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+index	1728	light	0	.visual-body .btn	1	btn btn-sm btn-icon btn-primary	214.0469	38	912	3405.4375	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+foglia-educazione-finanziaria	360	light	0	.section-visual	0	section section-visual	360	272	0	6080.3438	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.section-visual .visual	0	visual mode-minimal	360	272	0	6080.3438	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.section-visual .row > div	0	col-12	360	272	0	6080.3438	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.section-visual .row > div	1	col-12 col-md-9 col-lg-7 col-xl-6	264	179.2188	48	6126.7344	0px	0px	12px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.visual-object	0	visual-object visual-overlay	360	272	0	6080.3438	0px	0px	0px	272px	rgba(0, 0, 0, 0)	normal	center	
+foglia-educazione-finanziaria	360	light	0	.visual-body	0	visual-body	360	227.2188	0	6102.7344	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.visual-body .container	0	container	264	179.2188	48	6126.7344	0px	0px	12px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.visual-wrap	0	visual-wrap	240	109.2188	60	6126.7344	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.visual-wrap	1	visual-wrap	240	38	60	6251.9531	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.visual-title	0	visual-title h2 fw-semibold	240	109.2188	60	6126.7344	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	360	light	0	.visual-body .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	60	6251.9531	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+foglia-educazione-finanziaria	834	light	0	.section-visual	0	section section-visual	834	272	0	4581.1719	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.section-visual .visual	0	visual mode-minimal	834	272	0	4581.1719	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.section-visual .row > div	0	col-12	834	272	0	4581.1719	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.section-visual .row > div	1	col-12 col-md-9 col-lg-7 col-xl-6	540	142.8125	57	4645.7656	0px	0px	12px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.visual-object	0	visual-object visual-overlay	834	272	0	4581.1719	0px	0px	0px	272px	rgba(0, 0, 0, 0)	normal	center	
+foglia-educazione-finanziaria	834	light	0	.visual-body	0	visual-body	834	190.8125	0	4621.7656	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.visual-body .container	0	container	720	142.8125	57	4645.7656	0px	0px	12px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.visual-wrap	0	visual-wrap	516	72.8125	69	4645.7656	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.visual-wrap	1	visual-wrap	516	38	69	4734.5781	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.visual-title	0	visual-title h2 fw-semibold	516	72.8125	69	4645.7656	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	834	light	0	.visual-body .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	69	4734.5781	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+foglia-educazione-finanziaria	1024	light	0	.section-visual	0	section section-visual	1024	272	0	4385.8281	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.section-visual .visual	0	visual mode-minimal	1024	272	0	4385.8281	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.section-visual .row > div	0	col-12	1024	272	0	4385.8281	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.section-visual .row > div	1	col-12 col-md-9 col-lg-7 col-xl-6	541.3281	142.8125	48	4450.4219	0px	0px	12px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.visual-object	0	visual-object visual-overlay	1024	272	0	4385.8281	0px	0px	0px	272px	rgba(0, 0, 0, 0)	normal	center	
+foglia-educazione-finanziaria	1024	light	0	.visual-body	0	visual-body	1024	190.8125	0	4426.4219	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.visual-body .container	0	container	928	142.8125	48	4450.4219	0px	0px	12px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.visual-wrap	0	visual-wrap	517.3281	72.8125	60	4450.4219	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.visual-wrap	1	visual-wrap	517.3281	38	60	4539.2344	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.visual-title	0	visual-title h2 fw-semibold	517.3281	72.8125	60	4450.4219	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1024	light	0	.visual-body .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	60	4539.2344	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	
+foglia-educazione-finanziaria	1728	light	0	.section-visual	0	section section-visual	1728	272	0	4340.1719	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.section-visual .visual	0	visual mode-minimal	1728	272	0	4340.1719	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.section-visual .row > div	0	col-12	1728	272	0	4340.1719	0px	0px	0px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.section-visual .row > div	1	col-12 col-md-9 col-lg-7 col-xl-6	660	142.8125	204	4404.7656	0px	0px	12px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.visual-object	0	visual-object visual-overlay	1728	272	0	4340.1719	0px	0px	0px	272px	rgba(0, 0, 0, 0)	normal	center	
+foglia-educazione-finanziaria	1728	light	0	.visual-body	0	visual-body	1728	190.8125	0	4380.7656	24px	24px	48px	auto	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.visual-body .container	0	container	1320	142.8125	204	4404.7656	0px	0px	12px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.visual-wrap	0	visual-wrap	636	72.8125	216	4404.7656	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.visual-wrap	1	visual-wrap	636	38	216	4493.5781	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.visual-title	0	visual-title h2 fw-semibold	636	72.8125	216	4404.7656	0px	0px	0px	0px	rgba(0, 0, 0, 0)	normal	normal	
+foglia-educazione-finanziaria	1728	light	0	.visual-body .btn	0	btn btn-icon btn-sm btn-primary	214.0469	38	216	4493.5781	6px	6px	12px	auto	rgb(255, 255, 255)	space-between	center	

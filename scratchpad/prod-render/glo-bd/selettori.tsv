@@ -1,0 +1,6 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	border-bottom	background-color	border-radius	box-shadow	height
+glossario	1024	main .tab-pane.active .card	0	div	card shadow-none	936	453.875	44	646.1875	È un sistema di risoluzione delle controversie che possono sorgere tra i clienti e le banche e gli altri intermediari in materia di operazioni e servizi bancari	0px solid rgba(0, 0, 0, 0.176)	rgb(255, 255, 255)	16px	none	453.875px
+glossario	1024	main .default-nav-tabs-container	0	div	default-nav-tabs-container scroll-content-x mode-center	936	55	44	441.7813	A B C D E F G H I J K L M N O P Q R S T U V W X Y Z	0px none rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	none	55px
+glossario	1024	main .default-nav-tabs-container::after	0	div	default-nav-tabs-container scroll-content-x mode-center	0	0	44	441.7813		0px none rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	none	auto
+glossario	1024	main .default-nav-tabs-container::before	0	div	default-nav-tabs-container scroll-content-x mode-center	0	0	44	441.7813		0px none rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	none	auto
+glossario	1024	main #alphabetDiv .col-12	0	div	col-12	960	55	32	441.7813	A B C D E F G H I J K L M N O P Q R S T U V W X Y Z	0px none rgb(26, 28, 30)	rgba(0, 0, 0, 0)	0px	none	55px

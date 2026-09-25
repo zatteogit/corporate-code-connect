@@ -1,0 +1,181 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-button",
+ "nodeId": "4408:11912",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4408-11912",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-leading-icon#2826:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "show-label#2826:34": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "icon-type#2837:51": {
+   "type": "INSTANCE_SWAP",
+   "defaultValue": "12918:123343"
+  },
+  "has-trailing-icon#2893:166": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "label#3919:23": {
+   "type": "TEXT",
+   "defaultValue": "Button label"
+  },
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "primary",
+   "variantOptions": [
+    "primary",
+    "primary-accent",
+    "secondary",
+    "tertiary",
+    "primary-basic",
+    "link"
+   ]
+  },
+  "size": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "sm",
+    "default"
+   ]
+  },
+  "state": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "hover",
+    "disabled"
+   ]
+  },
+  "icon-only": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "false",
+    "true",
+    "text"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "type=primary, size=default, state=default, icon-only=false",
+  "type=primary, size=default, state=hover, icon-only=false",
+  "type=primary, size=default, state=disabled, icon-only=false",
+  "type=primary, size=sm, state=default, icon-only=false",
+  "type=primary, size=sm, state=hover, icon-only=false",
+  "type=primary, size=sm, state=disabled, icon-only=false",
+  "type=primary-accent, size=default, state=default, icon-only=false",
+  "type=primary-accent, size=default, state=hover, icon-only=false",
+  "type=primary-accent, size=default, state=disabled, icon-only=false",
+  "type=primary-accent, size=sm, state=default, icon-only=false",
+  "type=primary-accent, size=sm, state=hover, icon-only=false",
+  "type=primary-accent, size=sm, state=disabled, icon-only=false",
+  "type=primary-basic, size=default, state=default, icon-only=false",
+  "type=primary-basic, size=default, state=hover, icon-only=false",
+  "type=primary-basic, size=default, state=disabled, icon-only=false",
+  "type=primary-basic, size=sm, state=default, icon-only=false",
+  "type=primary-basic, size=sm, state=hover, icon-only=false",
+  "type=primary-basic, size=sm, state=disabled, icon-only=false",
+  "type=secondary, size=default, state=default, icon-only=false",
+  "type=secondary, size=default, state=hover, icon-only=false",
+  "type=secondary, size=default, state=disabled, icon-only=false",
+  "type=secondary, size=sm, state=default, icon-only=false",
+  "type=secondary, size=sm, state=hover, icon-only=false",
+  "type=secondary, size=sm, state=disabled, icon-only=false",
+  "type=tertiary, size=default, state=default, icon-only=false",
+  "type=tertiary, size=default, state=hover, icon-only=false",
+  "type=tertiary, size=default, state=disabled, icon-only=false",
+  "type=tertiary, size=sm, state=default, icon-only=false",
+  "type=tertiary, size=sm, state=hover, icon-only=false",
+  "type=tertiary, size=sm, state=disabled, icon-only=false",
+  "type=link, size=default, state=default, icon-only=false",
+  "type=link, size=default, state=hover, icon-only=false",
+  "type=link, size=default, state=disabled, icon-only=false",
+  "type=link, size=sm, state=default, icon-only=false",
+  "type=link, size=sm, state=hover, icon-only=false",
+  "type=link, size=sm, state=disabled, icon-only=false",
+  "type=primary, size=default, state=default, icon-only=true",
+  "type=primary, size=default, state=hover, icon-only=true",
+  "type=primary, size=default, state=disabled, icon-only=true",
+  "type=primary, size=sm, state=default, icon-only=true",
+  "type=primary, size=sm, state=hover, icon-only=true",
+  "type=primary, size=sm, state=disabled, icon-only=true",
+  "type=primary-accent, size=default, state=default, icon-only=true",
+  "type=primary-accent, size=default, state=hover, icon-only=true",
+  "type=primary-accent, size=default, state=disabled, icon-only=true",
+  "type=primary-accent, size=sm, state=default, icon-only=true",
+  "type=primary-accent, size=sm, state=hover, icon-only=true",
+  "type=primary-accent, size=sm, state=disabled, icon-only=true",
+  "type=primary-basic, size=default, state=default, icon-only=true",
+  "type=primary-basic, size=default, state=hover, icon-only=true",
+  "type=primary-basic, size=default, state=disabled, icon-only=true",
+  "type=primary-basic, size=sm, state=default, icon-only=true",
+  "type=primary-basic, size=sm, state=hover, icon-only=true",
+  "type=primary-basic, size=sm, state=disabled, icon-only=true",
+  "type=secondary, size=default, state=default, icon-only=true",
+  "type=secondary, size=default, state=hover, icon-only=true",
+  "type=secondary, size=default, state=disabled, icon-only=true",
+  "type=secondary, size=sm, state=default, icon-only=true",
+  "type=secondary, size=sm, state=hover, icon-only=true",
+  "type=secondary, size=sm, state=disabled, icon-only=true",
+  "type=tertiary, size=default, state=default, icon-only=true",
+  "type=tertiary, size=default, state=hover, icon-only=true",
+  "type=tertiary, size=default, state=disabled, icon-only=true",
+  "type=tertiary, size=sm, state=default, icon-only=true",
+  "type=tertiary, size=sm, state=hover, icon-only=true",
+  "type=tertiary, size=sm, state=disabled, icon-only=true",
+  "type=primary, size=sm, state=default, icon-only=text",
+  "type=tertiary, size=sm, state=default, icon-only=text"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "type=primary, size=default, state=default, icon-only=false",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "base/001b-arrow-forward-m",
+    "type": "INSTANCE",
+    "main": "base/001b-arrow-forward-m",
+    "refs": {
+     "visible": "has-leading-icon",
+     "mainComponent": "icon-type"
+    }
+   },
+   {
+    "name": "label",
+    "type": "FRAME",
+    "refs": {
+     "visible": "show-label"
+    },
+    "children": [
+     {
+      "name": "Label",
+      "type": "TEXT",
+      "text": "Button label",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "base/001b-arrow-forward-m",
+    "type": "INSTANCE",
+    "main": "base/001b-arrow-forward-m",
+    "hidden": true,
+    "refs": {
+     "visible": "has-trailing-icon",
+     "mainComponent": "icon-type"
+    }
+   }
+  ]
+ }
+}

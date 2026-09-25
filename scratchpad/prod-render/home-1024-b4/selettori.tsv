@@ -1,0 +1,41 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin	display	font-size	font-weight	line-height
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	0	div	container	960	768.4063	32	2311.2969	Calendario finanziario11 NOV 2026Approva	0px 12px	0px 32px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	1	div	row g-4	960	768.4063	32	2311.2969	Calendario finanziario11 NOV 2026Approva	0px	-24px -12px 0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	2	div	col-12 col-lg-12	960	60.4063	32	2335.2969	Calendario finanziario	0px 12px	24px 0px 0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	3	div	content-heading separator text-center	936	60.4063	44	2335.2969	Calendario finanziario	24px 0px 0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	4	h2	heading fw-medium	936	36.4063	44	2359.2969	Calendario finanziario	0px	0px	block	28px	500	36.4px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	5	div	col-12 col-lg-12	960	660	32	2419.7031	11 NOV 2026Approvazione del resoconto in	0px 12px	24px 0px 0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	6	div	timeline mt-3 mt-xl-4	936	574	44	2435.7031	11 NOV 2026Approvazione del resoconto in	0px	16px 0px 0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	7	ul	timeline-tree	936	574	44	2435.7031	11 NOV 2026Approvazione del resoconto in	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	8	li	row	960	174	32	2435.7031	11 NOV 2026Approvazione del resoconto in	0px	0px -12px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	9	div	col-12 col-md-6 mb-4 tl-element tl-left	480	150	32	2435.7031		0px 12px	0px 0px 24px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	10	div	col-12 col-md-6 mb-4 tl-element tl-right	480	150	512	2435.7031	11 NOV 2026Approvazione del resoconto in	0px 12px	0px 0px 24px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	11	div	card w-100 shadow-none	454	150	526	2435.7031	11 NOV 2026Approvazione del resoconto in	0px	0px 0px 0px 2px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	12	div	card-body	454	116	526	2407.7031	11 NOV 2026Approvazione del resoconto in	16px 16px 8px	-28px 0px 0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	13	div	card-wrap	422	24	542	2423.7031	11 NOV 2026	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	14	div	mb-3	422	24	542	2423.7031	11 NOV 2026	0px	0px 0px 16px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	15	span	fw-bold	100.4063	20	542	2425.7031	11 NOV 2026	0px	0px	inline	16px	700	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	16	div	card-wrap	422	52	542	2463.7031	Approvazione del resoconto intermedio di	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	17	h3	card-title h4 fw-medium	422	52	542	2463.7031	Approvazione del resoconto intermedio di	0px	0px	block	20px	500	26px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	18	div	card-footer	454	62	526	2523.7031	Scopri di più	8px 16px 16px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	19	div	card-wrap	422	38	542	2531.7031	Scopri di più	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	20	div	d-flex flex-column gap-0	422	38	542	2531.7031	Scopri di più	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	21	div	d-flex	422	38	542	2531.7031	Scopri di più	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	22	a	btn btn-sm btn-link btn-icon	123.9688	38	542	2531.7031	Scopri di più	6px 0px	0px	flex	16px	600	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	23	span	icon	24	24	542	2538.7031		0px	0px	block	16px	600	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	24	li	row	960	174	32	2609.7031	12 NOV 2026Presentazione dei risultati d	0px	0px -12px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	25	div	col-12 col-md-6 mb-4 tl-element tl-left	480	150	32	2609.7031	12 NOV 2026Presentazione dei risultati d	0px 12px	0px 0px 24px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	26	div	card w-100 shadow-none	454	150	46	2609.7031	12 NOV 2026Presentazione dei risultati d	0px	0px 0px 0px 2px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	27	div	card-body	454	116	46	2581.7031	12 NOV 2026Presentazione dei risultati d	16px 16px 8px	-28px 0px 0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	28	div	card-wrap	422	24	62	2597.7031	12 NOV 2026	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	29	div	mb-3	422	24	62	2597.7031	12 NOV 2026	0px	0px 0px 16px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	30	span	fw-bold	102.6563	20	381.3438	2599.7031	12 NOV 2026	0px	0px	inline	16px	700	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	31	div	card-wrap	422	52	62	2637.7031	Presentazione dei risultati di Gruppo Q3	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	32	h3	card-title h4 fw-medium	422	52	62	2637.7031	Presentazione dei risultati di Gruppo Q3	0px	0px	block	20px	500	26px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	33	div	card-footer	454	62	46	2697.7031	Scopri di più	8px 16px 16px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	34	div	card-wrap	422	38	62	2705.7031	Scopri di più	0px	0px	block	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	35	div	d-flex flex-column gap-0	422	38	62	2705.7031	Scopri di più	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	36	div	d-flex	422	38	62	2705.7031	Scopri di più	0px	0px	flex	16px	400	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	37	a	btn btn-sm btn-link btn-icon	123.9688	38	360.0313	2705.7031	Scopri di più	6px 0px	0px	flex	16px	600	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	38	span	icon	24	24	360.0313	2712.7031		0px	0px	block	16px	600	24px
+home	1024	main > section:nth-of-type(5) .section-wrap *:not(svg):not(use):not(path)	39	div	col-12 col-md-6 mb-4 tl-element tl-right	480	150	512	2609.7031		0px 12px	0px 0px 24px	flex	16px	400	24px

@@ -1,0 +1,30 @@
+[
+ {
+  "nome": "cerca",
+  "url": "https://www.posteitaliane.it/it/cerca-nel-sito",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1069.7344,
+  "header": 0,
+  "main": 268.4063,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 76.4063
+   },
+   {
+    "tag": "cerca-globale-widget",
+    "cls": "",
+    "h": 128
+   }
+  ]
+ }
+]

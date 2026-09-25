@@ -1,0 +1,7 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	display	height	errore
+foglia-manager	360	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	0	0	0	0	none	auto	
+foglia-manager	360	light	0	.module-intro .breadcrumb	0	breadcrumb d-none d-sm-block	0	0	0	0	none	auto	
+foglia-manager	360	light	0	nav[aria-label*=readcrumb]	0		336	0	12	128	block	0px	
+foglia-manager	1024	light	0	.breadcrumb	0	breadcrumb d-none d-sm-block	936	56	44	140	block	56px	
+foglia-manager	1024	light	0	.module-intro .breadcrumb	0	breadcrumb d-none d-sm-block	936	56	44	140	block	56px	
+foglia-manager	1024	light	0	nav[aria-label*=readcrumb]	0		936	56	44	140	block	56px	

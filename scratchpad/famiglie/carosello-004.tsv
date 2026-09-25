@@ -1,0 +1,73 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	row-gap	column-gap	errore
+index	360	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	360	708	0	4912.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-wrapper	0	swiper-wrapper	336	660	12	4936.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	660	12	4936.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-next	336	660	372	4936.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row	0	row g-4	360	684	0	4912.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row	1	row g-4	360	684	360	4912.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row > div	0	col-12 col-xxl-6	360	204	0	4936.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row > div	1	col-12 col-xxl-6	360	204	0	5164.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row > div	2	col-12	360	204	0	5392.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row > div	3	col-12 col-xxl-6	360	204	360	4936.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row > div	4	col-12 col-xxl-6	360	204	360	5164.125	normal	normal	
+index	360	light	0	#swiper004 .swiper-slide > .row > div	5	col-12	360	204	360	5392.125	normal	normal	
+index	360	light	0	#swiper004 .card	0	card h-100	336	204	12	4936.125	normal	normal	
+index	360	light	0	#swiper004 .card	1	card h-100	336	204	12	5164.125	normal	normal	
+index	360	light	0	#swiper004 .card	2	card h-100	336	204	12	5392.125	normal	normal	
+index	360	light	0	#swiper004 .card	3	card h-100	336	204	372	4936.125	normal	normal	
+index	360	light	0	#swiper004 .card	4	card h-100	336	204	372	5164.125	normal	normal	
+index	360	light	0	#swiper004 .card	5	card h-100	336	204	372	5392.125	normal	normal	
+index	834	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	744	708	45	4393.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-wrapper	0	swiper-wrapper	696	660	69	4417.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	660	69	4417.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	660	429	4417.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row	0	row g-4	360	684	57	4393.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row	1	row g-4	360	684	417	4393.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row > div	0	col-12 col-xxl-6	360	204	57	4417.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row > div	1	col-12 col-xxl-6	360	204	57	4645.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row > div	2	col-12	360	204	57	4873.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row > div	3	col-12 col-xxl-6	360	204	417	4417.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row > div	4	col-12 col-xxl-6	360	204	417	4645.8438	normal	normal	
+index	834	light	0	#swiper004 .swiper-slide > .row > div	5	col-12	360	204	417	4873.8438	normal	normal	
+index	834	light	0	#swiper004 .card	0	card h-100	336	204	69	4417.8438	normal	normal	
+index	834	light	0	#swiper004 .card	1	card h-100	336	204	69	4645.8438	normal	normal	
+index	834	light	0	#swiper004 .card	2	card h-100	336	204	69	4873.8438	normal	normal	
+index	834	light	0	#swiper004 .card	3	card h-100	336	204	429	4417.8438	normal	normal	
+index	834	light	0	#swiper004 .card	4	card h-100	336	204	429	4645.8438	normal	normal	
+index	834	light	0	#swiper004 .card	5	card h-100	336	204	429	4873.8438	normal	normal	
+index	1024	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	984	630	20	3943.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-wrapper	0	swiper-wrapper	936	582	44	3967.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	456	582	44	3967.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	456	582	524	3967.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row	0	row g-4	480	606	32	3943.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row	1	row g-4	480	606	512	3943.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row > div	0	col-12 col-xxl-6	480	178	32	3967.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row > div	1	col-12 col-xxl-6	480	178	32	4169.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row > div	2	col-12	480	178	32	4371.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row > div	3	col-12 col-xxl-6	480	178	512	3967.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row > div	4	col-12 col-xxl-6	480	178	512	4169.2969	normal	normal	
+index	1024	light	0	#swiper004 .swiper-slide > .row > div	5	col-12	480	178	512	4371.2969	normal	normal	
+index	1024	light	0	#swiper004 .card	0	card h-100	456	178	44	3967.2969	normal	normal	
+index	1024	light	0	#swiper004 .card	1	card h-100	456	178	44	4169.2969	normal	normal	
+index	1024	light	0	#swiper004 .card	2	card h-100	456	178	44	4371.2969	normal	normal	
+index	1024	light	0	#swiper004 .card	3	card h-100	456	178	524	3967.2969	normal	normal	
+index	1024	light	0	#swiper004 .card	4	card h-100	456	178	524	4169.2969	normal	normal	
+index	1024	light	0	#swiper004 .card	5	card h-100	456	178	524	4371.2969	normal	normal	
+index	1728	light	0	#swiper004 .swiper	0	swiper bg-track bg-track-over card-set swiper-initialized swiper-horizontal swip	1344	454	192	4127.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-wrapper	0	swiper-wrapper	1296	406	216	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	636	406	216	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	636	406	876	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row	0	row g-4	660	430	204	4127.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row	1	row g-4	660	430	864	4127.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row > div	0	col-12 col-xxl-6	330	204	204	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row > div	1	col-12 col-xxl-6	330	204	534	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row > div	2	col-12	660	178	204	4379.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row > div	3	col-12 col-xxl-6	330	204	864	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row > div	4	col-12 col-xxl-6	330	204	1194	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .swiper-slide > .row > div	5	col-12	660	178	864	4379.8438	normal	normal	
+index	1728	light	0	#swiper004 .card	0	card h-100	306	204	216	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .card	1	card h-100	306	204	546	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .card	2	card h-100	636	178	216	4379.8438	normal	normal	
+index	1728	light	0	#swiper004 .card	3	card h-100	306	204	876	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .card	4	card h-100	306	204	1206	4151.8438	normal	normal	
+index	1728	light	0	#swiper004 .card	5	card h-100	636	178	876	4379.8438	normal	normal	

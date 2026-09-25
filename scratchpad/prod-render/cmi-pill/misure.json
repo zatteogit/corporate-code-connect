@@ -1,0 +1,172 @@
+[
+ {
+  "nome": "comunicati-indice",
+  "url": "https://www.posteitaliane.it/it/media/comunicati",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5809.0625,
+  "header": 0,
+  "main": 5007.7344,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   0,
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 370.2969
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg bg-primary-light",
+    "h": 319.625
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 4309.8125
+   }
+  ]
+ },
+ {
+  "nome": "comunicati-indice",
+  "url": "https://www.posteitaliane.it/it/media/comunicati",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5405.8594,
+  "header": 0,
+  "main": 4655.125,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   0,
+   8
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 464.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg bg-primary-light",
+    "h": 283.2188
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 3899.125
+   }
+  ]
+ },
+ {
+  "nome": "comunicati-indice",
+  "url": "https://www.posteitaliane.it/it/media/comunicati",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5198.6563,
+  "header": 0,
+  "main": 4456.7188,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   0,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 488.7813
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg bg-primary-light",
+    "h": 278.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 3665.125
+   }
+  ]
+ },
+ {
+  "nome": "comunicati-indice",
+  "url": "https://www.posteitaliane.it/it/media/comunicati",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4938.7344,
+  "header": 0,
+  "main": 4395.9375,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   0,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg bg-primary-light",
+    "h": 278.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 3639.125
+   }
+  ]
+ },
+ {
+  "nome": "comunicati-indice",
+  "url": "https://www.posteitaliane.it/it/media/comunicati",
+  "larghezza": 1920,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4607.6094,
+  "header": 0,
+  "main": 4088.8125,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   0,
+   24
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section section-context section-bg bg-primary-light",
+    "h": 278.8125
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 3332
+   }
+  ]
+ }
+]

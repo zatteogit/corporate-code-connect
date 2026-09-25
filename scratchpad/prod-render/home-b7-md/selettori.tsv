@@ -1,0 +1,11 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding
+home	834	main > section:nth-of-type(8) .module-wrap	0	div	module-wrap pb-5 pb-md-0	276	336	69	4746.5	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci	0px
+home	834	main > section:nth-of-type(8) .module-heading	0	div	module-heading px-3	276	115	69	4826	Assemblea degli AzionistiRoma, 23 luglio 2026	0px 16px
+home	834	main > section:nth-of-type(8) [class*=col-md-5]	0	div	col-md-5 col-xxl-4	300	336	57	4746.5	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci	0px 12px
+home	834	main > section:nth-of-type(8) h2	0	h2	heading fw-medium	244	72.8125	85	4826	Assemblea degli Azionisti	0px
+home	834	main > section:nth-of-type(8) .btn	0	a	btn btn-sm btn-icon btn-primary	164.9219	38	85	4965	Approfondisci	6px 12px
+home	1920	main > section:nth-of-type(8) .module-wrap	0	div	module-wrap pb-5 pb-md-0	416	336	312	3889.7656	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci	0px
+home	1920	main > section:nth-of-type(8) .module-heading	0	div	module-heading px-3	374.5313	78.5938	312	3987.4688	Assemblea degli AzionistiRoma, 23 luglio 2026	0px 16px
+home	1920	main > section:nth-of-type(8) [class*=col-md-5]	0	div	col-md-5 col-xxl-4	440	336	300	3889.7656	Assemblea degli AzionistiRoma, 23 luglio 2026 Approfondisci	0px 12px
+home	1920	main > section:nth-of-type(8) h2	0	h2	heading fw-medium	342.5313	36.4063	328	3987.4688	Assemblea degli Azionisti	0px
+home	1920	main > section:nth-of-type(8) .btn	0	a	btn btn-sm btn-icon btn-primary	164.9219	38	328	4090.0625	Approfondisci	6px 12px

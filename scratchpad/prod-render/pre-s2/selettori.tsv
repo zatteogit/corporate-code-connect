@@ -1,0 +1,157 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	@placeholder	@src	@href
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	0	div	col-lg-10 offset-lg-1	375	50	0	498.2969	Avvia la ricerca			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	1	div	col-12	0	0	0	0	Filtri Ultimi 12 mesi 2026 2025 2024			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	2	div	col-12	0	0	0	0	Effettua una ricercaDalAl			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	3	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	604.2969	2026			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	4	div	col-12 col-lg-10 offset-lg-1	375	202.3906	0	696.7031	24 Luglio 2026 Presentazione dei risultati finanziari - Q2 & H1 2026 & Strategy Update Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	5	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	931.0938	07 Maggio 2026 Presentazione dei risultati finanziari - Q1 2026 Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	6	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	1139.4844	26 Febbraio 2026 FY-24 Preliminary Results & 2025 Strategy update Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	7	div	col-12 col-lg-10 offset-lg-1	375	150.3906	0	1347.875	26 Febbraio 2026 Q4 & FY-25 Financial Results Scarica Scarica			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	8	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	1554.2656	2025			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	9	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	1646.6719	13 Novembre 2025 Presentazione dei risultati finanziari – Q3 & 9M 2025 Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	10	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	1855.0625	22 Luglio 2025 Presentazione dei risultati finanziari - Q2 & H1 2025 Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	11	div	col-12 col-lg-10 offset-lg-1	375	150.3906	0	2063.4531	08 Maggio 2025 Q1 2025 Financial Results Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	12	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	2245.8438	21 Febbraio 2025 FY-24 Preliminary Results & 2025 Strategy update Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	13	div	col-12 col-lg-10 offset-lg-1	375	150.3906	0	2454.2344	21 Febbraio 2025 Q4 & FY-24 Financial Results Scarica Scarica			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	14	div	col-12 col-lg-10 offset-lg-1	375	60.4063	0	2660.625	2024			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	15	div	col-12 col-lg-10 offset-lg-1	375	176.3906	0	2753.0313	06 Novembre 2024 Presentazione dei risultati finanziari – Q3 & 9M 2024 Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .container > .row > *	16	div	col-12 col-lg-10 offset-lg-1	375	54	0	2985.4219	«‹123›»			
+presentazioni	375	main > section:nth-of-type(2) .card-date	0	span	card-date	113.2344	22.3906	28	712.7031	24 Luglio 2026			
+presentazioni	375	main > section:nth-of-type(2) .card-date	1	span	card-date	123.25	22.3906	28	947.0938	07 Maggio 2026			
+presentazioni	375	main > section:nth-of-type(2) .card-date	2	span	card-date	134.25	22.3906	28	1155.4844	26 Febbraio 2026			
+presentazioni	375	main > section:nth-of-type(2) .card-date	3	span	card-date	134.25	22.3906	28	1363.875	26 Febbraio 2026			
+presentazioni	375	main > section:nth-of-type(2) .card-date	4	span	card-date	143.7344	22.3906	28	1662.6719	13 Novembre 2025			
+presentazioni	375	main > section:nth-of-type(2) .card-date	5	span	card-date	112.6406	22.3906	28	1871.0625	22 Luglio 2025			
+presentazioni	375	main > section:nth-of-type(2) .card-date	6	span	card-date	124.0469	22.3906	28	2079.4531	08 Maggio 2025			
+presentazioni	375	main > section:nth-of-type(2) .card-date	7	span	card-date	131.4531	22.3906	28	2261.8438	21 Febbraio 2025			
+presentazioni	375	main > section:nth-of-type(2) .card-date	8	span	card-date	131.4531	22.3906	28	2470.2344	21 Febbraio 2025			
+presentazioni	375	main > section:nth-of-type(2) .card-date	9	span	card-date	146.3906	22.3906	28	2769.0313	06 Novembre 2024			
+presentazioni	375	main > section:nth-of-type(2) .card-title	0	h3	card-title h4 fw-medium	319	78	28	751.0938	Presentazione dei risultati finanziari - Q2 & H1 2026 & Strategy Update			
+presentazioni	375	main > section:nth-of-type(2) .card-title	1	h3	card-title h4 fw-medium	319	52	28	985.4844	Presentazione dei risultati finanziari - Q1 2026			
+presentazioni	375	main > section:nth-of-type(2) .card-title	2	h3	card-title h4 fw-medium	319	52	28	1193.875	FY-24 Preliminary Results & 2025 Strategy update			
+presentazioni	375	main > section:nth-of-type(2) .card-title	3	h3	card-title h4 fw-medium	319	26	28	1402.2656	Q4 & FY-25 Financial Results			
+presentazioni	375	main > section:nth-of-type(2) .card-title	4	h3	card-title h4 fw-medium	319	52	28	1701.0625	Presentazione dei risultati finanziari – Q3 & 9M 2025			
+presentazioni	375	main > section:nth-of-type(2) .card-title	5	h3	card-title h4 fw-medium	319	52	28	1909.4531	Presentazione dei risultati finanziari - Q2 & H1 2025			
+presentazioni	375	main > section:nth-of-type(2) .card-title	6	h3	card-title h4 fw-medium	319	26	28	2117.8438	Q1 2025 Financial Results			
+presentazioni	375	main > section:nth-of-type(2) .card-title	7	h3	card-title h4 fw-medium	319	52	28	2300.2344	FY-24 Preliminary Results & 2025 Strategy update			
+presentazioni	375	main > section:nth-of-type(2) .card-title	8	h3	card-title h4 fw-medium	319	26	28	2508.625	Q4 & FY-24 Financial Results			
+presentazioni	375	main > section:nth-of-type(2) .card-title	9	h3	card-title h4 fw-medium	319	52	28	2807.4219	Presentazione dei risultati finanziari – Q3 & 9M 2024			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	0	div	card-footer	351	62	12	837.0938	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	1	div	card-footer	351	62	12	1045.4844	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	2	div	card-footer	351	62	12	1253.875	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	3	div	card-footer	351	62	12	1436.2656	Scarica Scarica			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	4	div	card-footer	351	62	12	1761.0625	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	5	div	card-footer	351	62	12	1969.4531	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	6	div	card-footer	351	62	12	2151.8438	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	7	div	card-footer	351	62	12	2360.2344	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	8	div	card-footer	351	62	12	2542.625	Scarica Scarica			
+presentazioni	375	main > section:nth-of-type(2) .card-footer	9	div	card-footer	351	62	12	2867.4219	Scarica Scarica Ascolta Ascolta			
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	0	use	[object SVGAnimatedString]	16.325	16.35	32	856.0938				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	1	use	[object SVGAnimatedString]	17.65	16.1293	140.7813	856.0938				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	2	use	[object SVGAnimatedString]	16.325	16.35	32	1064.4844				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	3	use	[object SVGAnimatedString]	17.65	16.1293	140.7813	1064.4844				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	4	use	[object SVGAnimatedString]	16.325	16.35	32	1272.875				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	5	use	[object SVGAnimatedString]	17.65	16.1293	140.7813	1272.875				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	6	use	[object SVGAnimatedString]	16.325	16.35	32	1455.2656				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	7	use	[object SVGAnimatedString]	16.325	16.35	32	1780.0625				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	8	use	[object SVGAnimatedString]	17.65	16.1293	140.7813	1780.0625				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	9	use	[object SVGAnimatedString]	16.325	16.35	32	1988.4531				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	10	use	[object SVGAnimatedString]	17.65	16.1293	140.7813	1988.4531				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	11	use	[object SVGAnimatedString]	16.325	16.3501	32	2170.8438				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	12	use	[object SVGAnimatedString]	17.65	16.1294	140.7813	2170.8438				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	13	use	[object SVGAnimatedString]	16.325	16.3501	32	2379.2344				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	14	use	[object SVGAnimatedString]	17.65	16.1294	140.7813	2379.2344				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	15	use	[object SVGAnimatedString]	16.325	16.3501	32	2561.625				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	16	use	[object SVGAnimatedString]	16.325	16.3501	32	2886.4219				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	375	main > section:nth-of-type(2) .card-footer use	17	use	[object SVGAnimatedString]	17.65	16.1294	140.7813	2886.4219				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	375	main > section:nth-of-type(2) .pagination li	0	li	pagination-first page-item disabled	38	38	15.5	2985.4219	«			
+presentazioni	375	main > section:nth-of-type(2) .pagination li	1	li	pagination-prev page-item disabled	37	38	67.5	2985.4219	‹			
+presentazioni	375	main > section:nth-of-type(2) .pagination li	2	li	pagination-page page-item active	37	38	118.5	2985.4219	1			
+presentazioni	375	main > section:nth-of-type(2) .pagination li	3	li	pagination-page page-item	37	38	169.5	2985.4219	2			
+presentazioni	375	main > section:nth-of-type(2) .pagination li	4	li	pagination-page page-item	37	38	220.5	2985.4219	3			
+presentazioni	375	main > section:nth-of-type(2) .pagination li	5	li	pagination-next page-item	37	38	271.5	2985.4219	›			
+presentazioni	375	main > section:nth-of-type(2) .pagination li	6	li	pagination-last page-item	37	38	322.5	2985.4219	»			
+presentazioni	375	main > section:nth-of-type(2) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	351	50	12	498.2969		Cerca anno		
+presentazioni	375	main > section:nth-of-type(1) .module-heading > *	0	h1	heading h2	351	36.4063	12	128	Presentazioni			
+presentazioni	375	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	351	52.375	12	180.4063	Resoconti di Gestione del Gruppo Poste Italiane			
+presentazioni	375	main > section:nth-of-type(1) img	0	img		374.9844	201.5156	0	264.7813			https://www.media.poste.it/631a038e-abb8-435a-b3d6-f72f989a1ba3/lg/webp/corpmoduleintrobox-l-presentazioni@2x	
+presentazioni	375	main > section:nth-of-type(1) .breadcrumb li	0	li		0	0	0	0	Investitori			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	0	div	col-lg-10 offset-lg-1	800	50	111.9844	610	Avvia la ricerca			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	1	div	col-12	0	0	0	0	Filtri Ultimi 12 mesi 2026 2025 2024			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	2	div	col-12	0	0	0	0	Effettua una ricercaDalAl			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	3	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	716	2026			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	4	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	808.4063	24 Luglio 2026 Presentazione dei risultati finanziari - Q2 & H1 2026 & Strategy Update Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	5	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	990.7969	07 Maggio 2026 Presentazione dei risultati finanziari - Q1 2026 Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	6	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1173.1875	26 Febbraio 2026 FY-24 Preliminary Results & 2025 Strategy update Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	7	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1355.5781	26 Febbraio 2026 Q4 & FY-25 Financial Results Scarica Scarica			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	8	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	1561.9688	2025			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	9	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1654.375	13 Novembre 2025 Presentazione dei risultati finanziari – Q3 & 9M 2025 Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	10	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	1836.7656	22 Luglio 2025 Presentazione dei risultati finanziari - Q2 & H1 2025 Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	11	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	2019.1563	08 Maggio 2025 Q1 2025 Financial Results Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	12	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	2201.5469	21 Febbraio 2025 FY-24 Preliminary Results & 2025 Strategy update Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	13	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	2383.9375	21 Febbraio 2025 Q4 & FY-24 Financial Results Scarica Scarica			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	14	div	col-12 col-lg-10 offset-lg-1	800	60.4063	111.9844	2590.3281	2024			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	15	div	col-12 col-lg-10 offset-lg-1	800	150.3906	111.9844	2682.7344	06 Novembre 2024 Presentazione dei risultati finanziari – Q3 & 9M 2024 Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .container > .row > *	16	div	col-12 col-lg-10 offset-lg-1	800	54	111.9844	2889.125	«‹12345›»			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	0	span	card-date	113.2344	22.3906	139.9844	824.4063	24 Luglio 2026			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	1	span	card-date	123.25	22.3906	139.9844	1006.7969	07 Maggio 2026			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	2	span	card-date	134.25	22.3906	139.9844	1189.1875	26 Febbraio 2026			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	3	span	card-date	134.25	22.3906	139.9844	1371.5781	26 Febbraio 2026			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	4	span	card-date	143.7344	22.3906	139.9844	1670.375	13 Novembre 2025			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	5	span	card-date	112.6406	22.3906	139.9844	1852.7656	22 Luglio 2025			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	6	span	card-date	124.0469	22.3906	139.9844	2035.1563	08 Maggio 2025			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	7	span	card-date	131.4531	22.3906	139.9844	2217.5469	21 Febbraio 2025			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	8	span	card-date	131.4531	22.3906	139.9844	2399.9375	21 Febbraio 2025			
+presentazioni	1024	main > section:nth-of-type(2) .card-date	9	span	card-date	146.3906	22.3906	139.9844	2698.7344	06 Novembre 2024			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	0	h3	card-title h4 fw-medium	744	26	139.9844	862.7969	Presentazione dei risultati finanziari - Q2 & H1 2026 & Strategy Update			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	1	h3	card-title h4 fw-medium	744	26	139.9844	1045.1875	Presentazione dei risultati finanziari - Q1 2026			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	2	h3	card-title h4 fw-medium	744	26	139.9844	1227.5781	FY-24 Preliminary Results & 2025 Strategy update			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	3	h3	card-title h4 fw-medium	744	26	139.9844	1409.9688	Q4 & FY-25 Financial Results			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	4	h3	card-title h4 fw-medium	744	26	139.9844	1708.7656	Presentazione dei risultati finanziari – Q3 & 9M 2025			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	5	h3	card-title h4 fw-medium	744	26	139.9844	1891.1563	Presentazione dei risultati finanziari - Q2 & H1 2025			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	6	h3	card-title h4 fw-medium	744	26	139.9844	2073.5469	Q1 2025 Financial Results			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	7	h3	card-title h4 fw-medium	744	26	139.9844	2255.9375	FY-24 Preliminary Results & 2025 Strategy update			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	8	h3	card-title h4 fw-medium	744	26	139.9844	2438.3281	Q4 & FY-24 Financial Results			
+presentazioni	1024	main > section:nth-of-type(2) .card-title	9	h3	card-title h4 fw-medium	744	26	139.9844	2737.125	Presentazione dei risultati finanziari – Q3 & 9M 2024			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	0	div	card-footer	776	62	123.9844	896.7969	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	1	div	card-footer	776	62	123.9844	1079.1875	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	2	div	card-footer	776	62	123.9844	1261.5781	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	3	div	card-footer	776	62	123.9844	1443.9688	Scarica Scarica			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	4	div	card-footer	776	62	123.9844	1742.7656	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	5	div	card-footer	776	62	123.9844	1925.1563	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	6	div	card-footer	776	62	123.9844	2107.5469	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	7	div	card-footer	776	62	123.9844	2289.9375	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	8	div	card-footer	776	62	123.9844	2472.3281	Scarica Scarica			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer	9	div	card-footer	776	62	123.9844	2771.125	Scarica Scarica Ascolta Ascolta			
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	0	use	[object SVGAnimatedString]	16.325	16.35	143.9844	915.7969				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	1	use	[object SVGAnimatedString]	17.65	16.1293	252.7656	915.7969				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	2	use	[object SVGAnimatedString]	16.325	16.35	143.9844	1098.1875				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	3	use	[object SVGAnimatedString]	17.65	16.1293	252.7656	1098.1875				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	4	use	[object SVGAnimatedString]	16.325	16.35	143.9844	1280.5781				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	5	use	[object SVGAnimatedString]	17.65	16.1293	252.7656	1280.5781				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	6	use	[object SVGAnimatedString]	16.325	16.35	143.9844	1462.9688				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	7	use	[object SVGAnimatedString]	16.325	16.35	143.9844	1761.7656				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	8	use	[object SVGAnimatedString]	17.65	16.1293	252.7656	1761.7656				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	9	use	[object SVGAnimatedString]	16.325	16.35	143.9844	1944.1563				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	10	use	[object SVGAnimatedString]	17.65	16.1293	252.7656	1944.1563				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	11	use	[object SVGAnimatedString]	16.325	16.3501	143.9844	2126.5469				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	12	use	[object SVGAnimatedString]	17.65	16.1294	252.7656	2126.5469				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	13	use	[object SVGAnimatedString]	16.325	16.3501	143.9844	2308.9375				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	14	use	[object SVGAnimatedString]	17.65	16.1294	252.7656	2308.9375				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	15	use	[object SVGAnimatedString]	16.325	16.3501	143.9844	2491.3281				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	16	use	[object SVGAnimatedString]	16.325	16.3501	143.9844	2790.125				/dist/assets/core/images/iconset/sprite.svg#017a-file-download-m
+presentazioni	1024	main > section:nth-of-type(2) .card-footer use	17	use	[object SVGAnimatedString]	17.65	16.1294	252.7656	2790.125				/dist/assets/core/images/iconset/sprite.svg#058a-volume-up-m
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	0	li	pagination-first page-item disabled	38	38	288.9844	2889.125	«			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	1	li	pagination-prev page-item disabled	37	38	340.9844	2889.125	‹			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	2	li	pagination-page page-item active	37	38	391.9844	2889.125	1			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	3	li	pagination-page page-item	37	38	442.9844	2889.125	2			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	4	li	pagination-page page-item	37	38	493.9844	2889.125	3			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	5	li	pagination-page page-item	37	38	544.9844	2889.125	4			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	6	li	pagination-page page-item	37	38	595.9844	2889.125	5			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	7	li	pagination-next page-item	37	38	646.9844	2889.125	›			
+presentazioni	1024	main > section:nth-of-type(2) .pagination li	8	li	pagination-last page-item	37	38	697.9844	2889.125	»			
+presentazioni	1024	main > section:nth-of-type(2) .input-search	0	input	form-control form-control-lg input-search border border-1 border-secondary rounded-5 ps-3 pe-6 ng-untouched ng-pristine 	776	50	123.9844	610		Cerca anno		
+presentazioni	1024	main > section:nth-of-type(1) .module-heading > *	0	h1	heading h2	295.9844	41.5938	44	196	Presentazioni			
+presentazioni	1024	main > section:nth-of-type(1) .module-heading > *	1	div	content mt-3	295.9844	52.375	44	253.5938	Resoconti di Gestione del Gruppo Poste Italiane			
+presentazioni	1024	main > section:nth-of-type(1) img	0	img		912	390	351.9844	140			https://www.media.poste.it/631a038e-abb8-435a-b3d6-f72f989a1ba3/lg/webp/corpmoduleintrobox-l-presentazioni@2x	
+presentazioni	1024	main > section:nth-of-type(1) .breadcrumb li	0	li		118.1563	24	44	140	Investitori			

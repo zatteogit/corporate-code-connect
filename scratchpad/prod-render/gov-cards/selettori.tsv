@@ -1,0 +1,73 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo
+governance	375	main > section:nth-of-type(3) .card	0	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	351	397.5625	12	982.5938	Sistema di GovernanceIl sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda. Scopri di più
+governance	375	main > section:nth-of-type(3) .card	1	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	351	373.5625	387	982.5938	Consiglio di AmministrazioneL’organo responsabile della gestione strategica della società. Scopri di più
+governance	375	main > section:nth-of-type(3) .card	2	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	351	397.5625	762	982.5938	Collegio sindacaleIl collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto. Scopri di più
+governance	375	main > section:nth-of-type(4) .card	0	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	351	397.5625	12	1546.1563	RemunerazioneUn modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale. Scopri di più
+governance	375	main > section:nth-of-type(4) .card	1	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	351	373.5625	387	1546.1563	Certificazioni del GruppoUn elemento essenziale dei nostri sistemi di gestione. Scopri di più
+governance	375	main > section:nth-of-type(4) .card	2	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	351	423.5625	762	1546.1563	Sistema di segnalazione delle violazioniUn portale per segnalare violazioni di norme o comportamenti illeciti. Scopri di più
+governance	375	main > section:nth-of-type(3) .card p	0	p		319	72	28	1238.1563	Il sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda.
+governance	375	main > section:nth-of-type(3) .card p	1	p		319	48	403	1238.1563	L’organo responsabile della gestione strategica della società.
+governance	375	main > section:nth-of-type(3) .card p	2	p		319	72	778	1238.1563	Il collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto.
+governance	375	main > section:nth-of-type(4) .card p	0	p		319	72	28	1801.7188	Un modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale.
+governance	375	main > section:nth-of-type(4) .card p	1	p		319	48	403	1801.7188	Un elemento essenziale dei nostri sistemi di gestione.
+governance	375	main > section:nth-of-type(4) .card p	2	p		319	72	778	1827.7188	Un portale per segnalare violazioni di norme o comportamenti illeciti.
+governance	375	main > section:nth-of-type(3) .card-title	0	h3	card-title h4 fw-medium text-start	319	26	28	1196.1563	Sistema di Governance
+governance	375	main > section:nth-of-type(3) .card-title	1	h3	card-title h4 fw-medium text-start	319	26	403	1196.1563	Consiglio di Amministrazione
+governance	375	main > section:nth-of-type(3) .card-title	2	h3	card-title h4 fw-medium text-start	319	26	778	1196.1563	Collegio sindacale
+governance	375	main > section:nth-of-type(4) .card-title	0	h3	card-title h4 fw-medium text-start	319	26	28	1759.7188	Remunerazione
+governance	375	main > section:nth-of-type(4) .card-title	1	h3	card-title h4 fw-medium text-start	319	26	403	1759.7188	Certificazioni del Gruppo
+governance	375	main > section:nth-of-type(4) .card-title	2	h3	card-title h4 fw-medium text-start	319	52	778	1759.7188	Sistema di segnalazione delle violazioni
+governance	744	main > section:nth-of-type(3) .card	0	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	516	466.4375	114	830.4688	Sistema di GovernanceIl sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda. Scopri di più
+governance	744	main > section:nth-of-type(3) .card	1	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	516	442.4375	654	830.4688	Consiglio di AmministrazioneL’organo responsabile della gestione strategica della società. Scopri di più
+governance	744	main > section:nth-of-type(3) .card	2	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	516	490.4375	1194	830.4688	Collegio sindacaleIl collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto. Scopri di più
+governance	744	main > section:nth-of-type(4) .card	0	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	516	466.4375	114	1482.9063	RemunerazioneUn modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale. Scopri di più
+governance	744	main > section:nth-of-type(4) .card	1	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	516	442.4375	654	1482.9063	Certificazioni del GruppoUn elemento essenziale dei nostri sistemi di gestione. Scopri di più
+governance	744	main > section:nth-of-type(4) .card	2	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	516	490.4375	1194	1482.9063	Sistema di segnalazione delle violazioniUn portale per segnalare violazioni di norme o comportamenti illeciti. Scopri di più
+governance	744	main > section:nth-of-type(3) .card p	0	p		484	48	130	1178.9063	Il sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda.
+governance	744	main > section:nth-of-type(3) .card p	1	p		484	24	670	1178.9063	L’organo responsabile della gestione strategica della società.
+governance	744	main > section:nth-of-type(3) .card p	2	p		484	72	1210	1178.9063	Il collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto.
+governance	744	main > section:nth-of-type(4) .card p	0	p		484	48	130	1831.3438	Un modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale.
+governance	744	main > section:nth-of-type(4) .card p	1	p		484	24	670	1831.3438	Un elemento essenziale dei nostri sistemi di gestione.
+governance	744	main > section:nth-of-type(4) .card p	2	p		484	72	1210	1831.3438	Un portale per segnalare violazioni di norme o comportamenti illeciti.
+governance	744	main > section:nth-of-type(3) .card-title	0	h3	card-title h4 fw-medium text-start	484	26	130	1136.9063	Sistema di Governance
+governance	744	main > section:nth-of-type(3) .card-title	1	h3	card-title h4 fw-medium text-start	484	26	670	1136.9063	Consiglio di Amministrazione
+governance	744	main > section:nth-of-type(3) .card-title	2	h3	card-title h4 fw-medium text-start	484	26	1210	1136.9063	Collegio sindacale
+governance	744	main > section:nth-of-type(4) .card-title	0	h3	card-title h4 fw-medium text-start	484	26	130	1789.3438	Remunerazione
+governance	744	main > section:nth-of-type(4) .card-title	1	h3	card-title h4 fw-medium text-start	484	26	670	1789.3438	Certificazioni del Gruppo
+governance	744	main > section:nth-of-type(4) .card-title	2	h3	card-title h4 fw-medium text-start	484	26	1210	1789.3438	Sistema di segnalazione delle violazioni
+governance	834	main > section:nth-of-type(3) .card	0	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	216	396	69	899.5	Sistema di GovernanceIl sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda. Scopri di più
+governance	834	main > section:nth-of-type(3) .card	1	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	216	396	309	899.5	Consiglio di AmministrazioneL’organo responsabile della gestione strategica della società. Scopri di più
+governance	834	main > section:nth-of-type(3) .card	2	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	216	396	549	899.5	Collegio sindacaleIl collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto. Scopri di più
+governance	834	main > section:nth-of-type(4) .card	0	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	216	422	69	1367.5	RemunerazioneUn modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale. Scopri di più
+governance	834	main > section:nth-of-type(4) .card	1	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	216	422	309	1367.5	Certificazioni del GruppoUn elemento essenziale dei nostri sistemi di gestione. Scopri di più
+governance	834	main > section:nth-of-type(4) .card	2	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	216	422	549	1367.5	Sistema di segnalazione delle violazioniUn portale per segnalare violazioni di norme o comportamenti illeciti. Scopri di più
+governance	834	main > section:nth-of-type(3) .card p	0	p		184	120	85	1105.0781	Il sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda.
+governance	834	main > section:nth-of-type(3) .card p	1	p		184	72	325	1105.0781	L’organo responsabile della gestione strategica della società.
+governance	834	main > section:nth-of-type(3) .card p	2	p		184	120	565	1079.0781	Il collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto.
+governance	834	main > section:nth-of-type(4) .card p	0	p		184	144	85	1547.0781	Un modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale.
+governance	834	main > section:nth-of-type(4) .card p	1	p		184	72	325	1573.0781	Un elemento essenziale dei nostri sistemi di gestione.
+governance	834	main > section:nth-of-type(4) .card p	2	p		184	120	565	1599.0781	Un portale per segnalare violazioni di norme o comportamenti illeciti.
+governance	834	main > section:nth-of-type(3) .card-title	0	h3	card-title h4 fw-medium text-start	184	52	85	1037.0781	Sistema di Governance
+governance	834	main > section:nth-of-type(3) .card-title	1	h3	card-title h4 fw-medium text-start	184	52	325	1037.0781	Consiglio di Amministrazione
+governance	834	main > section:nth-of-type(3) .card-title	2	h3	card-title h4 fw-medium text-start	184	26	565	1037.0781	Collegio sindacale
+governance	834	main > section:nth-of-type(4) .card-title	0	h3	card-title h4 fw-medium text-start	184	26	85	1505.0781	Remunerazione
+governance	834	main > section:nth-of-type(4) .card-title	1	h3	card-title h4 fw-medium text-start	184	52	325	1505.0781	Certificazioni del Gruppo
+governance	834	main > section:nth-of-type(4) .card-title	2	h3	card-title h4 fw-medium text-start	184	78	565	1505.0781	Sistema di segnalazione delle violazioni
+governance	1280	main > section:nth-of-type(3) .card	0	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	292.6563	389	177	873.125	Sistema di GovernanceIl sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda. Scopri di più
+governance	1280	main > section:nth-of-type(3) .card	1	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	292.6563	389	493.6563	873.125	Consiglio di AmministrazioneL’organo responsabile della gestione strategica della società. Scopri di più
+governance	1280	main > section:nth-of-type(3) .card	2	div	card equalizeHeightCard-moduli-it-sistema-governance-e-collegio-sindacale-cards	292.6563	389	810.3125	873.125	Collegio sindacaleIl collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto. Scopri di più
+governance	1280	main > section:nth-of-type(4) .card	0	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	292.6563	415	177	1358.125	RemunerazioneUn modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale. Scopri di più
+governance	1280	main > section:nth-of-type(4) .card	1	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	292.6563	415	493.6563	1358.125	Certificazioni del GruppoUn elemento essenziale dei nostri sistemi di gestione. Scopri di più
+governance	1280	main > section:nth-of-type(4) .card	2	div	card equalizeHeightCard-moduli-it-descrizione-governance-remunerazione-certificazioni-whistleblowing-fascia-card	292.6563	415	810.3125	1358.125	Sistema di segnalazione delle violazioniUn portale per segnalare violazioni di norme o comportamenti illeciti. Scopri di più
+governance	1280	main > section:nth-of-type(3) .card p	0	p		260.6563	72	193	1095.8438	Il sistema di amministrazione e controllo utile per assicurare una gestione efficace dell'azienda.
+governance	1280	main > section:nth-of-type(3) .card p	1	p		260.6563	48	509.6563	1121.8438	L’organo responsabile della gestione strategica della società.
+governance	1280	main > section:nth-of-type(3) .card p	2	p		260.6563	96	826.3125	1095.8438	Il collegio sindacale vigila sull'osservanza delle norme di legge e dello statuto.
+governance	1280	main > section:nth-of-type(4) .card p	0	p		260.6563	96	193	1580.8438	Un modello inclusivo e sostenibile, capace di valorizzare le competenze, l’esperienza e la diversità generazionale.
+governance	1280	main > section:nth-of-type(4) .card p	1	p		260.6563	48	509.6563	1580.8438	Un elemento essenziale dei nostri sistemi di gestione.
+governance	1280	main > section:nth-of-type(4) .card p	2	p		260.6563	96	826.3125	1606.8438	Un portale per segnalare violazioni di norme o comportamenti illeciti.
+governance	1280	main > section:nth-of-type(3) .card-title	0	h3	card-title h4 fw-medium text-start	260.6563	26	193	1053.8438	Sistema di Governance
+governance	1280	main > section:nth-of-type(3) .card-title	1	h3	card-title h4 fw-medium text-start	260.6563	52	509.6563	1053.8438	Consiglio di Amministrazione
+governance	1280	main > section:nth-of-type(3) .card-title	2	h3	card-title h4 fw-medium text-start	260.6563	26	826.3125	1053.8438	Collegio sindacale
+governance	1280	main > section:nth-of-type(4) .card-title	0	h3	card-title h4 fw-medium text-start	260.6563	26	193	1538.8438	Remunerazione
+governance	1280	main > section:nth-of-type(4) .card-title	1	h3	card-title h4 fw-medium text-start	260.6563	26	509.6563	1538.8438	Certificazioni del Gruppo
+governance	1280	main > section:nth-of-type(4) .card-title	2	h3	card-title h4 fw-medium text-start	260.6563	52	826.3125	1538.8438	Sistema di segnalazione delle violazioni

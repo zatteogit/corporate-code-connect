@@ -1,0 +1,54 @@
+[
+ {
+  "nome": "la-nostra-storia",
+  "url": "https://www.posteitaliane.it/it/azienda/la-nostra-storia",
+  "larghezza": 1024,
+  "fermato": "ok 1 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 7317.5938,
+  "header": 0,
+  "main": 6774.7969,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   72,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed",
+    "h": 454
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 617.4375
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 641.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 471.4688
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 3264.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 1014.2969
+   }
+  ]
+ }
+]

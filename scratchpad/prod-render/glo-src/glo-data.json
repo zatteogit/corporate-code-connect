@@ -1,0 +1,1109 @@
+[
+{
+"title": "ABF (Arbitro Bancario Finanziario)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È un sistema di risoluzione delle controversie che possono sorgere tra i clienti e le banche e gli altri intermediari in materia di operazioni e servizi bancari e finanziari. È un organismo indipendente e imparziale nei compiti e nelle decisioni, sostenuto nel suo funzionamento dalla Banca d'Italia, che attraverso delle Segreterie Tecniche ne coadiuva il funzionamento. È alternativo alla giustizia ordinaria, rispetto alla quale offre una tutela più semplice, rapida ed economica. Il ricorso si presenta di regola tramite il portale ABF. È ammesso il ricorso anche in modalità cartacea solo in casi particolari. Le decisioni dell'ABF non sono vincolanti come quelle del giudice ma, se l'intermediario non le rispetta, la notizia del loro inadempimento è resa pubblica. Dopo una decisione dell'ABF, la parte interessata può comunque ricorrere al giudice ordinario.",
+0,
+0
+]
+]
+},
+{
+"t": "rel",
+"label": "Si parla di ABF (Arbitro Bancario Finanziario) in:",
+"links": [
+{
+"text": "Banca di Italia",
+"icon": "056a-play-arrow-m"
+},
+{
+"text": "Intermediari Autorizzati",
+"icon": "056a-play-arrow-m"
+}
+]
+},
+{
+"t": "rel",
+"label": "Puoi anche approfondire:",
+"links": [
+{
+"text": "Video pillole di Educazione Finanziaria",
+"icon": "001b-arrow-forward-m"
+}
+]
+}
+]
+},
+{
+"title": "Abitazione abituale",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Abitazione ove l'Assicurato e/o i suoi familiari conviventi hanno la residenza anagrafica, ovvero ove gli stessi risiedono per la maggior parte dell'anno, purché posta in territorio italiano.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Abitazione saltuaria",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Abitazione ove l'Assicurato e/o i suoi familiari conviventi non dimorano abitualmente, purché posta in territorio italiano. La multiproprietà non è considerata dimora saltuaria.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "ABS (Asset Backed Securities)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Sono strumenti finanziari simili alle obbligazioni in quanto, come queste ultime, corrispondono al detentore un flusso di cedole di interesse, a scadenza predefinita, a tasso fisso o a tasso variabile. Gli ABS sono emessi a fronte di “operazioni di cartolarizzazione” di crediti (ad esempio mutui ipotecari, prestiti, obbligazioni, crediti derivanti da carte di credito, ecc.). Queste operazioni comportano che una banca (o altra azienda) con crediti, “estrapoli” dal suo bilancio un pacchetto di crediti di natura pecuniaria e li ceda ad un’apposita società denominata Special Purpose Vehicle (SPV). L’SPV è incaricata di emettere e collocare sul mercato tale pacchetto sotto forma di obbligazioni per gli investitori finali al fine di ripagare l’acquisto dei crediti stessi. I flussi di cassa provenienti dagli asset presenti nel portafoglio ceduto vengono utilizzati per rimborsare interessi e valore nominale dei titoli emessi dallo SPV. Il rimborso degli ABS è quindi legato al fatto che i “crediti sottostanti” vengano effettivamente rimborsati al creditore effettivo (banca o altra azienda).",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Abuso di informazioni privilegiate",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Reato compiuto da un soggetto che, essendo in possesso di informazioni privilegiate, acquista, vende o compie operazioni (per conto proprio o di terzi) su strumenti finanziari avvalendosi di quelle stesse informazioni, oppure comunica a terzi tali informazioni, ovvero fornisce consigli sulla base di esse.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Accredito",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"L'accredito è una somma di denaro versata sul conto corrente.",
+0,
+0
+]
+]
+},
+{
+"t": "rel",
+"label": "Si parla di Accredito in:",
+"links": [
+{
+"text": "Conto Corrente Bancario e Postale",
+"icon": "056a-play-arrow-m"
+}
+]
+}
+]
+},
+{
+"title": "ACF (Arbitro per le Controversie Finanziarie)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È un sistema di risoluzione delle controversie attivo presso la CONSOB, che ne ha definito la regolamentazione e ne supporta l'operatività attraverso un proprio Ufficio (Ufficio di Segreteria Tecnica dell'Arbitro per le Controversie Finanziarie). L'ACF intende fornire ai risparmiatori, che hanno presentato senza successo un reclamo agli intermediari finanziari di cui sono clienti, uno strumento alternativo alla giustizia ordinaria, agile ed efficiente per risolvere le controversie. Il ricorso all'ACF è gratuito e può essere presentato online.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Acqua condotta",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È l'acqua potabile, piovana o di scarico che è contenuta o che scorre, cioè è “condotta” negli impianti idrici, igienici, di riscaldamento e di condizionamento al servizio del fabbricato. Si ha fuoriuscita di acqua condotta quando a seguito di rottura accidentale di impianti si verificano danni materiali alle cose assicurate. I danni derivanti da acqua condotta sono coperti dalla garanzia \"Danni ai locali\" nelle polizze dedicate alla protezione della casa e della famiglia.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Addebito",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"L'addebito è il denaro prelevato o utilizzato per pagamenti, sia dal cliente sia dalla banca per conto di quest'ultimo.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Addebito diretto",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È un ordine dato dal creditore di trasferire una somma di denaro sul proprio conto, addebitando quello del debitore. Di solito, viene utilizzato per pagamenti di tipo ripetitivo e con scadenza predeterminata (es. pagamento delle utenze). Il debitore autorizza preventivamente l’addebito sul proprio conto firmando un contratto presso l’impresa.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Adesione collettiva",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Modalità di adesione alle forme pensionistiche complementari definite sulla base di accordi collettivi a qualunque livello, anche aziendali, che intervengono tra datori di lavoro e lavoratori. L’adesione collettiva è a favore di fondi pensione negoziali o anche di fondi pensione aperti costituiti in base ad accordi collettivi.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Adesione individuale",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Modalità di adesione alle forme pensionistiche complementari non rivolte a specifiche categorie di lavoratori; l’adesione individuale è a favore di fondi pensione aperti o Piani Individuali Pensionistici (PIP).",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Adesione tacita",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Adesione dei lavoratori dipendenti del settore privato che non esprimono alcuna volontà nei tempi e nei modi fissati dal D.Lgs. 252/2005 per il conferimento del TFR maturando alla previdenza complementare; tali lavoratori vengono comunque iscritti a un fondo pensione secondo i criteri definiti dal Decreto. (vedi Conferimento del TFR).",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Affidamento (Fido)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È una somma che la banca, su richiesta del cliente, si impegna a mettere a disposizione sul suo conto corrente. Questa operazione si chiama anche \"apertura di credito in conto corrente\". Il contratto può prevedere il pagamento di interessi sulle somme utilizzate e una commissione onnicomprensiva. La sua concessione richiede accertamenti in merito alle fonti di reddito e alla consistenza patrimoniale del cliente al fine di valutare la capacità di rimborso del credito erogato. Il fido accordato è l’importo massimo di credito che la banca ha deciso di concedere al cliente. Il fido utilizzato è la parte del credito effettivamente utilizzata dal cliente.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Agenzie di rating",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Agenzie specializzate nella valutazione della solidità e della solvibilità di una società emittente titoli sul mercato finanziario. Sono entità indipendenti rispetto alle società che emettono titoli e rispetto alle società che gestiscono i mercati regolamentati, la cui attività principale consiste nel valutare il merito di credito di un particolare emittente oppure di un particolare titolo. Il giudizio relativo al grado di rischio del soggetto o del titolo analizzato viene sintetizzato nel cosiddetto rating, ossia in un punteggio alfanumerico che rappresenta la capacità dell'emittente stesso di far fronte ai propri impegni secondo le scadenze prestabilite. Le principali agenzie di rating sono Fitch Investors Service, Moody's e Standard & Poor's.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Aggiotaggio",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Reato compiuto da colui che diffonde notizie false oppure pone in essere operazioni simulate o altri artifici concretamente idonee a provocare una sensibile alterazione del prezzo di strumenti finanziari.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Albo delle forme pensionistiche complementari",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Elenco ufficiale tenuto dalla COVIP al quale sono iscritte le forme pensionistiche complementari autorizzate. L’Albo è consultabile sul sito ",
+0,
+0
+],
+[
+"www.covip.it (sito esterno)",
+0,
+1
+],
+[
+".",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Aliquota di rendimento",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È utilizzata per il calcolo della pensione nel metodo retributivo. Si tratta di aliquote percentuali da applicare alla retribuzione media pensionabile (o reddito medio pensionabile), al fine di determinare la pensione. Solitamente le aliquote di rendimento sono diverse (decrescenti) per fasce di retribuzione (reddito) pensionabile.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Alla pari",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È un termine utilizzato per identificare quelle situazioni in cui il prezzo di uno strumento finanziario (in genere il prezzo di emissione oppure il prezzo di rimborso) risulta essere uguale al valore nominale del titolo.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Ammissione alla quotazione ed alla negoziazione",
+"blocks": [
+{
+"t": "ul",
+"items": [
+[
+[
+"Ammissione alla quotazione: procedura attraverso la quale uno strumento finanziario viene ammesso alla quotazione su un mercato regolamentato.",
+0,
+0
+]
+],
+[
+[
+"Ammissione alla negoziazione: procedura attraverso la quale uno strumento finanziario, già quotato su un mercato regolamentato, viene ammesso alle negoziazioni su un altro mercato.",
+0,
+0
+]
+]
+]
+}
+]
+},
+{
+"title": "Ammortamento",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Procedimento di estinzione graduale di un prestito mediante il pagamento periodico di rate secondo un piano detto \"piano di ammortamento\".",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Ammortamento all'italiana (a capitale costante)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Insieme al c.d. metodo “alla francese”, è il metodo messo a disposizione dalla maggior parte delle banche operanti in Italia. In questo caso, la quota del prestito da restituire resterà immutata a ogni scadenza: pertanto, gli interessi andranno man mano a diminuire, così come l’importo complessivo della rata.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Ammortamento alla francese (a rata costante)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È Il metodo di calcolo delle rate di un mutuo di gran lunga più utilizzato dalle banche che operano in Italia. In tale ipotesi, il mutuatario pagherà per tutta la durata del piano la stessa cifra, a ogni scadenza mensile o trimestrale. La componente di interessi sarà inizialmente molto alta, per andare gradatamente a scendere nel tempo, man mano che il capitale residuo diminuisce.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Analisi fondamentale",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Tipologia di analisi del prezzo delle azioni finalizzata a valutare l'opportunità di un investimento azionario attraverso la stima del valore intrinseco (detto fair value) delle azioni e il confronto con il suo valore di mercato.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Analisi tecnica",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Studio del comportamento di un titolo (o di un mercato) attraverso l'analisi delle serie storiche dei prezzi e dei volumi, con lo scopo di prevedere l'evoluzione futura del prezzo di uno strumento finanziario, supportando in tal modo le decisioni di trading.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "ANDP (Attivo Netto Destinato alle Prestazioni)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Costituisce il valore del patrimonio del fondo pensione, destinato all’erogazione delle prestazioni. È dato dalla differenza tra il valore di tutte le attività e il valore di tutte le passività.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "ANIA (Associazione Nazionale fra le Imprese Assicuratrici)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È l'Associazione fra le imprese assicuratrici operanti in Italia che ha il compito di: ",
+0,
+0
+]
+]
+},
+{
+"t": "ul",
+"items": [
+[
+[
+"tutelare gli interessi della categoria nei confronti di qualsiasi amministrazione o attività pubblica; ",
+0,
+0
+]
+],
+[
+[
+"provvedere al regolamento collettivo dei rapporti di lavoro;",
+0,
+0
+]
+],
+[
+[
+"svolgere ogni opportuna azione per diffondere una più ampia e approfondita conoscenza dell'industria assicurativa;",
+0,
+0
+]
+],
+[
+[
+"fornire in ogni sede una assidua assistenza ai soci.",
+0,
+0
+]
+]
+]
+}
+]
+},
+{
+"title": "Anticipazione",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Erogazione di una parte della posizione individuale prima che siano maturati i requisiti per il pensionamento per soddisfare specifiche esigenze dell’iscritto. È ammessa:",
+0,
+0
+]
+]
+},
+{
+"t": "ul",
+"items": [
+[
+[
+"in ogni momento e fino a un massimo del 75 per cento della posizione individuale, per spese sanitarie connesse a gravissimi motivi di salute dell’iscritto, del coniuge e dei figli;",
+0,
+0
+]
+],
+[
+[
+"decorsi otto anni dall’iscrizione e fino a un massimo del 75 per cento della posizione individuale, per acquisto o ristrutturazione della prima casa di abitazione, per sé o per i figli;",
+0,
+0
+]
+],
+[
+[
+"decorsi otto anni dall’iscrizione, per altre esigenze dell’iscritto e fino a un massimo del 30 per cento.",
+0,
+0
+]
+]
+]
+}
+]
+},
+{
+"title": "Anzianità contributiva",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Indica la quantità dei contributi versati (e di conseguenza anche la lunghezza del periodo di contribuzione) e che sono stati accreditati al lavoratore durante tutta la sua vita lavorativa. Costituisce uno dei requisiti per ottenere le prestazioni previdenziali insieme all’età anagrafica, sia nel sistema di previdenza di base sia in quello dei fondi pensione.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "APE",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"La Legge di bilancio 2017 ha introdotto in via sperimentale la possibilità di ricevere un assegno mensile per coloro che hanno raggiunto i 63 anni di età e possono accedere alla pensione di vecchiaia entro 3 anni e 7 mesi. Vi sono tre tipologie di APE:",
+0,
+0
+]
+]
+},
+{
+"t": "ul",
+"items": [
+[
+[
+"Ape volontaria (anticipo finanziario a garanzia pensionistica) – È un prestito corrisposto in quote mensili fino alla maturazione del diritto alla pensione di vecchiaia. Il prestito è coperto da un fondo di garanzia gestito dall’INPS. La sua restituzione avviene a partire dalla maturazione del diritto alla pensione di vecchiaia per una durata di venti anni. L’anticipo finanziario può essere richiesto da dipendenti pubblici e privati e lavoratori autonomi che oltre ai requisiti generali (63 anni di età e mancanza di più di 3 anni e 7 mesi alla pensione di vecchiaia), siano in possesso del requisito contributivo minimo di venti anni e la cui pensione, al netto della rata di ammortamento corrispondente all’anticipo richiesto, sia pari o superiore a 1,4 volte il trattamento minimo dell’assicurazione generale obbligatoria;",
+0,
+0
+]
+],
+[
+[
+"Ape sociale – È un’indennità corrisposta fino al conseguimento dei requisiti pensionistici a favore dei soggetti che si trovano in particolari condizioni di bisogno. Ne possono beneficiare i soggetti che, oltre al requisito anagrafico dei 63 anni di età, abbiano un’anzianità contributiva di 30/36 anni. L’Ape sociale è a carico dello Stato;",
+0,
+0
+]
+],
+[
+[
+"Ape aziendale – È una prestazione di cui si fanno carico i datori di lavoro sulla base di un piano di ristrutturazione o di un accordo aziendale. I lavoratori, per poter accedere alla prestazione, devono possedere gli stessi requisiti previsti per l’Ape volontaria.",
+0,
+0
+]
+]
+]
+}
+]
+},
+{
+"title": "Appendice (di Polizza)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Viene rilasciata posteriormente all'emissione della polizza per procedere alla modifica di uno o più elementi originari del contratto o per fare delle precisazioni. Può comportare un aumento o diminuzione del premio ed è parte integrante del contratto.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Arbitraggio",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Esecuzione di due o più transazioni, di norma di elevato ammontare, contemporaneamente su due o più mercati al fine di conseguire un profitto privo di rischio. L'attività di arbitraggio riguarda l'esecuzione contemporanea di operazioni di acquisto/vendita di strumenti finanziari su mercati diversi, a prezzi che risultano temporaneamente disallineati.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Arbitrato",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Con la clausola di arbitrato le parti si impegnano a demandare ad uno o più arbitri la soluzione di determinate controversie. Di solito si ricorre all'arbitrato per risolvere controversie sulla quantificazione del danno (ad esempio valutazione dei postumi permanenti). Nelle condizioni contrattuali dei vari prodotti sono stabilite le regole per la nomina degli arbitri.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Area Euro",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È l’insieme degli Stati membri dell’Unione Europea che adotta l’Euro come valuta ufficiale.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Assegno bancario",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"L’assegno bancario è uno strumento di pagamento sostitutivo del contante con il quale il titolare del conto corrente (traente) ordina alla propria banca (trattario) di versare una determinata somma di denaro a favore di un’altra persona (beneficiario).",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Asset Allocation",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È una strategia attuata dall’investitore e finalizzata a diversificare il proprio portafoglio su classi di attivi differenti, sulla base dei propri obiettivi temporali e di rendimento atteso.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Asset Class",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Categoria d’investimento, ossia un insieme di strumenti finanziari con caratteristiche simili e comportamento analogo sui mercati, ad esempio:",
+0,
+0
+]
+]
+},
+{
+"t": "ul",
+"items": [
+[
+[
+"obbligazionario (breve termine, medio/lungo termine, governativi, societari, high yeald, ecc.);",
+0,
+0
+]
+],
+[
+[
+"azionario (Europa, America, Paesi emergenti, ecc.);",
+0,
+0
+]
+],
+[
+[
+"real estate.",
+0,
+0
+]
+]
+]
+},
+{
+"t": "p",
+"runs": [
+[
+"La scelta delle Asset Class è fondamentale per la costruzione del portafoglio perché sono le singole componenti che vengono valutate nel processo di Asset Allocation.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Assicurato",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Nelle assicurazioni contro i danni è la persona nell’interesse della quale è stipulato il contratto, titolare del diritto all’eventuale indennizzo. Nelle assicurazioni vita è la persona fisica sulla cui vita è stipulato il contratto.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Assicurazione",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È un contratto tra due parti delle quali una (l’assicurato) si impegna ad anticipare una data somma di denaro (premio) e l’altra (Compagnia di Assicurazione) a risarcire l’eventuale danno indicato nel contratto (assicurazioni contro i danni) o a corrispondere una somma di denaro sotto forma di capitale o di rendita (assicurazioni vita).",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Assogestioni",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È l'associazione che rappresenta le società di gestione del risparmio italiane, le più importanti società di gestori estere operanti in Italia, le SIM e le banche attive nella gestione individuale di portafogli e di fondi pensione.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Asta",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Tecnica di offerta di titoli o di negoziazione che consiste nell'accumulazione degli ordini provenienti dagli investitori e nel loro soddisfacimento in base a un insieme di regole stabilito a priori.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Asta competitiva",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Tipologia d'asta di emissione di strumenti finanziari nella quale ogni soggetto risultato aggiudicatario di un quantitativo di strumenti finanziari paga il prezzo che ha offerto. L'asta competitiva è utilizzata in sede di collocamento dei Buoni Ordinari del Tesoro (BOT). Ogni soggetto ammesso a partecipare all'asta ed interessato ad acquistare un certo quantitativo di BOT, può presentare al massimo 3 richieste differenziate nel prezzo di almeno un centesimo di punto e per almeno 1,5 milioni di euro ciascuna. Da qui deriva la denominazione di asta \"competitiva\". L'assegnazione dei titoli avviene soddisfacendo le domande poste in ordine decrescente di prezzo (quindi iniziando a soddisfare le richieste di chi ha offerto i prezzi più elevati), fino ad esaurimento del quantitativo offerto. Ogni richiesta risultata aggiudicataria viene soddisfatta al prezzo indicato dal richiedente. Qualora la domanda risulti superiore all'offerta, si procede al riparto a favore dei richiedenti che hanno presentato domande al prezzo più basso tra quelli accolti. Al fine di disincentivare la presentazione di offerte a prezzi eccessivamente bassi, viene calcolato un prezzo di esclusione al di sotto del quale le domande di sottoscrizione non sono considerate. A tal fine viene calcolato il rendimento corrispondente al prezzo medio ponderato delle richieste che coprono la prima metà dell'ammontare offerto e viene aumentato di 100 Basis Point. Il prezzo corrispondente a questo rendimento è il “prezzo di esclusione”. Il “prezzo di emissione” dei BOT è pari al “prezzo medio ponderato” del quantitativo assegnato.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Asta di Apertura/Continua/di Volatilità/di Chiusura",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Asta di Apertura: tipologia di asta che prevede l’immissione, la modifica e la cancellazione di proposte di negoziazione in un determinato intervallo temporale (pre-asta) finalizzata alla conclusione simultanea dei contratti in un unico istante (apertura) e ad un unico prezzo.",
+0,
+0
+]
+]
+},
+{
+"t": "p",
+"runs": [
+[
+"Asta Continua: detta anche “negoziazione continua”, è una modalità organizzativa tipica di un mercato telematico che prevede la possibilità di effettuare scambi durante l'intero periodo di apertura del mercato stesso.",
+0,
+0
+]
+]
+},
+{
+"t": "p",
+"runs": [
+[
+"Asta di Volatilità: tipologia di asta che ha luogo dopo la sospensione dagli scambi durante la fase di negoziazione continua (per il venir meno delle condizioni necessarie per il corretto funzionamento del mercato) e che prevede l'immissione, la modifica e la cancellazione di proposte di negoziazione in un determinato intervallo temporale (pre-asta) finalizzata alla conclusione simultanea dei contratti in un unico istante (apertura) e ad un unico prezzo.",
+0,
+0
+]
+]
+},
+{
+"t": "p",
+"runs": [
+[
+"Asta di Chiusura: tipologia di asta che prevede l’immissione, la modifica e la cancellazione di proposte di negoziazione in un determinato intervallo temporale (pre-asta) finalizzata alla conclusione di contratti in un unico momento futuro (chiusura) e ad un unico prezzo (prezzo di asta di chiusura).",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Asta marginale",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Tipologia d'asta in cui tutti i soggetti che risultano aggiudicatari di un quantitativo di strumenti finanziari offerti in asta pagano il medesimo prezzo, il prezzo marginale. L'asta marginale è utilizzata in sede di collocamento dei Titoli di Stato a medio/lungo termine (BTP, CCT, CTZ, BTP). Ogni soggetto ammesso a partecipare all'asta ed interessato a sottoscrivere un certo quantitativo di titoli, può presentare al massimo 3 richieste differenziate nel prezzo di almeno un centesimo di punto e per almeno 500.000 euro ciascuna. Le richieste dei partecipanti all'asta sono soddisfatte a partire dal prezzo più elevato e via via a prezzi inferiori sino all'esaurimento della quantità disponibile. A tutti i soggetti risultati aggiudicatari verranno assegnati i titoli al medesimo prezzo, ossia il prezzo marginale. Il prezzo marginale è il prezzo meno elevato tra quelli offerti dai concorrenti rimasti aggiudicatari (anche pro-quota). Al fine di disincentivare la presentazione di offerte a prezzi eccessivamente bassi, viene calcolato un prezzo di esclusione al di sotto del quale le domande di sottoscrizione non vengono considerate. A tal fine viene calcolato il rendimento corrispondente al prezzo medio ponderato delle richieste che coprono la prima metà dell'ammontare offerto, in caso di domanda superiore all'offerta, oppure la prima metà dell'ammontare assegnato in caso di domanda inferiore all'offerta e viene aumentato di 200 Basis Point. Il prezzo corrispondente a questo rendimento è il prezzo di esclusione.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "At the Money",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Termine usato per indicare opzioni il cui valore intrinseco (la differenza tra il prezzo del sottostante e il prezzo di esercizio per le call e la differenza tra il prezzo di esercizio e il prezzo del sottostante per le put) è nullo e l'esercizio risulta indifferente.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "ATM (Automated Teller Machine)",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Sportello automatico che consente alla clientela di fare operazioni quali prelievo di contante, versamento di contante o assegni, richiesta di informazioni sul conto, bonifici, pagamento di utenze, ricariche telefoniche, ecc. Il cliente attiva il terminale introducendo una carta e digitando il codice personale di identificazione.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Attestato di rischio",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"È il documento che certifica la \"storia assicurativa\" ovvero che certifica la presenza o l'assenza di sinistri Responsabilità Civile Auto (RCA) negli anni passati. Inoltre, sull'attestato di rischio viene riportata la classe Bonus/Malus maturata in base al numero di sinistri provocati dal veicolo assicurato. Questo documento deve essere rilasciato ogni anno da parte della compagnia di assicurazioni, almeno 3 giorni prima della scadenza del contratto.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Attività bancaria",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"L'attività bancaria è definita come l'esercizio congiunto dell'attività di raccolta di risparmio tra il pubblico e dell'attività di concessione del credito (art. 10 del Testo Unico Bancario, D.lgs. 385/1993 e successive modificazioni e integrazioni). La raccolta del risparmio presso il pubblico è prerogativa delle banche e viene definita come acquisizione di fondi con l'obbligo di rimborso, sia sotto forma di depositi sia sotto altra forma. La principale funzione economica svolta dalla banca consiste nel trasferire risorse finanziarie (ossia, moneta) dai soggetti che ne dispongono a quelli che invece ne difettano, ponendosi come controparte di ciascuno di essi. Questa funzione, detta di intermediazione, è esercitata attraverso la raccolta di fondi dai risparmiatori e la concessione di prestiti a imprese e famiglie, per le loro esigenze di investimento e consumo.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Aumento di Capitale",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Operazione che permette ad una società di aumentare il proprio capitale sociale emettendo nuove azioni. I nuovi titoli devono essere offerti in prelazione a coloro che sono già soci (diritto di opzione). I soci possono sottoscrivere queste nuove azioni esercitando il loro diritto d'opzione, oppure cedere il diritto di opzione sul mercato. Gli aumenti di capitale possono essere:",
+0,
+0
+]
+]
+},
+{
+"t": "ul",
+"items": [
+[
+[
+"a pagamento, quando le azioni di nuova emissione vengono assegnate dietro pagamento di un corrispettivo stabilito dall'emittente;",
+0,
+0
+]
+],
+[
+[
+"a titolo gratuito, quando le azioni di nuova emissione possono essere sottoscritte gratuitamente;",
+0,
+0
+]
+],
+[
+[
+"in forma mista, quando parte delle nuove azioni vengono assegnate a pagamento e parte a titolo gratuito;",
+0,
+0
+]
+],
+[
+[
+"a pagamento con emissione di azioni con godimento differenziato, quando le azioni di nuova emissione danno diritto ad incassare il dividendo per un periodo diverso da quello delle azioni in circolazione;",
+0,
+0
+]
+],
+[
+[
+"a pagamento con emissione di azioni di risparmio;",
+0,
+0
+]
+],
+[
+[
+"mediante emissione di obbligazioni convertibili in azioni.",
+0,
+0
+]
+]
+]
+}
+]
+},
+{
+"title": "Autorità di Vigilanza",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"La Banca d'Italia è l'autorità di Vigilanza nazionale competente nell'ambito del Meccanismo di vigilanza unico sulle banche. Esistono altre Autorità di controllo che esercitano la vigilanza su intermediari bancari e finanziari per profili diversi di competenza.",
+0,
+0
+]
+]
+},
+{
+"t": "ul",
+"items": [
+[
+[
+"CONSOB - Commissione Nazionale per le Società e la Borsa per i servizi di investimento;",
+0,
+0
+]
+],
+[
+[
+"IVASS - Istituto per la Vigilanza sulle Assicurazioni per i servizi assicurativi;",
+0,
+0
+]
+],
+[
+[
+"Commissione di vigilanza sui fondi pensione - COVIP per i fondi pensione;",
+0,
+0
+]
+],
+[
+[
+"Organismo Agenti e Mediatori - OAM per l'attività svolta da agenti e mediatori creditizi;",
+0,
+0
+]
+],
+[
+[
+"Autorità Garante della Concorrenza e del Mercato per la materia di concorrenza e pratiche commerciali scorrette;",
+0,
+0
+]
+],
+[
+[
+"Autorità Garante per la protezione dei dati personali per la materia di corretto trattamento dei dati e di rispetto dei diritti delle persone connessi all'utilizzo delle informazioni personali.",
+0,
+0
+]
+]
+]
+}
+]
+},
+{
+"title": "Azione",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Strumento finanziario che rappresenta una parte (frazione) del capitale sociale di una società e che conferisce all’investitore la qualità di socio ed i diritti patrimoniali (ad esempio utili) e/o amministrativi (ad esempio diritto di voto nelle assemblee) ad essa collegati. Le azioni possono essere quotate o non quotate. In caso di quotazione è più facile acquistare o vendere azioni ad un prezzo di mercato. La remunerazione delle azioni è legata all'andamento economico della società che le emette. Le tre più importanti categorie di azioni sono: Azioni Ordinarie, Privilegiate e di Risparmio.",
+0,
+0
+]
+]
+}
+]
+},
+{
+"title": "Azioni Ordinarie/Privilegiate/di Risparmio",
+"blocks": [
+{
+"t": "p",
+"runs": [
+[
+"Le azioni ordinarie sono una categoria di azioni che consente ai possessori di partecipare alle assemblee, di esercitare il diritto di voto e di percepire il dividendo nella misura stabilita dall'assemblea. Una società per azioni può prevedere nel proprio statuto, oltre alla creazione di azioni ordinarie, anche la creazione di azioni che attribuiscono ai titolari particolari vantaggi dal punto di vista patrimoniale, quali:",
+0,
+0
+]
+]
+},
+{
+"t": "ul",
+"items": [
+[
+[
+"le azioni privilegiate che attribuiscono una prelazione nella distribuzione degli utili o nella restituzione del capitale al momento dello scioglimento della società;",
+0,
+0
+]
+],
+[
+[
+"le azioni di risparmio che hanno la funzione di tutelare la posizione dei piccoli risparmiatori che, con l'acquisto dei titoli, perseguono l'intento di investire i propri risparmi più che di partecipare ad un'attività economica.",
+0,
+0
+]
+]
+]
+},
+{
+"t": "p",
+"runs": [
+[
+"La presenza di diverse categorie ha come conseguenza una modifica dell’organizzazione della società; infatti la legge prevede che possono essere convocate assemblee speciali alle quali prendono parte i soci titolari delle azioni appartenenti ad una determinata categoria.",
+0,
+0
+]
+]
+}
+]
+}
+]

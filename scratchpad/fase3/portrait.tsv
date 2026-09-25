@@ -1,0 +1,37 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	padding-top	padding-bottom	max-width	errore
+index	375	light	0	#swiper002 .card-portrait	0	card card-portrait ratio ratio-2x3 m-auto	351	526.5	12	2760.2813	16px	24px	0px	0px	356px	
+index	375	light	0	#swiper002 .card-overlay	0	card-overlay	351	526.5	12	2760.2813	16px	24px	0px	0px	none	
+index	375	light	0	#swiper002 .card-body	0	card-body	351	102	12	3184.7813	16px	24px	16px	16px	none	
+index	375	light	0	#swiper002 .card-wrap	0	card-wrap	319	46	28	3200.7813	16px	24px	0px	0px	none	
+index	375	light	0	#swiper002 .card-text	0	card-text fs-base	319	24	28	3246.7813	16px	24px	0px	0px	none	
+index	375	light	0	#swiper002 .btn-link	0	btn btn-icon btn-link	181.3594	46	28	3200.7813	20px	30px	6px	6px	none	
+index	744	light	0	#swiper002 .card-portrait	0	card card-portrait ratio ratio-2x3 m-auto	356	534	194	2708.8438	16px	24px	0px	0px	356px	
+index	744	light	0	#swiper002 .card-overlay	0	card-overlay	356	534	194	2708.8438	16px	24px	0px	0px	none	
+index	744	light	0	#swiper002 .card-body	0	card-body	356	102	194	3140.8438	16px	24px	16px	16px	none	
+index	744	light	0	#swiper002 .card-wrap	0	card-wrap	324	46	210	3156.8438	16px	24px	0px	0px	none	
+index	744	light	0	#swiper002 .card-text	0	card-text fs-base	324	24	210	3202.8438	16px	24px	0px	0px	none	
+index	744	light	0	#swiper002 .btn-link	0	btn btn-icon btn-link	181.3594	46	210	3156.8438	20px	30px	6px	6px	none	
+index	834	light	0	#swiper002 .card-portrait	0	card card-portrait ratio ratio-2x3 m-auto	336	504	69	2775.4375	16px	24px	0px	0px	356px	
+index	834	light	0	#swiper002 .card-overlay	0	card-overlay	336	504	69	2775.4375	16px	24px	0px	0px	none	
+index	834	light	0	#swiper002 .card-body	0	card-body	336	102	69	3177.4375	16px	24px	16px	16px	none	
+index	834	light	0	#swiper002 .card-wrap	0	card-wrap	304	46	85	3193.4375	16px	24px	0px	0px	none	
+index	834	light	0	#swiper002 .card-text	0	card-text fs-base	304	24	85	3239.4375	16px	24px	0px	0px	none	
+index	834	light	0	#swiper002 .btn-link	0	btn btn-icon btn-link	181.3594	46	85	3193.4375	20px	30px	6px	6px	none	
+index	1024	light	0	#swiper002 .card-portrait	0	card card-portrait ratio ratio-2x3 m-auto	296	444	44	2384.8906	16px	24px	0px	0px	356px	
+index	1024	light	0	#swiper002 .card-overlay	0	card-overlay	296	444	44	2384.8906	16px	24px	0px	0px	none	
+index	1024	light	0	#swiper002 .card-body	0	card-body	296	102	44	2726.8906	16px	24px	16px	16px	none	
+index	1024	light	0	#swiper002 .card-wrap	0	card-wrap	264	46	60	2742.8906	16px	24px	0px	0px	none	
+index	1024	light	0	#swiper002 .card-text	0	card-text fs-base	264	24	60	2788.8906	16px	24px	0px	0px	none	
+index	1024	light	0	#swiper002 .btn-link	0	btn btn-icon btn-link	181.3594	46	60	2742.8906	20px	30px	6px	6px	none	
+index	1280	light	0	#swiper002 .card-portrait	0	card card-portrait ratio ratio-2x3 m-auto	356	534	82	2441.875	16px	24px	0px	0px	356px	
+index	1280	light	0	#swiper002 .card-overlay	0	card-overlay	356	534	82	2441.875	16px	24px	0px	0px	none	
+index	1280	light	0	#swiper002 .card-body	0	card-body	356	102	82	2873.875	16px	24px	16px	16px	none	
+index	1280	light	0	#swiper002 .card-wrap	0	card-wrap	324	46	98	2889.875	16px	24px	0px	0px	none	
+index	1280	light	0	#swiper002 .card-text	0	card-text fs-base	324	24	98	2935.875	16px	24px	0px	0px	none	
+index	1280	light	0	#swiper002 .btn-link	0	btn btn-icon btn-link	181.3594	46	98	2889.875	20px	30px	6px	6px	none	
+index	1920	light	0	#swiper002 .card-portrait	0	card card-portrait ratio ratio-2x3 m-auto	306	459	312	2490.4375	16px	24px	0px	0px	356px	
+index	1920	light	0	#swiper002 .card-overlay	0	card-overlay	306	459	312	2490.4375	16px	24px	0px	0px	none	
+index	1920	light	0	#swiper002 .card-body	0	card-body	306	102	312	2847.4375	16px	24px	16px	16px	none	
+index	1920	light	0	#swiper002 .card-wrap	0	card-wrap	274	46	328	2863.4375	16px	24px	0px	0px	none	
+index	1920	light	0	#swiper002 .card-text	0	card-text fs-base	274	24	328	2909.4375	16px	24px	0px	0px	none	
+index	1920	light	0	#swiper002 .btn-link	0	btn btn-icon btn-link	181.3594	46	328	2863.4375	20px	30px	6px	6px	none	

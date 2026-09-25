@@ -1,0 +1,91 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	margin
+home	375	main > section:nth-of-type(7) .swiper	0	div	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden	375	394	0	4651.6094	18 Set 2026 19:15 Pr	24px 12px	-24px -12px 8px
+home	375	main > section:nth-of-type(7) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	346	12	4675.6094	18 Set 2026 19:15 Pr	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(7) .swiper-slide	1	div	swiper-slide swiper-slide-next	351	190	387	4675.6094	15 Set 2026 18:30 Pr	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(7) .swiper-slide	2	div	swiper-slide	351	346	762	4675.6094	11 Set 2026 19:40 Pr	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(9) .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	375	425.5625	0	5742.6094	Piano Strategico 202	24px 12px	-24px -12px 8px
+home	375	main > section:nth-of-type(9) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	351.5625	12	5766.6094	Piano Strategico 202	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(9) .swiper-slide	1	div	swiper-slide swiper-slide-next	351	325.5625	387	5766.6094	Progetto Polis Scopr	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(9) .swiper-slide	2	div	swiper-slide	351	377.5625	762	5766.6094	Avviso di gara per l	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(11) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	351.5625	12	6666.5781	Il nostro approccio 	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(11) .swiper-slide	1	div	swiper-slide swiper-slide-next	351	373.5625	387	6666.5781	TGPoste premia il tu	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(11) .swiper-slide	2	div	swiper-slide	351	373.5625	762	6666.5781	Casina Poste e Parco	0px	0px 24px 0px 0px
+home	375	main > section:nth-of-type(2) .content	0	div	content	351	389.4375	12	808.8125	Sin dall’unità della	0px	0px
+home	375	main > section:nth-of-type(5) .timeline	0	div	timeline mt-3 mt-xl-4	351	652	12	3143.2344	11 NOV 2026Approvazi	0px	16px 0px 0px
+home	375	main > section:nth-of-type(4) .card	0	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	351	215.2031	12	2253.2188	€ 13,1 mldRicavi tot	0px	0px
+home	375	main > section:nth-of-type(4) .card	1	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	351	215.2031	12	2500.4219	€ 3,2 mldEBIT Adjust	0px	0px
+home	375	main > section:nth-of-type(4) .card	2	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	351	215.2031	12	2747.625	€ 2,2 mldUtile netto	0px	0px
+home	375	main > section:nth-of-type(6) .card	0	div	card	351	154	12	4195.2031	Relazione Finanziari	0px	0px
+home	375	main > section:nth-of-type(6) .card	1	div	card	351	154	12	4373.2031	Relazione Finanziari	0px	0px
+home	744	main > section:nth-of-type(7) .swiper	0	div	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden	564	342	90	4307.8906	18 Set 2026 19:15 Pr	24px	-24px -24px 4px
+home	744	main > section:nth-of-type(7) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	294	114	4331.8906	18 Set 2026 19:15 Pr	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(7) .swiper-slide	1	div	swiper-slide swiper-slide-next	516	190	654	4331.8906	15 Set 2026 18:30 Pr	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(7) .swiper-slide	2	div	swiper-slide	516	294	1194	4331.8906	11 Set 2026 19:40 Pr	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(9) .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	564	492.4375	90	5306.4844	Piano Strategico 202	24px	-24px -24px 4px
+home	744	main > section:nth-of-type(9) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	444.4375	114	5330.4844	Piano Strategico 202	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(9) .swiper-slide	1	div	swiper-slide swiper-slide-next	516	418.4375	654	5330.4844	Progetto Polis Scopr	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(9) .swiper-slide	2	div	swiper-slide	516	444.4375	1194	5330.4844	Avviso di gara per l	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(11) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	418.4375	114	6293.3281	Il nostro approccio 	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(11) .swiper-slide	1	div	swiper-slide swiper-slide-next	516	442.4375	654	6293.3281	TGPoste premia il tu	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(11) .swiper-slide	2	div	swiper-slide	516	442.4375	1194	6293.3281	Casina Poste e Parco	0px	0px 24px 0px 0px
+home	744	main > section:nth-of-type(2) .content	0	div	content	516	263.5	114	746.2188	Sin dall’unità della	0px	0px
+home	744	main > section:nth-of-type(5) .timeline	0	div	timeline mt-3 mt-xl-4	516	548	114	2954.7031	11 NOV 2026Approvazi	0px	16px 0px 0px
+home	744	main > section:nth-of-type(4) .card	0	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	378	215.2031	183	2064.6875	€ 13,1 mldRicavi tot	0px	0px 69px
+home	744	main > section:nth-of-type(4) .card	1	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	378	215.2031	183	2311.8906	€ 3,2 mldEBIT Adjust	0px	0px 69px
+home	744	main > section:nth-of-type(4) .card	2	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	378	215.2031	183	2559.0938	€ 2,2 mldUtile netto	0px	0px 69px
+home	744	main > section:nth-of-type(6) .card	0	div	card	516	154	114	3877.4844	Relazione Finanziari	0px	0px
+home	744	main > section:nth-of-type(6) .card	1	div	card	516	128	114	4055.4844	Relazione Finanziari	0px	0px
+home	834	main > section:nth-of-type(7) .swiper	0	div	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden	744	420	45	4196.5	18 Set 2026 19:15 Pr	24px	-24px -24px 4px
+home	834	main > section:nth-of-type(7) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	372	69	4220.5	18 Set 2026 19:15 Pr	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(7) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	372	429	4220.5	15 Set 2026 18:30 Pr	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(7) .swiper-slide	2	div	swiper-slide	336	372	789	4220.5	11 Set 2026 19:40 Pr	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(9) .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	744	402	45	5138.5	Piano Strategico 202	24px	-24px -24px 0px
+home	834	main > section:nth-of-type(9) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	216	354	69	5162.5	Piano Strategico 202	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(9) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	216	354	309	5162.5	Progetto Polis Scopr	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(9) .swiper-slide	2	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible	216	354	549	5162.5	Avviso di gara per l	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(11) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	365.125	69	5992.9063	Il nostro approccio 	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(11) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	365.125	429	5992.9063	TGPoste premia il tu	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(11) .swiper-slide	2	div	swiper-slide	336	365.125	789	5992.9063	Casina Poste e Parco	0px	0px 24px 0px 0px
+home	834	main > section:nth-of-type(2) .content	0	div	content	696	213.125	69	710.4063	Sin dall’unità della	0px	0px
+home	834	main > section:nth-of-type(5) .timeline	0	div	timeline mt-3 mt-xl-4	696	652	69	2701.3125	11 NOV 2026Approvazi	0px	16px 0px 0px
+home	834	main > section:nth-of-type(4) .card	0	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	336	215.2031	69	2026.5	€ 13,1 mldRicavi tot	0px	0px
+home	834	main > section:nth-of-type(4) .card	1	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	336	215.2031	429	2026.5	€ 3,2 mldEBIT Adjust	0px	0px
+home	834	main > section:nth-of-type(4) .card	2	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	336	215.2031	69	2273.7031	€ 2,2 mldUtile netto	0px	0px
+home	834	main > section:nth-of-type(6) .card	0	div	card	696	128	69	3760.0938	Relazione Finanziari	0px	0px
+home	834	main > section:nth-of-type(6) .card	1	div	card	696	128	69	3912.0938	Relazione Finanziari	0px	0px
+home	1280	main > section:nth-of-type(7) .swiper	0	div	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden	1164	394	58	3448.9531	18 Set 2026 19:15 Pr	24px	0px -24px 24px
+home	1280	main > section:nth-of-type(7) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	356	346	82	3472.9531	18 Set 2026 19:15 Pr	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(7) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	356	346	462	3472.9531	15 Set 2026 18:30 Pr	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(7) .swiper-slide	2	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible	356	346	842	3472.9531	11 Set 2026 19:40 Pr	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(9) .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	974	419	153	4408.9531	Piano Strategico 202	24px	0px -24px
+home	1280	main > section:nth-of-type(9) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	371	177	4432.9531	Piano Strategico 202	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(9) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	371	493.6563	4432.9531	Progetto Polis Scopr	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(9) .swiper-slide	2	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	371	810.3125	4432.9531	Avviso di gara per l	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(11) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	367	177	5304.3594	Il nostro approccio 	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(11) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	367	493.6563	5304.3594	TGPoste premia il tu	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(11) .swiper-slide	2	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	367	810.3125	5304.3594	Casina Poste e Parco	0px	0px 24px 0px 0px
+home	1280	main > section:nth-of-type(2) .content	0	div	content	926	195.9375	177	710.4063	Sin dall’unità della	0px	0px
+home	1280	main > section:nth-of-type(5) .timeline	0	div	timeline mt-3 mt-xl-4	1116	548	82	2248.5469	11 NOV 2026Approvazi	0px	24px 0px 0px
+home	1280	main > section:nth-of-type(4) .card	0	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	356	215.2031	82	1812.9375	€ 13,1 mldRicavi tot	0px	0px
+home	1280	main > section:nth-of-type(4) .card	1	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	356	215.2031	462	1812.9375	€ 3,2 mldEBIT Adjust	0px	0px
+home	1280	main > section:nth-of-type(4) .card	2	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	356	215.2031	842	1812.9375	€ 2,2 mldUtile netto	0px	0px
+home	1280	main > section:nth-of-type(6) .card	0	div	card	546	154	652	2962.5469	Relazione Finanziari	0px	0px
+home	1280	main > section:nth-of-type(6) .card	1	div	card	546	128	652	3140.5469	Relazione Finanziari	0px	0px
+home	1920	main > section:nth-of-type(7) .swiper	0	div	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progress swiper-backface-hidden	1344	368	288	3371.7656	18 Set 2026 19:15 Pr	24px	0px -24px 24px
+home	1920	main > section:nth-of-type(7) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	416	320	312	3395.7656	18 Set 2026 19:15 Pr	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(7) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	416	320	752	3395.7656	15 Set 2026 18:30 Pr	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(7) .swiper-slide	2	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible	416	320	1192	3395.7656	11 Set 2026 19:40 Pr	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(9) .swiper	0	div	swiper bg-track card-set swiper-backface-hidden swiper-initialized swiper-horizontal swiper-watch-progress	1124	421	398	4305.7656	Piano Strategico 202	24px	0px -24px
+home	1920	main > section:nth-of-type(9) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	342.6563	373	422	4329.7656	Piano Strategico 202	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(9) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	342.6563	373	788.6563	4329.7656	Progetto Polis Scopr	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(9) .swiper-slide	2	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	373	1155.3125	4329.7656	Avviso di gara per l	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(11) .swiper-slide	0	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	342.6563	369	422	5203.1719	Il nostro approccio 	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(11) .swiper-slide	1	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	342.6563	369	788.6563	5203.1719	TGPoste premia il tu	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(11) .swiper-slide	2	div	swiper-slide swiper-slide-visible swiper-slide-fully-visible	342.6563	369	1155.3125	5203.1719	Casina Poste e Parco	0px	0px 24px 0px 0px
+home	1920	main > section:nth-of-type(2) .content	0	div	content	1076	170.75	422	710.4063	Sin dall’unità della	0px	0px
+home	1920	main > section:nth-of-type(5) .timeline	0	div	timeline mt-3 mt-xl-4	1296	522	312	2223.3594	11 NOV 2026Approvazi	0px	24px 0px 0px
+home	1920	main > section:nth-of-type(4) .card	0	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	378	215.2031	331	1787.75	€ 13,1 mldRicavi tot	0px	0px 19px
+home	1920	main > section:nth-of-type(4) .card	1	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	378	215.2031	771	1787.75	€ 3,2 mldEBIT Adjust	0px	0px 19px
+home	1920	main > section:nth-of-type(4) .card	2	div	card card-icon m-auto w-100 equalizeHeightCard-moduli-it-fascia-card-icone-homepage-sito	378	215.2031	1211	1787.75	€ 2,2 mldUtile netto	0px	0px 19px
+home	1920	main > section:nth-of-type(6) .card	0	div	card	636	128	972	2911.3594	Relazione Finanziari	0px	0px
+home	1920	main > section:nth-of-type(6) .card	1	div	card	636	128	972	3063.3594	Relazione Finanziari	0px	0px

@@ -1,0 +1,130 @@
+[
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 1280,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5623,
+  "header": 0,
+  "main": 5104.2031,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   48,
+   24,
+   48,
+   24,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 638.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 598.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 376
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 550.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 750.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 850.0156
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 510.7813
+   }
+  ]
+ },
+ {
+  "nome": "investitori",
+  "url": "https://www.posteitaliane.it/it/investitori",
+  "larghezza": 1920,
+  "fermato": "ok 4 in 1 giri",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 5578.7813,
+  "header": 0,
+  "main": 5059.9844,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   48,
+   24,
+   48,
+   24,
+   72,
+   72,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-photo module-overlay",
+    "h": 470
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 638.1875
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-card position-relative",
+    "h": 546.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section section-bg section-split bg-neutral",
+    "h": 376
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 550.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section position-relative",
+    "h": 724.4063
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 850.0156
+   },
+   {
+    "tag": "section",
+    "cls": "section swiper-container swiper-fascia position-relative",
+    "h": 544.5625
+   }
+  ]
+ }
+]

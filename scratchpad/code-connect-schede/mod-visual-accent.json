@@ -1,0 +1,147 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-visual-accent",
+ "nodeId": "7127:16334",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7127-16334",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "title#18416:4": {
+   "type": "TEXT",
+   "defaultValue": "Vogliamo raggiungere la Carbon Neutrality con 20 anni di anticipo"
+  },
+  "label#18416:11": {
+   "type": "TEXT",
+   "defaultValue": "Transizione Green"
+  },
+  "link#18416:18": {
+   "type": "TEXT",
+   "defaultValue": "Scopri"
+  },
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "xs",
+   "variantOptions": [
+    "xs",
+    "sm",
+    "md",
+    "lg",
+    "xl",
+    "xxl"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "breakpoint=xs",
+  "breakpoint=sm",
+  "breakpoint=md",
+  "breakpoint=lg",
+  "breakpoint=xl",
+  "breakpoint=xxl"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "breakpoint=xs",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".module-wrap::before",
+    "type": "RECTANGLE",
+    "children": []
+   },
+   {
+    "name": "picture",
+    "type": "FRAME",
+    "children": []
+   },
+   {
+    "name": ".module-wrap > .module-heading",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "h2.heading.fw-medium",
+      "type": "TEXT",
+      "text": "Vogliamo raggiungere la Carbon Neutrality con 20 anni di anticipo",
+      "refs": {
+       "characters": "title"
+      },
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": ".box-rack",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "span.icon",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "icon-pilastri-green.svg",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "Clip path group",
+          "type": "GROUP",
+          "children": [
+           {
+            "name": "c",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "span.h4",
+      "type": "TEXT",
+      "text": "Transizione Green",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     },
+     {
+      "name": "a.stretched-link",
+      "type": "TEXT",
+      "text": "Scopri",
+      "refs": {
+       "characters": "link"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

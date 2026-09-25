@@ -1,0 +1,68 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-table-heading",
+ "nodeId": "4341:11664",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4341-11664",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "intestazione": {
+   "type": "VARIANT",
+   "defaultValue": "3col",
+   "variantOptions": [
+    "3col",
+    "4col",
+    "5col",
+    "6col"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "intestazione=3col",
+  "intestazione=4col",
+  "intestazione=5col",
+  "intestazione=6col"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "intestazione=3col",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "TEXT",
+      "text": "Titolo colonna",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "TEXT",
+      "text": "Titolo colonna",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "cell",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "title",
+      "type": "TEXT",
+      "text": "Titolo colonna",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

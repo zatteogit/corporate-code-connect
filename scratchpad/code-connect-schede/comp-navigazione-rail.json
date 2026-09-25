@@ -1,0 +1,307 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-navigazione-rail",
+ "nodeId": "8172:123265",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=8172-123265",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-headings#8172:1": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "row#12918:43": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "overflow": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "true",
+    "false"
+   ]
+  },
+  "form": {
+   "type": "VARIANT",
+   "defaultValue": "filters",
+   "variantOptions": [
+    "filters",
+    "swiper"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "overflow=false, form=filters",
+  "overflow=true, form=filters",
+  "overflow=false, form=swiper",
+  "overflow=true, form=swiper"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "overflow=false, form=filters",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-headings"
+    },
+    "children": [
+     {
+      "name": "atom-intestazione",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "separator",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "separator",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "text",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "logo",
+          "type": "FRAME",
+          "hidden": true,
+          "children": [
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "row",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "caption",
+            "type": "TEXT",
+            "text": "Caption",
+            "children": []
+           },
+           {
+            "name": "title",
+            "type": "TEXT",
+            "text": "Lorem ipsum dolet",
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "sub",
+          "type": "TEXT",
+          "text": "Eventuale sottotitolo o abstract",
+          "hidden": true,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "row"
+      },
+      "children": [
+       {
+        "name": ".atom-button — Filtri",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "label": "Filtri",
+         "icon-type": "12918:125887",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": true,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "Ultimi 12 mesi",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "2025",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "2024",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "2023",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-footer",
+ "nodeId": "4429:57031",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4429-57031",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-info#17497:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "variant": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "variant=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "variant=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "comp-footer-main",
+    "type": "INSTANCE",
+    "main": "comp-footer-main / breakpoint=lg",
+    "props": {
+     "breakpoint": "lg"
+    },
+    "refs": {
+     "visible": "has-info"
+    }
+   },
+   {
+    "name": "comp-footer-bottom",
+    "type": "INSTANCE",
+    "main": "comp-footer-bottom / breakpoint=lg",
+    "props": {
+     "link": {
+      "guid": {
+       "sessionID": -1,
+       "localID": -1
+      }
+     },
+     "logos": {
+      "guid": {
+       "sessionID": 17354,
+       "localID": 23060
+      }
+     },
+     "has-partner-badges": true,
+     "breakpoint": "lg"
+    }
+   }
+  ]
+ }
+}

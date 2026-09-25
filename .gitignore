@@ -4,7 +4,7 @@
 ._*
 .Spotlight-V100
 .Trashes
-Icon
+Icon
 ehthumbs.db
 Thumbs.db
 
@@ -49,4 +49,53 @@ work/
 # Scatti del kit e render Figma: si rigenerano, restano i rapporti
 scratchpad/kit-render/
 scratchpad/figma-render/
+# Dump grezzo della REST (256 kB, si rigenera con tools/figma/variabili.mjs)
+scratchpad/figma/variabili-locali.json
 html kit/__*.html
+
+# foto della produzione (asset di posteitaliane.it): si riscaricano da urls.txt
+scratchpad/prod-render/home-foto/*.bin
+scratchpad/prod-render/home-foto/*.jpg
+# scatti della produzione: si rifanno con prod.mjs
+scratchpad/prod-render/**/*.png
+scratchpad/prod-render/*.png
+scratchpad/prod-render/home-foto/*.webp
+scratchpad/prod-render/inv-foto/*.jpg
+scratchpad/prod-render/inv-foto/*.webp
+scratchpad/prod-render/car-foto/*.jpg
+scratchpad/prod-render/car-foto/*.webp
+scratchpad/prod-render/sos-foto/*.jpg
+scratchpad/prod-render/sos-foto/*.webp
+scratchpad/prod-render/gov-foto/*.jpg
+scratchpad/prod-render/gov-foto/*.webp
+scratchpad/prod-render/med-foto/*.jpg
+scratchpad/prod-render/med-foto/*.webp
+scratchpad/prod-render/man-foto/*.jpg
+scratchpad/prod-render/man-foto/*.webp
+scratchpad/prod-render/mgs-foto/*.jpg
+scratchpad/prod-render/mgs-foto/*.webp
+scratchpad/prod-render/cet-foto/*.jpg
+scratchpad/prod-render/cet-foto/*.webp
+scratchpad/prod-render/dbf-foto/*.jpg
+scratchpad/prod-render/dbf-foto/*.webp
+scratchpad/prod-render/cmi-foto/*.jpg
+scratchpad/prod-render/cmi-foto/*.webp
+scratchpad/prod-render/caf-foto/*.jpg
+scratchpad/prod-render/caf-foto/*.webp
+scratchpad/prod-render/eve-foto/*.jpg
+scratchpad/prod-render/eve-foto/*.webp
+scratchpad/prod-render/pre-foto/*.jpg
+scratchpad/prod-render/pre-foto/*.webp
+scratchpad/prod-render/bil-foto/*.jpg
+scratchpad/prod-render/bil-foto/*.webp
+scratchpad/prod-render/tdm-foto/*.jpg
+scratchpad/prod-render/tdm-foto/*.webp
+scratchpad/prod-render/sto-foto/*.jpg
+scratchpad/prod-render/sto-foto/*.png
+scratchpad/prod-render/sto-foto/*.src
+scratchpad/prod-render/pol-foto/*.jpg
+scratchpad/prod-render/pol-foto/*.png
+scratchpad/prod-render/pol-foto/*.src
+scratchpad/prod-render/cas-foto/*.jpg
+scratchpad/prod-render/cas-foto/*.png
+scratchpad/prod-render/cas-foto/*.src

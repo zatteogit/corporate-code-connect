@@ -1,0 +1,196 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-navigazione-pager",
+ "nodeId": "7868:153607",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7868-153607",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-arrows#4423:68": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "row#12918:46": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "type=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "type=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "col",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "row",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-arrows"
+        },
+        "children": [
+         {
+          "name": ".atom-button — indietro",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=secondary, size=sm, state=disabled, icon-only=true",
+          "props": {
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "show-label": true,
+           "has-leading-icon": true,
+           "icon-type": "12918:125961",
+           "type": "secondary",
+           "size": "sm",
+           "state": "disabled",
+           "icon-only": "true"
+          }
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "row",
+          "type": "SLOT",
+          "refs": {
+           "slotContentId": "row"
+          },
+          "children": [
+           {
+            "name": ".atom-button — 1",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=primary, size=sm, state=default, icon-only=text",
+            "props": {
+             "has-trailing-icon": false,
+             "icon-type": "12918:123343",
+             "show-label": true,
+             "has-leading-icon": true,
+             "label": "1",
+             "type": "primary",
+             "size": "sm",
+             "state": "default",
+             "icon-only": "text"
+            }
+           },
+           {
+            "name": ".atom-button — 2",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
+            "props": {
+             "show-label": true,
+             "has-leading-icon": true,
+             "has-trailing-icon": false,
+             "icon-type": "12918:123343",
+             "label": "2",
+             "type": "tertiary",
+             "size": "sm",
+             "state": "default",
+             "icon-only": "text"
+            }
+           },
+           {
+            "name": ".atom-button — 3",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
+            "props": {
+             "show-label": true,
+             "has-leading-icon": true,
+             "has-trailing-icon": false,
+             "icon-type": "12918:123343",
+             "label": "3",
+             "type": "tertiary",
+             "size": "sm",
+             "state": "default",
+             "icon-only": "text"
+            }
+           },
+           {
+            "name": ".atom-button — ...",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
+            "props": {
+             "show-label": true,
+             "has-leading-icon": true,
+             "has-trailing-icon": false,
+             "icon-type": "12918:123343",
+             "label": "...",
+             "type": "tertiary",
+             "size": "sm",
+             "state": "default",
+             "icon-only": "text"
+            }
+           },
+           {
+            "name": ".atom-button — 51",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=text",
+            "props": {
+             "show-label": true,
+             "has-leading-icon": true,
+             "has-trailing-icon": false,
+             "icon-type": "12918:123343",
+             "label": "51",
+             "type": "tertiary",
+             "size": "sm",
+             "state": "default",
+             "icon-only": "text"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-arrows"
+        },
+        "children": [
+         {
+          "name": ".atom-button — avanti",
+          "type": "INSTANCE",
+          "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=true",
+          "props": {
+           "show-label": true,
+           "has-leading-icon": true,
+           "label": "Button label",
+           "has-trailing-icon": false,
+           "icon-type": "12918:123343",
+           "type": "secondary",
+           "size": "sm",
+           "state": "default",
+           "icon-only": "true"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

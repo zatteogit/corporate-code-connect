@@ -1,0 +1,127 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	375	light	0	.section-bg.bg-neutral .row > *	0	col-12	375	60.4063	0	589	
+index	375	light	0	.section-bg.bg-neutral .row > *	1	col-12	375	56.4531	0	673.4063	
+index	375	light	0	.section-bg.bg-neutral .row > *	2	col-12 offset-xl-1 col-xl-10	375	315.2031	0	753.8594	
+index	375	light	0	.section-bg.bg-neutral .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	375	231.2031	0	729.8594	
+index	375	light	0	.section-bg.bg-neutral .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	351	183.2031	12	753.8594	
+index	375	light	0	.section-bg.bg-neutral .swiper-slide	1	swiper-slide swiper-slide-next	351	183.2031	387	753.8594	
+index	375	light	0	.section-bg.bg-neutral .swiper-slide	2	swiper-slide	351	183.2031	762	753.8594	
+index	375	light	0	.section-bg.bg-neutral .swiper-slide	3	swiper-slide	351	183.2031	1137	753.8594	
+index	375	light	0	.section-bg.bg-neutral .swiper-slide	4	swiper-slide	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .swiper-slide	5	swiper-slide	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .content-heading	0	content-heading separator text-center	351	60.4063	12	589	
+index	375	light	0	.section-bg.bg-neutral .swiper-action	0	swiper-action d-flex justify-content-center	351	38	12	1031.0625	
+index	375	light	0	.section-bg.bg-neutral .swiper-action	1	swiper-action d-flex justify-content-end gap-2	351	38	12	969.0625	
+index	375	light	0	.section-bg.bg-neutral .swiper-action	2	swiper-action d-flex justify-content-center	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .swiper-action	3	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .swiper-action	4	swiper-action d-flex justify-content-center	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .swiper-action	5	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	375	light	0	.section-bg.bg-neutral .keybtn-wrap							nessun elemento
+index	744	light	0	.section-bg.bg-neutral .row > *	0	col-12	540	60.4063	102	552.5938	
+index	744	light	0	.section-bg.bg-neutral .row > *	1	col-12	540	56.4531	102	637	
+index	744	light	0	.section-bg.bg-neutral .row > *	2	col-12 offset-xl-1 col-xl-10	540	311.2031	102	717.4531	
+index	744	light	0	.section-bg.bg-neutral .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	564	231.2031	90	693.4531	
+index	744	light	0	.section-bg.bg-neutral .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	516	183.2031	114	717.4531	
+index	744	light	0	.section-bg.bg-neutral .swiper-slide	1	swiper-slide swiper-slide-next	516	183.2031	654	717.4531	
+index	744	light	0	.section-bg.bg-neutral .swiper-slide	2	swiper-slide	516	183.2031	1194	717.4531	
+index	744	light	0	.section-bg.bg-neutral .swiper-slide	3	swiper-slide	516	183.2031	1734	717.4531	
+index	744	light	0	.section-bg.bg-neutral .swiper-slide	4	swiper-slide	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .swiper-slide	5	swiper-slide	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .content-heading	0	content-heading separator text-center	516	60.4063	114	552.5938	
+index	744	light	0	.section-bg.bg-neutral .swiper-action	0	swiper-action d-flex justify-content-center	516	38	114	990.6563	
+index	744	light	0	.section-bg.bg-neutral .swiper-action	1	swiper-action d-flex justify-content-end gap-2	516	38	114	928.6563	
+index	744	light	0	.section-bg.bg-neutral .swiper-action	2	swiper-action d-flex justify-content-center	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .swiper-action	3	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .swiper-action	4	swiper-action d-flex justify-content-center	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .swiper-action	5	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	744	light	0	.section-bg.bg-neutral .keybtn-wrap							nessun elemento
+index	834	light	0	.section-bg.bg-neutral .row > *	0	col-12	720	60.4063	57	626	
+index	834	light	0	.section-bg.bg-neutral .row > *	1	col-12	720	60.3594	57	710.4063	
+index	834	light	0	.section-bg.bg-neutral .row > *	2	col-12 offset-xl-1 col-xl-10	720	249.2031	57	794.7656	
+index	834	light	0	.section-bg.bg-neutral .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	744	231.2031	45	770.7656	
+index	834	light	0	.section-bg.bg-neutral .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	336	183.2031	69	794.7656	
+index	834	light	0	.section-bg.bg-neutral .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	336	183.2031	429	794.7656	
+index	834	light	0	.section-bg.bg-neutral .swiper-slide	2	swiper-slide	336	183.2031	789	794.7656	
+index	834	light	0	.section-bg.bg-neutral .swiper-slide	3	swiper-slide	336	183.2031	1149	794.7656	
+index	834	light	0	.section-bg.bg-neutral .swiper-slide	4	swiper-slide	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .swiper-slide	5	swiper-slide	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .content-heading	0	content-heading separator text-center	696	60.4063	69	626	
+index	834	light	0	.section-bg.bg-neutral .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	69	1005.9688	
+index	834	light	0	.section-bg.bg-neutral .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	681	1005.9688	
+index	834	light	0	.section-bg.bg-neutral .swiper-action	2	swiper-action d-flex justify-content-center	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .swiper-action	3	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .swiper-action	4	swiper-action d-flex justify-content-center	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .swiper-action	5	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	834	light	0	.section-bg.bg-neutral .keybtn-wrap							nessun elemento
+index	1024	light	0	.section-bg.bg-neutral .row > *	0	col-12	960	60.4063	32	626	
+index	1024	light	0	.section-bg.bg-neutral .row > *	1	col-12	960	60.3594	32	710.4063	
+index	1024	light	0	.section-bg.bg-neutral .row > *	2	col-12 offset-xl-1 col-xl-10	960	249.2031	32	794.7656	
+index	1024	light	0	.section-bg.bg-neutral .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	984	231.2031	20	770.7656	
+index	1024	light	0	.section-bg.bg-neutral .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	296	183.2031	44	794.7656	
+index	1024	light	0	.section-bg.bg-neutral .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	296	183.2031	364	794.7656	
+index	1024	light	0	.section-bg.bg-neutral .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	296	183.2031	684	794.7656	
+index	1024	light	0	.section-bg.bg-neutral .swiper-slide	3	swiper-slide	296	183.2031	1004	794.7656	
+index	1024	light	0	.section-bg.bg-neutral .swiper-slide	4	swiper-slide	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .swiper-slide	5	swiper-slide	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .content-heading	0	content-heading separator text-center	936	60.4063	44	626	
+index	1024	light	0	.section-bg.bg-neutral .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	44	1005.9688	
+index	1024	light	0	.section-bg.bg-neutral .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	896	1005.9688	
+index	1024	light	0	.section-bg.bg-neutral .swiper-action	2	swiper-action d-flex justify-content-center	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .swiper-action	3	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .swiper-action	4	swiper-action d-flex justify-content-center	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .swiper-action	5	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	1024	light	0	.section-bg.bg-neutral .keybtn-wrap							nessun elemento
+index	1280	light	0	.section-bg.bg-neutral .row > *	0	col-12	1140	60.4063	70	626	
+index	1280	light	0	.section-bg.bg-neutral .row > *	1	col-12	1140	60.3594	70	710.4063	
+index	1280	light	0	.section-bg.bg-neutral .row > *	2	col-12 offset-xl-1 col-xl-10	950	317.2031	165	794.7656	
+index	1280	light	0	.section-bg.bg-neutral .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	974	255.2031	153	794.7656	
+index	1280	light	0	.section-bg.bg-neutral .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	292.6563	207.2031	177	818.7656	
+index	1280	light	0	.section-bg.bg-neutral .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	292.6563	207.2031	493.6563	818.7656	
+index	1280	light	0	.section-bg.bg-neutral .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	292.6563	207.2031	810.3125	818.7656	
+index	1280	light	0	.section-bg.bg-neutral .swiper-slide	3	swiper-slide	292.6563	207.2031	1126.9688	818.7656	
+index	1280	light	0	.section-bg.bg-neutral .swiper-slide	4	swiper-slide	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .swiper-slide	5	swiper-slide	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .content-heading	0	content-heading separator text-center	1116	60.4063	82	626	
+index	1280	light	0	.section-bg.bg-neutral .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	177	1073.9688	
+index	1280	light	0	.section-bg.bg-neutral .swiper-action	1	swiper-action d-flex justify-content-end gap-2	84	38	1019	1073.9688	
+index	1280	light	0	.section-bg.bg-neutral .swiper-action	2	swiper-action d-flex justify-content-center	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .swiper-action	3	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .swiper-action	4	swiper-action d-flex justify-content-center	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .swiper-action	5	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	1280	light	0	.section-bg.bg-neutral .keybtn-wrap							nessun elemento
+index	1920	light	0	.section-bg.bg-neutral .row > *	0	col-12	1320	60.4063	300	626	
+index	1920	light	0	.section-bg.bg-neutral .row > *	1	col-12	1320	60.3594	300	710.4063	
+index	1920	light	0	.section-bg.bg-neutral .row > *	2	col-12 offset-xl-1 col-xl-10	1100	317.2031	410	794.7656	
+index	1920	light	0	.section-bg.bg-neutral .swiper	0	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	1124	255.2031	398	794.7656	
+index	1920	light	0	.section-bg.bg-neutral .swiper	1	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .swiper	2	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .swiper	3	swiper bg-track card-set swiper-initialized swiper-horizontal swiper-watch-progr	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .swiper-slide	0	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-active	251	207.2031	422	818.7656	
+index	1920	light	0	.section-bg.bg-neutral .swiper-slide	1	swiper-slide swiper-slide-visible swiper-slide-fully-visible swiper-slide-next	251	207.2031	697	818.7656	
+index	1920	light	0	.section-bg.bg-neutral .swiper-slide	2	swiper-slide swiper-slide-visible swiper-slide-fully-visible	251	207.2031	972	818.7656	
+index	1920	light	0	.section-bg.bg-neutral .swiper-slide	3	swiper-slide swiper-slide-visible swiper-slide-fully-visible	251	207.2031	1247	818.7656	
+index	1920	light	0	.section-bg.bg-neutral .swiper-slide	4	swiper-slide	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .swiper-slide	5	swiper-slide	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .content-heading	0	content-heading separator text-center	1296	60.4063	312	626	
+index	1920	light	0	.section-bg.bg-neutral .swiper-action	0	swiper-action d-flex justify-content-center	164.9219	38	877.5313	1073.9688	
+index	1920	light	0	.section-bg.bg-neutral .swiper-action	1	swiper-action d-flex justify-content-end gap-2	0	38	1042.4531	1073.9688	
+index	1920	light	0	.section-bg.bg-neutral .swiper-action	2	swiper-action d-flex justify-content-center	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .swiper-action	3	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .swiper-action	4	swiper-action d-flex justify-content-center	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .swiper-action	5	swiper-action d-flex justify-content-end gap-2	0	0	0	0	
+index	1920	light	0	.section-bg.bg-neutral .keybtn-wrap							nessun elemento

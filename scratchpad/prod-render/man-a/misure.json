@@ -1,0 +1,70 @@
+[
+ {
+  "nome": "manager-indice",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4249.5313,
+  "header": 0,
+  "main": 3507.5938,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 81.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 346
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2984
+   }
+  ]
+ },
+ {
+  "nome": "manager-indice",
+  "url": "https://www.posteitaliane.it/it/azienda/chi-siamo/i-nostri-manager",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 4102.3906,
+  "header": 0,
+  "main": 3559.5938,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   24,
+   72
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 169.5938
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 342
+   },
+   {
+    "tag": "section",
+    "cls": "section",
+    "h": 2952
+   }
+  ]
+ }
+]

@@ -1,0 +1,210 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "comp-footer-main",
+ "nodeId": "2641:2322",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2641-2322",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "xs",
+   "variantOptions": [
+    "xs",
+    "md",
+    "lg",
+    "xxl"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "breakpoint=xs",
+  "breakpoint=md",
+  "breakpoint=lg",
+  "breakpoint=xxl"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "breakpoint=xs",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "container",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "row",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "col",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "footer-media-area",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "Poste Italiane",
+              "type": "INSTANCE",
+              "main": "Poste Italiane / Type=transparent bg",
+              "props": {
+               "Type": "transparent bg"
+              }
+             }
+            ]
+           },
+           {
+            "name": "row",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "wrap",
+              "type": "FRAME",
+              "children": [
+               {
+                "name": "Shape",
+                "type": "VECTOR"
+               }
+              ]
+             },
+             {
+              "name": "wrap",
+              "type": "FRAME",
+              "children": [
+               {
+                "name": "Union",
+                "type": "BOOLEAN_OPERATION"
+               }
+              ]
+             },
+             {
+              "name": "wrap",
+              "type": "FRAME",
+              "children": [
+               {
+                "name": "Shape",
+                "type": "VECTOR"
+               }
+              ]
+             },
+             {
+              "name": "wrap",
+              "type": "FRAME",
+              "children": [
+               {
+                "name": "Shape",
+                "type": "BOOLEAN_OPERATION"
+               }
+              ]
+             },
+             {
+              "name": "wrap",
+              "type": "FRAME",
+              "children": [
+               {
+                "name": "Shape",
+                "type": "VECTOR"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "col",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "row",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "Informazioni societarie",
+              "type": "TEXT",
+              "text": "Informazioni societarie",
+              "children": []
+             },
+             {
+              "name": "Poste Italiane S.p.A.",
+              "type": "TEXT",
+              "text": "Poste Italiane S.p.A.",
+              "children": []
+             },
+             {
+              "name": "Capitale Sociale: 1.306.110.000 euro i.v.",
+              "type": "TEXT",
+              "text": "Capitale Sociale: 1.306.110.000 euro i.v.",
+              "children": []
+             },
+             {
+              "name": "Codice Fiscale e Registro Imprese Roma 97103880585",
+              "type": "TEXT",
+              "text": "Codice Fiscale e Registro Imprese Roma 97103880585",
+              "children": []
+             },
+             {
+              "name": "N. Iscrizione al REA 842633",
+              "type": "TEXT",
+              "text": "N. Iscrizione al REA 842633",
+              "children": []
+             },
+             {
+              "name": "Partita IVA 01114601006",
+              "type": "TEXT",
+              "text": "Partita IVA 01114601006",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "col",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "row",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "Sede legale",
+              "type": "TEXT",
+              "text": "Sede legale",
+              "children": []
+             },
+             {
+              "name": "Viale Europa, 190 - 00144 Roma",
+              "type": "TEXT",
+              "text": "Viale Europa, 190 - 00144 Roma",
+              "children": []
+             },
+             {
+              "name": "Tel. +39 06 5958.1",
+              "type": "TEXT",
+              "text": "Tel. +39 06 5958.1",
+              "children": []
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+[
+ {
+  "nome": "cerca",
+  "url": "https://www.posteitaliane.it/it/cerca-nel-sito",
+  "larghezza": 375,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1069.7344,
+  "header": 0,
+  "main": 268.4063,
+  "footer": 673.3281,
+  "container": 375,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 76.4063
+   },
+   {
+    "tag": "cerca-globale-widget",
+    "cls": "",
+    "h": 128
+   }
+  ]
+ },
+ {
+  "nome": "cerca",
+  "url": "https://www.posteitaliane.it/it/cerca-nel-sito",
+  "larghezza": 744,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1270.1406,
+  "header": 0,
+  "main": 519.4063,
+  "footer": 622.7344,
+  "container": 540,
+  "stacchi": [
+   32
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 76.4063
+   },
+   {
+    "tag": "cerca-globale-widget",
+    "cls": "",
+    "h": 379
+   }
+  ]
+ },
+ {
+  "nome": "cerca",
+  "url": "https://www.posteitaliane.it/it/cerca-nel-sito",
+  "larghezza": 834,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1282.5313,
+  "header": 0,
+  "main": 540.5938,
+  "footer": 585.9375,
+  "container": 720,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 81.5938
+   },
+   {
+    "tag": "cerca-globale-widget",
+    "cls": "",
+    "h": 379
+   }
+  ]
+ },
+ {
+  "nome": "cerca",
+  "url": "https://www.posteitaliane.it/it/cerca-nel-sito",
+  "larghezza": 1024,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 1115.3906,
+  "header": 0,
+  "main": 572.5938,
+  "footer": 386.7969,
+  "container": 960,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 113.5938
+   },
+   {
+    "tag": "cerca-globale-widget",
+    "cls": "",
+    "h": 379
+   }
+  ]
+ },
+ {
+  "nome": "cerca",
+  "url": "https://www.posteitaliane.it/it/cerca-nel-sito",
+  "larghezza": 1280,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 909.3906,
+  "header": 0,
+  "main": 390.5938,
+  "footer": 362.7969,
+  "container": 1140,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 113.5938
+   },
+   {
+    "tag": "cerca-globale-widget",
+    "cls": "",
+    "h": 197
+   }
+  ]
+ },
+ {
+  "nome": "cerca",
+  "url": "https://www.posteitaliane.it/it/cerca-nel-sito",
+  "larghezza": 1920,
+  "fermato": "nessun carosello",
+  "bannerTolti": 1,
+  "immaginiAZero": 0,
+  "doc": 909.3906,
+  "header": 0,
+  "main": 390.5938,
+  "footer": 362.7969,
+  "container": 1320,
+  "stacchi": [
+   48
+  ],
+  "fasce": [
+   {
+    "tag": "section",
+    "cls": "section section-module module-intro concept-boxed mode-minimal",
+    "h": 113.5938
+   },
+   {
+    "tag": "cerca-globale-widget",
+    "cls": "",
+    "h": 197
+   }
+  ]
+ }
+]

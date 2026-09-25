@@ -1,32 +1,30 @@
 // url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4429-56851
-// source=html kit/docs/ui-accordion.shtml
+// source=html kit/docs/includes/code/code-html-ui-accordion.html (vetrina: docs/ui-accordion.shtml; nessuna pagina del kit lo usa)
 // component=mod-accordion
+//
+// Il contenitore `.accordion` del kit; gli `.accordion-item` sono il contenuto dello slot
+// `section` (istanze di `.atom-accordion-element`, una per voce: `status=open` è la voce con
+// `.accordion-button` senza `collapsed` e il pannello `collapse show`). Ogni voce esce dal template di
+// `.atom-accordion-element` (atom-accordion-element.figma.ts), che scrive `data-bs-parent="#accordionExample"`.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
+// `Property 1` ha un'opzione sola (`Default`): nessuna classe da scrivere.
+// La riga con `comp-intestazione-fascia` sopra le voci è nascosta nel componente e nessuna
+// proprietà la accende; la vetrina del kit non ha intestazione: non entra nel markup.
+
+// SLOT `section`: le voci dell'accordion, una per una (lo slot interpolato intero usciva come JSX).
+const slot = instance.getSlot('section')
+const items = slot
+  ? slot.connectedInstances.map((v) => figma.code`
+  ${v.executeTemplate().example}`.sections).flat()
+  : ''
+
 export default {
   example: figma.code`
-    <div className="mod-accordion">
-      <div className="accordion" id="accordionExample">
-        <div className="accordion-item">
-          <h2 className="accordion-header" id="headingOne">
-            <button className="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-              Accordion Item #1
-            </button>
-          </h2>
-          <div id="collapseOne" className="accordion-collapse collapse show" aria-labelledby="headingOne">
-            <div className="accordion-body">
-              Contenuto dell'accordion item #1
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  `,
-  imports: ['import "bootstrap/dist/css/bootstrap.min.css"'],
+<div class="accordion" id="accordionExample">${items}
+</div>`,
   id: 'mod-accordion',
-  metadata: {
-    nestable: true,
-  },
+  metadata: { nestable: false },
 }

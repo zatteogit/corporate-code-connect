@@ -1,0 +1,37 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-comunicati	375	light	0	.col-xl-10	0	col-12 offset-xl-1 col-xl-10	375	2387.1875	0	236.4063	
+foglia-comunicati	375	light	0	.col-xl-10	1	col-12 offset-xl-1 col-xl-10	375	457.8438	0	3634.9375	
+foglia-comunicati	375	light	0	.col-xl-10	2	col-12 offset-xl-1 col-xl-10	375	1381.5781	0	4092.7813	
+foglia-comunicati	375	light	0	.figure-table	0	figure-table figure-table-bordered	351	963.3438	12	2623.5938	
+foglia-comunicati	375	light	0	.col-xl-10 > section.section	0	section	351	2355.1875	12	236.4063	
+foglia-comunicati	375	light	0	.col-xl-10 > section.section	1	section	351	425.8438	12	3634.9375	
+foglia-comunicati	375	light	0	.col-xl-10 > section.section	2	section	351	1349.5781	12	4092.7813	
+foglia-comunicati	375	light	0	.content-heading.separator	0	content-heading separator	351	259.625	12	236.4063	
+foglia-comunicati	375	light	0	.content-heading.separator	1	content-heading separator text-center	351	120.8125	12	5538.3594	
+foglia-comunicati	375	light	0	.content-heading:not(.separator)	0	content-heading	351	41.5938	12	3634.9375	
+foglia-comunicati	375	light	0	.figure-description	0	figure-description	351	81	12	2678.375	
+foglia-comunicati	375	light	0	.table-wrap	0	table-wrap table-responsive table-overflow-end	351	529	12	2775.375	
+foglia-comunicati	1024	light	0	.col-xl-10	0	col-12 offset-xl-1 col-xl-10	960	1257.6875	32	325.5938	
+foglia-comunicati	1024	light	0	.col-xl-10	1	col-12 offset-xl-1 col-xl-10	960	273.0469	32	2187.1094	
+foglia-comunicati	1024	light	0	.col-xl-10	2	col-12 offset-xl-1 col-xl-10	960	971.9844	32	2460.1563	
+foglia-comunicati	1024	light	0	.figure-table	0	figure-table figure-table-bordered	936	539.8281	44	1583.2813	
+foglia-comunicati	1024	light	0	.col-xl-10 > section.section	0	section	936	1209.6875	44	325.5938	
+foglia-comunicati	1024	light	0	.col-xl-10 > section.section	1	section	936	225.0469	44	2187.1094	
+foglia-comunicati	1024	light	0	.col-xl-10 > section.section	2	section	936	923.9844	44	2460.1563	
+foglia-comunicati	1024	light	0	.content-heading.separator	0	content-heading separator	936	146.8125	44	325.5938	
+foglia-comunicati	1024	light	0	.content-heading.separator	1	content-heading separator text-center	936	84.4063	44	3528.1406	
+foglia-comunicati	1024	light	0	.content-heading:not(.separator)	0	content-heading	936	20.7969	44	2187.1094	
+foglia-comunicati	1024	light	0	.figure-description	0	figure-description	936	27	44	1614.6719	
+foglia-comunicati	1024	light	0	.table-wrap	0	table-wrap table-responsive	936	313	44	1657.6719	
+foglia-comunicati	1920	light	0	.col-xl-10	0	col-12 offset-xl-1 col-xl-10	1100	1232.5	410	325.5938	
+foglia-comunicati	1920	light	0	.col-xl-10	1	col-12 offset-xl-1 col-xl-10	1100	273.0469	410	2140.2344	
+foglia-comunicati	1920	light	0	.col-xl-10	2	col-12 offset-xl-1 col-xl-10	1100	971.9844	410	2413.2813	
+foglia-comunicati	1920	light	0	.figure-table	0	figure-table figure-table-bordered	1296	518.1406	312	1558.0938	
+foglia-comunicati	1920	light	0	.col-xl-10 > section.section	0	section	1076	1184.5	422	325.5938	
+foglia-comunicati	1920	light	0	.col-xl-10 > section.section	1	section	1076	225.0469	422	2140.2344	
+foglia-comunicati	1920	light	0	.col-xl-10 > section.section	2	section	1076	923.9844	422	2413.2813	
+foglia-comunicati	1920	light	0	.content-heading.separator	0	content-heading separator	1076	146.8125	422	325.5938	
+foglia-comunicati	1920	light	0	.content-heading.separator	1	content-heading separator text-center	1296	84.4063	312	3481.2656	
+foglia-comunicati	1920	light	0	.content-heading:not(.separator)	0	content-heading	1076	20.7969	422	2140.2344	
+foglia-comunicati	1920	light	0	.figure-description	0	figure-description	1296	27	312	1589.4844	
+foglia-comunicati	1920	light	0	.table-wrap	0	table-wrap table-responsive	1296	313	312	1632.4844	

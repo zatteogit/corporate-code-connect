@@ -1,0 +1,23 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	display	padding	margin	font-size	line-height
+home	834	main > section:nth-of-type(2) *	0	div	section-wrap	834	321.5313	0	602	Chi siamoSin dall’unità della nostra Naz	block	0px	0px	16px	24px
+home	834	main > section:nth-of-type(2) *	1	div	container	720	321.5313	57	602	Chi siamoSin dall’unità della nostra Naz	block	0px 12px	0px 57px	16px	24px
+home	834	main > section:nth-of-type(2) *	2	div	row g-4	720	321.5313	57	602	Chi siamoSin dall’unità della nostra Naz	flex	0px	-24px -12px 0px	16px	24px
+home	834	main > section:nth-of-type(2) *	3	div	col-12 col-lg-10 offset-lg-1	720	60.4063	57	626	Chi siamo	block	0px 12px	24px 0px 0px	16px	24px
+home	834	main > section:nth-of-type(2) *	4	div	content-heading separator text-center	696	60.4063	69	626	Chi siamo	block	24px 0px 0px	0px	16px	24px
+home	834	main > section:nth-of-type(2) *	5	h2	heading fw-medium	696	36.4063	69	650	Chi siamo	block	0px	0px	28px	36.4px
+home	834	main > section:nth-of-type(2) *	6	div	col-12 col-lg-10 offset-lg-1	720	213.125	57	710.4063	Sin dall’unità della nostra Nazione, la 	block	0px 12px	24px 0px 0px	16px	24px
+home	834	main > section:nth-of-type(2) *	7	div	content	696	213.125	69	710.4063	Sin dall’unità della nostra Nazione, la 	block	0px	0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	8	p		696	151.125	69	710.4063	Sin dall’unità della nostra Nazione, la 	block	0px	0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	9	br		0	21	684.4688	762.7813		inline	0px	0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	10	div	collapse	0	0	0	0	Quotata alla Borsa di Milano dal 2015, P	none	0px	0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	11	p		0	0	0	0	Quotata alla Borsa di Milano dal 2015, P	block	0px	24px 0px 0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	12	p		0	0	0	0	Da maggio 2023 Silvia Maria Rovere è Pre	block	0px	24px 0px 0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	13	p		0	0	0	0	Poste Italiane è tra le più grandi reti 	block	0px	24px 0px 0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	14	p		0	0	0	0	É parte integrante del sistema economico	block	0px	24px 0px 0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	15	div	d-block btn-container mt-3 mt-lg-4 text-center	696	46	69	877.5313	mostra tutto mostra tutto	block	0px	16px 0px 0px	18px	25.2px
+home	834	main > section:nth-of-type(2) *	16	button	btn btn-icon btn-link collapsed	147.8906	46	343.0469	877.5313	mostra tutto mostra tutto	inline-flex	6px 0px	0px	20px	30px
+home	834	main > section:nth-of-type(2) *	17	span	icon	24	24	343.0469	888.5313	mostra tutto	block	0px	0px	20px	30px
+home	834	main > section:nth-of-type(2) *	18	svg	[object SVGAnimatedString]	24	24	343.0469	888.5313	mostra tutto	inline	0px	0px	20px	30px
+home	834	main > section:nth-of-type(2) *	19	title	[object SVGAnimatedString]	0	0	0	0	mostra tutto	inline	0px	0px	20px	30px
+home	834	main > section:nth-of-type(2) *	20	use	[object SVGAnimatedString]	11.2125	6.6885	349.0469	897.5313		inline	0px	0px	20px	30px
+home	834	main > section:nth-of-type(2) *	21	span	label-show-more	119.8906	30	371.0469	885.5313	mostra tutto	block	0px	0px	20px	30px

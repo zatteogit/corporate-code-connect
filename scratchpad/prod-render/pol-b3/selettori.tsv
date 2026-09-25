@@ -1,0 +1,61 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding-top	padding-bottom	margin-top	margin-bottom	line-height	font-size
+polis	375	main > section:nth-of-type(3) .card:first-child *	0	div	picture-wrap	351	197.5625	12	880.8438		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	1	picture		350.9688	20	12	967.9844		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	2	source		0	20	12	967.9844		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	3	source		0	20	12	967.9844		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	4	source		0	20	12	967.9844		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	5	source		0	20	12	967.9844		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	6	img	img-fluid	350.9688	197.5625	12	880.8438		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	7	div	card-body equalizeHeightCard-body-moduli-it-progetto-polis-fascia-cards-sportello-spazi	351	162	12	1078.4063	Sportello UnicoPer semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei gran	16px	8px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	8	div	card-wrap	319	26	28	1094.4063	Sportello Unico	0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	9	h3	card-title h4 fw-medium text-start	319	26	28	1094.4063	Sportello Unico	0px	0px	0px	16px	26px	20px
+polis	375	main > section:nth-of-type(3) .card:first-child *	10	div	card-wrap	319	96	28	1136.4063	Per semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccol	0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	11	p		319	96	28	1136.4063	Per semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccol	0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	12	div	card-footer	351	62	12	1240.4063	Scopri di più	8px	16px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	13	div	card-wrap	319	38	28	1248.4063	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	14	div	col-12	319	38	28	1248.4063	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	15	div	col-12 text-left	319	38	28	1248.4063	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	16	a	btn btn-sm btn-link btn-icon	123.9688	38	28	1248.4063	Scopri di più	6px	6px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	17	span	icon	24	24	28	1255.4063		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	18	svg	[object SVGAnimatedString]	24	24	28	1255.4063		0px	0px	0px	0px	24px	16px
+polis	375	main > section:nth-of-type(3) .card:first-child *	19	use	[object SVGAnimatedString]	15.375	14.9125	32	1260.4063		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	0	div	picture-wrap	336	189.125	69	849.125		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	1	picture		335.9844	20	69	932.0469		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	2	source		0	20	69	932.0469		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	3	source		0	20	69	932.0469		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	4	source		0	20	69	932.0469		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	5	source		0	20	69	932.0469		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	6	img	img-fluid	335.9844	189.125	69	849.125		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	7	div	card-body equalizeHeightCard-body-moduli-it-progetto-polis-fascia-cards-sportello-spazi	336	186	69	1038.25	Sportello UnicoPer semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei gran	16px	8px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	8	div	card-wrap	304	26	85	1054.25	Sportello Unico	0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	9	h3	card-title h4 fw-medium text-start	304	26	85	1054.25	Sportello Unico	0px	0px	0px	16px	26px	20px
+polis	834	main > section:nth-of-type(3) .card:first-child *	10	div	card-wrap	304	120	85	1096.25	Per semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccol	0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	11	p		304	120	85	1096.25	Per semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccol	0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	12	div	card-footer	336	62	69	1224.25	Scopri di più	8px	16px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	13	div	card-wrap	304	38	85	1232.25	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	14	div	col-12	304	38	85	1232.25	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	15	div	col-12 text-left	304	38	85	1232.25	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	16	a	btn btn-sm btn-link btn-icon	123.9688	38	85	1232.25	Scopri di più	6px	6px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	17	span	icon	24	24	85	1239.25		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	18	svg	[object SVGAnimatedString]	24	24	85	1239.25		0px	0px	0px	0px	24px	16px
+polis	834	main > section:nth-of-type(3) .card:first-child *	19	use	[object SVGAnimatedString]	15.375	14.9125	89	1244.25		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	0	div	picture-wrap	451	253.8594	177	822.75		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	1	picture		450.9844	20	177	938.0469		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	2	source		0	20	177	938.0469		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	3	source		0	20	177	938.0469		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	4	source		0	20	177	938.0469		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	5	source		0	20	177	938.0469		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	6	img	img-fluid	450.9844	253.8594	177	822.75		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	7	div	card-body equalizeHeightCard-body-moduli-it-progetto-polis-fascia-cards-sportello-spazi	451	162.1406	177	1076.6094	Sportello UnicoPer semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei gran	16px	8px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	8	div	card-wrap	419	26	193	1092.6094	Sportello Unico	0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	9	h3	card-title h4 fw-medium text-start	419	26	193	1092.6094	Sportello Unico	0px	0px	0px	16px	26px	20px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	10	div	card-wrap	419	96	193	1134.6094	Per semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccol	0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	11	p		419	96	193	1134.6094	Per semplificare la vita dei cittadini nei centri più piccoli e meno raggiungibili e assicurare le medesime opportunità tra gli abitanti dei grandi e dei piccol	0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	12	div	card-footer	451	62	177	1238.75	Scopri di più	8px	16px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	13	div	card-wrap	419	38	193	1246.75	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	14	div	col-12	419	38	193	1246.75	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	15	div	col-12 text-left	419	38	193	1246.75	Scopri di più	0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	16	a	btn btn-sm btn-link btn-icon	123.9688	38	193	1246.75	Scopri di più	6px	6px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	17	span	icon	24	24	193	1253.75		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	18	svg	[object SVGAnimatedString]	24	24	193	1253.75		0px	0px	0px	0px	24px	16px
+polis	1280	main > section:nth-of-type(3) .card:first-child *	19	use	[object SVGAnimatedString]	15.375	14.9125	197	1258.75		0px	0px	0px	0px	24px	16px

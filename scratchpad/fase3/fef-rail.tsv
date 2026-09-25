@@ -1,0 +1,61 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	font-size	line-height	margin-top	margin-bottom	errore
+foglia-educazione-finanziaria	375	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	351	206	12	589	16px	24px	0px	0px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items	0	contextual-object contextual-menu-items	351	71	12	589	16px	24px	0px	0px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items > .mb-4	0	mb-4	351	47	12	589	16px	24px	0px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items nav	0		351	0	12	660	16px	24px	0px	0px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	0	0	0	0	16px	24px	0px	0px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	0px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	3	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	4	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	5	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11 contextual-menu-item-act	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	6	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	7	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-menu-items li	8	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	0	0	0	0	16px	24px	24px	24px	
+foglia-educazione-finanziaria	375	light	0	.contextual-share	0	contextual-object contextual-share	351	127	12	668	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	280	633	44	626	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items	0	contextual-object contextual-menu-items	280	482	44	777	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items > .mb-4	0	mb-4	280	26	44	777	16px	24px	0px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items nav	0		280	408	44	827	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	280	408	44	827	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	827	16px	24px	0px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	875	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	923	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	3	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	971	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	4	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	1019	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	5	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11 contextual-menu-item-act	280	24	44	1067	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	6	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	1115	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	7	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	1163	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-menu-items li	8	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	280	24	44	1211	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1024	light	0	.contextual-share	0	contextual-object contextual-share	280	127	44	626	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	340	633	82	626	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items	0	contextual-object contextual-menu-items	340	482	82	777	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items > .mb-4	0	mb-4	340	26	82	777	16px	24px	0px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items nav	0		340	408	82	827	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	340	408	82	827	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	827	16px	24px	0px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	875	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	923	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	3	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	971	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	4	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	1019	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	5	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11 contextual-menu-item-act	340	24	82	1067	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	6	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	1115	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	7	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	1163	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-menu-items li	8	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	340	24	82	1211	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1280	light	0	.contextual-share	0	contextual-object contextual-share	340	127	82	626	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-wrap	0	contextual-wrap d-flex flex-column flex-lg-column-reverse gap-2 gap-lg-4	400	633	312	626	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items	0	contextual-object contextual-menu-items	400	482	312	777	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items > .mb-4	0	mb-4	400	26	312	777	16px	24px	0px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items nav	0		400	408	312	827	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items ul	0	collapse d-lg-block list-unstyled w-100 m-0	400	408	312	827	16px	24px	0px	0px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	0	mt-0 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	827	16px	24px	0px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	1	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	875	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	2	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	923	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	3	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	971	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	4	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	1019	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	5	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11 contextual-menu-item-act	400	24	312	1067	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	6	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	1115	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	7	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	1163	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-menu-items li	8	mt-4 mb-4 border-white border-start border-3 ps-3 fs-11	400	24	312	1211	16px	24px	24px	24px	
+foglia-educazione-finanziaria	1920	light	0	.contextual-share	0	contextual-object contextual-share	400	127	312	626	16px	24px	0px	0px	

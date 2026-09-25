@@ -1,0 +1,37 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": "mod-intro-background",
+ "nodeId": "4347:181549",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-181549",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "overlay": {
+   "type": "VARIANT",
+   "defaultValue": "dark",
+   "variantOptions": [
+    "dark"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "overlay=dark"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "overlay=dark",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".atom-intro-photo-element",
+    "type": "INSTANCE",
+    "main": ".atom-intro-photo-element / breakpoint=lg, overlay=dark",
+    "props": {
+     "has-card-overlay": false,
+     "is-carousel": false,
+     "breakpoint": "lg",
+     "overlay": "dark"
+    }
+   }
+  ]
+ }
+}

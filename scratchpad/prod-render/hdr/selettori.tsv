@@ -1,0 +1,49 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	padding	font-size	font-weight	background-color	color	display	@class
+home	375	header	0	header	sticky	375	0	0	96	I nostri siti PST 25,46€-0,59% English Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi ChiudiMenu PosteItalianePrimo livello del menù di navigazion	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	block	sticky
+home	375	.fedbar															
+home	375	.fedbar button															
+home	375	.fedbar .dropdown-toggle															
+home	375	.fedbar img															
+home	375	.fedbar .badge															
+home	375	.fedbar a															
+home	375	header .navbar	0	nav	navbar navbar-default	363	52	6	44	Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi Chiudi	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	flex	navbar navbar-default
+home	744	header	0	header	sticky	744	0	0	96	I nostri siti PST 25,46€-0,59% English Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi ChiudiMenu PosteItalianePrimo livello del menù di navigazion	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	block	sticky
+home	744	.fedbar															
+home	744	.fedbar button															
+home	744	.fedbar .dropdown-toggle															
+home	744	.fedbar img															
+home	744	.fedbar .badge															
+home	744	.fedbar a															
+home	744	header .navbar	0	nav	navbar navbar-default	528	52	108	44	Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi Chiudi	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	flex	navbar navbar-default
+home	834	header	0	header	sticky	834	0	0	108	I nostri siti PST 25,46€-0,59% English Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi ChiudiMenu PosteItalianePrimo livello del menù di navigazion	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	block	sticky
+home	834	.fedbar															
+home	834	.fedbar button															
+home	834	.fedbar .dropdown-toggle															
+home	834	.fedbar img															
+home	834	.fedbar .badge															
+home	834	.fedbar a															
+home	834	header .navbar	0	nav	navbar navbar-default	708	64	63	44	Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi Chiudi	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	flex	navbar navbar-default
+home	1024	header	0	header	sticky	1024	0	0	108	I nostri siti PST 25,46€-0,59% English Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi ChiudiMenu PosteItalianePrimo livello del menù di navigazion	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	block	sticky
+home	1024	.fedbar															
+home	1024	.fedbar button															
+home	1024	.fedbar .dropdown-toggle															
+home	1024	.fedbar img															
+home	1024	.fedbar .badge															
+home	1024	.fedbar a															
+home	1024	header .navbar	0	nav	navbar navbar-default	948	64	38	44	Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi Chiudi	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	flex	navbar navbar-default
+home	1280	header	0	header	sticky	1280	0	0	108	I nostri siti PST 25,46€-0,59% English Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi ChiudiMenu PosteItalianePrimo livello del menù di navigazion	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	block	sticky
+home	1280	.fedbar															
+home	1280	.fedbar button															
+home	1280	.fedbar .dropdown-toggle															
+home	1280	.fedbar img															
+home	1280	.fedbar .badge															
+home	1280	.fedbar a															
+home	1280	header .navbar	0	nav	navbar navbar-default	1128	64	76	44	Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi Chiudi	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	flex	navbar navbar-default
+home	1920	header	0	header	sticky	1920	0	0	108	I nostri siti PST 25,46€-0,59% English Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi ChiudiMenu PosteItalianePrimo livello del menù di navigazion	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	block	sticky
+home	1920	.fedbar															
+home	1920	.fedbar button															
+home	1920	.fedbar .dropdown-toggle															
+home	1920	.fedbar img															
+home	1920	.fedbar .badge															
+home	1920	.fedbar a															
+home	1920	header .navbar	0	nav	navbar navbar-default	1308	64	306	44	Menu Menu Chiudi Chiudi Cerca nel sito Cerca nel sito Chiudi Chiudi	0px	16px	400	rgba(0, 0, 0, 0)	rgb(26, 28, 30)	flex	navbar navbar-default

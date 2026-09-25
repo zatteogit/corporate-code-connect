@@ -1,0 +1,3 @@
+intro-s	https://www.media.poste.it/887d57be-b611-4446-9d4f-e2a49e8e0294/sm/webp/corpmoduleintrobox-s-codiceetico@2x
+intro-m	https://www.media.poste.it/887d57be-b611-4446-9d4f-e2a49e8e0294/md/webp/corpmoduleintrobox-m-codiceetico@2x
+intro-l	https://www.media.poste.it/887d57be-b611-4446-9d4f-e2a49e8e0294/lg/webp/corpmoduleintrobox-l-codiceetico@2x

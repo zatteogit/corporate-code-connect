@@ -1,0 +1,52 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	display	padding	margin	position
+home	834	main > section:nth-of-type(11) .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	696	46	69	6386.0313	Slide precendente Slide successiva	flex	0px	0px	relative
+home	834	main > section:nth-of-type(11) .swiper ~ * *	0	div	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-pagination-bullets-dynamic	80	16	377	6402.0313		block	0px	0px	absolute
+home	834	main > section:nth-of-type(11) .swiper ~ * *	1	span	swiper-pagination-bullet swiper-pagination-bullet-active swiper-pagination-bullet-active-main	8	8	413	6402.0313		inline-block	0px	0px 4px	relative
+home	834	main > section:nth-of-type(11) .swiper ~ * *	2	span	swiper-pagination-bullet swiper-pagination-bullet-active-next	5.28	5.2803	430.36	6403.3911		inline-block	0px	0px 4px	relative
+home	834	main > section:nth-of-type(11) .swiper ~ * *	3	div	swiper-action d-flex mx-auto	0	46	267.6563	6386.0313		flex	0px	0px 198.656px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	4	div	swiper-action d-flex justify-content-end gap-2 ms-auto d-lg-none	100	46	664.9688	6386.0313	Slide precendente Slide successiva	flex	0px	0px 0px 0px 198.656px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	5	div	d-flex gap-2	100	46	664.9688	6386.0313	Slide precendente Slide successiva	flex	0px	0px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	6	button	swiper-btn swiper-btn-prev btn btn-cta btn-primary-accent swiper-button-disabled	46	46	664.9688	6386.0313	Slide precendente	flex	0px	0px	relative
+home	834	main > section:nth-of-type(11) .swiper ~ * *	7	span	icon	24	24	675.9688	6397.0313	Slide precendente	block	0px	0px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	8	svg	[object SVGAnimatedString]	24	24	675.9688	6397.0313	Slide precendente	inline	0px	0px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	9	title	[object SVGAnimatedString]	0	0	0	0	Slide precendente	inline	0px	0px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	10	use	[object SVGAnimatedString]	15.375	14.9385	679.9688	6402.0313		inline	0px	0px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	11	button	swiper-btn swiper-btn-next btn btn-cta btn-primary-accent	46	46	718.9688	6386.0313	Slide successiva	flex	0px	0px	relative
+home	834	main > section:nth-of-type(11) .swiper ~ * *	12	span	icon	24	24	729.9688	6397.0313	Slide successiva	block	0px	0px	static
+home	834	main > section:nth-of-type(11) .swiper ~ * *	13	svg	[object SVGAnimatedString]	24	24	729.9688	6397.0313	Slide successiva	inline	0px	0px	static
+home	834	main > section:nth-of-type(11) > *	0	div	section-wrap	834	547.5313	0	5884.5	In evidenzaIl nostro approccio alla sostenibilità Scopri di piùTGPoste premia il tuo talentoSe hai fiuto per le notizie, questa è l’opportunità per te! Scopri d	block	0px	0px	static
+home	834	main > section:nth-of-type(9) .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	696	0	69	5540.5	Slide precendente Slide successiva	flex	0px	0px	relative
+home	744	main > section:nth-of-type(11) .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	516	70	114	6763.7656	Slide precendente Slide successiva	flex	0px	0px	relative
+home	744	main > section:nth-of-type(11) .swiper ~ * *	0	div	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-pagination-bullets-dynamic	80	16	332	6779.7656		block	0px	0px	absolute
+home	744	main > section:nth-of-type(11) .swiper ~ * *	1	span	swiper-pagination-bullet swiper-pagination-bullet-active swiper-pagination-bullet-active-main	8	8	368	6779.7656		inline-block	0px	0px 4px	relative
+home	744	main > section:nth-of-type(11) .swiper ~ * *	2	span	swiper-pagination-bullet swiper-pagination-bullet-active-next	5.28	5.2803	385.36	6781.1255		inline-block	0px	0px 4px	relative
+home	744	main > section:nth-of-type(11) .swiper ~ * *	3	span	swiper-pagination-bullet swiper-pagination-bullet-active-next-next	2.64	2.6396	402.68	6782.4458		inline-block	0px	0px 4px	relative
+home	744	main > section:nth-of-type(11) .swiper ~ * *	4	div	swiper-action d-flex mx-auto	516	0	114	6833.7656		flex	0px	0px	static
+home	744	main > section:nth-of-type(11) .swiper ~ * *	5	div	swiper-action d-flex justify-content-end gap-2 ms-auto d-lg-none	516	46	114	6763.7656	Slide precendente Slide successiva	flex	0px	0px	static
+home	744	main > section:nth-of-type(11) .swiper ~ * *	6	div	d-flex gap-2	100	46	530	6763.7656	Slide precendente Slide successiva	flex	0px	0px	static
+home	744	main > section:nth-of-type(11) .swiper ~ * *	7	button	swiper-btn swiper-btn-prev btn btn-cta btn-primary-accent swiper-button-disabled	46	46	530	6763.7656	Slide precendente	flex	0px	0px	relative
+home	744	main > section:nth-of-type(11) .swiper ~ * *	8	span	icon	24	24	541	6774.7656	Slide precendente	block	0px	0px	static
+home	744	main > section:nth-of-type(11) .swiper ~ * *	9	svg	[object SVGAnimatedString]	24	24	541	6774.7656	Slide precendente	inline	0px	0px	static
+home	744	main > section:nth-of-type(11) .swiper ~ * *	10	title	[object SVGAnimatedString]	0	0	0	0	Slide precendente	inline	0px	0px	static
+home	744	main > section:nth-of-type(11) .swiper ~ * *	11	use	[object SVGAnimatedString]	15.375	14.9385	545	6779.7656		inline	0px	0px	static
+home	744	main > section:nth-of-type(11) .swiper ~ * *	12	button	swiper-btn swiper-btn-next btn btn-cta btn-primary-accent	46	46	584	6763.7656	Slide successiva	flex	0px	0px	relative
+home	744	main > section:nth-of-type(11) .swiper ~ * *	13	span	icon	24	24	595	6774.7656	Slide successiva	block	0px	0px	static
+home	744	main > section:nth-of-type(11) > *	0	div	section-wrap	744	648.8438	0	6184.9219	In evidenzaIl nostro approccio alla sostenibilità Scopri di piùTGPoste premia il tuo talentoSe hai fiuto per le notizie, questa è l’opportunità per te! Scopri d	block	0px	0px	static
+home	744	main > section:nth-of-type(9) .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	516	70	114	5802.9219	Slide precendente Slide successiva	flex	0px	0px	relative
+home	375	main > section:nth-of-type(11) .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	351	70	12	7072.1406	Slide precendente Slide successiva	flex	0px	0px	relative
+home	375	main > section:nth-of-type(11) .swiper ~ * *	0	div	swiper-pagination swiper-pagination-bullets swiper-pagination-horizontal swiper-pagination-bullets-dynamic	80	16	147.5	7088.1406		block	0px	0px	absolute
+home	375	main > section:nth-of-type(11) .swiper ~ * *	1	span	swiper-pagination-bullet swiper-pagination-bullet-active swiper-pagination-bullet-active-main	8	8	183.5	7088.1406		inline-block	0px	0px 4px	relative
+home	375	main > section:nth-of-type(11) .swiper ~ * *	2	span	swiper-pagination-bullet swiper-pagination-bullet-active-next	5.28	5.2803	200.86	7089.5005		inline-block	0px	0px 4px	relative
+home	375	main > section:nth-of-type(11) .swiper ~ * *	3	span	swiper-pagination-bullet swiper-pagination-bullet-active-next-next	2.64	2.6396	218.18	7090.8208		inline-block	0px	0px 4px	relative
+home	375	main > section:nth-of-type(11) .swiper ~ * *	4	div	swiper-action d-flex mx-auto	351	0	12	7142.1406		flex	0px	0px	static
+home	375	main > section:nth-of-type(11) .swiper ~ * *	5	div	swiper-action d-flex justify-content-end gap-2 ms-auto d-lg-none	351	46	12	7072.1406	Slide precendente Slide successiva	flex	0px	0px	static
+home	375	main > section:nth-of-type(11) .swiper ~ * *	6	div	d-flex gap-2	100	46	263	7072.1406	Slide precendente Slide successiva	flex	0px	0px	static
+home	375	main > section:nth-of-type(11) .swiper ~ * *	7	button	swiper-btn swiper-btn-prev btn btn-cta btn-primary-accent swiper-button-disabled	46	46	263	7072.1406	Slide precendente	flex	0px	0px	relative
+home	375	main > section:nth-of-type(11) .swiper ~ * *	8	span	icon	24	24	274	7083.1406	Slide precendente	block	0px	0px	static
+home	375	main > section:nth-of-type(11) .swiper ~ * *	9	svg	[object SVGAnimatedString]	24	24	274	7083.1406	Slide precendente	inline	0px	0px	static
+home	375	main > section:nth-of-type(11) .swiper ~ * *	10	title	[object SVGAnimatedString]	0	0	0	0	Slide precendente	inline	0px	0px	static
+home	375	main > section:nth-of-type(11) .swiper ~ * *	11	use	[object SVGAnimatedString]	15.375	14.9385	278	7088.1406		inline	0px	0px	static
+home	375	main > section:nth-of-type(11) .swiper ~ * *	12	button	swiper-btn swiper-btn-next btn btn-cta btn-primary-accent	46	46	317	7072.1406	Slide successiva	flex	0px	0px	relative
+home	375	main > section:nth-of-type(11) .swiper ~ * *	13	span	icon	24	24	328	7083.1406	Slide successiva	block	0px	0px	static
+home	375	main > section:nth-of-type(11) > *	0	div	section-wrap	375	583.9688	0	6558.1719	In evidenzaIl nostro approccio alla sostenibilità Scopri di piùTGPoste premia il tuo talentoSe hai fiuto per le notizie, questa è l’opportunità per te! Scopri d	block	0px	0px	static
+home	375	main > section:nth-of-type(9) .swiper ~ *	0	div	d-flex flex-column-reverse align-content-center flex-wrap flex-md-row row-gap-4 position-relative	351	70	12	6176.1719	Slide precendente Slide successiva	flex	0px	0px	relative
