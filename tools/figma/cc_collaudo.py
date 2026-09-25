@@ -7,7 +7,8 @@ Questo script lo fa, contro scratchpad/code-connect-schede/*.json (rigenerate co
 
 Controlli, per ogni code-connect/*.figma.ts:
   1. il node-id dell'intestazione `// url=` ha una scheda, e `// component=` è il nome Figma della scheda;
-  2. ogni proprietà letta (getString/getBoolean/getEnum/getSlot/getInstanceSwap/getPropertyValue) esiste
+  2. ogni proprietà letta su `instance` (= figma.selectedInstance; le letture sulle istanze annidate
+     riguardano un altro componente e non si controllano qui) esiste
      con quel nome esatto, e il metodo corrisponde al tipo (getEnum ↔ VARIANT, getSlot ↔ SLOT, …);
   3. ogni `getEnum` mappa **tutte** le opzioni della variante;
   4. le proprietà del componente che il template non legge (avviso: si possono escludere, con un commento);
@@ -46,7 +47,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'code-connect', '*.figma.ts'))):
         errori.append(f'{nome}: // component={comp[1].strip() if comp else "?"} ma il nodo è {s["figmaName"]}')
     defs = {k.split('#')[0]: v for k, v in s['componentPropertyDefinitions'].items()}
     letti = set()
-    for metodo, prop, resto in re.findall(r"\.(get\w+)\(\s*['\"]([^'\"]+)['\"]\s*(,?[^)]*)", codice):
+    for metodo, prop, resto in re.findall(r"\binstance\.(get\w+)\(\s*['\"]([^'\"]+)['\"]\s*(,?[^)]*)", codice):
         if metodo not in METODO:
             continue
         letti.add(prop)
@@ -56,7 +57,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'code-connect', '*.figma.ts'))):
         atteso = METODO[metodo]
         if atteso and d['type'] != atteso:
             errori.append(f'{nome}: {metodo}(«{prop}») ma la proprietà è {d["type"]}')
-    for prop, corpo in re.findall(r"getEnum\(\s*['\"]([^'\"]+)['\"]\s*,\s*\{(.*?)\}\s*\)", codice, re.S):
+    for prop, corpo in re.findall(r"\binstance\.getEnum\(\s*['\"]([^'\"]+)['\"]\s*,\s*\{(.*?)\}\s*\)", codice, re.S):
         d = defs.get(prop)
         if not d or d['type'] != 'VARIANT':
             continue
