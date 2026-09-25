@@ -3352,3 +3352,18 @@ Telai del kit entro 20: 49/54. Code Connect ripubblicato (collaudo 0 errori, 0 a
 briciole, text area, main-menu-item, badge, selezione e footer allineati; tre componenti staccati dal file rimessi a
 posto; Code Connect verificato sul render (illustrazione, citazione, link). Resta solo: social del footer vettori
 (nessuna icona nella library esterna) e quattro avvisi «celle» della Foundations.
+
+### Theme ridotto ai colori con un corrispondente scuro nel kit (CODA 4.355)
+
+Theme 147 → 38. Il criterio è il DOM: `node tools/gate/tema_diff.mjs` (pagine + provini, chiaro contro
+`data-bs-theme=dark`) → `scratchpad/tema/diff.tsv`. Le altre 93 variabili sono in `Component` (nuova, un modo) o in
+`Semantic`; 16 orfane senza ancora eliminate. Rimappatura con `tools/figma/rimappa_variabili.js`, verifica REST a zero
+legami, poi cancellazione. Collaudo telai invariato (49/54 entro 20), Foundations 01 rigenerata.
+⚠ Se la library è già stata pubblicata una volta con le vecchie variabili, i file che la usano vedranno le 109
+variabili tolte come mancanti finché non accettano l'aggiornamento: la pubblicazione resta una decisione dell'utente.
+
+### Commenti del 25/09 sera (CODA 4.356)
+
+`.atom-page-item` al posto del tondo con testo del bottone; `.misc-atoms` smembrato; `.atom-visual-accent-element`
+eliminato e titolo di `mod-visual-accent` corretto; tabelle a celle generiche con slot (via le main per pagina).
+Code Connect ripubblicato, collaudo 0 errori e 0 avvisi. Risposte `FATTO-2509` sui cinque commenti.

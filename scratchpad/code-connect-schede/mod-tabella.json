@@ -102,54 +102,79 @@
          {
           "name": ".atom-table-heading",
           "type": "INSTANCE",
-          "main": ".atom-table-heading / intestazione=3col",
+          "main": ".atom-table-row",
           "props": {
-           "intestazione": "3col"
+           "cells": {
+            "guid": {
+             "sessionID": 18446,
+             "localID": 91001
+            }
+           }
           }
          },
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / col=3, striped=false",
+          "main": ".atom-table-row",
           "props": {
-           "col": "3",
-           "striped": "false"
+           "cells": {
+            "guid": {
+             "sessionID": 18446,
+             "localID": 91021
+            }
+           }
           }
          },
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / col=3, striped=false",
+          "main": ".atom-table-row",
           "props": {
-           "col": "3",
-           "striped": "false"
+           "cells": {
+            "guid": {
+             "sessionID": 18446,
+             "localID": 91041
+            }
+           }
           }
          },
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / col=3, striped=false",
+          "main": ".atom-table-row",
           "props": {
-           "col": "3",
-           "striped": "false"
+           "cells": {
+            "guid": {
+             "sessionID": 18446,
+             "localID": 91061
+            }
+           }
           }
          },
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / col=3, striped=false",
+          "main": ".atom-table-row",
           "props": {
-           "col": "3",
-           "striped": "false"
+           "cells": {
+            "guid": {
+             "sessionID": 18446,
+             "localID": 91081
+            }
+           }
           }
          },
          {
           "name": ".atom-table-row",
           "type": "INSTANCE",
-          "main": ".atom-table-row / col=3, striped=false",
+          "main": ".atom-table-row",
           "props": {
-           "col": "3",
-           "striped": "false"
+           "cells": {
+            "guid": {
+             "sessionID": 18446,
+             "localID": 91101
+            }
+           }
           }
          }
         ]

@@ -1,0 +1,47 @@
+{
+ "generata": "2026-09-25",
+ "figmaName": ".atom-page-item",
+ "nodeId": "18443:9644",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=18443-9644",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#18443:0": {
+   "type": "TEXT",
+   "defaultValue": "1"
+  },
+  "active": {
+   "type": "VARIANT",
+   "defaultValue": "true",
+   "variantOptions": [
+    "true",
+    "false"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "active=true",
+  "active=false"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "active=true",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "label",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "Label",
+      "type": "TEXT",
+      "text": "1",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

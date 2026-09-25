@@ -1343,6 +1343,32 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   solleva errori e non applica niente. Lo stile si prende per nome da `getLocalTextStylesAsync()`.
 - **Cambiare il default di una booleana va censito prima, sempre**: le istanze che ereditavano cambiano in
   silenzio. Il 25/09 le briciole hanno perso i livelli III e IV su 108 istanze, rimessi dal censimento del mattino.
+- **In `Theme` stanno solo i colori che il kit rende diversi in tema scuro** (decisione dell'utente, 25/09). Il criterio
+  è il DOM, non il CSS: `tools/gate/tema_diff.mjs` rende pagine e provini, chiaro contro `data-bs-theme=dark`, e dice
+  quali elementi cambiano colore. Il resto — colori uguali nei due temi, form, header, tab, tabelle, raggi e spessori —
+  sta in **`Component`** (un modo solo, token di componente) o in `Semantic` (ruoli). Una variabile nuova si mette in
+  `Theme` solo con l'ancora scritta nella descrizione («Kit, tema scuro: …»).
+- **Figma non sposta una variabile fra collection**: si crea la gemella, si ripuntano **tutti** i consumatori
+  (`tools/figma/rimappa_variabili.js`: fill e stroke anche per intervallo, effetti, spessori per lato, raggi; main dal
+  tier più basso, poi page, poi telai, così non nascono override inutili), si ripuntano gli alias, si **censisce in REST
+  a zero legami** e solo allora si cancella la vecchia. Il censimento REST deve scendere nei `boundVariables` annidati
+  (`individualStrokeWeights`, `rectangleCornerRadii`): letti al primo livello sembrano zero.
+- **⚠ Un `use_figma` che va in timeout non si annulla**: a differenza di un errore, continua e lascia il lavoro a metà
+  (60 s: le page dei componenti erano rimappate, il resto no). Gli script lunghi si scrivono **ripetibili** e si
+  spezzano per page o per lotti di telai.
+- **`parent.children.indexOf(nodo)` dà −1** anche quando il nodo è lì: gli oggetti dei figli non sono gli stessi
+  riferimenti. L'indice si cerca per id (`findIndex(c => c.id === nodo.id)`).
+- **Una proprietà SLOT si dichiara con default stringa vuota** (`addComponentProperty('cells', 'SLOT', '')`): con
+  `null` la validazione rifiuta e lo script si annulla.
+- **Un'istanza dentro uno slot è contenuto locale anche per la geometria**: `layoutSizingHorizontal = 'FIXED'` e
+  `setBoundVariable('width', v)` attaccano, a differenza dei figli d'istanza normali. È così che una tabella a colonne
+  non uguali si fa **senza main per pagina**: le larghezze stanno sulle celle nel telaio.
+- **La `th` di riga del kit ha due forme**: in un `tbody` normale è grigia `#F3F3F3` e 700 (come quella di colonna), in
+  `tbody.tbody-light` è bianca e 500. In Figma `th-row` e `th-row-light` di `.atom-table-cell`; Code Connect scrive
+  `tbody-light` quando vede la seconda.
+- **Il tondo col numero della paginazione non è un bottone**: è `.page-item` (`.atom-page-item`). Una forma che serve a
+  un solo componente composto non va come valore d'asse di un atomo condiviso: resta sola in una colonna della griglia e
+  eredita proprietà (l'etichetta di tutto il set) che non le stanno.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1414,7 +1440,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali del branch**: **506** in **quattro** collection — `.Primitive` 117 ·
+- **Variabili locali** (25/09, dopo la riduzione di Theme): **cinque** collection — `.Primitive` 114 ·
+  `Responsive` 218 · `Semantic` 74 · `Theme` **38** · `Component` 87. Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
@@ -1545,4 +1572,7 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo=]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |
 | `FIGMA_TOKEN=… python3 tools/figma/cc_schede.py [--extra=ID:nome]` | schede dei componenti per Code Connect (proprietà, varianti, livelli) → `scratchpad/code-connect-schede/` |
 | `python3 tools/figma/cc_collaudo.py [--severo]` | template Code Connect contro le schede: proprietà lette ⇄ dichiarate, opzioni di variante, `id` |
+| `node tools/gate/tema_diff.mjs [--larghezza=1024]` | colori di ogni elemento del kit (pagine + provini) in chiaro e con `data-bs-theme=dark` → `scratchpad/tema/diff.tsv`: l'ancora di `Theme` |
+| `tools/figma/rimappa_variabili.js` (in `use_figma`) | ripunta i legami da un insieme di variabili a un altro (MAP, ROOTS in testa): per spostare variabili fra collection |
+| `tools/figma/tabelle-migra.js` (in `use_figma`) | porta righe di tabella vecchie a `.atom-table-row` + `.atom-table-cell` conservando testi, icone, larghezze legate e padding |
 | `tools/figma/scioglimento.js`, `tools/figma/rastrello.js` (in `use_figma`) | dopo una mutazione di massa: scioglie i `HUG` congelati sui due assi, poi riscrive i testi a un segmento |

@@ -2,10 +2,9 @@
 // source=html kit/docs/includes/code/code-html-ui-paths-pagination.html (vetrina: docs/ui-paths.shtml)
 // component=comp-navigazione-pager
 //
-// La paginazione del kit: `ul.pagination` di `btn-cta btn-sm` dentro `li.page-item`. Le pagine sono i
-// `.atom-button` `icon-only=text` dello slot `row` (il tondo con testo): di ciascuno si leggono etichetta e tipo,
-// e si scrive il `li.page-item` del kit. `type=primary` è la pagina attiva (`li.active` + `span.btn-primary`),
-// le altre sono `a.btn-tertiary`. Le frecce sono due `.atom-button` `secondary` tondi (indietro disabilitata).
+// La paginazione del kit: `ul.pagination` di `btn-cta btn-sm` dentro `li.page-item`. Le pagine sono le istanze di
+// `.atom-page-item` dello slot `row`: ognuna scrive il suo `li.page-item` (la corrente `li.active` + `span.btn-primary`,
+// le altre `a.btn-tertiary`). Le frecce sono due `.atom-button` `secondary` tondi (indietro disabilitata).
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -13,28 +12,11 @@ const instance = figma.selectedInstance
 // `type` ha una sola opzione: nessuna classe.
 const type = instance.getEnum('type', { default: '' })
 const hasArrows = instance.getBoolean('has-arrows')
-// `row` (SLOT) non si interpola intero (usciva come JSX): le pagine si leggono bottone per bottone.
-const bottoni = instance.findConnectedInstances(
-  (n) => n.codeConnectId() === 'atom-button' && n.getPropertyValue('icon-only') === 'text',
-)
-const pages = bottoni
-  .map((b) => {
-    if (b.type !== 'INSTANCE') return []
-    const n = b.getString('label')
-    const attiva = b.getEnum('type', {
-      primary: true,
-      'primary-accent': false,
-      'primary-basic': false,
-      secondary: false,
-      tertiary: false,
-      link: false,
-    })
-    return (attiva
-      ? figma.code`
-    <li class="page-item active" aria-current="page"><span class="btn btn-cta btn-sm btn-primary">${n}</span></li>`
-      : figma.code`
-    <li class="page-item"><a class="btn btn-cta btn-sm btn-tertiary" href="#">${n}</a></li>`).sections
-  })
+// `row` (SLOT) non si interpola intero (usciva come JSX): le pagine si leggono istanza per istanza.
+const pages = instance
+  .findConnectedInstances((n) => n.codeConnectId() === 'atom-page-item')
+  .map((p) => (p.type === 'INSTANCE' ? figma.code`
+    ${p.executeTemplate().example}`.sections : []))
   .flat()
 
 export default {
