@@ -1,0 +1,347 @@
+{
+ "figmaName": "comp-navigazione-rail",
+ "nodeId": "8172:123265",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=8172-123265",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-headings#8172:1": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "row#12918:43": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "overflow": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "true",
+    "false"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "overflow=false",
+  "overflow=true"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "overflow=false",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-headings"
+    },
+    "children": [
+     {
+      "name": "atom-intestazione",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "separator",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "separator",
+          "type": "RECTANGLE",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": "text",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "logo",
+          "type": "FRAME",
+          "hidden": true,
+          "children": [
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "Clip path group",
+            "type": "GROUP",
+            "children": [
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             },
+             {
+              "name": "Vector",
+              "type": "VECTOR",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "row",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "caption",
+            "type": "TEXT",
+            "text": "Caption",
+            "children": []
+           },
+           {
+            "name": "title",
+            "type": "TEXT",
+            "text": "Lorem ipsum dolet",
+            "children": []
+           }
+          ]
+         },
+         {
+          "name": "sub",
+          "type": "TEXT",
+          "text": "Eventuale sottotitolo o abstract",
+          "hidden": true,
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "row"
+      },
+      "children": [
+       {
+        "name": "special-CTA-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "label": "Button label",
+         "icon-type": "12918:125905",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": true,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "pill label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "pill label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "pill label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "pill label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "pill label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": true,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        },
+        "hidden": true
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "pill label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": true,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        },
+        "hidden": true
+       },
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "pill label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": true,
+         "type": "secondary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        },
+        "hidden": true
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "figmaName": "mod-contextual",
+ "nodeId": "17406:24298",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=17406-24298",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-menu#17406:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-text#17406:3": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-share#17406:6": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "lg",
+   "variantOptions": [
+    "lg",
+    "xs"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "breakpoint=lg",
+  "breakpoint=xs"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "breakpoint=lg",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "share",
+    "type": "INSTANCE",
+    "main": ".atom-contextual-share",
+    "props": {
+     "links": {
+      "guid": {
+       "sessionID": -1,
+       "localID": -1
+      }
+     },
+     "has-caption": true
+    },
+    "refs": {
+     "visible": "has-share"
+    }
+   },
+   {
+    "name": "text",
+    "type": "INSTANCE",
+    "main": ".atom-contextual-object",
+    "refs": {
+     "visible": "has-text"
+    }
+   },
+   {
+    "name": "menu",
+    "type": "INSTANCE",
+    "main": "mod-nav-v / Property 1=Default",
+    "props": {
+     "Property 1": "Default"
+    },
+    "refs": {
+     "visible": "has-menu"
+    }
+   }
+  ]
+ }
+}

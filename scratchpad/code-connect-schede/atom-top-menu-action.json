@@ -1,0 +1,51 @@
+{
+ "figmaName": ".atom-top-menu-action",
+ "nodeId": "3717:43643",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=3717-43643",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "label#3018:0": {
+   "type": "TEXT",
+   "defaultValue": "label"
+  },
+  "state": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "hover"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "state=default",
+  "state=hover"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "state=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "item-wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "dettaglio/000a-placeholder-c",
+      "type": "INSTANCE",
+      "main": "12918:125985"
+     },
+     {
+      "name": "label",
+      "type": "TEXT",
+      "text": "label",
+      "refs": {
+       "characters": "label"
+      },
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}

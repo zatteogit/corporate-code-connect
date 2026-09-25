@@ -1,0 +1,278 @@
+{
+ "figmaName": "comp-navigazione-pager",
+ "nodeId": "7868:153607",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7868-153607",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-arrows#4423:68": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-headings#4892:17": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "row#12918:46": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "type=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "type=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "hidden": true,
+    "refs": {
+     "visible": "has-headings"
+    },
+    "children": [
+     {
+      "name": "comp-intestazione-fascia",
+      "type": "INSTANCE",
+      "main": "comp-intestazione-fascia / alignment=center, has-background=false, type=full, title-level=h2",
+      "props": {
+       "logo-type": "10309:77064",
+       "section-caption": "Caption",
+       "section-title": "Lorem ipsum dolet",
+       "has-separator": true,
+       "has-caption": true,
+       "has-sub": false,
+       "has-logo": false,
+       "has-title": true,
+       "alignment": "center",
+       "has-background": "false",
+       "type": "full",
+       "title-level": "h2"
+      }
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "col",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "row",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-arrows"
+        },
+        "children": [
+         {
+          "name": ".atom-rail-controls",
+          "type": "INSTANCE",
+          "main": ".atom-rail-controls / direction=back, active=none, overflow=false",
+          "props": {
+           "show-autoplay-control": true,
+           "direction": "back",
+           "active": "none",
+           "overflow": "false"
+          },
+          "refs": {
+           "visible": "has-arrows"
+          }
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "row",
+          "type": "SLOT",
+          "refs": {
+           "slotContentId": "row"
+          },
+          "children": [
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=primary, size=default, state=default, icon-only=false",
+            "props": {
+             "icon-type": "12918:123343",
+             "label": "1",
+             "has-trailing-icon": false,
+             "show-label": true,
+             "has-leading-icon": false,
+             "type": "primary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "label": "2",
+             "show-label": true,
+             "icon-type": "12918:123343",
+             "has-leading-icon": false,
+             "type": "tertiary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "label": "3",
+             "show-label": true,
+             "icon-type": "12918:123343",
+             "has-leading-icon": false,
+             "type": "tertiary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "label": "4",
+             "show-label": true,
+             "icon-type": "12918:123343",
+             "has-leading-icon": false,
+             "type": "tertiary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "label": "5",
+             "show-label": true,
+             "icon-type": "12918:123343",
+             "has-leading-icon": false,
+             "type": "tertiary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "label": "6",
+             "show-label": true,
+             "icon-type": "12918:123343",
+             "has-leading-icon": false,
+             "type": "tertiary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           }
+          ]
+         },
+         {
+          "name": "row",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "label": "...",
+             "show-label": true,
+             "icon-type": "12918:123343",
+             "has-leading-icon": false,
+             "type": "tertiary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           },
+           {
+            "name": ".atom-button",
+            "type": "INSTANCE",
+            "main": ".atom-button / type=tertiary, size=default, state=default, icon-only=false",
+            "props": {
+             "has-trailing-icon": false,
+             "label": "12",
+             "show-label": true,
+             "icon-type": "12918:123343",
+             "has-leading-icon": false,
+             "type": "tertiary",
+             "size": "default",
+             "state": "default",
+             "icon-only": "false"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "row",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-arrows"
+        },
+        "children": [
+         {
+          "name": ".atom-rail-controls",
+          "type": "INSTANCE",
+          "main": ".atom-rail-controls / direction=forward, active=forward, overflow=false",
+          "props": {
+           "show-autoplay-control": true,
+           "direction": "forward",
+           "active": "forward",
+           "overflow": "false"
+          },
+          "refs": {
+           "visible": "has-arrows"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

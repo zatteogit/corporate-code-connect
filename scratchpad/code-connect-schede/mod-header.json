@@ -1,0 +1,45 @@
+{
+ "figmaName": "mod-header",
+ "nodeId": "4292:50148",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4292-50148",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "state": {
+   "type": "VARIANT",
+   "defaultValue": "Default",
+   "variantOptions": [
+    "Default",
+    "Scroll"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "state=Default",
+  "state=Scroll"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "state=Default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "comp-header-barra-federata",
+    "type": "INSTANCE",
+    "main": "comp-header-barra-federata / variant=default",
+    "props": {
+     "has-sites-menu": true,
+     "has-tgposte": true,
+     "variant": "default"
+    }
+   },
+   {
+    "name": "comp-header-main",
+    "type": "INSTANCE",
+    "main": "comp-header-main / state=default",
+    "props": {
+     "state": "default"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "figmaName": ".atom-top-menu-item",
+ "nodeId": "3717:43630",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=3717-43630",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-dropdown#2905:3": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "label#2905:6": {
+   "type": "TEXT",
+   "defaultValue": "label"
+  },
+  "active": {
+   "type": "VARIANT",
+   "defaultValue": "false",
+   "variantOptions": [
+    "false",
+    "true"
+   ]
+  },
+  "state": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "hover"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "active=false, state=default",
+  "active=false, state=hover",
+  "active=true, state=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "active=false, state=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "label-wrap",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "label",
+        "type": "TEXT",
+        "text": "label",
+        "refs": {
+         "characters": "label"
+        },
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "base/007a-expand-more-m",
+      "type": "INSTANCE",
+      "main": "12918:125943",
+      "refs": {
+       "visible": "has-dropdown"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "figmaName": "comp-header-barra-federata",
+ "nodeId": "4362:186061",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186061",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-tgposte#17741:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "has-sites-menu#17741:2": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "variant": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "variant=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "variant=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "container",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "sites-menu",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-sites-menu"
+        },
+        "children": [
+         {
+          "name": "button.fedbar-object — I nostri siti",
+          "type": "INSTANCE",
+          "main": ".atom-top-menu-item / active=false, state=default",
+          "props": {
+           "label": "I nostri siti",
+           "has-dropdown": true,
+           "active": "false",
+           "state": "default"
+          }
+         }
+        ]
+       },
+       {
+        "name": "tgposte",
+        "type": "FRAME",
+        "refs": {
+         "visible": "has-tgposte"
+        },
+        "children": [
+         {
+          "name": "menu-item-wrap",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "tgposte",
+            "type": "INSTANCE",
+            "main": "10309:77064",
+            "props": {
+             "Color": "Default"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "actions",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "PST",
+          "type": "FRAME",
+          "hidden": true,
+          "children": [
+           {
+            "name": "value",
+            "type": "TEXT",
+            "text": "PST 9,12€",
+            "children": []
+           },
+           {
+            "name": ".atom-stock-pill",
+            "type": "INSTANCE",
+            "main": ".atom-stock-pill / status=positive",
+            "props": {
+             "status": "positive"
+            }
+           }
+          ]
+         },
+         {
+          "name": ".atom-top-menu-action",
+          "type": "INSTANCE",
+          "main": ".atom-top-menu-action / state=default",
+          "props": {
+           "label": "English",
+           "state": "default"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

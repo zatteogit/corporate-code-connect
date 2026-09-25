@@ -1,24 +1,72 @@
 // url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4292-50269
-// source=knowledge/core_knowledge/02-layout/footer.md
+// source=html kit/dist/includes/footer/footer-section-extra.html (senza badge: footer-section-extra-slim.html)
 // component=comp-footer-bottom
+//
+// La `section.section-footer.section-footer-extra` del kit. Il commento del kit dice che senza
+// partner si toglie il blocco dei badge e si passa alla struttura «Slim»: è `has-partner-badges`.
+// Gli slot `logos` e `link` stanno dove il kit ha i `li` dei badge e dei link legali.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
+// Il responsive lo fa il CSS (`order-lg-*`, `flex-xxl-row`, `justify-content-md-start`…).
+const breakpoint = instance.getEnum('breakpoint', { xs: '', md: '', lg: '', xxl: '' })
+const hasBadges = instance.getBoolean('has-partner-badges')
+const logos = instance.getSlot('logos')
+const link = instance.getSlot('link')
+// «Partita IVA» è un layer spento senza proprietà: non entra.
+const c = instance.findText('© Poste Italiane 2026')
+const copyright = c && c.type === 'TEXT' ? c.textContent : '© Poste Italiane 2026'
+
 export default {
-  example: figma.code`
-    <div className="footer-bottom py-3 border-top">
-      <div className="container d-flex justify-content-between">
-        <small>© Poste Italiane 2026</small>
-        <div className="legal-links">
-          <small><a href="#">Privacy</a> | <a href="#">Cookie</a></small>
+  example: figma.code`<section class="section section-footer section-footer-extra${breakpoint}">
+  <div class="section-wrap">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-12">
+          ${hasBadges ? figma.code`<div class="row my-4">
+            <div class="col-12">
+              <div class="row g-4">
+                <div class="col-12 col-lg-6 col-xl-5 order-lg-1">
+                  <div class="d-flex justify-content-center align-items-center justify-content-md-start justify-content-lg-end h-100 flex-wrap">
+                    <ul class="list-unstyled d-flex align-items-center gap-3 m-0">
+                      ${logos}
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-12 col-lg-6 col-xl-7 order-lg-0">
+                  <div class="d-flex flex-column flex-xxl-row align-items-center justify-content-center align-items-md-start align-items-xxl-center justify-content-xxl-start gap-3 gap-xxl-4 h-100">
+                    <span class="d-flex">
+                      <span class="text-nowrap">${copyright}</span>
+                    </span>
+                    <div class="d-flex base-footer">
+                      <ul class="list-unstyled d-flex flex-row flex-wrap justify-content-center justify-content-md-start gap-3 gap-xl-4">
+                        ${link}
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>` : figma.code`<div class="row my-4">
+            <div class="col-12">
+              <div class="d-flex flex-column flex-md-row align-items-center justify-content-center align-items-md-start align-items-xxl-center justify-content-md-start gap-3 gap-xxl-4 h-100">
+                <span class="d-flex">
+                  <span class="text-nowrap">${copyright}</span>
+                </span>
+                <div class="d-flex base-footer">
+                  <ul class="list-unstyled d-flex flex-row flex-wrap justify-content-center justify-content-md-center gap-3 gap-xl-4">
+                    ${link}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>`}
         </div>
       </div>
     </div>
-  `,
-  imports: ['import { FooterBottom } from "corporate-ui"'],
+  </div>
+</section>`,
   id: 'comp-footer-bottom',
-  metadata: {
-    nestable: true,
-  },
+  metadata: { nestable: true },
 }
