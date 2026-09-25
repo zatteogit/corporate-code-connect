@@ -1313,6 +1313,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Code Connect: `publish --dry-run` controlla che il nodo esista, non che sia pubblicato né che le proprietà lette
   esistano.** Accetta anche i `.atom-*` privati. Le proprietà le controlla `tools/figma/cc_collaudo.py` contro le schede
   rigenerate da `cc_schede.py`, da rifare nello stesso commit di ogni cambio di proprietà in Figma.
+- **Legare un TEXT a una proprietà di componente nuova non perde gli override**: le 2.168 pillole con un testo
+  sovrascritto l'hanno visto diventare il valore della `label`. Solo la variante che aveva un testo diverso dal default
+  della proprietà prende il default (`type=default` è passata da «Comunicati stampa» a «Tag»).
+- **Il latch dopo una mutazione di massa è anche in larghezza.** Toccate le pillole, uno slot in `HUG` restava largo 43
+  con dentro una pillola da 129, e le card crescevano di una riga. Lo scioglimento va fatto sui due assi
+  (`layoutSizingHorizontal` e `…Vertical`, giro `FIXED` → `HUG`) e poi serve il rastrello sui testi: da solo lo
+  scioglimento ha lasciato 12 telai fuori, il rastrello li ha rimessi tutti.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1515,3 +1522,4 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo=]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |
 | `FIGMA_TOKEN=… python3 tools/figma/cc_schede.py [--extra=ID:nome]` | schede dei componenti per Code Connect (proprietà, varianti, livelli) → `scratchpad/code-connect-schede/` |
 | `python3 tools/figma/cc_collaudo.py [--severo]` | template Code Connect contro le schede: proprietà lette ⇄ dichiarate, opzioni di variante, `id` |
+| `tools/figma/scioglimento.js`, `tools/figma/rastrello.js` (in `use_figma`) | dopo una mutazione di massa: scioglie i `HUG` congelati sui due assi, poi riscrive i testi a un segmento |

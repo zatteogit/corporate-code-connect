@@ -3317,3 +3317,18 @@ esistono più. Rifatti sui componenti del main con l'HTML del kit come esempio, 
 `scratchpad/code-connect-schede/`) e `tools/figma/cc_collaudo.py` (proprietà lette ⇄ dichiarate, opzioni di variante
 tutte mappate, `id` = nome del file). **Non pubblicato**: `npx figma connect publish` va lanciato su decisione
 dell'utente.
+
+## 25/09 — Code Connect pubblicato, Figma più vicino al kit (CODA 4.348-4.350)
+
+Code Connect pubblicato su decisione dell'utente. Poi tre audit in sola lettura (card, form e navigazione, moduli)
+hanno confrontato gli snippet renderizzati (`get_code_connect_map`) col markup del kit, e le differenze sono state
+divise in tre gruppi: difetti di Figma, difetti dei template, divergenze già decise.
+
+- **Figma**: circa 40 correzioni su card, form, footer, tabelle, moduli e navigazione. L'elenco è in CODA 4.348.
+  Le proprietà tolte o aggiunte cambiano i template: le schede vanno rigenerate (`cc_schede.py`) prima del collaudo.
+- **Collaudo dei telai**: una mutazione di massa (la `label` sulle 2.168 pillole) ha congelato 40 telai.
+  Scioglimento dei `HUG` in altezza **e in larghezza**, poi il rastrello sui testi: tutti tornati al valore di prima,
+  48/54 entro 20 dal kit. Lo script di scioglimento con la larghezza è quello da usare d'ora in poi.
+- **Aperti** (4.349, 4.350): `mod-visual-accent` ha un'àncora (`module-display` `primary-accent`), il bottone video
+  della gallery è spento ma non tolto, i segnaposto di `mod-infografica`, il paginatore (serve un tondo con testo),
+  l'àncora del rail, `mini` e `full h3`, i testi segnaposto delle main, masonry e widget-foto, i default dell'intro boxed.
