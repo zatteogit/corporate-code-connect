@@ -1575,8 +1575,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `prototypeDevice` e la pagina di aiuto di Figma non elenca le misure. I nomi (iPhone,
   iPad mini/Pro, MacBook Air, Desktop) vanno confermati nel pannello dei preset dell'app.
   360 non è una tela di progetto: si *misura* (lo stress test ci porta le board xs), non si compone. **Le board xs portano
-  le barre di Safari** (CODA 4.376): `paddingTop` 62 per la status bar, che sposta la pagina come sul telefono, e la barra
-  degli indirizzi sovrapposta alla piega (y 810), tutte e due assolute e fisse allo scroll. Il kit non le ha: il collaudo
+  la status bar di Safari** (CODA 4.376, 4.398): `paddingTop` 62, che sposta la pagina come sul telefono, assoluta e
+  fissa allo scroll (unica figlia fissa; su `menu @414` anche l'overlay). La barra degli indirizzi sta in libreria ma
+  non nelle schermate (decisione dell'utente, 26/09). Il kit non ha la status bar: il collaudo
   delle altezze sottrae il `paddingTop` della board (`stress_rest.py`).
   ⚠ Le varianti `breakpoint=xs` della library sono disegnate su **360**: dove l'altezza di un
   figlio dipende dalla larghezza va bloccato il rapporto (`lockAspectRatio()`), altrimenti a
