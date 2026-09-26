@@ -1501,6 +1501,11 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Una variante che appunta il modo di una banda e serve anche le bande sopra le porta tutte a quella banda.** Le
   quattro varianti `breakpoint=lg` di `.atom-intro-photo-element` appuntavano lg: nelle board xl e xxl la colonna di
   testo era 320 invece di 380 e 440. Pin tolto (26/09). Si appunta solo una variante che serve **una** banda.
+- **L'effetto `GLASS` di Figma (Liquid Glass) non si scrive dal plugin e la REST non ne espone i parametri**: `effects =
+  [{type:'GLASS'}]` risponde «Expected [0] to be one of…». Si imita con strati normali (gradiente, bordo chiaro interno,
+  ombra) campionando lo scatto dell'originale, e il residuo si dichiara.
+- **Un figlio `ABSOLUTE` non segue il `paddingTop` del genitore**: dando 62 alla board per la status bar, l'overlay del
+  drilldown è rimasto a y 96, sopra l'header spostato. Dopo un cambio di padding si spostano a mano gli assoluti.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1521,8 +1526,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   ⚠ **L'identità dei preset Figma non è verificata**: l'API dei plugin non espone
   `prototypeDevice` e la pagina di aiuto di Figma non elenca le misure. I nomi (iPhone,
   iPad mini/Pro, MacBook Air, Desktop) vanno confermati nel pannello dei preset dell'app.
-  360 non è una tela di progetto: si *misura* (lo stress test ci porta le board xs), non si compone. Alcuni frame xs includono
-  `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
+  360 non è una tela di progetto: si *misura* (lo stress test ci porta le board xs), non si compone. **Le board xs portano
+  le barre di Safari** (CODA 4.376): `paddingTop` 62 per la status bar, che sposta la pagina come sul telefono, e la barra
+  degli indirizzi sovrapposta alla piega (y 810), tutte e due assolute e fisse allo scroll. Il kit non le ha: il collaudo
+  delle altezze sottrae il `paddingTop` della board (`stress_rest.py`).
   ⚠ Le varianti `breakpoint=xs` della library sono disegnate su **360**: dove l'altezza di un
   figlio dipende dalla larghezza va bloccato il rapporto (`lockAspectRatio()`), altrimenti a
   375 la variante resta alta come a 360 — succedeva all'immagine del boxed.

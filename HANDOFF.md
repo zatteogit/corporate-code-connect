@@ -3603,3 +3603,21 @@ il frame dei btn-link.
 Le board di produzione a 414 si sono mosse con i badge e le pillole (comunicati −341,6, codice-etico −171,6,
 calendario −145,6, eventi −142,6, glossario −61,6, trend e storia −25,6, home e investitori +27, le altre +10,4): la
 produzione non fa da gate (v. sopra), il dato serve solo a sapere che i telai sono cambiati.
+
+## 26/09 pomeriggio — Decisioni dell'utente e barre di Safari (CODA 4.375–4.376)
+
+**Decisioni** (4.375): i quattro gradini orfani `BS/col*` si tengono (descrizione aggiornata; il valore xs tarato su 375 di
+tutta la scala è inerte, verificato sui consumatori); `page/manager-grid/*` si rimisura sul sito e si converte; Code Connect
+del menu si pubblica dopo la library; ordine: Safari → Content sections → aperti 4.373 → stress sm…xxl. Safari solo a xs,
+disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato e accettato).
+
+**Barre di Safari** (4.376):
+- `utility-safari-toolbar-bottom-iphone` (`18571:72`, Extra › browser): default 86 / minimized 50, indicatore Home, proprietà
+  `url`. Icone Apple in SVG (REST `images?format=svg&svg_outline_text=true` sul file `5tlGmjRtutrwrLpGYRPTM7`), testo in SF Pro.
+  Il vetro è imitato: l'effetto `GLASS` non passa dal plugin.
+- `utility-safari-navigation-bar-iphone` alla geometria di Apple 27 (padding 24, `SPACE_BETWEEN`).
+- 32 board xs di pagina: `paddingTop` 62 + status bar in cima + barra degli indirizzi a 810, fisse. `menu @414` a 896 con
+  l'overlay spostato sotto l'header. 32 schermate del prototipo mobile: 414×896, status bar a tutta larghezza, `area-top` a 62.
+- Collaudo: `stress_rest.py` sottrae il `paddingTop` della board ed esclude i figli assoluti dalle fasce; base xs identica a
+  prima (altezze e fasce). Scatti della piega: `scratchpad/safari/piega.png`, `proto3.png`.
+- Script: `tools/figma/safari-board.js`.

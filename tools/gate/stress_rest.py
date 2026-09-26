@@ -70,15 +70,19 @@ for sid in SEZ:
         # fasce: i figli visibili della board (header, footer) e di `main`, con l'altezza, per scomporre un residuo
         fasce = []
         for c in f.get('children', []):
-            if c.get('visible') is False:
-                continue
+            if c.get('visible') is False or c.get('layoutPositioning') == 'ABSOLUTE':
+                continue  # le barre di Safari (status bar e indirizzi) sono assolute: non sono fasce della pagina
             if c.get('name') == 'main':
                 for m in c.get('children', []):
                     if m.get('visible') is not False and box(m):
                         fasce.append([m['name'], round(box(m)['height'], 2)])
             elif box(c):
                 fasce.append([c['name'], round(box(c)['height'], 2)])
-        corse[banda][f['name']] = {'w': fb['width'], 'h': fb['height'], 'nodi': nodi, 'sbordi': sbordi, 'fasce': fasce}
+        # l'altezza della pagina è quella della board meno il suo paddingTop: a xs sono i 62 della status bar di Safari,
+        # che il kit non ha (CODA 4.376); 'hb' tiene l'altezza della board
+        pt = f.get('paddingTop') or 0
+        corse[banda][f['name']] = {'w': fb['width'], 'h': fb['height'] - pt, 'hb': fb['height'], 'pt': pt, 'nodi': nodi,
+                                   'sbordi': sbordi, 'fasce': fasce}
     print(f'{sid} ok', file=sys.stderr)
 if not arg('confronta'):
     for b, corsa in corse.items():

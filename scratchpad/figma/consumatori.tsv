@@ -197,7 +197,7 @@ Responsive	BS/is-lg-up	BOOLEAN	0	271	1	270	0	0	0		.Backup, Content sections, Men
 Responsive	BS/is-sm-up	BOOLEAN	0	208	2	206	0	0	0		.Backup, Content sections, Menu, Pages	VariableID:18267:72857
 Responsive	BS/spacer/0	FLOAT	1	886	9	877	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:2808:4533
 Responsive	BS/spacer/1	FLOAT	0	18754	562	17297	895	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:2808:4535
-Responsive	BS/spacer/2	FLOAT	1	15719	591	14350	778	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:2808:4536
+Responsive	BS/spacer/2	FLOAT	1	14919	585	13556	778	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:2808:4536
 Responsive	BS/spacer/3	FLOAT	2	15655	352	14552	751	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:2808:4537
 Responsive	BS/spacer/4	FLOAT	0	3336	101	1594	1641	3	0		.Backup, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:6120:66402
 Responsive	BS/spacer/5	FLOAT	3	1098	54	1011	33	0	0		.Backup, Content sections, Display, Extra, Input, Menu, Navigation, Pages	VariableID:2808:4538
