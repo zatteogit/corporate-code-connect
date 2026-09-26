@@ -1501,6 +1501,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Una variante che appunta il modo di una banda e serve anche le bande sopra le porta tutte a quella banda.** Le
   quattro varianti `breakpoint=lg` di `.atom-intro-photo-element` appuntavano lg: nelle board xl e xxl la colonna di
   testo era 320 invece di 380 e 440. Pin tolto (26/09). Si appunta solo una variante che serve **una** banda.
+- **Un margine proporzionale alla finestra non si esprime in Figma.** La `col-10 offset-1` a xs lascia 12 + finestra/12 per
+  lato (42 a 360, 59,9 a 575): nessun padding, `FILL` o tetto lo riproduce, perché l'auto-layout divide solo in parti
+  uguali. Si prende la misura alla board (46,5 a 414) in una variabile che vale solo a xs e si dichiara il residuo ai bordi.
 - **L'effetto `GLASS` di Figma (Liquid Glass) non si scrive dal plugin e la REST non ne espone i parametri**: `effects =
   [{type:'GLASS'}]` risponde «Expected [0] to be one of…». Si imita con strati normali (gradiente, bordo chiaro interno,
   ombra) campionando lo scatto dell'originale, e il residuo si dichiara.
