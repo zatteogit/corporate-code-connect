@@ -66,7 +66,10 @@ esempi = collections.defaultdict(list)
 
 
 def cammina(n, pagina, percorso, in_main, in_ist):
-    bv = n.get('boundVariables') or {}
+    bv = dict(n.get('boundVariables') or {})
+    # ⚠ la REST scrive la larghezza legata come `size.x` (e l'altezza come `size.y`), non come `width`
+    if isinstance(bv.get('size'), dict) and 'x' in bv['size']:
+        bv['width'] = bv['size']['x']
     for p in PROP:
         b = bv.get(p)
         if isinstance(b, dict) and b.get('id') in VAR:
