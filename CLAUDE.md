@@ -30,8 +30,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultima voce (26/09 sera (2): library pubblicata, Safari iOS 27, Code Connect del menu). Restano
-  solo i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma.
+- Prossimo passo: `HANDOFF.md`, ultima voce (26/09 notte: residui chiusi, CODA 4.388-4.391). Voci aperte della CODA:
+  nessuna; restano solo i residui nominati (4.57, 4.295, tabella a 575) e due thread `FATTO-2609` da risolvere a mano.
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
