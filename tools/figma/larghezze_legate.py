@@ -13,7 +13,9 @@ della board: a xs (banda fluida) qualunque larghezza che non sia un tetto, e in 
 
     FIGMA_TOKEN=… python3 tools/figma/larghezze_legate.py [--cache] [--cerca=nome]
 
-Scrive scratchpad/figma/larghezze-legate.tsv (una riga per variabile × proprietà) e -dove.json (esempi di nodi).
+Scrive scratchpad/figma/larghezze-legate.tsv (una riga per variabile × proprietà), -dove.json (esempi di nodi) e
+-tutti.json: ogni consumatore delle variabili della tela, col contesto che serve alla conversione (genitore: layout,
+wrap, allineamento, fratelli nel flusso; il nodo: sizing, se sta in una main, in un'istanza, in uno slot).
 """
 import collections, json, os, sys, urllib.request
 
@@ -63,9 +65,10 @@ bersagli = [(pid, pn, pid) for pid, pn in pagine] + [(c['id'], 'Pages', c['id'])
 
 conta = collections.defaultdict(lambda: collections.Counter())
 esempi = collections.defaultdict(list)
+tutti = []
 
 
-def cammina(n, pagina, percorso, in_main, in_ist):
+def cammina(n, pagina, percorso, in_main, in_ist, padre=None):
     bv = dict(n.get('boundVariables') or {})
     # ⚠ la REST scrive la larghezza legata come `size.x` (e l'altezza come `size.y`), non come `width`
     if isinstance(bv.get('size'), dict) and 'x' in bv['size']:
@@ -77,12 +80,21 @@ def cammina(n, pagina, percorso, in_main, in_ist):
             dove = 'main' if in_main and not in_ist else 'istanza' if in_ist else 'tela'
             conta[(nome, p)][dove] += 1
             conta[(nome, p)]['page:' + pagina] += 1
+            if della_tela(nome):
+                fr = [c for c in (padre or {}).get('children', []) if c.get('visible') is not False and c.get('layoutPositioning') != 'ABSOLUTE']
+                tutti.append({'var': nome, 'prop': p, 'page': pagina, 'dove': dove, 'nodo': n['id'], 'nome': n.get('name', ''),
+                              'tipo': n.get('type'), 'sizing': n.get('layoutSizingHorizontal'), 'lm': n.get('layoutMode'),
+                              'w': round((n.get('absoluteBoundingBox') or {}).get('width', 0), 2), 'visibile': n.get('visible', True),
+                              'padre': (padre or {}).get('id'), 'padre_lm': (padre or {}).get('layoutMode'),
+                              'padre_wrap': (padre or {}).get('layoutWrap'), 'padre_tipo': (padre or {}).get('type'),
+                              'padre_allinea': (padre or {}).get('counterAxisAlignItems'), 'fratelli': len(fr),
+                              'percorso': ' > '.join(percorso[-4:] + [n.get('name', '')])})
             if len(esempi[(nome, p)]) < 12:
                 esempi[(nome, p)].append({'page': pagina, 'dove': dove, 'nodo': n['id'], 'sizing': n.get('layoutSizingHorizontal'),
                                           'percorso': ' > '.join(percorso[-3:] + [n.get('name', '')])})
     t = n.get('type')
     for c in n.get('children', []) or []:
-        cammina(c, pagina, percorso + [n.get('name', '')], in_main or t in ('COMPONENT', 'COMPONENT_SET'), in_ist or t == 'INSTANCE')
+        cammina(c, pagina, percorso + [n.get('name', '')], in_main or t in ('COMPONENT', 'COMPONENT_SET'), in_ist or t == 'INSTANCE', n)
 
 
 for bid, pn, et in bersagli:
@@ -100,6 +112,7 @@ for (nome, p), c in sorted(conta.items(), key=lambda kv: (not della_tela(kv[0][0
 open(os.path.join(OUT, 'larghezze-legate.tsv'), 'w').write(
     '\n'.join('\t'.join(r) for r in [['tipo', 'variabile', 'proprieta', 'nodi', 'main', 'istanza', 'tela', 'pagine']] + righe) + '\n')
 json.dump({f'{n}|{p}': e for (n, p), e in esempi.items()}, open(os.path.join(OUT, 'larghezze-legate-dove.json'), 'w'), indent=1, ensure_ascii=False)
+json.dump(tutti, open(os.path.join(OUT, 'larghezze-legate-tutti.json'), 'w'), ensure_ascii=False)
 for r in righe:
     print('\t'.join(r[:7]))
 if arg('cerca'):

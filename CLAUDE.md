@@ -30,7 +30,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultima voce (26/09). Code Connect è pubblicato; restano la pubblicazione della
+- Prossimo passo: `HANDOFF.md`, ultima voce (26/09 sera: tele nuove, stress test, larghezze dal layout). Code Connect è pubblicato; restano la pubblicazione della
   library (decisione dell'utente) e i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma.
 
 ## Regole non negoziabili (ereditate da Poste.it)
@@ -355,10 +355,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Prima di chiamare «metrica del font» uno scarto di una riga, forzare il ricalcolo.** Il
   +24,06 di `sub-sostenibilita` a xxl era un layout vecchio: dopo il rastrello la card torna a
   due righe come il browser e la pagina chiude a −0,94 (v. CODA 4.98).
-- **`BS/viewport/default-width` *è* il set di tele**: cambiare le tele di progetto vuol dire
-  ritararlo, perché a xs quel valore fa anche da container e da lì scendono i 24 `BS/col/*` e
-  `BS/col-inner/*`. Valeva 414 · 744 · 834 · 1024 · 1368 · 1728 (il set precedente); ora
-  375 · 744 · 834 · 1024 · 1280 · 1920, con `col/12` = 375 e `col-inner/12` = 351 a xs.
+- **`BS/viewport/default-width` è il set di tele** (414 · 744 · 834 · 1024 · 1368 · 1512 dal 26/09, con
+  `default-height` 896 · 1133 · 1194 · 1366 · 912 · 982), e **nessun'altra variabile deve dipenderne**. ⚠ La
+  regola del 17/09 («cambiare le tele vuol dire ritararlo, e da lì scendono i `BS/col/*`») descriveva proprio il
+  difetto: v. «Un valore tarato sulla tela è sbagliato».
 - **Un token di colonna usato come `maxWidth` è inerte quando il contenitore è più stretto**:
   è per questo che i 24 token tarati su 390 potevano essere **+15** a xs senza che nessuna
   fascia lo mostrasse. Un errore su un `max-*` si vede solo dove quel massimo morde davvero
@@ -1458,6 +1458,34 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (`/v1/images`, per guardare un telaio senza `get_screenshot`); col connettore solo scritture accorpate.
 - **I file della Community non si leggono** né in REST né col connettore (la pagina pubblica risponde 403 a WebFetch e
   non ha dati): per confrontarli serve un duplicato in bozza e la sua chiave.
+- **Un valore tarato sulla tela è sbagliato** (decisione dell'utente, 26/09). Le larghezze le dà il layout: `FILL`,
+  `HUG`, `WRAP`. Una variabile di `Responsive` su una larghezza è legittima solo come **tetto** che il kit dichiara
+  (container, colonna di una banda a container fisso, `max-width` di una card), legata a `maxWidth` di un nodo `FILL`,
+  e **a xs vale 9999** perché lì il container è fluido. Il margine del container (12 per lato) sta sul genitore
+  (`BS/container/margin`), e il contenuto si centra: niente padding che valgono `(tela − container)/2`. In una `WRAP`
+  con più colonne serve anche un **pavimento** (`page/column-floor/*`: 276 a xs, poi alias del tetto), altrimenti a xs
+  le colonne si affiancano. Dove il numero di card di un carosello è `slidesPerView`, le card vanno a `FILL` e la
+  larghezza di slide viene da sé. Prova: la board portata ai due bordi della banda deve dare le altezze del kit
+  (`tools/figma/stress-larghezza.js` + `tools/gate/stress_rest.py`).
+- **Lo stress test ai bordi di banda trova quello che il collaudo alla tela non vede.** Con `inset-x` tarato su 1280 e
+  1920, a 1368 e 1512 le row dei caroselli erano 1204 e 888 invece di 1116 e 1296, e il collaudo delle altezze non se
+  n'era accorto (card a misura fissa). Ai bordi delle bande fisse ogni scarto di altezza è un difetto, perché il kit
+  non si muove; a xs il confronto è `Δ Figma` contro `Δ kit` fra le stesse due larghezze.
+- **⚠ Dopo un `resize` delle board il latch è anche di posizione e nelle `WRAP`.** Le row centrate di un carosello
+  restavano a x=114 (il centro a 744) in una board da 576, e i FILL di una `WRAP` restavano larghi 744. Lo scioglimento
+  (`tools/figma/scioglimento-larghezza.js`, e dentro `stress-larghezza.js`) controlla larghezza **e** x attesa nei
+  genitori verticali e i FILL che sbordano nelle `WRAP`. Il suo predicato scatta su ~600 nodi già a posto a ogni
+  passaggio (falsi positivi): la prova che è stabile è un secondo passaggio con **zero** altezze mosse.
+- **La REST scrive la larghezza legata come `boundVariables.size.x`** (e l'altezza come `size.y`), non `width`: un
+  censimento che cerca `width` dice che non c'è niente.
+- **Un'istanza messa in un frame accetta `minWidth` e `maxWidth` propri** (17 accordion e campi il 26/09); a rifiutarli
+  (`cannot be overridden in an instance: min-size`) è un **figlio** di istanza. Per un figlio si cambia la main.
+- **Un nodo `ABSOLUTE` non va a `FILL`** (`FILL cannot be set on absolute`): una larghezza fluida con margini fissi, come
+  il `calc(100% − 1rem)` della `.rack-wrap`, si fa coi vincoli `STRETCH`. ⚠ E togliere il legame prima di una scrittura
+  che poi fallisce lascia il nodo al valore risolto in quel momento (9999 se il tetto era appena passato a 9999).
+- **Una variante che appunta il modo di una banda e serve anche le bande sopra le porta tutte a quella banda.** Le
+  quattro varianti `breakpoint=lg` di `.atom-intro-photo-element` appuntavano lg: nelle board xl e xxl la colonna di
+  testo era 320 invece di 380 e 440. Pin tolto (26/09). Si appunta solo una variante che serve **una** banda.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1465,32 +1493,30 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
   La collection Figma si chiama **`Responsive`** e ha i sei modi `xs sm md lg xl xxl`
   (186 variabili). Nei testi più vecchi compare come «Layout»: è la stessa.
-- **Le tele di pagina sono sei, una per modo** (decisione dell'utente, 17/09):
-  **375** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1280** (xl) · **1920** (xxl).
-  Scelte incrociando due vincoli posti dall'utente: la larghezza più rappresentativa degli
-  utilizzatori italiani e la presenza fra i device di prototipazione di Figma.
-  Le quote sono di Statcounter per l'Italia, agosto 2026 — mobile 375×812 **15,12 %** (prima),
-  414×896 12,37 %, 360×800 7,51 %, 390×844 7,48 %; desktop 1920×1080 **22,07 %** (prima),
-  1536×864 11,54 %, 1366×768 7,57 %, 1280×720 3,78 %; tablet 800×1280 10,46 %,
-  1280×800 10,33 %, 768×1024 8,93 % (v. `PIANO-FASE-3.md` per i riferimenti).
-  1280 tiene xl perché 1536 e 1366 cadono anch'esse in xl e 1280 è la tela che Figma
-  presenta; 744 e 834 restano perché sono le uniche larghezze di tablet dentro sm e md.
+- **Le tele di pagina sono sei, una per modo** (decisione dell'utente, 26/09, che sostituisce quella del 17/09):
+  **414×896** (xs) · **744×1133** (sm) · **834×1194** (md) · **1024×1366** (lg) · **1368×912** (xl) ·
+  **1512×982** (xxl), tutte preset di prototipazione di Figma. Quote StatCounter Global Stats, Italia, agosto 2026:
+  mobile 375×812 15,12 %, **414×896 12,37 %**, 360×800 7,51 %, 390×844 7,48 %; desktop 1920×1080 22,07 %,
+  1536×864 11,54 %, **1366×768 7,57 %**, 1280×720 3,78 %; tablet 800×1280 10,46 %, 1280×800 10,33 %, 768×1024 8,93 %.
+  xl: 1366 vale quasi il doppio di 1280 ed è a 2 px dal preset 1368. xxl: nessun preset è largo 1920, 1536 è a 24 px
+  da 1512, e da 1400 il container è fisso a 1320 (1512 e 1920 cambiano solo i margini e ciò che va al vivo). xs: 414
+  scelto dall'utente. Ogni board appunta il modo della sua banda e lega `minWidth`/`maxWidth` a `BS/viewport/min-width`
+  e `max-width` (360·576·768·992·1200·1400 e 575·767·991·1199·1399·3000). Larghezze di **verifica**, non board:
+  360 e 375 sotto xs, 1920 sopra xxl. ⚠ Era sbagliato quel che si scriveva il 17/09 («1536 cade in xl»): 1536 è xxl.
   ⚠ **L'identità dei preset Figma non è verificata**: l'API dei plugin non espone
   `prototypeDevice` e la pagina di aiuto di Figma non elenca le misure. I nomi (iPhone,
   iPad mini/Pro, MacBook Air, Desktop) vanno confermati nel pannello dei preset dell'app.
-  La tela da **360 è stata tolta**: era servita in fase di sviluppo del kit per provare la
-  tenuta alle larghezze minime, non è una tela di progetto. Si può ancora *misurare* a 360
-  (la sonda lo fa), ma non si compone. Alcuni frame xs includono
+  360 non è una tela di progetto: si *misura* (lo stress test ci porta le board xs), non si compone. Alcuni frame xs includono
   `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
   ⚠ Le varianti `breakpoint=xs` della library sono disegnate su **360**: dove l'altezza di un
   figlio dipende dalla larghezza va bloccato il rapporto (`lockAspectRatio()`), altrimenti a
   375 la variante resta alta come a 360 — succedeva all'immagine del boxed.
-- **Geometria del kit alle sei tele canoniche** (misurata sul DOM):
-  container **375 · 540 · 720 · 960 · 1140 · 1320**; riga = container − 24;
-  `BS/container/inset-x` **12 · 114 · 69 · 44 · 82 · 312**;
-  slide a traccia piena (03a) **351 · 516 · 336 · 296 · 356 · 306**;
-  slide col rientro delle frecce (05a) **351 · 516 · 336 · 296 · 292,66 · 342,66**;
-  larghezza della timeline **351 · 516 · 696 · 936 · 926 · 1076**.
+- **Geometria del kit per banda** (misurata sul DOM, 26/09, ai due bordi di ogni banda): container **fluido a xs**
+  (= finestra), poi **540 · 720 · 960 · 1140 · 1320** fissi; riga = container − 24; gutter 24 ovunque. Slide a traccia
+  piena = `(riga − 24·(n−1))/n` (a xs la riga intera); col rientro delle frecce (05a) da xl la zona delle slide è
+  **926** e **1076** (95 e 110 per lato: `mod-cardset/carousel/track-inset/inset-x`). Timeline: la riga, da xl
+  **926 · 1076** (`col-xl-10`). ⚠ **Nelle bande a container fisso le altezze del kit sono identiche ai due bordi**
+  (su tutte le dieci pagine, `scratchpad/ciclo-schermate/kit-bande.json`): solo xs cambia con la larghezza.
 - **Le altezze dei campi del form non vengono dal padding: sono dichiarate.**
   `.form-control:not(textarea) { height: 2.5rem }` → **40**, e
   `.form-control-lg.input-search { min-height: calc(1.5em + 1rem + …) }` → **50** a fs 20.
@@ -1529,7 +1555,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (26/09): **cinque** collection, **437** — `.Primitive` 88 · `Responsive` 173 · `Semantic` 57 ·
+- **Variabili locali** (26/09 sera, dopo la conversione delle larghezze, CODA 4.371): **445** — `.Primitive` 88 ·
+  `Responsive` **181** · `Semantic` 57 · `Theme` 32 · `Component` 87; orfani solo quattro gradini della scala
+  Bootstrap (`BS/col-inner/2`, `/3`, `BS/col/1`, `/12`), lasciati alla decisione dell'utente. Il 26/09 mattina: **437** — `.Primitive` 88 · `Responsive` 173 · `Semantic` 57 ·
   `Theme` **32** · `Component` 87, **zero orfane** dopo le pulizie del 26/09 (CODA 4.362-4.363); prima 534 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque

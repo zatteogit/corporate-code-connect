@@ -3492,3 +3492,77 @@ conti veri.
   ancora i componenti Apple: da rifare quando la quota del connettore lo permette.
 - **Quota del connettore Figma**: Enterprise, 20 chiamate al minuto e 600 al giorno, condivise con le altre sessioni
   dell'utente. Le letture si fanno in REST col token (non contano), le scritture in poche chiamate accorpate.
+
+## 26/09 sera — Tele nuove, stress test ai bordi di banda, larghezze dal layout (CODA 4.370–4.373)
+
+### Le tele (decisione dell'utente)
+
+| banda | limiti | container | board | preset Figma | perché |
+|---|---|---|---|---|---|
+| xs | 0 (360 di progetto) – 575 | fluido | **414×896** | iPhone 11 Pro Max / XR | scelta dell'utente; 414×896 è la seconda risoluzione mobile in Italia (12,37 %) |
+| sm | 576 – 767 | 540 | **744×1133** | iPad mini 8.3 | nessuna risoluzione della top 6 cade in sm; unico preset attuale nella banda |
+| md | 768 – 991 | 720 | **834×1194** | iPad Pro 11" | il più vicino al gruppo 800–820 dei tablet (800×1280 10,46 %) |
+| lg | 992 – 1199 | 960 | **1024×1366** | iPad Pro 12.9" | nessuna risoluzione desktop della top 4 cade in lg |
+| xl | 1200 – 1399 | 1140 | **1368×912** | Surface Pro 4 | 1366×768 (7,57 % dei desktop) vale quasi il doppio di 1280×720 (3,78 %), a 2 px dal preset |
+| xxl | ≥ 1400 | 1320 | **1512×982** | MacBook Pro 14" | nessun preset è largo 1920; 1536×864 (11,54 %) è a 24 px; da 1400 il container è fisso |
+
+Fonti: StatCounter Global Stats, *Screen Resolution Stats Italy*, agosto 2026 (mobile, tablet, desktop:
+https://gs.statcounter.com/screen-resolution-stats/mobile/italy · …/tablet/italy · …/desktop/italy); preset di
+prototipazione di Figma (pannello *Frame* dell'app; i nomi dei preset d'archivio vanno confermati lì, l'API non li
+espone). Le soglie delle bande sono quelle di Bootstrap 5, verificate sul DOM di `index` ai due lati di ogni soglia
+(`scratchpad/bp-dom.tsv`). Larghezze di verifica, non board: 360 e 375 sotto xs, 1920 sopra xxl.
+
+### La regola
+
+«Se sono tarati su una misura in particolare, è SBAGLIATO» (l'utente). Le larghezze le dà il layout; una variabile
+responsive su una larghezza è solo un **tetto** del kit, su `maxWidth` di un nodo `FILL`, con **xs senza tetto**
+(9999). Il censimento (`tools/figma/larghezze_legate.py`) ne aveva trovati circa 2.600 tarati sulla tela.
+
+### Difetti per causa, prima → dopo
+
+Stress test: board portate ai due bordi di ogni banda, confronto del Δ di altezza con quello del kit fra le stesse due
+larghezze (`tools/figma/stress-larghezza.js`, `tools/gate/stress_rest.py`, `scratchpad/stress/`).
+
+1. **Padding tarato sulla tela (`BS/container/inset-x`)**: il contenuto cedeva con la board nelle bande fisse, e alla
+   base xl/xxl le row erano 1204 e 888 invece di 1116 e 1296 (tarate su 1280 e 1920). Δ ai bordi bassi prima: index
+   +72 (576) e +36 (1400), sub-investitori +228 (576) e +156 (1400), foglia-educazione-finanziaria +36 (576). **Dopo: 0.**
+2. **Colonne, row e slide tarate a 375** (351 a xs): a xs le board non si adattavano. Resto (Δ Figma − Δ kit):
+
+   | pagina | 414→360 prima | dopo | 414→575 prima | dopo |
+   |---|---|---|---|---|
+   | comunicati | −9,5 | −9,5 | +178,8 | +0,8 |
+   | foglia-comunicati | −394,7 | −15,7 | +1.015,6 | +48,6 |
+   | foglia-customerexp | −711,9 | +16,9 | +1.205,5 | +36,9 |
+   | foglia-educazione-finanziaria | −210,7 | +69,8 | −176,6 | +56,5 |
+   | foglia-manager | −171,9 | −15,9 | +299,9 | −30,1 |
+   | index | −51,7 | +14,1 | −34,7 | +0,7 |
+   | sub-investitori | −185,8 | +41,8 | −38,0 | −14,7 |
+   | sub-sostenibilita | −169,5 | −15,5 | +205,0 | −30,0 |
+
+   (`menu` è un telaio tagliato alla finestra: non ha un'altezza del kit da seguire.)
+3. **Rientro dei caroselli con le frecce fuori**: portate le card a `FILL`, a xl/xxl la zona delle slide era la riga
+   intera (foglia-customerexp +35,6 e +41,2). Rientro 95/110 per lato da xl: tornata a +17,5/+18.
+4. **Latch dopo il resize** (larghezze nei `FILL`, posizioni nei genitori centrati, `FILL` nelle `WRAP`): alla base
+   xs sub-sostenibilita, foglia-manager e foglia-comunicati −30, foglia-educazione-finanziaria +57,7, tutti verso il kit.
+5. **Pin di modo su una variante che serve più bande**: `.atom-intro-photo-element` `breakpoint=lg` appuntava lg, e a
+   xl/xxl la colonna di testo restava 320. Pin tolto.
+6. **Drilldown tarato su 1280/1920** (`inset-left` 70/300): a 1368/1512 il pannello era fuori dal container. Striscia =
+   container centrata; a md la `col-md-8` resta a sinistra con 240 a destra.
+7. **Tetti e pavimenti inventati**: `comp-card/default/card-max-width` (426 a sm, il kit dice 378 per la card-icon) e
+   `BS/col-inner/2` come `min-width` dei campi del form (il kit non ne ha). Tolti.
+
+**Collaudo delle altezze contro il kit alla base: 44 → 49 su 54 entro 20** (entro 50: 46 → 49). Peggiori prima:
+foglia-customerexp @414 +549,7, sub-investitori @414 +493,6, foglia-comunicati @414 +247,4, foglia-manager @414 +98,2.
+Dopo: restano solo i residui noti di sub-investitori (moduli veri in ogni fascia, 4.57) e sotto +18 tutto il resto.
+Ritorno alla base: un secondo scioglimento non muove nessuna altezza.
+
+**La produzione come riferimento**: rimisurata alle tele nuove (`scratchpad/prod-render/tele-2609/`), ma gli scarti
+erano già di centinaia di px prima della conversione (contenuti del sito diversi dai telai) e non si sono mossi:
+non fa da gate. Unica eccezione, glossario @414: +1.854 → +139.
+
+### Aperti (4.373)
+
+Manager-grid di produzione da rimisurare; slide con meno o più card delle visibili; testo del visual a lg (banda
+fluida per i 96 di padding, dichiarato); pin da censire su `.atom-intro-boxed-element` e `comp-footer-bottom`;
+quattro gradini orfani della scala Bootstrap (decide l'utente); varianti di Content sections alle tele vecchie;
+Safari sui telai mobile (dopo questo lavoro, come deciso). Nessuna pubblicazione della library.

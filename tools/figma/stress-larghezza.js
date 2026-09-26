@@ -7,6 +7,9 @@
 // SEZIONI: le section da provare (di norma le «… - Esempi» di Pages e «Menu - Esempi»).
 // Dopo il `resize` passa lo scioglimento in larghezza (v. scioglimento-larghezza.js): senza, figli `FILL` restano alla
 // larghezza di prima e lo stress test misura il latch, non il disegno (26/09: header e footer a 414 in una board da 360).
+// Il latch è anche di posizione: le row centrate di un carosello restavano a x=114 (il centro a 744) in una board da 576,
+// e i FILL di una WRAP restavano larghi 744. Si controllano larghezza e x attesa nei genitori verticali, e i FILL che
+// sbordano nelle WRAP.
 const PROVA = __PROVA__, SEZIONI = __SEZIONI__;
 const BASE = { xs: 414, sm: 744, md: 834, lg: 1024, xl: 1368, xxl: 1512 };
 const MODO = { xs: '2018:0', sm: '2018:1', md: '2018:2', lg: '2018:3', xl: '2018:4', xxl: '2018:5' };
@@ -20,14 +23,14 @@ for (const sid of SEZIONI) {
     if (!banda || !(banda in PROVA)) continue;
     if (f.boundVariables && f.boundVariables.width) continue;
     const larg = PROVA[banda] === 'base' ? BASE[banda] : PROVA[banda];
-    if (Math.round(f.width) === larg) continue;
-    const hug = f.layoutSizingVertical === 'HUG';
-    f.resize(larg, f.height); if (hug) f.layoutSizingVertical = 'HUG';
-    out.push(f.name); mosse.push(f);
+    // le board già alla larghezza chiesta non si ridimensionano, ma lo scioglimento passa anche su di loro (ripetibile)
+    if (Math.round(f.width) !== larg) { const hug = f.layoutSizingVertical === 'HUG'; f.resize(larg, f.height); if (hug) f.layoutSizingVertical = 'HUG'; out.push(f.name); }
+    mosse.push(f);
   }
 }
 figma.skipInvisibleInstanceChildren = true;
 const giro = n => { try { n.layoutSizingHorizontal = 'FIXED'; n.layoutSizingHorizontal = 'FILL'; return true; } catch (e) { return false; } };
+const giroFisso = n => { if (n.type === 'TEXT') return false; try { const w = n.width, s = n.layoutSizingHorizontal; n.resize(w + 1, n.height); n.resize(w, n.height); if (s === 'HUG') n.layoutSizingHorizontal = 'HUG'; return true; } catch (e) { return false; } };
 let sciolti = 0;
 for (const f of mosse) (function scendi(n) {
   if (!('children' in n) || n.visible === false) return;
@@ -35,8 +38,19 @@ for (const f of mosse) (function scendi(n) {
     const interno = n.width - (n.paddingLeft || 0) - (n.paddingRight || 0);
     const figli = n.children.filter(c => c.visible && c.layoutPositioning !== 'ABSOLUTE');
     if (n.layoutMode === 'VERTICAL') {
-      for (const c of figli) if (c.layoutSizingHorizontal === 'FILL') { const a = Math.min(Math.max(interno, c.minWidth || 0), c.maxWidth || Infinity); if (Math.abs(c.width - a) > 0.6 && giro(c)) sciolti++; }
-    } else if (n.layoutWrap !== 'WRAP') {
+      for (const c of figli) {
+        const a = c.layoutSizingHorizontal === 'FILL' ? Math.min(Math.max(interno, c.minWidth || 0), c.maxWidth || Infinity) : c.width;
+        const al = n.counterAxisAlignItems, pl = n.paddingLeft || 0;
+        const x = al === 'CENTER' ? pl + (interno - a) / 2 : al === 'MAX' ? n.width - (n.paddingRight || 0) - a : pl;
+        // larghezza o posizione rimaste a prima del resize: il giro FIXED → FILL (o FILL → FIXED → FILL) rifà il layout
+        if ((c.layoutSizingHorizontal === 'FILL' && Math.abs(c.width - a) > 0.6) || (a <= interno + 0.6 && Math.abs(c.x - x) > 0.6)) {
+          if (c.layoutSizingHorizontal === 'FILL' ? giro(c) : giroFisso(c)) sciolti++;
+        }
+      }
+    } else if (n.layoutWrap === 'WRAP') {
+      const fill = figli.filter(c => c.layoutSizingHorizontal === 'FILL');
+      if (fill.some(c => c.width > interno + 0.6 || c.x + c.width > n.width + 0.6)) for (const c of fill) if (giro(c)) sciolti++;
+    } else {
       const fill = figli.filter(c => c.layoutSizingHorizontal === 'FILL');
       const somma = figli.reduce((t, c) => t + c.width, 0) + (n.primaryAxisAlignItems === 'SPACE_BETWEEN' ? 0 : n.itemSpacing * (figli.length - 1));
       if (fill.length && Math.abs(somma - interno) > 0.6) for (const c of fill) if (giro(c)) sciolti++;

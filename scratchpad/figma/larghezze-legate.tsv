@@ -1,60 +1,47 @@
 tipo	variabile	proprieta	nodi	main	istanza	tela	pagine
-tela	BS/col-inner/12	width	182	0	0	182	Pages 182
-tela	BS/col-inner/2	minWidth	68	46	0	22	Foundations 22, Input 46
 tela	BS/col-inner/4	maxWidth	52	2	47	3	.Backup 12, Content sections 2, Display 2, Pages 36
 tela	BS/col-inner/4	width	49	2	47	0	.Backup 9, Content sections 2, Display 2, Pages 36
-tela	BS/col-inner/5	maxWidth	26	3	23	0	.Backup 6, Content sections 4, Display 3, Pages 13
-tela	BS/col-inner/8	width	27	0	0	27	.Backup 27
+tela	BS/col-inner/5	maxWidth	23	3	20	0	.Backup 3, Content sections 4, Display 3, Pages 13
 tela	BS/col/4	maxWidth	67	1	66	0	Content sections 1, Display 1, Menu 33, Pages 32
-tela	BS/container/default-width	width	60	0	0	60	Layout 36, Pages 24
-tela	BS/container/inset-x	paddingLeft	279	10	0	269	.Backup 29, Content sections 10, Pages 240
-tela	BS/container/inset-x	paddingRight	279	10	0	269	.Backup 29, Content sections 10, Pages 240
 tela	BS/viewport/default-width	width	62	0	0	62	.Backup 12, Layout 18, Menu 32
-tela	comp-card/default/card-max-width	maxWidth	15	0	0	15	.Backup 15
-tela	comp-card/icon/width-in-md-6-lg-4	width	54	0	0	54	Pages 54
-tela	comp-intro/card-overlay/width	width	122	7	115	0	.Backup 6, Content sections 5, Display 7, Menu 35, Pages 69
-tela	mod-cardset/carousel/slide-width/track-full/1-2-2-2	width	20	0	20	0	Pages 20
-tela	mod-cardset/carousel/slide-width/track-full/1-2-3-3	width	280	0	262	18	Pages 280
-tela	mod-cardset/carousel/slide-width/track-full/1-2-3-4	width	70	0	70	0	Pages 70
-tela	mod-cardset/carousel/slide-width/track-inset/1-2-3-3	width	97	0	97	0	Pages 97
-tela	mod-cardset/carousel/slide-width/track-inset/1-2-3-4	width	14	0	14	0	Pages 14
-tela	mod-drilldown-menu/inset-left	paddingLeft	66	2	0	64	Menu 64, Navigation 2
-tela	mod-drilldown-menu/layer-width	width	99	3	96	0	Menu 96, Navigation 3
-tela	mod-drilldown-menu/strip-width	width	66	2	64	0	Menu 64, Navigation 2
+tela	comp-card/icon/width-in-md-6-lg-4	maxWidth	54	0	0	54	Pages 54
+tela	comp-intro/card-overlay/width	width	104	6	98	0	.Backup 3, Content sections 5, Display 6, Menu 33, Pages 57
+tela	mod-cardset/carousel/slide-width/track-full/1-2-3-3	width	51	0	33	18	Pages 51
+tela	mod-cardset/carousel/slide-width/track-inset/1-2-3-3	width	6	0	6	0	Pages 6
+tela	mod-drilldown-menu/layer-width	maxWidth	99	3	96	0	Menu 96, Navigation 3
 tela	mod-intro/abstract/width	maxWidth	144	1	143	0	.Backup 10, Content sections 4, Display 9, Menu 6, Pages 115
 tela	mod-intro/headings/width	maxWidth	12	0	0	12	.Backup 12
-tela	mod-intro/photo/col-width	width	51	4	23	24	.Backup 6, Content sections 4, Display 4, Pages 37
-tela	mod-modal/dialog-width	width	10	2	0	8	Overlays 10
-tela	mod-side-offcanvas/width	width	5	0	0	5	Menu 4, Navigation 1
+tela	mod-intro/photo/col-width	maxWidth	48	4	20	24	.Backup 3, Content sections 4, Display 4, Pages 37
+tela	mod-modal/dialog-width	maxWidth	8	0	0	8	Overlays 8
 tela	mod-v-steps/max-width	maxWidth	18	0	0	18	Pages 18
 tela	mod-visual/minimal/text-width	maxWidth	27	1	26	0	.Backup 11, Content sections 1, Pages 15
-tela	page/body-column/lg-10-offset-1	width	192	2	33	157	Menu 35, Pages 157
-tela	page/body-column/lg-4-gutter-48	width	24	0	0	24	Layout 12, Menu 3, Pages 9
-tela	page/body-column/lg-6	width	84	0	0	84	Pages 84
-tela	page/body-column/lg-8-gutter-48	width	24	0	0	24	Layout 12, Menu 3, Pages 9
-tela	page/body-column/lg-8-inner-half	width	56	0	0	56	Pages 56
-tela	page/body-column/lg-8-offset-2	width	36	0	0	36	Pages 36
-tela	page/body-column/lg-8-offset-2-nested-text	width	6	0	0	6	Pages 6
-tela	page/body-column/md-4	width	18	0	0	18	Pages 18
-tela	page/body-column/md-6	width	12	0	0	12	Pages 12
-tela	page/body-column/md-6-lg-4	width	54	0	0	54	Pages 54
-tela	page/body-column/xl-10-offset-1	width	18	0	0	18	Pages 18
-tela	page/glossary/search-width	width	6	0	0	6	Pages 6
+tela	page/body-column/lg-10-offset-1	maxWidth	192	2	33	157	Menu 35, Pages 157
+tela	page/body-column/lg-4-gutter-48	maxWidth	24	0	0	24	Layout 12, Menu 3, Pages 9
+tela	page/body-column/lg-6	maxWidth	84	0	0	84	Pages 84
+tela	page/body-column/lg-8-gutter-48	maxWidth	24	0	0	24	Layout 12, Menu 3, Pages 9
+tela	page/body-column/lg-8-inner-half	maxWidth	56	0	0	56	Pages 56
+tela	page/body-column/lg-8-offset-2	maxWidth	36	0	0	36	Pages 36
+tela	page/body-column/lg-8-offset-2-nested-text	maxWidth	6	0	0	6	Pages 6
+tela	page/body-column/md-4	maxWidth	15	0	0	15	Pages 15
+tela	page/body-column/md-6	maxWidth	12	0	0	12	Pages 12
+tela	page/body-column/md-6-lg-4	maxWidth	54	0	0	54	Pages 54
+tela	page/body-column/xl-10-offset-1	maxWidth	18	0	0	18	Pages 18
+tela	page/glossary/search-width	maxWidth	6	0	0	6	Pages 6
 tela	page/manager-grid/card-width	width	162	0	0	162	Pages 162
 tela	page/manager-grid/width	width	12	0	0	12	Pages 12
-tela	page/row-content-width	width	147	0	0	147	Menu 6, Pages 141
-tela	page/search-filters/col-2	width	21	0	0	21	Pages 21
-tela	page/search-filters/col-3	width	14	0	0	14	Pages 14
-tetto	BS/container/margin	paddingLeft	1584	33	1416	135	.Backup 237, Content sections 19, Display 29, Menu 168, Navigation 11, Pages 1120
-tetto	BS/container/margin	paddingRight	1584	33	1416	135	.Backup 237, Content sections 19, Display 29, Menu 168, Navigation 11, Pages 1120
-tetto	BS/container/max-width	maxWidth	1630	30	1465	135	.Backup 243, Content sections 24, Display 26, Menu 199, Navigation 11, Pages 1127
+tela	page/row-content-width	maxWidth	857	20	496	341	.Backup 58, Content sections 20, Menu 6, Pages 773
+tela	page/search-filters/col-2	maxWidth	12	0	0	12	Pages 12
+tela	page/search-filters/col-3	maxWidth	10	0	0	10	Pages 10
+tetto	BS/container/margin	paddingLeft	2266	43	1419	804	.Backup 269, Content sections 29, Display 29, Menu 174, Navigation 11, Pages 1754
+tetto	BS/container/margin	paddingRight	2266	43	1419	804	.Backup 269, Content sections 29, Display 29, Menu 174, Navigation 11, Pages 1754
+tetto	BS/container/max-width	maxWidth	1753	32	1526	195	.Backup 240, Content sections 24, Display 26, Layout 36, Menu 263, Navigation 13, Pages 1151
 tetto	BS/container/min-width	minWidth	1130	13	982	135	.Backup 197, Content sections 14, Display 16, Menu 184, Navigation 5, Pages 714
 tetto	BS/grid/gutter	paddingLeft	4	4	0	0	Navigation 4
 tetto	BS/grid/gutter	paddingRight	4	4	0	0	Navigation 4
 tetto	BS/spacer/1	paddingLeft	151	30	121	0	.Backup 48, Content sections 8, Display 3, Navigation 20, Pages 72
 tetto	BS/spacer/1	paddingRight	440	37	403	0	.Backup 64, Content sections 14, Display 4, Menu 68, Navigation 22, Pages 268
-tetto	BS/spacer/2	paddingLeft	973	51	921	1	.Backup 70, Content sections 17, Display 23, Foundations 24, Input 46, Menu 144, Navigation 3, Pages 646
-tetto	BS/spacer/2	paddingRight	680	65	614	1	.Backup 27, Content sections 10, Display 21, Foundations 32, Input 55, Menu 197, Navigation 10, Pages 328
+tetto	BS/spacer/2	paddingLeft	976	51	924	1	.Backup 73, Content sections 17, Display 23, Foundations 24, Input 46, Menu 144, Navigation 3, Pages 646
+tetto	BS/spacer/2	paddingRight	683	65	617	1	.Backup 30, Content sections 10, Display 21, Foundations 32, Input 55, Menu 197, Navigation 10, Pages 328
 tetto	BS/spacer/3	paddingLeft	1873	117	1631	125	.Backup 178, Action 15, Content sections 42, Display 43, Extra 1, Foundations 13, Image assets 1, Menu 920, Navigation 70, Pages 590
 tetto	BS/spacer/3	paddingRight	940	55	760	125	.Backup 178, Action 15, Content sections 42, Display 46, Extra 1, Foundations 17, Image assets 1, Menu 47, Navigation 3, Pages 590
 tetto	BS/spacer/4	paddingLeft	1	1	0	0	Extra 1
@@ -64,9 +51,9 @@ tetto	BS/spacer/5	paddingRight	50	2	19	29	.Backup 22, Content sections 1, Displa
 tetto	BS/spacer/6	paddingLeft	70	3	67	0	.Backup 11, Content sections 6, Display 2, Pages 51
 tetto	BS/spacer/6	paddingRight	70	3	67	0	.Backup 11, Content sections 6, Display 2, Pages 51
 tetto	BS/two-columns/stack-floor	minWidth	82	10	72	0	Content sections 10, Pages 72
-tetto	BS/viewport/max-width	maxWidth	608	13	412	183	.Backup 63, Content sections 4, Display 1, Menu 138, Navigation 8, Pages 394
-tetto	BS/viewport/min-width	minWidth	332	6	104	222	.Backup 59, Content sections 4, Menu 129, Navigation 2, Pages 138
-tetto	comp-card-icon/max-width	maxWidth	242	3	134	105	.Backup 18, Display 3, Foundations 3, Pages 218
+tetto	BS/viewport/max-width	maxWidth	824	13	412	399	.Backup 63, Content sections 4, Display 1, Layout 18, Menu 144, Navigation 8, Overlays 8, Pages 578
+tetto	BS/viewport/min-width	minWidth	548	6	104	438	.Backup 59, Content sections 4, Layout 18, Menu 135, Navigation 2, Overlays 8, Pages 322
+tetto	comp-card-icon/max-width	maxWidth	203	3	134	66	.Backup 33, Display 3, Foundations 3, Pages 164
 tetto	comp-card-portrait/max-width	maxWidth	135	28	101	6	.Backup 87, Content sections 20, Display 8, Foundations 6, Pages 14
 tetto	comp-card/default/card-spacer	paddingLeft	999	38	845	116	.Backup 230, Content sections 26, Display 20, Foundations 13, Menu 3, Navigation 1, Pages 706
 tetto	comp-card/default/card-spacer	paddingRight	993	36	842	115	.Backup 230, Content sections 26, Display 19, Foundations 12, Pages 706
@@ -78,9 +65,21 @@ tetto	comp-header-barra-federata/sites-padding-left	paddingLeft	271	0	271	0	.Bac
 tetto	comp-header-barra-federata/sites-padding-right	paddingRight	271	0	271	0	.Backup 16, Content sections 2, Menu 68, Navigation 1, Pages 184
 tetto	comp-header/main/logo-width	width	270	1	269	0	.Backup 16, Content sections 1, Menu 68, Navigation 1, Pages 184
 tetto	global/default-spacer	paddingRight	3	2	1	0	Content sections 1, Display 2
+tetto	mod-cardset/carousel/track-inset/inset-x	paddingLeft	48	0	48	0	Pages 48
+tetto	mod-cardset/carousel/track-inset/inset-x	paddingRight	48	0	48	0	Pages 48
 tetto	mod-drilldown-menu/card-inset-right	paddingRight	12	3	9	0	Menu 9, Navigation 3
+tetto	mod-drilldown-menu/strip-pad-end	paddingRight	66	2	64	0	Menu 64, Navigation 2
 tetto	mod-modal/content-inset-x	paddingLeft	5	1	4	0	Overlays 5
 tetto	mod-modal/content-inset-x	paddingRight	5	1	4	0	Overlays 5
+tetto	page/column-floor/col-2	minWidth	21	0	0	21	Pages 21
+tetto	page/column-floor/col-3	minWidth	14	0	0	14	Pages 14
+tetto	page/column-floor/lg-4-gutter-48	minWidth	12	0	0	12	Layout 12
+tetto	page/column-floor/lg-6	minWidth	54	0	0	54	Pages 54
+tetto	page/column-floor/lg-8-gutter-48	minWidth	12	0	0	12	Layout 12
+tetto	page/column-floor/lg-8-inner-half	minWidth	36	0	0	36	Pages 36
+tetto	page/column-floor/md-4	minWidth	18	0	0	18	Pages 18
+tetto	page/column-floor/md-6	minWidth	12	0	0	12	Pages 12
+tetto	page/column-floor/md-6-lg-4	minWidth	54	0	0	54	Pages 54
 tetto	page/figure-table-cda/col-1	width	49	0	49	0	Display 7, Pages 42
 tetto	page/figure-table-cda/col-2	width	49	0	49	0	Display 7, Pages 42
 tetto	page/figure-table-cda/col-3	width	49	0	49	0	Display 7, Pages 42

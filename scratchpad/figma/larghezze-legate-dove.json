@@ -217,42 +217,42 @@
   {
    "page": ".Backup",
    "dove": "tela",
+   "nodo": "13194:116101",
+   "sizing": "FILL",
+   "percorso": "row > wrap > wrap > comp-card-icon"
+  },
+  {
+   "page": ".Backup",
+   "dove": "tela",
+   "nodo": "13194:116485",
+   "sizing": "FILL",
+   "percorso": "row > wrap > wrap > comp-card-icon"
+  },
+  {
+   "page": ".Backup",
+   "dove": "tela",
+   "nodo": "13194:116699",
+   "sizing": "FILL",
+   "percorso": "row > wrap > wrap > comp-card-icon"
+  },
+  {
+   "page": ".Backup",
+   "dove": "tela",
+   "nodo": "13194:117085",
+   "sizing": "FILL",
+   "percorso": "row > wrap > wrap > comp-card-icon"
+  },
+  {
+   "page": ".Backup",
+   "dove": "tela",
+   "nodo": "13194:117469",
+   "sizing": "FILL",
+   "percorso": "row > wrap > wrap > comp-card-icon"
+  },
+  {
+   "page": ".Backup",
+   "dove": "tela",
    "nodo": "13194:117855",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117856",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117857",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117860",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117861",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117862",
    "sizing": "FILL",
    "percorso": "row > wrap > wrap > comp-card-icon"
   }
@@ -515,92 +515,6 @@
    "percorso": "row > wrap > cards > comp-card-portrait"
   }
  ],
- "BS/col-inner/2|minWidth": [
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77877",
-   "sizing": "FIXED",
-   "percorso": "Frame > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77888",
-   "sizing": "FIXED",
-   "percorso": "Frame > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77924",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77927",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77930",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77933",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77936",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "16496:77939",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "18358:92523",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "18358:92553",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "18358:92583",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  },
-  {
-   "page": "Foundations",
-   "dove": "tela",
-   "nodo": "18358:92610",
-   "sizing": "FIXED",
-   "percorso": "Varianti > Frame > Frame > comp-input-field"
-  }
- ],
  "BS/spacer/2|paddingLeft": [
   {
    "page": "Foundations",
@@ -859,261 +773,605 @@
    "percorso": "Layout > Template - Layout with left sidebar > xxl"
   }
  ],
- "BS/container/default-width|width": [
+ "BS/viewport/min-width|minWidth": [
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:39",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > xs"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:52",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > sm"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:65",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > md"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:78",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > lg"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:91",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > xl"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:104",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > xxl"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:39",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > xs"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:54",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > sm"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:69",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > md"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:84",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > lg"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:99",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > xl"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:114",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > xxl"
+  }
+ ],
+ "BS/viewport/max-width|maxWidth": [
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:39",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > xs"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:52",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > sm"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:65",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > md"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:78",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > lg"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:91",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > xl"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17888:104",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Default layout > xxl"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:39",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > xs"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:54",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > sm"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:69",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > md"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:84",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > lg"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:99",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > xl"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:114",
+   "sizing": "FIXED",
+   "percorso": "Layout > Template - Layout with left sidebar > xxl"
+  }
+ ],
+ "BS/container/max-width|maxWidth": [
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:45",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "xs > area-contenuti > sez-principale > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:48",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "xs > area-contenuti > sez-prefooter > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:58",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sm > area-contenuti > sez-principale > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:61",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sm > area-contenuti > sez-prefooter > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:71",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "md > area-contenuti > sez-principale > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:74",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "md > area-contenuti > sez-prefooter > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:84",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "lg > area-contenuti > sez-principale > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:87",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "lg > area-contenuti > sez-prefooter > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:97",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "xl > area-contenuti > sez-principale > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:100",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "xl > area-contenuti > sez-prefooter > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:110",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "xxl > area-contenuti > sez-principale > container"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17888:113",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "xxl > area-contenuti > sez-prefooter > container"
   }
  ],
- "page/body-column/lg-4-gutter-48|width": [
+ "page/column-floor/lg-4-gutter-48|minWidth": [
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:47",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:62",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:77",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:92",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:107",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:122",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:138",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:153",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:168",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:183",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:198",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:213",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
   }
  ],
- "page/body-column/lg-8-gutter-48|width": [
+ "page/body-column/lg-4-gutter-48|maxWidth": [
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:47",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:62",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:77",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:92",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:107",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:122",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:138",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:153",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:168",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:183",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:198",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:213",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > sez-nav"
+  }
+ ],
+ "page/column-floor/lg-8-gutter-48|minWidth": [
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:48",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:63",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:78",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:93",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:108",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:123",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:139",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:154",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:169",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:184",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:199",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
   },
   {
    "page": "Layout",
    "dove": "tela",
    "nodo": "17889:214",
-   "sizing": "FIXED",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
+  }
+ ],
+ "page/body-column/lg-8-gutter-48|maxWidth": [
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:48",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:63",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:78",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:93",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:108",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:123",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:139",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:154",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:169",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:184",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:199",
+   "sizing": "FILL",
+   "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
+  },
+  {
+   "page": "Layout",
+   "dove": "tela",
+   "nodo": "17889:214",
+   "sizing": "FILL",
    "percorso": "sez-principale > container > row flex-lg-row-reverse gx-lg-6 > col-lg-8"
   }
  ],
@@ -1203,92 +1461,6 @@
    "percorso": "row > .atom-intro-abstract > row > container"
   }
  ],
- "BS/container/max-width|maxWidth": [
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6092;4292:49046;4292:39841",
-   "sizing": "FILL",
-   "percorso": "header — .sticky-wrap (kit 96) > comp-header-barra-federata > row > container"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6092;4292:49066;3725:4261",
-   "sizing": "FILL",
-   "percorso": "header — .sticky-wrap (kit 96) > comp-header-main > row > container"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6094;17306:22819;4348:181836",
-   "sizing": "FIXED",
-   "percorso": "intro > .atom-intro-boxed-element > wrap > row"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6094;17306:22819;4348:181839",
-   "sizing": "FILL",
-   "percorso": ".atom-intro-boxed-element > wrap > row > col"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6094;17306:22819;4348:181844;4166:34512",
-   "sizing": "FILL",
-   "percorso": "row > .atom-intro-abstract > row > container"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6096;4292:51639;8679:50484",
-   "sizing": "FILL",
-   "percorso": "footer — kit 749.19 (+0.41) > comp-footer-main > row > container"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6096;4296:51673;8679:133579",
-   "sizing": "FILL",
-   "percorso": "footer — kit 749.19 (+0.41) > comp-footer-bottom > row > container"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6209;4292:49046;4292:39841",
-   "sizing": "FILL",
-   "percorso": "header > comp-header-barra-federata > row > container"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6209;4292:49066;3725:4261",
-   "sizing": "FILL",
-   "percorso": "header > comp-header-main > row > container"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6211;17306:22819;4348:181786",
-   "sizing": "FILL",
-   "percorso": "intro > .atom-intro-boxed-element > wrap > row"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6211;17306:22819;4348:181788",
-   "sizing": "FILL",
-   "percorso": "intro > .atom-intro-boxed-element > wrap > row"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6211;17306:22819;4348:181794;4166:34512",
-   "sizing": "FILL",
-   "percorso": "row > .atom-intro-abstract > row > container"
-  }
- ],
  "BS/container/margin|paddingLeft": [
   {
    "page": "Menu",
@@ -1324,6 +1496,13 @@
    "nodo": "I17499:6094;17306:22819;4348:181844;4166:34512",
    "sizing": "FILL",
    "percorso": "row > .atom-intro-abstract > row > container"
+  },
+  {
+   "page": "Menu",
+   "dove": "tela",
+   "nodo": "17596:42960",
+   "sizing": "FILL",
+   "percorso": "Menu - Esempi > menu @414 > main > fascia"
   },
   {
    "page": "Menu",
@@ -1366,13 +1545,6 @@
    "nodo": "I17499:6211;17306:22819;4348:181789",
    "sizing": "FILL",
    "percorso": ".atom-intro-boxed-element > wrap > row > col"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6211;17306:22819;4348:181794;4166:34512",
-   "sizing": "FILL",
-   "percorso": "row > .atom-intro-abstract > row > container"
   }
  ],
  "BS/container/margin|paddingRight": [
@@ -1413,6 +1585,13 @@
   },
   {
    "page": "Menu",
+   "dove": "tela",
+   "nodo": "17596:42960",
+   "sizing": "FILL",
+   "percorso": "Menu - Esempi > menu @414 > main > fascia"
+  },
+  {
+   "page": "Menu",
    "dove": "istanza",
    "nodo": "I17499:6096;4292:51639;8679:50484",
    "sizing": "FILL",
@@ -1452,13 +1631,6 @@
    "nodo": "I17499:6211;17306:22819;4348:181789",
    "sizing": "FILL",
    "percorso": ".atom-intro-boxed-element > wrap > row > col"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6211;17306:22819;4348:181794;4166:34512",
-   "sizing": "FILL",
-   "percorso": "row > .atom-intro-abstract > row > container"
   }
  ],
  "comp-header-barra-federata/sites-padding-left|paddingLeft": [
@@ -1891,176 +2063,90 @@
    "percorso": ".atom-intro-abstract > row > container > row"
   }
  ],
- "page/row-content-width|width": [
+ "page/row-content-width|maxWidth": [
   {
    "page": "Menu",
    "dove": "tela",
    "nodo": "17596:42961",
-   "sizing": "FIXED",
-   "percorso": "menu @375 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
+   "sizing": "FILL",
+   "percorso": "menu @414 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
   },
   {
    "page": "Menu",
    "dove": "tela",
    "nodo": "17596:43000",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "menu @744 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
   },
   {
    "page": "Menu",
    "dove": "tela",
    "nodo": "17596:43039",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "menu @834 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
   },
   {
    "page": "Menu",
    "dove": "tela",
    "nodo": "17596:43078",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "menu @1024 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
   },
   {
    "page": "Menu",
    "dove": "tela",
    "nodo": "17596:43117",
-   "sizing": "FIXED",
-   "percorso": "menu @1280 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
+   "sizing": "FILL",
+   "percorso": "menu @1368 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
   },
   {
    "page": "Menu",
    "dove": "tela",
    "nodo": "17596:43156",
-   "sizing": "FIXED",
-   "percorso": "menu @1920 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
-  },
-  {
-   "page": "Pages",
-   "dove": "tela",
-   "nodo": "17565:42474",
-   "sizing": "FIXED",
-   "percorso": "index @375 > main > 04 content-evidence-dark-01 > row g-4"
-  },
-  {
-   "page": "Pages",
-   "dove": "tela",
-   "nodo": "17565:42485",
-   "sizing": "FIXED",
-   "percorso": "index @744 > main > 04 content-evidence-dark-01 > row g-4"
-  },
-  {
-   "page": "Pages",
-   "dove": "tela",
-   "nodo": "17565:42496",
-   "sizing": "FIXED",
-   "percorso": "index @834 > main > 04 content-evidence-dark-01 > row g-4"
-  },
-  {
-   "page": "Pages",
-   "dove": "tela",
-   "nodo": "17565:20544",
-   "sizing": "FIXED",
-   "percorso": "index @1024 > main > 04 content-evidence-dark-01 > row g-4"
-  },
-  {
-   "page": "Pages",
-   "dove": "tela",
-   "nodo": "17565:42507",
-   "sizing": "FIXED",
-   "percorso": "index @1280 > main > 04 content-evidence-dark-01 > row g-4"
-  },
-  {
-   "page": "Pages",
-   "dove": "tela",
-   "nodo": "17565:42518",
-   "sizing": "FIXED",
-   "percorso": "index @1920 > main > 04 content-evidence-dark-01 > row g-4"
-  }
- ],
- "BS/viewport/max-width|maxWidth": [
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6096;4292:51639",
    "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @375 > footer — kit 749.19 (+0.41) > comp-footer-main"
+   "percorso": "menu @1512 > main > fascia > row.flex-lg-row-reverse.gx-lg-6"
   },
   {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6096;4296:51673",
+   "page": "Content sections",
+   "dove": "main",
+   "nodo": "4594:92747",
    "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @375 > footer — kit 749.19 (+0.41) > comp-footer-bottom"
+   "percorso": "sez-principale > mod-cardset-carousel > pi-position=track, slides=3 > row"
   },
   {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6213;4292:51639",
+   "page": "Content sections",
+   "dove": "main",
+   "nodo": "4594:92759",
    "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @744 > footer > comp-footer-main"
+   "percorso": "sez-principale > mod-cardset-carousel > pi-position=track, slides=3 > row"
   },
   {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6213;4296:51673",
+   "page": "Content sections",
+   "dove": "main",
+   "nodo": "17372:2370",
    "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @744 > footer > comp-footer-bottom"
+   "percorso": "sez-principale > mod-cardset-carousel > pi-position=track, slides=1 > row"
   },
   {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6354;4292:51639",
+   "page": "Content sections",
+   "dove": "main",
+   "nodo": "17372:2381",
    "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @834 > footer > comp-footer-main"
+   "percorso": "sez-principale > mod-cardset-carousel > pi-position=track, slides=1 > row"
   },
   {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6354;4296:51673",
+   "page": "Content sections",
+   "dove": "main",
+   "nodo": "17372:23812",
    "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @834 > footer > comp-footer-bottom"
+   "percorso": "sez-principale > mod-cardset-carousel > pi-position=track, slides=2 > row"
   },
   {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6493;4292:51639",
+   "page": "Content sections",
+   "dove": "main",
+   "nodo": "17372:23823",
    "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1024 > footer > comp-footer-main"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6493;4296:51673",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1024 > footer > comp-footer-bottom"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6631;4292:51639",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1280 > footer > comp-footer-main"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6631;4296:51673",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1280 > footer > comp-footer-bottom"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6781;4292:51639",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1920 > footer > comp-footer-main"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6781;4296:51673",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1920 > footer > comp-footer-bottom"
+   "percorso": "sez-principale > mod-cardset-carousel > pi-position=track, slides=2 > row"
   }
  ],
  "comp-footer-main/col-stack-floor|minWidth": [
@@ -2149,175 +2235,89 @@
    "percorso": "row > container > row > col"
   }
  ],
- "mod-drilldown-menu/inset-left|paddingLeft": [
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18345:90761",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Esempi > menu @375 > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18345:90809",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Esempi > menu @744 > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18345:90858",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Esempi > menu @834 > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18345:90907",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Esempi > menu @1024 > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18345:91069",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Esempi > menu @1280 > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18345:91232",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Esempi > menu @1920 > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18499:10066",
-   "sizing": "FILL",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.01 - main menu > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18497:90000",
-   "sizing": "FILL",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 01 - azienda > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18499:10331",
-   "sizing": "FILL",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 02 - investitori > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18499:10601",
-   "sizing": "FILL",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 03 - governance > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18499:10870",
-   "sizing": "FILL",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 04 - media > section-drilldown-menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18499:11138",
-   "sizing": "FILL",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 06 - sostenibilità > section-drilldown-menu"
-  }
- ],
- "mod-drilldown-menu/strip-width|width": [
+ "mod-drilldown-menu/strip-pad-end|paddingRight": [
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:90761;18344:10727",
-   "sizing": "FIXED",
-   "percorso": "Menu - Esempi > menu @375 > section-drilldown-menu > .drilldown-menu"
+   "sizing": "FILL",
+   "percorso": "Menu - Esempi > menu @414 > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:90809;18344:10727",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Esempi > menu @744 > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:90858;18344:10727",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Esempi > menu @834 > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:90907;18344:10522",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Esempi > menu @1024 > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91069;18344:10522",
-   "sizing": "FIXED",
-   "percorso": "Menu - Esempi > menu @1280 > section-drilldown-menu > .drilldown-menu"
+   "sizing": "FILL",
+   "percorso": "Menu - Esempi > menu @1368 > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91232;18344:10522",
-   "sizing": "FIXED",
-   "percorso": "Menu - Esempi > menu @1920 > section-drilldown-menu > .drilldown-menu"
+   "sizing": "FILL",
+   "percorso": "Menu - Esempi > menu @1512 > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18499:10066;18344:10522",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Desktop - Prototipo > 00.01 - main menu > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18497:90000;18344:10522",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Desktop - Prototipo > 01 - azienda > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18499:10331;18344:10522",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Desktop - Prototipo > 02 - investitori > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18499:10601;18344:10522",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Desktop - Prototipo > 03 - governance > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18499:10870;18344:10522",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Desktop - Prototipo > 04 - media > section-drilldown-menu > .drilldown-menu"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18499:11138;18344:10522",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "Menu - Desktop - Prototipo > 06 - sostenibilità > section-drilldown-menu > .drilldown-menu"
   }
  ],
@@ -2325,7 +2325,7 @@
   {
    "page": "Menu",
    "dove": "istanza",
-   "nodo": "I18345:90761;18351:10720",
+   "nodo": "I18345:90761;18497:10267;18532:4834",
    "sizing": "FILL",
    "percorso": "#layer-03 > panel > .drilldown-section-wrap > .drilldown-section-obj"
   },
@@ -2405,92 +2405,6 @@
    "nodo": "18351:10720",
    "sizing": "FILL",
    "percorso": "#layer-03 > panel > .drilldown-section-wrap > .drilldown-section-obj"
-  }
- ],
- "BS/viewport/min-width|minWidth": [
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6493;4292:51639",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1024 > footer > comp-footer-main"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6631;4292:51639",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1280 > footer > comp-footer-main"
-  },
-  {
-   "page": "Menu",
-   "dove": "istanza",
-   "nodo": "I17499:6781;4292:51639",
-   "sizing": "FILL",
-   "percorso": "Menu - Esempi > menu @1920 > footer > comp-footer-main"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "13194:223101",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.01 - main menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "13194:223103",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.01 - main menu > mod-header"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "16197:102008",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.00 - sites menu"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "16197:102010",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.00 - sites menu > mod-header"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "16496:78681",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.00b - sites - business"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "16496:78683",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.00b - sites - business > mod-header"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "13194:223117",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 01 - azienda"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "13194:223120",
-   "sizing": "FIXED",
-   "percorso": "Menu - Desktop - Prototipo > 01 - azienda > area-top > mod-header"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "13194:223147",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 02 - investitori"
   }
  ],
  "comp-footer-main/col-1/width|width": [
@@ -2751,75 +2665,75 @@
    "percorso": "row > container > row > col"
   }
  ],
- "mod-drilldown-menu/layer-width|width": [
+ "mod-drilldown-menu/layer-width|maxWidth": [
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:90907;18344:10523",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "menu @1024 > section-drilldown-menu > .drilldown-menu > #layer-01"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:90907;18344:10524",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "menu @1024 > section-drilldown-menu > .drilldown-menu > #layer-02"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:90907;18344:10525",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "menu @1024 > section-drilldown-menu > .drilldown-menu > #layer-03"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91069;18344:10523",
-   "sizing": "FIXED",
-   "percorso": "menu @1280 > section-drilldown-menu > .drilldown-menu > #layer-01"
+   "sizing": "FILL",
+   "percorso": "menu @1368 > section-drilldown-menu > .drilldown-menu > #layer-01"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91069;18344:10524",
-   "sizing": "FIXED",
-   "percorso": "menu @1280 > section-drilldown-menu > .drilldown-menu > #layer-02"
+   "sizing": "FILL",
+   "percorso": "menu @1368 > section-drilldown-menu > .drilldown-menu > #layer-02"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91069;18344:10525",
-   "sizing": "FIXED",
-   "percorso": "menu @1280 > section-drilldown-menu > .drilldown-menu > #layer-03"
+   "sizing": "FILL",
+   "percorso": "menu @1368 > section-drilldown-menu > .drilldown-menu > #layer-03"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91232;18344:10523",
-   "sizing": "FIXED",
-   "percorso": "menu @1920 > section-drilldown-menu > .drilldown-menu > #layer-01"
+   "sizing": "FILL",
+   "percorso": "menu @1512 > section-drilldown-menu > .drilldown-menu > #layer-01"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91232;18344:10524",
-   "sizing": "FIXED",
-   "percorso": "menu @1920 > section-drilldown-menu > .drilldown-menu > #layer-02"
+   "sizing": "FILL",
+   "percorso": "menu @1512 > section-drilldown-menu > .drilldown-menu > #layer-02"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18345:91232;18344:10525",
-   "sizing": "FIXED",
-   "percorso": "menu @1920 > section-drilldown-menu > .drilldown-menu > #layer-03"
+   "sizing": "FILL",
+   "percorso": "menu @1512 > section-drilldown-menu > .drilldown-menu > #layer-03"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18499:10066;18344:10523",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "00.01 - main menu > section-drilldown-menu > .drilldown-menu > #layer-01"
   },
   {
@@ -3009,299 +2923,90 @@
    "percorso": ".atom-intro-photo-element > intro > container > .atom-card-overlay"
   }
  ],
- "page/body-column/lg-10-offset-1|width": [
+ "page/body-column/lg-10-offset-1|maxWidth": [
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:568;18516:381",
-   "sizing": "FIXED",
-   "percorso": "00.01 - main menu > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "00.01 - main menu > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:788;18516:381",
-   "sizing": "FIXED",
-   "percorso": "00.00 - sites menu > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "00.00 - sites menu > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:971;18516:381",
-   "sizing": "FIXED",
-   "percorso": "00.00b - sites - business > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "00.00b - sites - business > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:1194;18516:381",
-   "sizing": "FIXED",
-   "percorso": "01 - azienda > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "01 - azienda > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:1418;18516:381",
-   "sizing": "FIXED",
-   "percorso": "02 - investitori > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "02 - investitori > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:1642;18516:381",
-   "sizing": "FIXED",
-   "percorso": "03 - governance > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "03 - governance > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:1845;18516:381",
-   "sizing": "FIXED",
-   "percorso": "04 - media > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "04 - media > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:2072;18516:381",
-   "sizing": "FIXED",
-   "percorso": "06 - sostenibilità > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "06 - sostenibilità > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:2284;18516:381",
-   "sizing": "FIXED",
-   "percorso": "07 - carriere > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "07 - carriere > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:2509;18516:381",
-   "sizing": "FIXED",
-   "percorso": "07.01 - carriere - perché scegliere poste > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "07.01 - carriere - perché scegliere poste > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:2730;18516:381",
-   "sizing": "FIXED",
-   "percorso": "07.02 - carriere - valorizziamo le persone > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
+   "sizing": "FILL",
+   "percorso": "07.02 - carriere - valorizziamo le persone > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   },
   {
    "page": "Menu",
    "dove": "istanza",
    "nodo": "I18516:2960;18516:381",
-   "sizing": "FIXED",
-   "percorso": "07.04 - carriere - favoriamo l'inclusione e il benessere > .proto-home-fold @1280 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
-  }
- ],
- "mod-side-offcanvas/width|width": [
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18501:10576",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.00 - sites menu > mod-side-offcanvas"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18502:10476",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Desktop - Prototipo > 00.00b - sites - business > mod-side-offcanvas"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18502:92668",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Mobile - Prototipo > 00.00 - sites > mod-side-offcanvas"
-  },
-  {
-   "page": "Menu",
-   "dove": "tela",
-   "nodo": "18502:92748",
-   "sizing": "FIXED",
-   "percorso": "Menu > Menu - Mobile - Prototipo > 00.00b - sites - business > mod-side-offcanvas"
-  },
-  {
-   "page": "Navigation",
-   "dove": "tela",
-   "nodo": "18501:10453",
-   "sizing": "FIXED",
-   "percorso": "Navigation > menu > mod-side-offcanvas"
-  }
- ],
- "BS/container/inset-x|paddingLeft": [
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "4486:17414",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=3"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17372:2369",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=1"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17372:23811",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=2"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17372:23904",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=4"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23650",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=1"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23662",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=2"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23809",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=3"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23823",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=4"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23995",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track-over, slides=1"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:24007",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track-over, slides=2"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:84702",
    "sizing": "FILL",
-   "percorso": "sez-prefooter > row > container > mod-cardset-carousel"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:84742",
-   "sizing": "FILL",
-   "percorso": "sez-prefooter > row > container > mod-cardset-carousel"
-  }
- ],
- "BS/container/inset-x|paddingRight": [
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "4486:17414",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=3"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17372:2369",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=1"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17372:23811",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=2"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17372:23904",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track, slides=4"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23650",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=1"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23662",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=2"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23809",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=3"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23823",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=default, slides=4"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:23995",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track-over, slides=1"
-  },
-  {
-   "page": "Content sections",
-   "dove": "main",
-   "nodo": "17379:24007",
-   "sizing": "FIXED",
-   "percorso": "Content sections > sez-principale > mod-cardset-carousel > pi-position=track-over, slides=2"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:84702",
-   "sizing": "FILL",
-   "percorso": "sez-prefooter > row > container > mod-cardset-carousel"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:84742",
-   "sizing": "FILL",
-   "percorso": "sez-prefooter > row > container > mod-cardset-carousel"
+   "percorso": "07.04 - carriere - favoriamo l'inclusione e il benessere > .proto-home-fold @1368 > 01 chi siamo > col-12 col-lg-10 offset-lg-1"
   }
  ],
  "page/two-columns/stack-floor-in-column|minWidth": [
@@ -4164,89 +3869,89 @@
    "percorso": "wrap > row > container > col"
   }
  ],
- "mod-intro/photo/col-width|width": [
+ "mod-intro/photo/col-width|maxWidth": [
   {
    "page": "Content sections",
    "dove": "istanza",
    "nodo": "I4347:181507;4353:182812",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   },
   {
    "page": "Content sections",
    "dove": "istanza",
    "nodo": "I18460:87322;4347:181507;17328:2188",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   },
   {
    "page": "Content sections",
    "dove": "istanza",
    "nodo": "I18460:87348;4347:181507;4353:182812",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   },
   {
    "page": "Content sections",
    "dove": "istanza",
    "nodo": "I18460:87400;4347:181507;4353:182812",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   },
   {
    "page": "Display",
    "dove": "main",
    "nodo": "4353:182812",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "breakpoint=lg, overlay=dark > intro > container > col"
   },
   {
    "page": "Display",
    "dove": "main",
    "nodo": "17323:22924",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "breakpoint=lg, overlay=primary-accent > intro > container > col"
   },
   {
    "page": "Display",
    "dove": "main",
    "nodo": "17328:2188",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "breakpoint=lg, overlay=gradient > intro > container > col"
   },
   {
    "page": "Display",
    "dove": "main",
    "nodo": "17331:22858",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "breakpoint=md, overlay=dark > intro > container > col"
   },
   {
    "page": ".Backup",
    "dove": "istanza",
    "nodo": "I13194:84673;4347:181507;4353:182812",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   },
   {
    "page": ".Backup",
    "dove": "istanza",
    "nodo": "I13194:84713;4347:181507;4353:182812",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   },
   {
    "page": ".Backup",
    "dove": "istanza",
    "nodo": "I13194:84793;4347:181507;4353:182812",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   },
   {
-   "page": ".Backup",
+   "page": "Pages",
    "dove": "istanza",
-   "nodo": "I13194:84835;4347:181507;4353:182812",
-   "sizing": "FIXED",
+   "nodo": "I17505:9913;4347:181507;17331:22858",
+   "sizing": "FILL",
    "percorso": ".atom-intro-photo-element > intro > container > col"
   }
  ],
@@ -4322,16 +4027,16 @@
    "percorso": "container > col > row > .atom-main-headings"
   },
   {
-   "page": ".Backup",
+   "page": "Pages",
    "dove": "istanza",
-   "nodo": "I13194:84835;4347:181507;4345:178664",
+   "nodo": "I17505:9913;4347:181507;17331:22861",
    "sizing": "FIXED",
    "percorso": "container > col > row > .atom-main-headings"
   },
   {
-   "page": ".Backup",
+   "page": "Pages",
    "dove": "istanza",
-   "nodo": "I13194:84877;4347:181507;4345:178664",
+   "nodo": "I17505:10082;4347:181507;4345:178664",
    "sizing": "FIXED",
    "percorso": "container > col > row > .atom-main-headings"
   }
@@ -4849,78 +4554,6 @@
    "percorso": "carousel controls > .atom-card-carousel-controls > has-CTA=true, has-carousel-controls=true, breakpoint=xs, has-thumbs=true > row"
   }
  ],
- "mod-modal/dialog-width|width": [
-  {
-   "page": "Overlays",
-   "dove": "main",
-   "nodo": "18460:38",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > mod-modal > type=content"
-  },
-  {
-   "page": "Overlays",
-   "dove": "main",
-   "nodo": "18460:79",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > mod-modal > type=image"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:110",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > content @375 > mod-modal"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:143",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > content @834 > mod-modal"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:176",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > content @1024 > mod-modal"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:209",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > content @1920 > mod-modal"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:242",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > image @375 > mod-modal"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:263",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > image @834 > mod-modal"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:284",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > image @1024 > mod-modal"
-  },
-  {
-   "page": "Overlays",
-   "dove": "tela",
-   "nodo": "18460:305",
-   "sizing": "FIXED",
-   "percorso": "Overlays > modal > image @1920 > mod-modal"
-  }
- ],
  "mod-modal/content-inset-x|paddingLeft": [
   {
    "page": "Overlays",
@@ -4934,7 +4567,7 @@
    "dove": "istanza",
    "nodo": "I18460:110;18460:39",
    "sizing": "FILL",
-   "percorso": "modal > content @375 > mod-modal > col"
+   "percorso": "modal > content @414 > mod-modal > col"
   },
   {
    "page": "Overlays",
@@ -4955,7 +4588,7 @@
    "dove": "istanza",
    "nodo": "I18460:209;18460:39",
    "sizing": "FILL",
-   "percorso": "modal > content @1920 > mod-modal > col"
+   "percorso": "modal > content @1512 > mod-modal > col"
   }
  ],
  "mod-modal/content-inset-x|paddingRight": [
@@ -4971,7 +4604,7 @@
    "dove": "istanza",
    "nodo": "I18460:110;18460:39",
    "sizing": "FILL",
-   "percorso": "modal > content @375 > mod-modal > col"
+   "percorso": "modal > content @414 > mod-modal > col"
   },
   {
    "page": "Overlays",
@@ -4992,7 +4625,65 @@
    "dove": "istanza",
    "nodo": "I18460:209;18460:39",
    "sizing": "FILL",
-   "percorso": "modal > content @1920 > mod-modal > col"
+   "percorso": "modal > content @1512 > mod-modal > col"
+  }
+ ],
+ "mod-modal/dialog-width|maxWidth": [
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:110",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > content @414 > mod-modal"
+  },
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:143",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > content @834 > mod-modal"
+  },
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:176",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > content @1024 > mod-modal"
+  },
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:209",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > content @1512 > mod-modal"
+  },
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:242",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > image @414 > mod-modal"
+  },
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:263",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > image @834 > mod-modal"
+  },
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:284",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > image @1024 > mod-modal"
+  },
+  {
+   "page": "Overlays",
+   "dove": "tela",
+   "nodo": "18460:305",
+   "sizing": "FILL",
+   "percorso": "Overlays > modal > image @1512 > mod-modal"
   }
  ],
  "BS/spacer/4|paddingLeft": [
@@ -5099,178 +4790,6 @@
    "percorso": "sez-principale > row > container > mod-text-block"
   }
  ],
- "comp-card/default/card-max-width|maxWidth": [
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:116101",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:116485",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:116699",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117085",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117469",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:118393",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:118777",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:118991",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:119377",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:119761",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:120690",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:121074",
-   "sizing": "FILL",
-   "percorso": "row > wrap > wrap > comp-card-icon"
-  }
- ],
- "BS/col-inner/8|width": [
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117877",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117879",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117881",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117883",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:117885",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:120169",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:120171",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:120173",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:120175",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:120177",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:122466",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  },
-  {
-   "page": ".Backup",
-   "dove": "tela",
-   "nodo": "13194:122468",
-   "sizing": "FIXED",
-   "percorso": "sez-principale > row > container > .atom-accordion-element"
-  }
- ],
  "mod-intro/headings/width|maxWidth": [
   {
    "page": ".Backup",
@@ -5357,184 +4876,184 @@
    "percorso": "intro > container > col > row"
   }
  ],
- "mod-cardset/carousel/slide-width/track-inset/1-2-3-4|width": [
+ "mod-cardset/carousel/track-inset/inset-x|paddingLeft": [
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14487;17372:2377;17514:14489",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17514:14487;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14589;17372:2377;17514:14591",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17514:14589;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14691;17372:23819;17514:14693",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17514:14691;17372:23819",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14691;17372:23819;17514:14694",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17514:14791;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14791;4594:92754;17514:14793",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17514:14891;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14791;4594:92754;17514:14794",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17514:14991;17372:23912",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14791;4594:92754;17514:14795",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17458:1670;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14891;4594:92754;17514:14893",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17458:1826;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14891;4594:92754;17514:14894",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17461:2490;17372:23819",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14891;4594:92754;17514:14895",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17449:24308;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14991;17372:23912;17514:14993",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17461:2691;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17514:14991;17372:23912;17514:14994",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "nodo": "I17461:2873;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   }
  ],
- "mod-cardset/carousel/slide-width/track-full/1-2-3-3|width": [
+ "mod-cardset/carousel/track-inset/inset-x|paddingRight": [
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15905;17372:2377;17530:17498",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17514:14487;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15914;17372:2377;17530:17518",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17514:14589;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15923;17372:23819;17530:17538",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17514:14691;17372:23819",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15923;17372:23819;17530:17558",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17514:14791;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15932;4594:92754;17530:17578",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17514:14891;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15932;4594:92754;17530:17598",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17514:14991;17372:23912",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15932;4594:92754;17530:17618",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17458:1670;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15941;4594:92754;17530:17638",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17458:1826;17372:2377",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15941;4594:92754;17530:17658",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17461:2490;17372:23819",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15941;4594:92754;17530:17678",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17449:24308;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15950;4594:92754;17530:18160",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17461:2691;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   },
   {
    "page": "Pages",
    "dove": "istanza",
-   "nodo": "I17529:15950;4594:92754;17530:18180",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-reactive"
+   "nodo": "I17461:2873;4594:92754",
+   "sizing": "FILL",
+   "percorso": "row > row > wrap > cards"
   }
  ],
- "page/body-column/lg-6|width": [
+ "page/body-column/lg-6|maxWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:42475",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
@@ -5548,7 +5067,7 @@
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:42486",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
@@ -5562,7 +5081,7 @@
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:42497",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
@@ -5576,301 +5095,129 @@
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:20545",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:20566",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:42508",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:42515",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:42519",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17565:42526",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   }
  ],
- "mod-cardset/carousel/slide-width/track-full/1-2-3-4|width": [
+ "page/column-floor/lg-6|minWidth": [
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:17671;17372:2377;17534:41437",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-portrait"
+   "dove": "tela",
+   "nodo": "17565:20545",
+   "sizing": "FILL",
+   "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17509:11175;17372:2377;17509:11177",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-text"
+   "dove": "tela",
+   "nodo": "17565:20566",
+   "sizing": "FILL",
+   "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:17680;17372:2377;17534:41448",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-portrait"
+   "dove": "tela",
+   "nodo": "17565:42508",
+   "sizing": "FILL",
+   "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17509:11184;17372:2377;17509:11186",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-text"
+   "dove": "tela",
+   "nodo": "17565:42515",
+   "sizing": "FILL",
+   "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:17689;17372:23819;17534:41459",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-portrait"
+   "dove": "tela",
+   "nodo": "17565:42519",
+   "sizing": "FILL",
+   "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:17689;17372:23819;17534:41470",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-portrait"
+   "dove": "tela",
+   "nodo": "17565:42526",
+   "sizing": "FILL",
+   "percorso": "main > 04 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17509:11193;17372:23819;17509:11195",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-text"
+   "dove": "tela",
+   "nodo": "17566:20663",
+   "sizing": "FILL",
+   "percorso": "main > 02 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17509:11193;17372:23819;17509:11196",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-text"
+   "dove": "tela",
+   "nodo": "17566:20670",
+   "sizing": "FILL",
+   "percorso": "main > 02 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:17698;4594:92754;17534:41481",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-portrait"
+   "dove": "tela",
+   "nodo": "17566:20674",
+   "sizing": "FILL",
+   "percorso": "main > 02 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:17698;4594:92754;17534:41492",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-portrait"
+   "dove": "tela",
+   "nodo": "17566:20681",
+   "sizing": "FILL",
+   "percorso": "main > 02 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:17698;4594:92754;17534:41503",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-portrait"
+   "dove": "tela",
+   "nodo": "17566:20685",
+   "sizing": "FILL",
+   "percorso": "main > 02 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17509:11202;4594:92754;17509:11204",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-simple-text"
-  }
- ],
- "mod-cardset/carousel/slide-width/track-full/1-2-2-2|width": [
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19338;17379:24003;17535:19340",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19342;17379:24003;17535:19344",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19346;17379:24015;17535:19348",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19346;17379:24015;17535:19349",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19351;17379:24015;17535:19353",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19351;17379:24015;17535:19354",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19356;17379:24015;17535:19358",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19356;17379:24015;17535:19359",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19361;17379:24015;17535:19363",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17535:19361;17379:24015;17535:19364",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:41648;17379:24003;17534:43849",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17534:41657;17379:24003;17534:44192",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > mod-swiper-slide-grid"
-  }
- ],
- "mod-cardset/carousel/slide-width/track-inset/1-2-3-3|width": [
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17458:1670;17372:2377;17467:27701",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17458:1826;17372:2377;17467:27995",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17461:2490;17372:23819;17467:28289",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17461:2490;17372:23819;17467:28302",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17449:24308;4594:92754;17449:24411",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17449:24308;4594:92754;17449:24424",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17449:24308;4594:92754;17449:24437",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17461:2691;4594:92754;17467:28583",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17461:2691;4594:92754;17467:28596",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17461:2691;4594:92754;17467:28609",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17461:2873;4594:92754;17467:28877",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
-  },
-  {
-   "page": "Pages",
-   "dove": "istanza",
-   "nodo": "I17461:2873;4594:92754;17467:28890",
-   "sizing": "FIXED",
-   "percorso": "row > wrap > cards > comp-card-icon"
+   "dove": "tela",
+   "nodo": "17566:20692",
+   "sizing": "FILL",
+   "percorso": "main > 02 content-evidence-dark-01 > row g-4 > col-12 col-lg-6 d-none d-lg-flex"
   }
  ],
  "mod-v-steps/max-width|maxWidth": [
@@ -5879,7 +5226,7 @@
    "dove": "tela",
    "nodo": "17458:1677",
    "sizing": "FILL",
-   "percorso": "sub-investitori @375 > main > 05 timeline > mod-v-steps"
+   "percorso": "sub-investitori @414 > main > 05 timeline > mod-v-steps"
   },
   {
    "page": "Pages",
@@ -5907,14 +5254,14 @@
    "dove": "tela",
    "nodo": "17461:2698",
    "sizing": "FILL",
-   "percorso": "sub-investitori @1280 > main > 05 timeline > mod-v-steps"
+   "percorso": "sub-investitori @1368 > main > 05 timeline > mod-v-steps"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17461:2880",
    "sizing": "FILL",
-   "percorso": "sub-investitori @1920 > main > 05 timeline > mod-v-steps"
+   "percorso": "sub-investitori @1512 > main > 05 timeline > mod-v-steps"
   },
   {
    "page": "Pages",
@@ -5928,14 +5275,14 @@
    "dove": "tela",
    "nodo": "18041:25191",
    "sizing": "FILL",
-   "percorso": "home @1280 > main > 04 calendario finanziario > mod-v-steps"
+   "percorso": "home @1368 > main > 04 calendario finanziario > mod-v-steps"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18044:49033",
    "sizing": "FILL",
-   "percorso": "home @1920 > main > 04 calendario finanziario > mod-v-steps"
+   "percorso": "home @1512 > main > 04 calendario finanziario > mod-v-steps"
   },
   {
    "page": "Pages",
@@ -5956,350 +5303,566 @@
    "dove": "tela",
    "nodo": "18087:27930",
    "sizing": "FILL",
-   "percorso": "home @375 > main > 04 calendario finanziario > mod-v-steps"
+   "percorso": "home @414 > main > 04 calendario finanziario > mod-v-steps"
   }
  ],
- "page/body-column/lg-8-offset-2|width": [
+ "page/body-column/lg-8-offset-2|maxWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17660:24790",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 intestazione, lead e citazione > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17660:24803",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 intestazione, lead e citazione > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17660:24816",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 intestazione, lead e citazione > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17660:24756",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 intestazione, lead e citazione > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17660:24829",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 intestazione, lead e citazione > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17660:24842",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 intestazione, lead e citazione > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17676:25913",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 prosa lunga con titoli ed elenchi > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17558:42410",
-   "sizing": "FIXED",
-   "percorso": "foglia-customerexp @375 > main > 05 section-context su bg-pattern > col-12 col-lg-8 offset-lg-2"
+   "sizing": "FILL",
+   "percorso": "foglia-customerexp @414 > main > 05 section-context su bg-pattern > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17670:25311",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 06 due card-icon > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17683:48980",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 07 prosa, elenco di file e note > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17673:25875",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 09 due .content.fs-base > row > col-12 col-lg-8 offset-lg-2"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17676:25959",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 prosa lunga con titoli ed elenchi > row > col-12 col-lg-8 offset-lg-2"
   }
  ],
- "page/body-column/md-6|width": [
+ "page/column-floor/md-6|minWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20715",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20722",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20726",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20733",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20737",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20744",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20748",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20755",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20759",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20766",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20770",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17571:20777",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
   }
  ],
- "page/body-column/lg-8-inner-half|width": [
+ "page/body-column/md-6|maxWidth": [
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20715",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20722",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20726",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20733",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20737",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20744",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20748",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20755",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20759",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20766",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20770",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-lg-6 (testo)"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17571:20777",
+   "sizing": "FILL",
+   "percorso": "main > 05 content-evidence-01 > row g-4 > col-12 col-md-6"
+  }
+ ],
+ "mod-cardset/carousel/slide-width/track-inset/1-2-3-3|width": [
+  {
+   "page": "Pages",
+   "dove": "istanza",
+   "nodo": "I17662:24809;4594:92754;17663:25023",
+   "sizing": "FIXED",
+   "percorso": "cards > swiper-wrapper > riga di slide > comp-card-icon"
+  },
+  {
+   "page": "Pages",
+   "dove": "istanza",
+   "nodo": "I17662:24809;4594:92754;17663:25036",
+   "sizing": "FIXED",
+   "percorso": "cards > swiper-wrapper > riga di slide > comp-card-icon"
+  },
+  {
+   "page": "Pages",
+   "dove": "istanza",
+   "nodo": "I17663:25086;4594:92754;17663:25098",
+   "sizing": "FIXED",
+   "percorso": "cards > swiper-wrapper > riga di slide > comp-card-icon"
+  },
+  {
+   "page": "Pages",
+   "dove": "istanza",
+   "nodo": "I17663:25086;4594:92754;17663:25099",
+   "sizing": "FIXED",
+   "percorso": "cards > swiper-wrapper > riga di slide > comp-card-icon"
+  },
+  {
+   "page": "Pages",
+   "dove": "istanza",
+   "nodo": "I17663:25101;4594:92754;17663:25113",
+   "sizing": "FIXED",
+   "percorso": "cards > swiper-wrapper > riga di slide > comp-card-icon"
+  },
+  {
+   "page": "Pages",
+   "dove": "istanza",
+   "nodo": "I17663:25101;4594:92754;17663:25114",
+   "sizing": "FIXED",
+   "percorso": "cards > swiper-wrapper > riga di slide > comp-card-icon"
+  }
+ ],
+ "page/column-floor/lg-8-inner-half|minWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:44823",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:44824",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:44825",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:44826",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18469:278",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18469:279",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18469:280",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18469:281",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:45027",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:45028",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:45029",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17617:45030",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
   }
  ],
- "page/body-column/xl-10-offset-1|width": [
+ "page/body-column/lg-8-inner-half|maxWidth": [
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:44823",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:44824",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:44825",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:44826",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18469:278",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18469:279",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18469:280",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18469:281",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:45027",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:45028",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:45029",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "17617:45030",
+   "sizing": "FILL",
+   "percorso": "row.gx-lg-6 > col-12 col-lg-8 > 02 quattro card comunicato > comp-card-simple-text"
+  }
+ ],
+ "page/body-column/xl-10-offset-1|maxWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24406",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24440",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24451",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24489",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24523",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24534",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24572",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24606",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17652:24617",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17634:24327",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17649:24404",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17649:24415",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 corpo del comunicato > row > col-12 offset-xl-1 col-xl-10"
   }
  ],
@@ -6691,219 +6254,305 @@
    "percorso": "row > tbody tr > cells > .atom-table-cell"
   }
  ],
- "page/body-column/md-4|width": [
+ "page/column-floor/md-4|minWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46284",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46286",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46288",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46319",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46321",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46323",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46354",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46356",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17628:46358",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17623:23862",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17623:23863",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "17623:23864",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   }
  ],
- "BS/col-inner/12|width": [
+ "page/body-column/md-4|maxWidth": [
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18024:30463",
-   "sizing": "FIXED",
-   "percorso": "home @1024 > main > 02 PST > container > row > col-12"
+   "nodo": "17628:46284",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18034:25237",
-   "sizing": "FIXED",
-   "percorso": "home @1024 > main > 03 highlights > container > row.g-4"
+   "nodo": "17628:46286",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18041:25180",
-   "sizing": "FIXED",
-   "percorso": "home @1280 > main > 02 PST > container > row > col-12"
+   "nodo": "17628:46288",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18041:25184",
-   "sizing": "FIXED",
-   "percorso": "home @1280 > main > 03 highlights > container > row.g-4"
+   "nodo": "17628:46319",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18044:49019",
-   "sizing": "FIXED",
-   "percorso": "home @1920 > main > 02 PST > container > row > col-12"
+   "nodo": "17628:46321",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18044:49023",
-   "sizing": "FIXED",
-   "percorso": "home @1920 > main > 03 highlights > container > row.g-4"
+   "nodo": "17628:46323",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18048:26514",
-   "sizing": "FIXED",
-   "percorso": "home @834 > main > 02 PST > container > row > col-12"
+   "nodo": "17623:23862",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18048:26518",
-   "sizing": "FIXED",
-   "percorso": "home @834 > main > 03 highlights > container > row.g-4"
+   "nodo": "17623:23863",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18062:49615",
-   "sizing": "FIXED",
-   "percorso": "home @744 > main > 02 PST > container > row > col-12"
+   "nodo": "17623:23864",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18062:49619",
-   "sizing": "FIXED",
-   "percorso": "home @744 > main > 03 highlights > container > row.g-4"
+   "nodo": "17628:46908",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18087:27916",
-   "sizing": "FIXED",
-   "percorso": "home @375 > main > 02 PST > container > row > col-12"
+   "nodo": "17628:46910",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   },
   {
    "page": "Pages",
    "dove": "tela",
-   "nodo": "18087:27920",
-   "sizing": "FIXED",
-   "percorso": "home @375 > main > 03 highlights > container > row.g-4"
+   "nodo": "17628:46912",
+   "sizing": "FILL",
+   "percorso": "main > 02 pannello filtri > row.g-4 — tre col-md-4 > col-md-4"
   }
  ],
- "page/body-column/lg-8-offset-2-nested-text|width": [
+ "mod-cardset/carousel/slide-width/track-full/1-2-3-3|width": [
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18043:25838",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18043:25839",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18043:25840",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18043:25841",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18043:25842",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18043:25843",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18044:49026",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18044:49028",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18044:49030",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18048:26521",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18048:26523",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18048:26525",
+   "sizing": "FIXED",
+   "percorso": "03 highlights > container > row.g-4 > row > col-12 col-md-6 col-lg-4.my-3"
+  }
+ ],
+ "page/body-column/lg-8-offset-2-nested-text|maxWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18118:57303",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 section — Guidiamo la transizione sostenibile > col-12 col-lg-12 > col-12 col-lg-8 offset-lg-2 > .content"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18118:57602",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 section — Guidiamo la transizione sostenibile > col-12 col-lg-12 > col-12 col-lg-8 offset-lg-2 > .content"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18118:57894",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 section — Guidiamo la transizione sostenibile > col-12 col-lg-12 > col-12 col-lg-8 offset-lg-2 > .content"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18118:58178",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 section — Guidiamo la transizione sostenibile > col-12 col-lg-12 > col-12 col-lg-8 offset-lg-2 > .content"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18118:58460",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 section — Guidiamo la transizione sostenibile > col-12 col-lg-12 > col-12 col-lg-8 offset-lg-2 > .content"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18118:58749",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "main > 03 section — Guidiamo la transizione sostenibile > col-12 col-lg-12 > col-12 col-lg-8 offset-lg-2 > .content"
   }
  ],
@@ -6913,14 +6562,14 @@
    "dove": "tela",
    "nodo": "18133:62756",
    "sizing": "FIXED",
-   "percorso": "manager @375 > main > 01 section — vertici > row — col-12 col-md-4 my-3"
+   "percorso": "manager @414 > main > 01 section — vertici > row — col-12 col-md-4 my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18133:62758",
    "sizing": "FIXED",
-   "percorso": "manager @375 > main > 02 section — manager > row — col-12 col-md-4 my-3"
+   "percorso": "manager @414 > main > 02 section — manager > row — col-12 col-md-4 my-3"
   },
   {
    "page": "Pages",
@@ -6969,28 +6618,28 @@
    "dove": "tela",
    "nodo": "18133:63767",
    "sizing": "FIXED",
-   "percorso": "manager @1280 > main > 01 section — vertici > row — col-12 col-md-4 my-3"
+   "percorso": "manager @1368 > main > 01 section — vertici > row — col-12 col-md-4 my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18133:63769",
    "sizing": "FIXED",
-   "percorso": "manager @1280 > main > 02 section — manager > row — col-12 col-md-4 my-3"
+   "percorso": "manager @1368 > main > 02 section — manager > row — col-12 col-md-4 my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18133:64021",
    "sizing": "FIXED",
-   "percorso": "manager @1920 > main > 01 section — vertici > row — col-12 col-md-4 my-3"
+   "percorso": "manager @1512 > main > 01 section — vertici > row — col-12 col-md-4 my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18133:64023",
    "sizing": "FIXED",
-   "percorso": "manager @1920 > main > 02 section — manager > row — col-12 col-md-4 my-3"
+   "percorso": "manager @1512 > main > 02 section — manager > row — col-12 col-md-4 my-3"
   }
  ],
  "page/manager-grid/card-width|width": [
@@ -7079,392 +6728,636 @@
    "percorso": "main > 02 section — manager > row — col-12 col-md-4 my-3 > comp-card-simple-reactive"
   }
  ],
- "page/glossary/search-width|width": [
+ "page/glossary/search-width|maxWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18167:70094",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 section — glossario > container > .row > col-12 col-md-8 > form.mb-5.mx-lg-5 > comp-input-search — #search"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18167:70439",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 section — glossario > container > .row > col-12 col-md-8 > form.mb-5.mx-lg-5 > comp-input-search — #search"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18167:70784",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 section — glossario > container > .row > col-12 col-md-8 > form.mb-5.mx-lg-5 > comp-input-search — #search"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18163:69320",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 section — glossario > container > .row > col-12 col-md-8 > form.mb-5.mx-lg-5 > comp-input-search — #search"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18167:71129",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 section — glossario > container > .row > col-12 col-md-8 > form.mb-5.mx-lg-5 > comp-input-search — #search"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18167:71474",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 section — glossario > container > .row > col-12 col-md-8 > form.mb-5.mx-lg-5 > comp-input-search — #search"
   }
  ],
- "page/search-filters/col-3|width": [
+ "page/column-floor/col-3|minWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73625",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73633",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18468:287",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18468:295",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73644",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73652",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73663",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73671",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73550",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73558",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73682",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73690",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
   }
  ],
- "page/search-filters/col-2|width": [
+ "page/search-filters/col-3|maxWidth": [
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73625",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73633",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18468:287",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18468:295",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73663",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73671",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73550",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73558",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73701",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Area di ricerca"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73709",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-12 col-sm-6 col-xl-3 — Ordina per"
+  }
+ ],
+ "page/column-floor/col-2|minWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73627",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73629",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73631",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18468:289",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18468:291",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18468:293",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73646",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73648",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73650",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73665",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73667",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18171:73669",
-   "sizing": "FIXED",
+   "sizing": "FILL",
    "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
   }
  ],
- "page/body-column/md-6-lg-4|width": [
+ "page/search-filters/col-2|maxWidth": [
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73627",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73629",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73631",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18468:289",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18468:291",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18468:293",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73665",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73667",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73669",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73552",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Tipologia"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73554",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Dal"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18171:73556",
+   "sizing": "FILL",
+   "percorso": "01 cerca-globale-widget — ricerca e filtri > section.bg-neutral-97.d-none.d-sm-block.py-4 > row.g-4 > col-6 col-xl-2 — Al"
+  }
+ ],
+ "page/column-floor/md-6-lg-4|minWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89611",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89613",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89615",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89617",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89619",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89621",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89623",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89625",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89627",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89938",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89940",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89942",
-   "sizing": "FIXED",
-   "percorso": "main > 03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
   }
  ],
- "comp-card/icon/width-in-md-6-lg-4|width": [
+ "page/body-column/md-6-lg-4|maxWidth": [
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89611",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89613",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89615",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89617",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89619",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89621",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89623",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89625",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89627",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89938",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89940",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  },
+  {
+   "page": "Pages",
+   "dove": "tela",
+   "nodo": "18217:89942",
+   "sizing": "FILL",
+   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3"
+  }
+ ],
+ "comp-card/icon/width-in-md-6-lg-4|maxWidth": [
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89612",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89614",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89616",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89618",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89620",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89622",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89624",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89626",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89628",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89939",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89941",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   },
   {
    "page": "Pages",
    "dove": "tela",
    "nodo": "18217:89943",
-   "sizing": "FIXED",
-   "percorso": "03 section-bg.bg-neutral — Principali obiettivi > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
+   "sizing": "FILL",
+   "percorso": "container > .row.g-4 (griglia, non carosello) > col-12 col-md-6 col-lg-4.my-3 > comp-card-icon"
   }
  ]
 }

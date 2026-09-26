@@ -104,3 +104,4 @@ scratchpad/prod-render/cas-foto/*.src
 scratchpad/figma/rest-cache/
 scratchpad/figma/consumatori-dove.json
 scratchpad/figma/*.log
+scratchpad/prod-render/*.log
