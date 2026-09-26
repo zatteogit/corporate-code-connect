@@ -3647,4 +3647,5 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   sul prototipo (le voci arrivano dagli slot).
 - **Resta**: i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma; lo stato ridotto della barra di Safari e
   l'accessory bar non sono usati nei telai (a scelta dell'utente).
-
+- Barra degli indirizzi rifatta sull'esempio dell'utente (4.385): toolbar Apple intera + `Scroll Edge Effect`, indicatore
+  Home spento, ridotta con la capsula allargata a «posteitaliane.it». L'URL si cambia dalla toolbar esposta.

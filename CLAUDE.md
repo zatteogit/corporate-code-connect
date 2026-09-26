@@ -1514,6 +1514,11 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   ombra) campionando lo scatto dell'originale, e il residuo si dichiara.
   ⚠ Dal 26/09 c'è la strada buona: un'istanza del componente di vetro della library iOS 27 (`BG — Liquid Glass`),
   `ABSOLUTE` a `STRETCH` sotto il contenuto della capsula. L'effetto non si scrive, ma un componente che lo porta sì.
+- **Prima di ricostruire un pezzo di una library esterna, cercare il componente composto che lo contiene già.** Avevo
+  rifatto a mano le capsule della barra di Safari con il vetro di iOS 27; la library ha `Toolbar - Bottom - Safari`
+  intera, con la proprietà `URL` e lo `Scroll Edge Effect` da mettere sotto (l'esempio dell'utente, 26/09). E le misure
+  interne di un componente altrui sono tarate sul suo testo d'esempio: dove non reggono il nostro (la capsula da 96 per
+  «apple.com») si stacca **solo** la variante che lo richiede.
 - **`importComponentByKeyAsync` fallisce se la library non è abilitata nel file** («Component with key … not found»),
   anche se un'istanza di quel componente è già sulla tela. La main si prende da lì: `istanza.getMainComponentAsync()`.
 - **Una main cancellata con istanze vive diventa un fantasma, e i suoi figli non si toccano**: `remove()` risponde
