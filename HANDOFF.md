@@ -3459,3 +3459,8 @@ primitivi `utility/rem/*` rimasti orfani a cascata. Restano i 18 semantici (la s
 `mod-v-steps/img-max-width`) come cancellate ma ancora citate. Nel file non le usa nessuno, quindi le usano file
 collegati alla library, che le perderanno alla prossima pubblicazione. Prima di pubblicare conviene guardare gli usi
 nella scheda Libraries di Figma.
+
+Poi, su richiesta dell'utente, via anche le orfane rimaste (CODA 4.363): i due `comp-card/surface/*`, i 18 semantici e,
+a cascata in due giri, 19 primitivi. Restano 437 variabili, **zero orfane**. `white/100-alpha-90` resta per la scelta
+del 24/09. La palette della Foundations è allineata: via i gradini tolti, aggiunto `bs-gray/700`, e l'intestazione ha i
+conti veri.

@@ -908,6 +908,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   stessi nomi di famiglia (kit `secondary` e `error`, library `accent` e `feedback/alert`) —
   il confronto resta **per valore**. E la rampa `success` del kit prende il gradino 90 da
   **`vivid-green`**, non da `forest-green`: una rampa può mescolare due famiglie primitive.
+- ⚠ **Superata dalla decisione dell'utente del 26/09**: i semantici senza consumatori si tolgono anche loro, e la scala
+  del kit in `Semantic` contiene solo i gradini che la library usa. La voce che segue resta come storia.
 - **Un primitivo senza consumatori si lega creando il semantico che manca, non cancellandolo** —
   ma solo se ha un'àncora. Un semantico senza consumatori è normale: è superficie d'API, ed è il
   livello a cui il kit pubblica la sua scala. Un **primitivo** senza consumatori è peso morto.
@@ -1510,8 +1512,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (26/09): **cinque** collection, **476** — `.Primitive` 107 · `Responsive` 173 · `Semantic` 75 ·
-  `Theme` **32** · `Component` 89, dopo aver tolto 57 orfane (CODA 4.362); prima 534 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
+- **Variabili locali** (26/09): **cinque** collection, **437** — `.Primitive` 88 · `Responsive` 173 · `Semantic` 57 ·
+  `Theme` **32** · `Component` 87, **zero orfane** dopo le pulizie del 26/09 (CODA 4.362-4.363); prima 534 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama

@@ -1,11 +1,8 @@
 collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pagine	id
-.Primitive	colors/black/0	COLOR	3	2	0	0	2	0	0		Foundations	VariableID:2790:3067
-.Primitive	colors/bs-gray/700	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:18453:38
+.Primitive	colors/black/0	COLOR	2	2	0	0	2	0	0		Foundations	VariableID:2790:3067
+.Primitive	colors/bs-gray/700	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:18453:38
 .Primitive	colors/forest-green/40	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3028
-.Primitive	colors/forest-green/60	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:17066:116267
-.Primitive	colors/forest-green/95	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3061
 .Primitive	colors/greyscale/10	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3026
-.Primitive	colors/greyscale/20	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:17017:38
 .Primitive	colors/greyscale/30	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3043
 .Primitive	colors/greyscale/40	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3044
 .Primitive	colors/greyscale/60	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3045
@@ -18,37 +15,27 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	colors/greyscale/99	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3041
 .Primitive	colors/ice-blue/97	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3040
 .Primitive	colors/luminous-yellow/87	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3025
-.Primitive	colors/luminous-yellow/90	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3042
 .Primitive	colors/luminous-yellow/95	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3036
-.Primitive	colors/orange/20	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:17066:116268
 .Primitive	colors/orange/50	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3029
-.Primitive	colors/orange/90	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3062
 .Primitive	colors/orange/95	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:9374:167684
 .Primitive	colors/orange/outline-onlight	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:17066:116269
 .Primitive	colors/red/40	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3030
-.Primitive	colors/red/90	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3033
-.Primitive	colors/red/95	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3060
 .Primitive	colors/ultramarine-blue/20	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3039
 .Primitive	colors/ultramarine-blue/25	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:9374:167685
 .Primitive	colors/ultramarine-blue/33	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3024
 .Primitive	colors/ultramarine-blue/50	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3038
 .Primitive	colors/ultramarine-blue/60	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3063
-.Primitive	colors/ultramarine-blue/90	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3037
 .Primitive	colors/ultramarine-blue/95	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3034
-.Primitive	colors/vivid-green/90	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:9374:167679
-.Primitive	colors/white/100	COLOR	4	2	0	0	2	0	0		Foundations	VariableID:2790:3027
-.Primitive	colors/white/100-alpha-0	COLOR	0	1	0	0	1	0	0		Foundations	VariableID:2790:3050
-.Primitive	colors/white/100-alpha-80	COLOR	0	1	0	0	1	0	0		Foundations	VariableID:17262:41
+.Primitive	colors/white/100	COLOR	2	2	0	0	2	0	0		Foundations	VariableID:2790:3027
 .Primitive	colors/white/100-alpha-90	COLOR	0	1	0	0	1	0	0		Foundations	VariableID:2790:3066
-.Primitive	opacity/0	FLOAT	2	0	0	0	0	0	0			VariableID:17378:783
+.Primitive	opacity/0	FLOAT	1	0	0	0	0	0	0			VariableID:17378:783
 .Primitive	opacity/12	FLOAT	1	0	0	0	0	0	0			VariableID:17905:40
 .Primitive	opacity/17-5	FLOAT	1	0	0	0	0	0	0			VariableID:18459:196
 .Primitive	opacity/20	FLOAT	3	0	0	0	0	0	0			VariableID:17905:41
 .Primitive	opacity/40	FLOAT	1	0	0	0	0	0	0			VariableID:17905:42
 .Primitive	opacity/50	FLOAT	2	0	0	0	0	0	0			VariableID:18343:38
 .Primitive	opacity/60	FLOAT	2	0	0	0	0	0	0			VariableID:17905:43
-.Primitive	opacity/8	FLOAT	1	0	0	0	0	0	0			VariableID:17905:39
-.Primitive	opacity/80	FLOAT	2	0	0	0	0	0	0			VariableID:17905:44
+.Primitive	opacity/80	FLOAT	1	0	0	0	0	0	0			VariableID:17905:44
 .Primitive	opacity/88	FLOAT	1	0	0	0	0	0	0			VariableID:17905:45
 .Primitive	opacity/90	FLOAT	1	0	0	0	0	0	0			VariableID:17905:46
 .Primitive	radius/0	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3845
@@ -56,16 +43,12 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	radius/2	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3847
 .Primitive	radius/3	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3848
 .Primitive	radius/5	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3849
-.Primitive	radius/pill	FLOAT	1	0	0	0	0	0	0			VariableID:17262:39
-.Primitive	shadow/blur/1	FLOAT	2	0	0	0	0	0	0			VariableID:2790:3085
-.Primitive	shadow/color/1	COLOR	1	0	0	0	0	0	0			VariableID:2793:4872
+.Primitive	shadow/blur/1	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3085
 .Primitive	shadow/color/2	COLOR	1	0	0	0	0	0	0			VariableID:2793:4867
 .Primitive	shadow/direction/0	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3081
-.Primitive	shadow/direction/1	FLOAT	2	0	0	0	0	0	0			VariableID:2793:4868
 .Primitive	shadow/direction/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:165169
-.Primitive	shadow/spread/0	FLOAT	2	0	0	0	0	0	0			VariableID:2790:3087
+.Primitive	shadow/spread/0	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3087
 .Primitive	stroke/0	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3089
-.Primitive	stroke/1	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3090
 .Primitive	stroke/2	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3091
 .Primitive	stroke/3	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3092
 .Primitive	stroke/4	FLOAT	1	0	0	0	0	0	0			VariableID:4959:221923
@@ -84,7 +67,6 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	text/font-style/italic	STRING	1	0	0	0	0	0	0			VariableID:2799:332
 .Primitive	text/font-style/light-italic	STRING	1	0	0	0	0	0	0			VariableID:2799:331
 .Primitive	text/font-weight/bold	STRING	1	30	0	3	27	0	0		.Backup	VariableID:2790:3102
-.Primitive	text/font-weight/light	STRING	1	0	0	0	0	0	0			VariableID:2826:5123
 .Primitive	text/font-weight/medium	STRING	1	0	0	0	0	0	0			VariableID:2790:3101
 .Primitive	text/font-weight/regular	STRING	1	0	0	0	0	0	0			VariableID:2790:3099
 .Primitive	text/font-weight/semibold	STRING	1	8	0	0	8	0	0		.Backup	VariableID:2790:3100
@@ -105,7 +87,6 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	utility/rem/3,25	FLOAT	1	0	0	0	0	0	0			VariableID:2799:349
 .Primitive	utility/rem/4	FLOAT	1	0	0	0	0	0	0			VariableID:2945:13704
 .Primitive	utility/rem/5	FLOAT	1	0	0	0	0	0	0			VariableID:2945:13705
-.Primitive	utility/rem/50	FLOAT	1	0	0	0	0	0	0			VariableID:17262:38
 Component	atom-accordion/element-bottom-border/active	COLOR	0	15	1	14	0	0	0		Content sections, Display, Pages	VariableID:18435:39
 Component	atom-accordion/element-bottom-border/default	COLOR	0	134	1	133	0	0	0		.Backup, Content sections, Display, Pages	VariableID:18435:40
 Component	atom-button/border/corner	FLOAT	0	1	1	0	0	0	0		Navigation	VariableID:18435:41
@@ -140,11 +121,9 @@ Component	atom-thumbnail/border/active	COLOR	0	5	5	0	0	0	0		Navigation	VariableI
 Component	comp-card/border/bordered	COLOR	0	11	3	6	2	0	0		Display, Foundations, Navigation, Pages	VariableID:18435:77
 Component	comp-card/border/corner	FLOAT	0	324	12	156	156	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:18435:78
 Component	comp-card/border/default	COLOR	0	963	39	486	438	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:18435:79
-Component	comp-card/surface/accent	COLOR	0	0	0	0	0	0	0	sì		VariableID:18435:80
 Component	comp-card/surface/background-transparent	COLOR	0	155	5	150	0	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:18435:81
 Component	comp-card/surface/default	COLOR	0	2089	60	889	1140	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:18435:82
 Component	comp-card/surface/hover	COLOR	0	1	1	0	0	0	0		Navigation	VariableID:18435:83
-Component	comp-card/surface/primary	COLOR	0	0	0	0	0	0	0	sì		VariableID:18435:84
 Component	comp-header/icon/background-default	COLOR	1	273	1	272	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:18435:86
 Component	comp-header/icon/background-hover	COLOR	0	1	1	0	0	0	0		Navigation	VariableID:18435:87
 Component	comp-header/icon/default	COLOR	0	1104	0	1104	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:18435:88
@@ -240,7 +219,7 @@ Responsive	atom-icon/size/m	FLOAT	0	1	1	0	0	0	0		Image assets	VariableID:12938:9
 Responsive	atom-list-toggle/item-gap	FLOAT	0	7	0	0	7	0	0		Navigation, Pages	VariableID:17756:2135
 Responsive	atom-list-toggle/padding-bottom	FLOAT	0	7	0	0	7	0	0		Navigation, Pages	VariableID:17753:2118
 Responsive	atom-swiper-slide-grid/breakpoint	STRING	0	23	3	20	0	0	23		Content sections, Pages	VariableID:17383:2133
-Responsive	base-text/default-p-spacing	FLOAT	0	10160	166	9596	398	13	0		.Backup, Content sections, Display, Extra, Foundations, Input, Navigation, Overlays, Pages	VariableID:4653:154194
+Responsive	base-text/default-p-spacing	FLOAT	0	10158	166	9596	396	13	0		.Backup, Content sections, Display, Extra, Foundations, Input, Navigation, Overlays, Pages	VariableID:4653:154194
 Responsive	comp-card-icon/max-width	FLOAT	0	242	3	134	105	0	0		.Backup, Display, Foundations, Pages	VariableID:17527:38
 Responsive	comp-card-portrait/max-width	FLOAT	0	159	28	125	6	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:17534:17669
 Responsive	comp-card/cta-row-gap	FLOAT	0	321	3	318	0	0	0		Display, Pages	VariableID:17628:46134
@@ -364,7 +343,7 @@ Responsive	text/font-size/body-default	FLOAT	0	3733	43	2274	1416	16	0		.Backup, 
 Responsive	text/font-size/body-extrasmall	FLOAT	0	266	66	151	49	7	0		Display, Foundations, Input, Pages	VariableID:17071:116082
 Responsive	text/font-size/body-large	FLOAT	0	1055	33	885	137	9	0		.Backup, Action, Content sections, Display, Foundations, Input, Navigation, Overlays, Pages	VariableID:17071:116081
 Responsive	text/font-size/body-note	FLOAT	0	482	70	394	18	5	0		.Backup, Content sections, Display, Foundations, Input, Navigation, Pages	VariableID:17071:116083
-Responsive	text/font-size/body-small	FLOAT	0	15516	268	14955	293	18	0		.Backup, Action, Content sections, Display, Extra, Foundations, Input, Navigation, Overlays, Pages	VariableID:17071:116080
+Responsive	text/font-size/body-small	FLOAT	0	15514	268	14955	291	18	0		.Backup, Action, Content sections, Display, Extra, Foundations, Input, Navigation, Overlays, Pages	VariableID:17071:116080
 Responsive	text/font-size/drilldown-card-text	FLOAT	0	49	2	46	1	1	0		Display, Foundations, Navigation, Pages	VariableID:18346:124938
 Responsive	text/font-size/visual-title	FLOAT	0	242	4	237	1	1	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:17075:116077
 Responsive	textblock/max-width	FLOAT	0	37	0	0	37	0	0		.Backup, Navigation	VariableID:4504:58976
@@ -378,26 +357,17 @@ Semantic	border/default	FLOAT	0	321	18	164	139	0	0		.Backup, Content sections, D
 Semantic	border/medium	FLOAT	1	2315	59	2229	27	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:3128:3843
 Semantic	border/none	FLOAT	0	23	2	21	0	0	0		Display, Pages	VariableID:3128:3859
 Semantic	border/thick	FLOAT	0	1	1	0	0	0	0		Navigation	VariableID:4959:221924
-Semantic	border/thin	FLOAT	0	0	0	0	0	0	0	sì		VariableID:3128:3841
 Semantic	colors/brand/blu-poste	COLOR	0	1143	20	1040	83	0	0		.Backup, Content sections, Navigation, Pages	VariableID:4418:31590
 Semantic	colors/brand/giallo-poste	COLOR	0	797	11	746	40	0	0		.Backup, Content sections, Navigation, Pages	VariableID:4418:31589
 Semantic	colors/bs-gray/700	COLOR	1	0	0	0	0	0	0			VariableID:18453:39
 Semantic	colors/feedback/error-40	COLOR	6	0	0	0	0	0	0			VariableID:7527:4113
-Semantic	colors/feedback/error-90	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2146
-Semantic	colors/feedback/error-95	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2147
-Semantic	colors/feedback/evidence-20	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2148
 Semantic	colors/feedback/evidence-40	COLOR	3	0	0	0	0	0	0			VariableID:7530:11498
-Semantic	colors/feedback/evidence-90	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2149
 Semantic	colors/feedback/evidence-95	COLOR	0	21	0	0	21	0	0		Layout	VariableID:17901:2150
 Semantic	colors/feedback/success-40	COLOR	7	86	0	86	0	0	0		Display, Pages	VariableID:7530:11474
-Semantic	colors/feedback/success-60	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2143
-Semantic	colors/feedback/success-90	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2144
-Semantic	colors/feedback/success-95	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2145
 Semantic	colors/focus/outline	COLOR	0	17	3	14	0	0	0		Display, Foundations, Input, Pages	VariableID:17901:2151
 Semantic	colors/neutral/0	COLOR	5	732	36	696	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17901:2152
-Semantic	colors/neutral/10	COLOR	15	2291	83	2152	56	0	0		.Backup, Content sections, Extra, Foundations, Input, Navigation, Pages	VariableID:2826:5924
-Semantic	colors/neutral/100	COLOR	37	1248	56	1113	79	0	0		.Backup, Content sections, Display, Extra, Foundations, Input, Navigation, Pages	VariableID:2826:5933
-Semantic	colors/neutral/20	COLOR	0	0	0	0	0	0	0	sì		VariableID:17017:41
+Semantic	colors/neutral/10	COLOR	15	2275	83	2152	40	0	0		.Backup, Content sections, Extra, Foundations, Input, Navigation, Pages	VariableID:2826:5924
+Semantic	colors/neutral/100	COLOR	37	1242	56	1113	73	0	0		.Backup, Content sections, Display, Extra, Foundations, Input, Navigation, Pages	VariableID:2826:5933
 Semantic	colors/neutral/30	COLOR	3	0	0	0	0	0	0			VariableID:2826:5926
 Semantic	colors/neutral/40	COLOR	6	2	2	0	0	0	0		Display, Extra	VariableID:2826:5927
 Semantic	colors/neutral/60	COLOR	5	0	0	0	0	0	0			VariableID:2826:5928
@@ -409,40 +379,31 @@ Semantic	colors/neutral/97	COLOR	2	263	7	250	6	0	0		.Backup, Content sections, D
 Semantic	colors/neutral/98	COLOR	2	35	4	3	28	0	0		.Backup, Navigation, Pages	VariableID:17017:43
 Semantic	colors/neutral/99	COLOR	2	190	0	0	190	0	0		Pages	VariableID:2826:5932
 Semantic	colors/primary/20	COLOR	0	3104	2	3102	0	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:2826:5935
-Semantic	colors/primary/25	COLOR	19	28	3	25	0	0	0		Display, Foundations, Pages	VariableID:17263:56433
+Semantic	colors/primary/25	COLOR	18	28	3	25	0	0	0		Display, Foundations, Pages	VariableID:17263:56433
 Semantic	colors/primary/33	COLOR	8	96	0	84	12	0	0		Pages	VariableID:2826:5936
 Semantic	colors/primary/50	COLOR	6	2	2	0	0	0	0		Navigation	VariableID:3717:43867
 Semantic	colors/primary/60	COLOR	4	0	0	0	0	0	0			VariableID:4957:208489
-Semantic	colors/primary/90	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2140
 Semantic	colors/primary/95	COLOR	0	51	0	0	51	0	0		Layout, Pages	VariableID:17901:2141
 Semantic	colors/primary/97	COLOR	1	271	3	268	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:3027:4818
-Semantic	colors/secondary/87	COLOR	3	34	6	10	18	0	0		.Backup, Content sections, Pages	VariableID:2826:5937
-Semantic	colors/secondary/90	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2142
+Semantic	colors/secondary/87	COLOR	2	34	6	10	18	0	0		.Backup, Content sections, Pages	VariableID:2826:5937
 Semantic	colors/secondary/95	COLOR	2	0	0	0	0	0	0			VariableID:4712:174644
 Semantic	corner/full	FLOAT	1	8328	230	7274	824	0	0		.Backup, Action, Content sections, Display, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:3128:3852
-Semantic	corner/pill	FLOAT	0	0	0	0	0	0	0	sì		VariableID:17262:40
 Semantic	corner/rounded	FLOAT	0	133	10	116	7	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:4892:166615
 Semantic	corner/smooth	FLOAT	2	2027	107	914	1006	0	0		.Backup, Content sections, Display, Foundations, Input, Navigation, Pages	VariableID:3128:3844
 Semantic	corner/straight	FLOAT	0	1	1	0	0	0	0		Content sections	VariableID:3128:3851
 Semantic	corner/subtle	FLOAT	0	909	45	864	0	0	0		.Backup, Content sections, Display, Foundations, Input, Navigation, Pages	VariableID:15180:1890
-Semantic	elevation/blur/1	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4592:159148
 Semantic	elevation/blur/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159149
-Semantic	elevation/color/1	COLOR	0	0	0	0	0	0	0	sì		VariableID:4592:159152
 Semantic	elevation/color/2	COLOR	1	0	0	0	0	0	0			VariableID:4592:159153
-Semantic	elevation/spread/1	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4592:159150
 Semantic	elevation/spread/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159151
-Semantic	elevation/x/1	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4592:159143
 Semantic	elevation/x/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159144
-Semantic	elevation/y/1	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4592:159145
 Semantic	elevation/y/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159146
-Semantic	typography/font-family/default	STRING	0	27822	565	23711	3546	73	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Layout, Navigation, Overlays, Pages	VariableID:18328:98490
+Semantic	typography/font-family/default	STRING	0	27782	565	23711	3506	73	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Layout, Navigation, Overlays, Pages	VariableID:18328:98490
 Semantic	typography/font-style/bold	STRING	0	826	10	745	71	8	0		.Backup, Content sections, Display, Foundations, Image assets, Navigation, Pages	VariableID:18328:98494
 Semantic	typography/font-style/italic	STRING	0	273	64	206	3	3	0		.Backup, Display, Foundations, Input, Pages	VariableID:18328:98496
-Semantic	typography/font-style/light	STRING	0	0	0	0	0	0	0	sì		VariableID:18328:98495
 Semantic	typography/font-style/light-italic	STRING	0	33	4	26	3	3	0		Display, Foundations, Navigation, Pages	VariableID:18328:98497
-Semantic	typography/font-style/medium	STRING	0	4707	61	4009	637	12	0		.Backup, Content sections, Display, Extra, Foundations, Layout, Navigation, Overlays, Pages	VariableID:18328:98492
-Semantic	typography/font-style/regular	STRING	0	10082	313	7318	2451	20	0		.Backup, Content sections, Display, Extra, Foundations, Image assets, Input, Layout, Navigation, Overlays, Pages	VariableID:18328:98491
-Semantic	typography/font-style/semibold	STRING	0	12094	119	11452	523	27	0		.Backup, Action, Content sections, Display, Extra, Foundations, Layout, Navigation, Overlays, Pages	VariableID:18328:98493
+Semantic	typography/font-style/medium	STRING	0	4681	61	4009	611	12	0		.Backup, Content sections, Display, Extra, Foundations, Layout, Navigation, Overlays, Pages	VariableID:18328:98492
+Semantic	typography/font-style/regular	STRING	0	10070	313	7318	2439	20	0		.Backup, Content sections, Display, Extra, Foundations, Image assets, Input, Layout, Navigation, Overlays, Pages	VariableID:18328:98491
+Semantic	typography/font-style/semibold	STRING	0	12092	119	11452	521	27	0		.Backup, Action, Content sections, Display, Extra, Foundations, Layout, Navigation, Overlays, Pages	VariableID:18328:98493
 Theme	atom-breadcrumbs/darker	COLOR	0	41	0	41	0	0	0		.Backup, Content sections, Display, Pages	VariableID:4353:183253
 Theme	atom-button/border/default	COLOR	0	688	24	477	187	0	0		.Backup, Action, Content sections, Display, Foundations, Navigation, Pages	VariableID:3085:9178
 Theme	atom-button/border/hover	COLOR	0	6	4	0	2	0	0		Action, Foundations	VariableID:4434:79054
