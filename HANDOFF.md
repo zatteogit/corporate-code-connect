@@ -3410,3 +3410,10 @@ CTA xxl del carosello 00 come override sui telai; modale e «Focus intro» da co
 consumatori vedranno mancanti le variabili cancellate finché non accettano l'aggiornamento); commenti `FATTO-2509` e
 `CHIUDI-2509` da risolvere a mano in Figma; social del footer come vettori; 4 avvisi «celle»; segnalazioni al team
 del kit (`SEGNALAZIONI-KIT.md`).
+
+### Versioni aperte delle parti nascoste dal layout (CODA 4.358)
+
+Regola dell'utente: dove una tela raccoglie una parte della pagina dietro un comando, si disegna anche aperta.
+Fatti `cerca @375 — filtri aperti` (Cerca - Produzione) e `foglia-educazione-finanziaria @375 · @744 · @834 — menu
+aperto` (Foglie - Esempi), collaudati contro il DOM aperto (`--prima=` anche in `prod.mjs`). Il campo del form ora
+tiene il testo su una riga e lo ritaglia, come un `input`. Telai del kit invariati (49/54 entro 20).

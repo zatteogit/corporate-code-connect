@@ -63,6 +63,9 @@ const SELETTORI = arg('selettori', '') ? arg('selettori', '').split(',').map(s =
 const STILI = arg('stili', '') ? arg('stili', '').split(',').map(s => s.trim()).filter(Boolean) : []
 const MAX = Number(arg('max', 6))
 const TESTO = Number(arg('testo', 160))   // caratteri di testo per riga del TSV
+// `--prima=<js>` gira nella pagina dopo il caricamento e prima della misura (poi 800 ms): per gli stati che
+// esistono solo dopo un'interazione, come un accordion aperto. Non manda niente al sito: tocca solo il DOM.
+const PRIMA = arg('prima', '')
 const ATTR = arg('attr', '') ? arg('attr', '').split(',').map(s => s.trim()).filter(Boolean) : []   // attributi del DOM (src, currentSrc, data-pi-overlay…)
 mkdirSync(OUT, { recursive: true })
 
@@ -122,6 +125,10 @@ try {
         })
         if (/NON/.test(fermato)) throw new Error('carosello non sulla slide 0 (' + fermato + ')')
         await pg.addStyleTag({ content: '*,*::before,*::after{animation:none!important;transition:none!important}' })
+        if (PRIMA) {
+          await pg.evaluate(codice => { (0, eval)(codice) }, PRIMA)
+          await pg.waitForTimeout(800)
+        }
         await pg.waitForTimeout(400)
 
         const misure = await pg.evaluate(() => {

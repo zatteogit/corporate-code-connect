@@ -46,6 +46,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   il taglio a 4 righe) restano come fatti misurati, non come ricette. **Eccezione, decisione dell'utente del 24/09:
   le card si pareggiano e non lasciano buchi a destra, in tutti i telai (kit e produzione), nei caroselli e nelle
   griglie** — anche se il kit da solo non pareggia (v. la prova prima del caricamento, più sotto).
+- **Ciò che il layout nasconde dietro un comando va disegnato anche aperto** (decisione dell'utente, 26/09). Quando a
+  una tela una parte della pagina è raccolta in un accordion o in una tendina per ragioni di spazio (i filtri di
+  «Cerca» a 375, il menu contestuale sotto lg), accanto al telaio chiuso si mette il gemello `… — filtri aperti` /
+  `… — menu aperto`, stessa tela, collaudato contro il DOM aperto (`--prima=<js>` delle sonde). Non valgono come
+  «nascosto dal layout» le immagini `d-none d-lg-flex` (spariscono e basta) né gli accordion di contenuto chiusi a
+  ogni larghezza.
 - **Tre eccezioni alla fedeltà di colore, decise dall'utente il 24/09: vince la library** dove il kit eredita Bootstrap
   di serie o non ridefinisce il tema scuro — l'hover dei bottoni in scuro (`#C5CEE1`, 4.183), il testo della card in
   scuro (`#FDFDFD`, 4.203), i colori di stato del form tutti DLS (4.185). Sono divergenze dichiarate, non residui.
@@ -1395,6 +1401,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il trim delle briciole è un attributo del singolo livello** (`span data-trim="trim"`) più la classe della lista
   (`breadcrumb-*-trim-a`): in Figma è `.atom-pill type=crumb-trim` scelto per livello, non una booleana della
   briciola, che avrebbe dovuto sapere quale livello è l'ultimo.
+- **Un `input` del browser non va mai a capo: il testo del campo in Figma deve stare su una riga e il `wrap` ritagliare.**
+  Con il TEXT a `FILL` + `HEIGHT` il segnaposto «gg/mm/aaaa» di un campo da 143,5 andava su due righe (+24). Il TEXT va
+  a `HUG` (`WIDTH_AND_HEIGHT`: scrivere `textAutoResize` su un figlio a `FILL` torna in silenzio a `HEIGHT`) e il frame
+  che lo contiene con `clipsContent`. Niente `maxLines` coi puntini: il browser taglia, non mette ellissi.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1595,7 +1605,7 @@ editoriali di «Pagine di esempio» restano come sono.
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |
 | `tools/figma/foundations-collaudo.js` (in `use_figma`) | collaudo in sola lettura della page Foundations: sovrapposizioni, sbordi, nomi citati, fantasmi, righe di specifica, swatch, celle contro varianti |
-| `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo=]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |
+| `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo= --prima=<js>]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |
 | `FIGMA_TOKEN=… python3 tools/figma/cc_schede.py [--extra=ID:nome]` | schede dei componenti per Code Connect (proprietà, varianti, livelli) → `scratchpad/code-connect-schede/` |
 | `python3 tools/figma/cc_collaudo.py [--severo]` | template Code Connect contro le schede: proprietà lette ⇄ dichiarate, opzioni di variante, `id` |
 | `node tools/gate/tema_diff.mjs [--larghezza=1024]` | colori di ogni elemento del kit (pagine + provini) in chiaro e con `data-bs-theme=dark` → `scratchpad/tema/diff.tsv`: l'ancora di `Theme` |
