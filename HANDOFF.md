@@ -3424,3 +3424,11 @@ Risposti `FATTO-2609`: icone della tabella (84, verdi/rosse come il kit), drilld
 `menu` tagliati alla finestra, fasce `content-evidence-dark` di nuovo blu (effetto collaterale della riduzione di
 Theme, censito: unico caso), modale già a 16, textarea con testi lunghi e ritaglio, page Display riordinata.
 Telai del kit 49/54 entro 20.
+
+### Textarea e disabilitato del form (CODA 4.360)
+
+Default della textarea accorciati: stanno in tre righe anche nell'istanza da 262 del Do/Don't, niente più
+ritaglio. Il disabilitato di textarea, input e select era fatto con l'opacità a 0,5 (il modello di checkbox e
+radio): il kit lo rende a opacità piena, label e testo #909194, bordo tratteggiato. Corretto sulle nove varianti,
+nuovo token `comp-input/label/disabled`, chevron della select disabilitata di nuovo visibile.
+

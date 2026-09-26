@@ -691,6 +691,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   cerchio pieno con un pallino bianco. La checkbox invece si riempie davvero.
 - **Il disabilitato dei controlli di selezione e un `opacity: .5`**, e sta su due nodi —
   l input e l etichetta — non su un colore.
+- **Il disabilitato dei campi non è un'opacità** (a differenza dei controlli di selezione): input, select e textarea
+  restano a opacità piena, con fondo bianco, bordo 2 tratteggiato `#C6C6C9`, valore e segnaposto `#909194`, e la label
+  va a `#909194` perché il markup le mette `.disabled` (`.form-label.disabled`, `core.css:18151`). La chevron della
+  select resta visibile. Copiare lo stato da checkbox e radio è l'errore: c'era su nove varianti (26/09).
 - **La textarea del kit ha il bordo intero e raggio 4**; l input ha solo il bordo inferiore e
   raggio 0. Sono due geometrie diverse, non una svista.
 - **La card-icon ha due forme**: `icon-xl` + titolo h2 (28/600/#03338F) + corpo `.caption`
@@ -1487,8 +1491,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (26/09): **cinque** collection, 532 — `.Primitive` 116 · `Responsive` 219 · `Semantic` 75 ·
-  `Theme` **32** · `Component` 90 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
+- **Variabili locali** (26/09): **cinque** collection, 533 — `.Primitive` 116 · `Responsive` 219 · `Semantic` 75 ·
+  `Theme` **32** · `Component` 91 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
