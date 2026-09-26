@@ -30,8 +30,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultima voce (26/09 sera: tele nuove, stress test, larghezze dal layout). Code Connect è pubblicato; restano la pubblicazione della
-  library (decisione dell'utente) e i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma.
+- Prossimo passo: `HANDOFF.md`, ultima voce (26/09 sera (2): library pubblicata, Safari iOS 27, Code Connect del menu). Restano
+  solo i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma.
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
@@ -1525,6 +1525,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   contro la sonda, a tutte le larghezze della banda (CODA 4.383).
 - **Un figlio `ABSOLUTE` non segue il `paddingTop` del genitore**: dando 62 alla board per la status bar, l'overlay del
   drilldown è rimasto a y 96, sopra l'header spostato. Dopo un cambio di padding si spostano a mano gli assoluti.
+- **Code Connect: `findLayers` entra nel contenuto degli slot** (verificato sul render vero del drilldown, 26/09): le voci
+  messe per istanza negli slot di `mod-drilldown-menu` arrivano nello snippet. Resta vero che le icone della library
+  esterna non sono layer per il runtime.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)

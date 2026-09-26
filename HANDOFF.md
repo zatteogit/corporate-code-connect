@@ -3643,6 +3643,8 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   browser e rinominate col punto, così restano fuori dalla library. Status bar iOS 27 dentro la nostra a `FILL`; le
   quattro capsule della barra degli indirizzi con il vetro vero (`BG — Liquid Glass`). Altezze xs invariate.
 - `.atom-card-overlay` dell'intro fotografica a xs: 20 per lato come il `.rack-wrap` (320 · 374 · 535 a 360 · 414 · 575).
-- **Prossimo**: Code Connect di `mod-drilldown-menu` e `mod-side-offcanvas` (la library è pubblicata), verifica sul render
-  vero con `get_code_connect_map`.
+- Code Connect del menu pubblicato (4.384): `mod-drilldown-menu` e `mod-side-offcanvas`, collaudo 0/0, render vero verificato
+  sul prototipo (le voci arrivano dagli slot).
+- **Resta**: i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma; lo stato ridotto della barra di Safari e
+  l'accessory bar non sono usati nei telai (a scelta dell'utente).
 
