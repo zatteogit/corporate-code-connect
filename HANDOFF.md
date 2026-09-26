@@ -3448,3 +3448,14 @@ Poi la scheda 10 · Text area ha avuto le tre celle col segnaposto che mancavano
   **Non le ho cancellate**: è da decidere con l'utente.
 - **Registro**: 38 righe senza esito marcate. Le 28 lezioni rimandano a CLAUDE.md, le altre 10 hanno il loro esito.
   Restano aperte solo le voci da portare al team (4.6, 4.8, 4.49).
+
+### 57 variabili orfane tolte (CODA 4.362)
+
+Su conferma dell'utente sono state tolte 57 variabili: i 5 primitivi, 47 di `Responsive`, 2 di `Component` e 4
+primitivi `utility/rem/*` rimasti orfani a cascata. Restano i 18 semantici (la scala del kit) e
+`comp-card/surface/primary`/`accent`, da decidere a parte. Totale: **476** variabili.
+
+⚠ Per la pubblicazione: la REST segna tre variabili (`atom-v-steps/breakpoint`, `mod-cardset/default/breakpoint`,
+`mod-v-steps/img-max-width`) come cancellate ma ancora citate. Nel file non le usa nessuno, quindi le usano file
+collegati alla library, che le perderanno alla prossima pubblicazione. Prima di pubblicare conviene guardare gli usi
+nella scheda Libraries di Figma.

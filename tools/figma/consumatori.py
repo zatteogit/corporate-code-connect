@@ -15,7 +15,8 @@ Per ogni variabile conta chi la usa, in tre modi:
     (`tools/figma/consumatori-proprieta.js`, a lotti) e si passano con `--proprieta=<json>[,<json>…]`.
     Senza, le variabili che guidano solo varianti sembrano orfane.
 
-Le variabili delle library esterne che la REST mescola alle locali (`remote: true`) si escludono.
+Le variabili delle library esterne che la REST mescola alle locali (`remote: true`) si escludono, e così quelle già
+cancellate ma ancora citate da qualche nodo (`deletedButReferenced`), che si elencano a parte.
 
 Orfana = zero alias, zero nodi, zero stili. Un **semantico** orfano è normale (è superficie d'API, v. CLAUDE.md);
 un **primitivo** orfano è peso morto; un token di componente orfano è da guardare.
@@ -67,7 +68,10 @@ def nodi(ids, etichetta):
 
 meta = get(f'files/{FILE}/variables/local')['meta']
 COL = meta['variableCollections']
-VAR = {i: v for i, v in meta['variables'].items() if not v.get('remote')}   # le esterne non sono nostre
+VAR = {i: v for i, v in meta['variables'].items() if not v.get('remote') and not v.get('deletedButReferenced')}
+# `deletedButReferenced`: già cancellata, ma qualcosa punta ancora al suo id (un override, un'istanza vecchia):
+# non è da contare né da cancellare, si elenca a parte
+CANCELLATE = sorted(v['name'] for v in meta['variables'].values() if v.get('deletedButReferenced') and not v.get('remote'))
 nome = {i: v['name'] for i, v in VAR.items()}
 coll = {i: COL[v['variableCollectionId']]['name'] for i, v in VAR.items()}
 
@@ -165,6 +169,8 @@ print('orfane:')
 for r in righe:
     if r[10]:
         print(f'  {r[0]:12} {r[1]}')
+if CANCELLATE:
+    print('già cancellate ma ancora citate: ' + ', '.join(CANCELLATE))
 if not PROP:
     print('⚠ senza --proprieta: le variabili che guidano solo proprietà di componente risultano orfane', file=sys.stderr)
 if CERCA:

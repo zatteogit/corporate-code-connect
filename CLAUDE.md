@@ -1431,6 +1431,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Uno pseudo-elemento su un genitore inline si misura mettendo al suo posto un elemento reale** con lo stesso CSS, nello
   stesso punto: il blocco contenitore è lo stesso e la scatola la dà il browser (`--prima` di `misura_elementi.mjs`). La
   ricomposizione dal calcolato aveva dato due misure diverse della stessa barra (4.229).
+- **Una variabile cancellata può restare «citata» fuori dal file.** La REST la restituisce con `deletedButReferenced:
+  true` anche quando nessun nodo del file la usa più (verificato lato plugin su tutte le page): la citano i file che usano
+  la library **pubblicata**. `.Primitive` non si pubblica, quindi lì non succede; per `Responsive`, `Semantic`, `Theme` e
+  `Component` una cancellazione tocca i file collegati alla prossima pubblicazione. Prima di togliere una variabile
+  pubblicata, guardare gli usi nella scheda Libraries di Figma.
+- **Togliere un token può lasciarne orfani altri a cascata**, cioè i bersagli dei suoi alias (quattro `utility/rem/*` il
+  26/09). Dopo una cancellazione si rilancia il censimento, e si cercano per nome nei testi delle vetrine le variabili
+  tolte: un testo che le cita non è un legame, e il censimento non lo vede (la riga `utility/rem/3,75` della scheda 03).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1502,8 +1510,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (26/09): **cinque** collection, 534 — `.Primitive` 116 · `Responsive` 220 · `Semantic` 75 ·
-  `Theme` **32** · `Component` 91 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
+- **Variabili locali** (26/09): **cinque** collection, **476** — `.Primitive` 107 · `Responsive` 173 · `Semantic` 75 ·
+  `Theme` **32** · `Component` 89, dopo aver tolto 57 orfane (CODA 4.362); prima 534 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama

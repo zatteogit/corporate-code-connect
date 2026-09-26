@@ -45,7 +45,6 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	opacity/17-5	FLOAT	1	0	0	0	0	0	0			VariableID:18459:196
 .Primitive	opacity/20	FLOAT	3	0	0	0	0	0	0			VariableID:17905:41
 .Primitive	opacity/40	FLOAT	1	0	0	0	0	0	0			VariableID:17905:42
-.Primitive	opacity/5	FLOAT	0	0	0	0	0	0	0	sì		VariableID:17905:38
 .Primitive	opacity/50	FLOAT	2	0	0	0	0	0	0			VariableID:18343:38
 .Primitive	opacity/60	FLOAT	2	0	0	0	0	0	0			VariableID:17905:43
 .Primitive	opacity/8	FLOAT	1	0	0	0	0	0	0			VariableID:17905:39
@@ -56,7 +55,6 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	radius/1	FLOAT	1	916	0	916	0	0	0		Pages	VariableID:3128:3846
 .Primitive	radius/2	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3847
 .Primitive	radius/3	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3848
-.Primitive	radius/4	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4253:62929
 .Primitive	radius/5	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3849
 .Primitive	radius/pill	FLOAT	1	0	0	0	0	0	0			VariableID:17262:39
 .Primitive	shadow/blur/1	FLOAT	2	0	0	0	0	0	0			VariableID:2790:3085
@@ -72,14 +70,12 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	stroke/3	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3092
 .Primitive	stroke/4	FLOAT	1	0	0	0	0	0	0			VariableID:4959:221923
 .Primitive	text/font-family/default	STRING	1	38	0	3	35	0	0		.Backup	VariableID:2790:3103
-.Primitive	text/font-size/1	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2794:4885
 .Primitive	text/font-size/10	FLOAT	1	0	0	0	0	0	0			VariableID:2793:4876
 .Primitive	text/font-size/11	FLOAT	2	0	0	0	0	0	0			VariableID:2793:4875
 .Primitive	text/font-size/12	FLOAT	1	0	0	0	0	0	0			VariableID:2826:5128
 .Primitive	text/font-size/13	FLOAT	1	0	0	0	0	0	0			VariableID:7536:156574
 .Primitive	text/font-size/2	FLOAT	1	0	0	0	0	0	0			VariableID:2799:348
 .Primitive	text/font-size/3	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4882
-.Primitive	text/font-size/4	FLOAT	0	0	0	0	0	0	0	sì		VariableID:3548:21841
 .Primitive	text/font-size/5	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4880
 .Primitive	text/font-size/6	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4879
 .Primitive	text/font-size/7	FLOAT	2	0	0	0	0	0	0			VariableID:5246:134473
@@ -100,21 +96,16 @@ collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pa
 .Primitive	utility/rem/1	FLOAT	3	0	0	0	0	0	0			VariableID:2790:3073
 .Primitive	utility/rem/1,125	FLOAT	1	0	0	0	0	0	0			VariableID:12627:79058
 .Primitive	utility/rem/1,25	FLOAT	1	18	0	0	18	0	0		.Backup	VariableID:2794:4877
-.Primitive	utility/rem/1,5	FLOAT	4	0	0	0	0	0	0			VariableID:2790:3074
+.Primitive	utility/rem/1,5	FLOAT	3	0	0	0	0	0	0			VariableID:2790:3074
 .Primitive	utility/rem/1,75	FLOAT	1	0	0	0	0	0	0			VariableID:5246:134472
 .Primitive	utility/rem/2	FLOAT	3	0	0	0	0	0	0			VariableID:2790:3075
 .Primitive	utility/rem/2,25	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4881
-.Primitive	utility/rem/2,5	FLOAT	1	0	0	0	0	0	0			VariableID:3548:21840
 .Primitive	utility/rem/2,75	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4883
 .Primitive	utility/rem/3	FLOAT	1	0	0	0	0	0	0			VariableID:2808:4541
 .Primitive	utility/rem/3,25	FLOAT	1	0	0	0	0	0	0			VariableID:2799:349
-.Primitive	utility/rem/3,75	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4884
 .Primitive	utility/rem/4	FLOAT	1	0	0	0	0	0	0			VariableID:2945:13704
-.Primitive	utility/rem/4,5	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2945:13706
 .Primitive	utility/rem/5	FLOAT	1	0	0	0	0	0	0			VariableID:2945:13705
 .Primitive	utility/rem/50	FLOAT	1	0	0	0	0	0	0			VariableID:17262:38
-.Primitive	utility/rem/6	FLOAT	1	0	0	0	0	0	0			VariableID:17066:40470
-.Primitive	utility/rem/7	FLOAT	1	0	0	0	0	0	0			VariableID:17066:40471
 Component	atom-accordion/element-bottom-border/active	COLOR	0	15	1	14	0	0	0		Content sections, Display, Pages	VariableID:18435:39
 Component	atom-accordion/element-bottom-border/default	COLOR	0	134	1	133	0	0	0		.Backup, Content sections, Display, Pages	VariableID:18435:40
 Component	atom-button/border/corner	FLOAT	0	1	1	0	0	0	0		Navigation	VariableID:18435:41
@@ -129,7 +120,6 @@ Component	atom-button/surface/basic	COLOR	0	9	4	0	5	0	0		.Backup, Action, Founda
 Component	atom-button/surface/hover	COLOR	0	12	8	0	4	0	0		Action, Foundations	VariableID:18435:50
 Component	atom-button/surface/inverted	COLOR	0	6	4	0	2	0	0		Action, Foundations	VariableID:18435:51
 Component	atom-button/surface/transparent	COLOR	0	30	2	28	0	0	0		.Backup, Content sections, Display, Foundations, Image assets, Navigation, Pages	VariableID:18435:52
-Component	atom-icon/active	COLOR	0	0	0	0	0	0	0	sì		VariableID:18435:53
 Component	atom-label/accent	COLOR	0	92	4	88	0	0	0		.Backup, Action, Content sections, Foundations, Navigation, Pages	VariableID:18435:54
 Component	atom-label/accent-hover	COLOR	0	3	2	1	0	0	0		Action, Foundations	VariableID:18435:55
 Component	atom-label/disabled	COLOR	0	48	12	36	0	0	0		Action, Foundations, Pages	VariableID:18435:56
@@ -196,7 +186,6 @@ Component	comp-intestazione/separator	COLOR	0	1121	4	1102	15	0	0		.Backup, Conte
 Component	comp-intro/abstract/surface	COLOR	0	143	0	143	0	0	0		.Backup, Content sections, Display, Pages	VariableID:18435:123
 Component	comp-intro/headings-col/surface	COLOR	0	6	0	0	6	0	0		.Backup	VariableID:18435:124
 Component	comp-nav-v/active-indicator	COLOR	0	12	1	11	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:18435:125
-Component	comp-visual/surface/accent	COLOR	0	0	0	0	0	0	0	sì		VariableID:18435:126
 Component	mod-drilldown-menu/backdrop-dim	COLOR	1	0	0	0	0	0	0			VariableID:18435:127
 Component	mod-drilldown-menu/layer-1	COLOR	0	16	4	12	0	0	0		Navigation, Pages	VariableID:18435:128
 Component	mod-drilldown-menu/layer-2	COLOR	0	4	1	3	0	0	0		Navigation, Pages	VariableID:18435:129
@@ -207,30 +196,18 @@ Component	mod-modal/border/corner	FLOAT	0	10	2	0	8	0	0		Overlays	VariableID:1845
 Component	mod-modal/surface	COLOR	0	10	2	0	8	0	0		Overlays	VariableID:18459:198
 Component	utility-browser/foreground/default	COLOR	0	198	6	192	0	0	0		Extra, Navigation	VariableID:18435:131
 Responsive	BS/breakpoint/width	FLOAT	1	0	0	0	0	0	0			VariableID:2019:13
-Responsive	BS/col-inner/1	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4699
 Responsive	BS/col-inner/10	FLOAT	3	0	0	0	0	0	0			VariableID:2152:4708
-Responsive	BS/col-inner/11	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4709
-Responsive	BS/col-inner/12	FLOAT	11	182	0	0	182	0	0		Pages	VariableID:2152:4710
+Responsive	BS/col-inner/12	FLOAT	10	182	0	0	182	0	0		Pages	VariableID:2152:4710
 Responsive	BS/col-inner/2	FLOAT	0	68	46	0	22	0	0		Foundations, Input	VariableID:2152:4700
 Responsive	BS/col-inner/3	FLOAT	1	0	0	0	0	0	0			VariableID:2152:4701
 Responsive	BS/col-inner/4	FLOAT	2	52	2	47	3	0	0		.Backup, Content sections, Display, Pages	VariableID:2152:4702
 Responsive	BS/col-inner/5	FLOAT	1	27	3	24	0	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2152:4703
-Responsive	BS/col-inner/6	FLOAT	5	0	0	0	0	0	0			VariableID:2152:4704
-Responsive	BS/col-inner/7	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4705
+Responsive	BS/col-inner/6	FLOAT	4	0	0	0	0	0	0			VariableID:2152:4704
 Responsive	BS/col-inner/8	FLOAT	3	27	0	0	27	0	0		.Backup	VariableID:2152:4706
 Responsive	BS/col-inner/9	FLOAT	1	0	0	0	0	0	0			VariableID:2152:4707
 Responsive	BS/col/1	FLOAT	0	1	0	0	1	0	0		Navigation	VariableID:2152:4749
-Responsive	BS/col/10	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4758
-Responsive	BS/col/11	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4759
 Responsive	BS/col/12	FLOAT	1	0	0	0	0	0	0			VariableID:2152:4760
-Responsive	BS/col/2	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4750
-Responsive	BS/col/3	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4751
 Responsive	BS/col/4	FLOAT	0	34	1	33	0	0	0		Content sections, Display, Pages	VariableID:2152:4752
-Responsive	BS/col/5	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4753
-Responsive	BS/col/6	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4754
-Responsive	BS/col/7	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4755
-Responsive	BS/col/8	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4756
-Responsive	BS/col/9	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4757
 Responsive	BS/container/default-width	FLOAT	2	60	0	0	60	0	0		Layout, Pages	VariableID:2018:7
 Responsive	BS/container/inset-x	FLOAT	0	287	10	0	277	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17457:2887
 Responsive	BS/container/margin	FLOAT	0	1776	42	1515	219	1	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2026:22
@@ -238,21 +215,17 @@ Responsive	BS/container/max-width	FLOAT	0	1685	30	1437	218	0	0		.Backup, Content
 Responsive	BS/container/min-width	FLOAT	0	1181	13	950	218	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2018:11
 Responsive	BS/grid/column-count	FLOAT	0	1772	40	1520	212	2	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2019:3
 Responsive	BS/grid/gutter	FLOAT	0	2801	83	2473	245	2	0		.Backup, Content sections, Display, Foundations, Input, Navigation, Pages	VariableID:2019:2
-Responsive	BS/is-below-md	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:17741:38
 Responsive	BS/is-lg-up	BOOLEAN	0	271	1	270	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17741:39
-Responsive	BS/is-md-up	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:17739:39
 Responsive	BS/is-sm-up	BOOLEAN	0	208	2	206	0	0	208		.Backup, Content sections, Pages	VariableID:18267:72857
 Responsive	BS/spacer/0	FLOAT	1	801	9	792	0	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2808:4533
-Responsive	BS/spacer/1	FLOAT	1	18819	560	17250	1009	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:2808:4535
-Responsive	BS/spacer/10	FLOAT	0	0	0	0	0	0	0	sì		VariableID:17066:40472
+Responsive	BS/spacer/1	FLOAT	0	18819	560	17250	1009	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:2808:4535
 Responsive	BS/spacer/2	FLOAT	1	16937	663	14772	1502	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:2808:4536
-Responsive	BS/spacer/3	FLOAT	4	15865	360	13941	1564	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:2808:4537
+Responsive	BS/spacer/3	FLOAT	2	15865	360	13941	1564	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:2808:4537
 Responsive	BS/spacer/4	FLOAT	0	3268	99	1518	1651	3	0		.Backup, Content sections, Display, Extra, Foundations, Input, Navigation, Overlays, Pages	VariableID:6120:66402
-Responsive	BS/spacer/5	FLOAT	4	1121	54	947	120	0	0		.Backup, Content sections, Display, Extra, Input, Navigation, Pages	VariableID:2808:4538
+Responsive	BS/spacer/5	FLOAT	3	1121	54	947	120	0	0		.Backup, Content sections, Display, Extra, Input, Navigation, Pages	VariableID:2808:4538
 Responsive	BS/spacer/6	FLOAT	1	234	24	175	35	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2808:4539
-Responsive	BS/spacer/7	FLOAT	2	216	9	158	49	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2808:4540
-Responsive	BS/spacer/8	FLOAT	1	1	0	0	1	0	0		Display	VariableID:2962:4676
-Responsive	BS/spacer/9	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2945:13703
+Responsive	BS/spacer/7	FLOAT	1	216	9	158	49	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2808:4540
+Responsive	BS/spacer/8	FLOAT	0	1	0	0	1	0	0		Display	VariableID:2962:4676
 Responsive	BS/two-columns/stack-floor	FLOAT	0	90	10	80	0	0	0		Content sections, Navigation, Pages	VariableID:17544:2790
 Responsive	BS/viewport/default-height	FLOAT	0	31	0	0	31	0	0		Navigation	VariableID:2019:12
 Responsive	BS/viewport/default-width	FLOAT	1	62	0	0	62	0	0		.Backup, Layout, Navigation	VariableID:2018:8
@@ -264,14 +237,9 @@ Responsive	atom-carousel-bar/breakpoint	STRING	0	312	13	297	2	0	312		.Backup, Co
 Responsive	atom-icon/size/base	FLOAT	0	11198	164	10882	152	0	0		.Backup, Action, Content sections, Display, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:9233:14736
 Responsive	atom-icon/size/l	FLOAT	0	39	5	34	0	0	0		Display, Foundations, Image assets, Navigation, Pages	VariableID:9233:14735
 Responsive	atom-icon/size/m	FLOAT	0	1	1	0	0	0	0		Image assets	VariableID:12938:97204
-Responsive	atom-icon/size/xl	FLOAT	0	0	0	0	0	0	0	sì		VariableID:9233:14320
-Responsive	atom-intestazione-tab-item/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:17465:3258
 Responsive	atom-list-toggle/item-gap	FLOAT	0	7	0	0	7	0	0		Navigation, Pages	VariableID:17756:2135
 Responsive	atom-list-toggle/padding-bottom	FLOAT	0	7	0	0	7	0	0		Navigation, Pages	VariableID:17753:2118
-Responsive	atom-nav-tabs/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:17465:3259
 Responsive	atom-swiper-slide-grid/breakpoint	STRING	0	23	3	20	0	0	23		Content sections, Pages	VariableID:17383:2133
-Responsive	atom-v-steps/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:17423:24171
-Responsive	base-text/default-li-spacing	FLOAT	0	0	0	0	0	0	0	sì		VariableID:8004:54466
 Responsive	base-text/default-p-spacing	FLOAT	0	10160	166	9596	398	13	0		.Backup, Content sections, Display, Extra, Foundations, Input, Navigation, Overlays, Pages	VariableID:4653:154194
 Responsive	comp-card-icon/max-width	FLOAT	0	242	3	134	105	0	0		.Backup, Display, Foundations, Pages	VariableID:17527:38
 Responsive	comp-card-portrait/max-width	FLOAT	0	159	28	125	6	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:17534:17669
@@ -284,8 +252,6 @@ Responsive	comp-card/default/elevation/spread	FLOAT	0	1897	84	1012	801	1	0		.Bac
 Responsive	comp-card/default/elevation/x	FLOAT	0	1897	84	1012	801	1	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:4490:120744
 Responsive	comp-card/default/elevation/y	FLOAT	0	1897	84	1012	801	1	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:4490:120745
 Responsive	comp-card/icon/width-in-md-6-lg-4	FLOAT	0	54	0	0	54	0	0		Pages	VariableID:18218:93582
-Responsive	comp-card/spacer/x	FLOAT	0	0	0	0	0	0	0	sì		VariableID:17017:44
-Responsive	comp-card/text/paragraph-spacing	FLOAT	0	0	0	0	0	0	0	sì		VariableID:18328:98487
 Responsive	comp-footer-main/block-padding-y	FLOAT	0	212	5	207	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17494:27360
 Responsive	comp-footer-main/brand-gap	FLOAT	0	212	4	208	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17493:39
 Responsive	comp-footer-main/col-1/width	FLOAT	0	108	2	106	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17494:27357
@@ -295,7 +261,6 @@ Responsive	comp-footer-main/col-stack-floor	FLOAT	0	140	2	138	0	0	0		.Backup, Na
 Responsive	comp-footer-main/rows-gap	FLOAT	0	104	2	102	0	0	0		.Backup, Navigation, Pages	VariableID:17493:38
 Responsive	comp-footer/breakpoint	STRING	0	417	2	414	1	0	417		.Backup, Content sections, Navigation, Pages	VariableID:8679:134395
 Responsive	comp-footer/logo/height	FLOAT	0	212	4	208	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17298:39
-Responsive	comp-footer/slim-breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:17498:5937
 Responsive	comp-graph/breakpoint	STRING	0	21	1	20	0	0	21		Content sections, Navigation, Pages	VariableID:3858:159038
 Responsive	comp-graph/show-nav-item	BOOLEAN	0	92	8	84	0	0	0		Content sections, Display, Navigation, Pages	VariableID:3858:158609
 Responsive	comp-header-barra-federata/sites-padding-left	FLOAT	0	271	0	271	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:18267:72858
@@ -306,14 +271,8 @@ Responsive	comp-header/main/logo-width	FLOAT	0	270	1	269	0	0	0		.Backup, Content
 Responsive	comp-header/main/menu-icon-bg	COLOR	0	272	0	272	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:3722:44005
 Responsive	comp-header/main/show-label-menu	BOOLEAN	0	208	0	208	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:3722:44000
 Responsive	comp-header/main/show-label-search	BOOLEAN	0	272	0	272	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:3722:44001
-Responsive	comp-header/top/show-PST	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:3737:12899
-Responsive	comp-header/top/show-label-lang	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:3722:43999
-Responsive	comp-header/top/show-nav-collapsed	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:3722:43998
-Responsive	comp-header/top/show-nav-extended	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:3722:43997
-Responsive	comp-intestazione/paragraph-spacing	FLOAT	0	0	0	0	0	0	0	sì		VariableID:18328:98488
 Responsive	comp-intro/card-overlay/width	FLOAT	0	88	7	81	0	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:17720:38
-Responsive	comp-navigazione-rail/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:7656:168527
-Responsive	global/default-spacer	FLOAT	1	1792	61	1517	214	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:2808:4534
+Responsive	global/default-spacer	FLOAT	0	1792	61	1517	214	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:2808:4534
 Responsive	headings/font-size/display-5	FLOAT	0	1	0	0	1	1	0		Foundations	VariableID:17066:116272
 Responsive	headings/font-size/display-6	FLOAT	0	1	0	0	1	1	0		Foundations	VariableID:17066:116271
 Responsive	headings/font-size/heading-1	FLOAT	0	1	0	0	1	1	0		Foundations	VariableID:17066:116270
@@ -325,29 +284,19 @@ Responsive	headings/font-size/heading-5	FLOAT	0	632	20	570	42	2	0		.Backup, Cont
 Responsive	mod-cardset/carousel/show-2nd-col	BOOLEAN	0	7	1	2	4	0	0		.Backup, Content sections, Navigation	VariableID:4592:137658
 Responsive	mod-cardset/carousel/show-3rd-col	BOOLEAN	0	39	2	37	0	0	0		.Backup, Content sections, Navigation	VariableID:4592:137659
 Responsive	mod-cardset/carousel/show-4th-col	BOOLEAN	0	4	0	0	4	0	0		.Backup	VariableID:4592:137660
-Responsive	mod-cardset/carousel/show-dots	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:4417:31391
 Responsive	mod-cardset/carousel/slide-width/track-full/1-2-2-2	FLOAT	0	20	0	20	0	0	0		Pages	VariableID:17508:39
 Responsive	mod-cardset/carousel/slide-width/track-full/1-2-3-3	FLOAT	0	280	0	262	18	0	0		Pages	VariableID:17508:38
 Responsive	mod-cardset/carousel/slide-width/track-full/1-2-3-4	FLOAT	0	70	0	70	0	0	0		Pages	VariableID:17467:4138
 Responsive	mod-cardset/carousel/slide-width/track-inset/1-2-3-3	FLOAT	0	97	0	97	0	0	0		Pages	VariableID:17483:38
 Responsive	mod-cardset/carousel/slide-width/track-inset/1-2-3-4	FLOAT	0	14	0	14	0	0	0		Pages	VariableID:17508:40
-Responsive	mod-cardset/carousel/slides-12	STRING	0	0	0	0	0	0	0	sì		VariableID:17456:40
 Responsive	mod-cardset/carousel/slides-123	STRING	0	33	0	0	33	0	33		Pages	VariableID:17456:39
 Responsive	mod-cardset/carousel/slides-1234	STRING	0	24	0	0	24	0	24		Pages	VariableID:17456:38
 Responsive	mod-cardset/carousel/track-over/padding-top	FLOAT	0	8	2	0	6	0	0		Content sections, Pages	VariableID:17534:46310
 Responsive	mod-cardset/carousel/track-radius	FLOAT	0	256	6	250	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17874:2826
-Responsive	mod-cardset/carousel/track-width/full	FLOAT	0	0	0	0	0	0	0	sì		VariableID:17508:41
-Responsive	mod-cardset/carousel/track-width/inset	FLOAT	0	0	0	0	0	0	0	sì		VariableID:17508:42
 Responsive	mod-cardset/carousel/track/gap-controls	FLOAT	0	254	6	0	248	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17466:2790
 Responsive	mod-cardset/carousel/track/gap-heading	FLOAT	0	316	6	250	60	0	0		.Backup, Content sections, Navigation, Pages	VariableID:17466:2789
-Responsive	mod-cardset/carousel/track/margin-bottom-below-xl	FLOAT	0	0	0	0	0	0	0	sì		VariableID:18101:30752
 Responsive	mod-cardset/carousel/track/margin-top-from-xl	FLOAT	0	4	0	0	4	0	0		Pages	VariableID:18044:25836
-Responsive	mod-cardset/columns/show-background	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:4600:143636
-Responsive	mod-cardset/default/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:4409:27877
 Responsive	mod-cardset/default/card-row-spacer	FLOAT	0	36	1	23	12	0	0		.Backup, Content sections, Navigation	VariableID:4534:195491
-Responsive	mod-cardset/default/show-bg	BOOLEAN	0	0	0	0	0	0	0	sì		VariableID:4432:60481
-Responsive	mod-cardset/rows/masonry-x/card-max-width	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4478:10765
-Responsive	mod-contextual/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:17406:24299
 Responsive	mod-drilldown-menu/backdrop	COLOR	0	8	2	0	6	0	0		Navigation, Pages	VariableID:18343:43
 Responsive	mod-drilldown-menu/card-inset-right	FLOAT	0	12	3	9	0	0	0		Navigation, Pages	VariableID:18351:38
 Responsive	mod-drilldown-menu/has-card-picture	BOOLEAN	0	8	2	6	0	0	8		Navigation, Pages	VariableID:18343:46
@@ -355,27 +304,21 @@ Responsive	mod-drilldown-menu/heading-gap	FLOAT	0	16	4	12	0	0	0		Navigation, Pag
 Responsive	mod-drilldown-menu/inset-left	FLOAT	0	8	2	0	6	0	0		Navigation, Pages	VariableID:18345:38
 Responsive	mod-drilldown-menu/strip-width	FLOAT	0	8	2	6	0	0	0		Navigation, Pages	VariableID:18343:44
 Responsive	mod-gallery/preview-padding-top	FLOAT	0	17	1	16	0	0	0		.Backup, Content sections, Pages	VariableID:17615:38
-Responsive	mod-intro/abstract/padding-t	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4166:37117
 Responsive	mod-intro/abstract/width	FLOAT	0	144	1	143	0	0	0		.Backup, Content sections, Display, Pages	VariableID:4166:33930
 Responsive	mod-intro/background/breakpoint	STRING	0	6	0	6	0	0	6		.Backup, Navigation	VariableID:4347:180649
 Responsive	mod-intro/boxed/bg-color	STRING	0	113	2	111	0	0	113		Content sections, Pages	VariableID:17460:2852
 Responsive	mod-intro/boxed/breakpoint	STRING	0	133	2	131	0	0	133		.Backup, Content sections, Pages	VariableID:4166:34120
-Responsive	mod-intro/boxed/col-spacing	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4534:138778
 Responsive	mod-intro/boxed/minimal-has-img	STRING	0	39	1	38	0	0	39		Content sections, Pages	VariableID:17460:2853
 Responsive	mod-intro/default/show-breadcrumbs	BOOLEAN	0	20	1	19	0	0	0		Display, Pages	VariableID:4236:57649
 Responsive	mod-intro/heading-2/font-size	FLOAT	0	232	0	231	1	1	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:17264:38
 Responsive	mod-intro/headings/width	FLOAT	0	12	0	0	12	0	0		.Backup	VariableID:4319:94045
 Responsive	mod-intro/photo/col-width	FLOAT	0	52	4	24	24	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:18051:49587
-Responsive	mod-lancio/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:3842:41207
 Responsive	mod-masonry-gallery/show-2nd-col	BOOLEAN	0	1	1	0	0	0	0		Content sections	VariableID:4892:186262
 Responsive	mod-masonry-gallery/show-3rd-col	BOOLEAN	0	1	1	0	0	0	0		Content sections	VariableID:4892:186263
 Responsive	mod-modal/content-inset-x	FLOAT	0	5	1	4	0	0	0		Overlays	VariableID:18459:195
 Responsive	mod-modal/dialog-width	FLOAT	0	10	2	0	8	0	0		Overlays	VariableID:18459:194
-Responsive	mod-nav-v/default-state	STRING	0	0	0	0	0	0	0	sì		VariableID:3925:200903
 Responsive	mod-v-steps/breakpoint	STRING	0	54	6	48	0	0	54		.Backup, Content sections, Navigation	VariableID:4838:147664
-Responsive	mod-v-steps/img-max-width	FLOAT	0	0	0	0	0	0	0	sì		VariableID:4838:140372
 Responsive	mod-v-steps/max-width	FLOAT	0	18	0	0	18	0	0		Pages	VariableID:4822:122427
-Responsive	mod-visual/accent/breakpoint	STRING	0	0	0	0	0	0	0	sì		VariableID:4362:186531
 Responsive	mod-visual/minimal/text-width	FLOAT	0	27	1	26	0	0	0		.Backup, Content sections, Pages	VariableID:17389:38
 Responsive	page/body-column/lg-10-offset-1	FLOAT	0	157	0	0	157	0	0		Pages	VariableID:17621:2217
 Responsive	page/body-column/lg-4-gutter-48	FLOAT	0	24	0	0	24	0	0		Layout, Pages	VariableID:17591:38
@@ -395,7 +338,6 @@ Responsive	page/figure-table-cda/col-2	FLOAT	0	49	0	49	0	0	0		Display, Pages	Var
 Responsive	page/figure-table-cda/col-3	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2247
 Responsive	page/figure-table-cda/col-4	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2248
 Responsive	page/figure-table-cda/col-5	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2249
-Responsive	page/figure-table-cda/width	FLOAT	0	0	0	0	0	0	0	sì		VariableID:17677:2244
 Responsive	page/figure-table/col-1	FLOAT	0	36	0	36	0	0	0		Pages	VariableID:17643:39
 Responsive	page/figure-table/col-2	FLOAT	0	36	0	36	0	0	0		Pages	VariableID:17643:40
 Responsive	page/figure-table/col-3	FLOAT	0	36	0	36	0	0	0		Pages	VariableID:17643:41
@@ -469,12 +411,12 @@ Semantic	colors/neutral/99	COLOR	2	190	0	0	190	0	0		Pages	VariableID:2826:5932
 Semantic	colors/primary/20	COLOR	0	3104	2	3102	0	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:2826:5935
 Semantic	colors/primary/25	COLOR	19	28	3	25	0	0	0		Display, Foundations, Pages	VariableID:17263:56433
 Semantic	colors/primary/33	COLOR	8	96	0	84	12	0	0		Pages	VariableID:2826:5936
-Semantic	colors/primary/50	COLOR	7	2	2	0	0	0	0		Navigation	VariableID:3717:43867
+Semantic	colors/primary/50	COLOR	6	2	2	0	0	0	0		Navigation	VariableID:3717:43867
 Semantic	colors/primary/60	COLOR	4	0	0	0	0	0	0			VariableID:4957:208489
 Semantic	colors/primary/90	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2140
 Semantic	colors/primary/95	COLOR	0	51	0	0	51	0	0		Layout, Pages	VariableID:17901:2141
 Semantic	colors/primary/97	COLOR	1	271	3	268	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:3027:4818
-Semantic	colors/secondary/87	COLOR	4	34	6	10	18	0	0		.Backup, Content sections, Pages	VariableID:2826:5937
+Semantic	colors/secondary/87	COLOR	3	34	6	10	18	0	0		.Backup, Content sections, Pages	VariableID:2826:5937
 Semantic	colors/secondary/90	COLOR	0	0	0	0	0	0	0	sì		VariableID:17901:2142
 Semantic	colors/secondary/95	COLOR	2	0	0	0	0	0	0			VariableID:4712:174644
 Semantic	corner/full	FLOAT	1	8328	230	7274	824	0	0		.Backup, Action, Content sections, Display, Foundations, Image assets, Input, Navigation, Overlays, Pages	VariableID:3128:3852
