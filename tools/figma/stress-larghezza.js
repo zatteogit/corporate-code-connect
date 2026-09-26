@@ -10,6 +10,8 @@
 // Il latch è anche di posizione: le row centrate di un carosello restavano a x=114 (il centro a 744) in una board da 576,
 // e i FILL di una WRAP restavano larghi 744. Si controllano larghezza e x attesa nei genitori verticali, e i FILL che
 // sbordano nelle WRAP.
+// ⚠ Dopo questo script, prima di misurare: scioglimento.js (HUG in altezza) e rastrello.js, per ultimo. Senza, a 360 le
+// card restavano alte come a 414 coi titoli già su tre righe (+78 su un carosello giusto, 26/09).
 const PROVA = __PROVA__, SEZIONI = __SEZIONI__;
 const BASE = { xs: 414, sm: 744, md: 834, lg: 1024, xl: 1368, xxl: 1512 };
 const MODO = { xs: '2018:0', sm: '2018:1', md: '2018:2', lg: '2018:3', xl: '2018:4', xxl: '2018:5' };

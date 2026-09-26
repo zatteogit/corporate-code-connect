@@ -67,7 +67,18 @@ for sid in SEZ:
                 cammina(c, nc, n['id'] if n is not f else '__board__')
 
         cammina(f, (fb['x'], fb['x'] + fb['width']))
-        corse[banda][f['name']] = {'w': fb['width'], 'h': fb['height'], 'nodi': nodi, 'sbordi': sbordi}
+        # fasce: i figli visibili della board (header, footer) e di `main`, con l'altezza, per scomporre un residuo
+        fasce = []
+        for c in f.get('children', []):
+            if c.get('visible') is False:
+                continue
+            if c.get('name') == 'main':
+                for m in c.get('children', []):
+                    if m.get('visible') is not False and box(m):
+                        fasce.append([m['name'], round(box(m)['height'], 2)])
+            elif box(c):
+                fasce.append([c['name'], round(box(c)['height'], 2)])
+        corse[banda][f['name']] = {'w': fb['width'], 'h': fb['height'], 'nodi': nodi, 'sbordi': sbordi, 'fasce': fasce}
     print(f'{sid} ok', file=sys.stderr)
 if not arg('confronta'):
     for b, corsa in corse.items():

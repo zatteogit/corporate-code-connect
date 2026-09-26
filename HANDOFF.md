@@ -3568,3 +3568,38 @@ Manager-grid di produzione da rimisurare; slide con meno o più card delle visib
 fluida per i 96 di padding, dichiarato); pin da censire su `.atom-intro-boxed-element` e `comp-footer-bottom`;
 quattro gradini orfani della scala Bootstrap (decide l'utente); varianti di Content sections alle tele vecchie;
 Safari sui telai mobile (dopo questo lavoro, come deciso). Nessuna pubblicazione della library.
+
+### Residui xs scomposti fascia per fascia (CODA 4.374)
+
+Metodo: lo stress test salva le altezze delle fasce (`tools/gate/stress_rest.py`, campo `fasce`), e
+`scratchpad/stress/fasce_cmp.py 360` (o `575`) mette il Δ di ogni fascia fra 414 e il bordo accanto al Δ della
+`section` del kit. ⚠ **Procedura della prova**: resize (`stress-larghezza.js`, scioglimento in larghezza compreso) →
+scioglimento in altezza (`scioglimento.js`) → rastrello (`rastrello.js`) → REST. Senza gli ultimi due la prova
+misura dei latch: la prima corsa a 360 dava +78 sul carosello 04b di sub-investitori perché le card erano rimaste a
+178 coi titoli su tre righe.
+
+| causa | dove | prima → dopo (resto a 360) |
+|---|---|---|
+| badge del footer `FIXED` alla misura di 375 → gruppo in scala (`FILL`, max 386, rapporto bloccato, figli `SCALE`) | 205 footer (lo slot `logos` è sovrascritto per istanza) | il footer segue il kit (Δ −14,2 contro −14,9) |
+| slot `logos` in `HUG` con dentro un `FILL` → `FILL` | 6 footer (xs, menu, foglia-manager) | foglia-manager −14,9 → −0,1 |
+| pillole `ABSOLUTE` negli slot `tag` → in flusso | 30 card su 956 | la `meta` torna a capo come nel kit |
+| gap verticale della `meta` → 0 | main delle card | comunicati +8,3 → +0,2 |
+| tabella `comp-figure-table` a `FILL` col minimo di contenuto | foglia-comunicati | residuo dichiarato a 575 (colonne uguali in Figma, `table-layout: auto` nel kit) |
+| `mod-visual-accent` xs da scatola fissa ad auto-layout | foglia-customerexp | −1,2 (interlinea) |
+| «i due btn-link, a destra» `FIXED` 351/516 → `FILL` | foglia-comunicati xs, sm | sbordo di 3 a 360 chiuso; a 414 lasciava 39 vuoti |
+
+Il −10 del footer a 414 non era un difetto: la base era stata fotografata prima della correzione dei badge.
+
+**A 360 ora**: resto entro ±2,7 su sette pagine su otto; sub-investitori +10,9, tutto nell'infografica (modulo vero contro
+il segnaposto `img-fluid` del kit, 4.57). **Gate alla base** invariato: 43/48 entro 20, 36/48 entro 5 (48 = otto pagine
+per sei tele; il menu è tagliato alla finestra). Fuori: sub-investitori (4.57) e foglia-customerexp +14…+18 (4.295,
+arrotondamento di scatola, non scala con le righe).
+
+**Censimento dei `FIXED` senza variabile che non seguono la board** («bloccati» di `stress_rest.py`): badge del footer,
+`img` 912×390 dell'intro boxed (il kit la rende a misura naturale a 1024, 1368 e 1512), `.box-rack`, `cta-wrap` del
+menu, `.module-heading` del visual accent (costanti nelle bande a container fisso). Tutti legittimi; l'unico tarato era
+il frame dei btn-link.
+
+Le board di produzione a 414 si sono mosse con i badge e le pillole (comunicati −341,6, codice-etico −171,6,
+calendario −145,6, eventi −142,6, glossario −61,6, trend e storia −25,6, home e investitori +27, le altre +10,4): la
+produzione non fa da gate (v. sopra), il dato serve solo a sapere che i telai sono cambiati.

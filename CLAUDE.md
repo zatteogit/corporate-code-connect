@@ -799,6 +799,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   secondo. Prima di qualunque ricerca su un frame di pagina si fa
   `await figma.setCurrentPageAsync(page)`; e uno script che scrive va scritto perche **ripeterlo
   sia innocuo** (cerca cio che non e ancora a posto, non cio che c e).
+  ⚠ Il primo giro può anche tornare **parziale**, non vuoto: su `sub-investitori @414` `findAll` ha dato 20 testi
+  su 72 e li ho creduti «fuori dagli slot»; al secondo giro erano 72, slot compresi (26/09). Su Pages, dove la page
+  non si apre, si chiama `findAll` due volte e si lavora sulla seconda lista.
 - **Una regola CSS con `:has(+ .section-bg)` non e una proprieta del modulo.** I 32 sotto la foto
   dell intro boxed valgono su `foglia-customerexp` e non su `sub-investitori`, che ha lo stesso
   identico include: dipende dalla fascia **successiva**. Metterli sul componente rompe le pagine
@@ -1341,6 +1344,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (`get_code_connect_map` su un nodo), non col `parse` né col collaudo delle proprietà.
 - **Prima lo scioglimento, poi il rastrello, e il rastrello per ultimo.** Sciogliere i `HUG` su un telaio con testi
   congelati *fissa* le altezze sbagliate (`comunicati @1280` da 2292 a 2445); il rastrello dopo le riporta giuste.
+- **Una prova di larghezza misura solo dopo il giro completo**: resize → scioglimento in larghezza → scioglimento in
+  altezza → rastrello → misura. Col solo scioglimento in larghezza a 360 i titoli delle card andavano su tre righe
+  e le card restavano alte come a 414: +78 su un carosello che era giusto (26/09).
+- **Un figlio `FILL` in un genitore `HUG` non riempie niente: il genitore abbraccia il tetto del figlio.** Lo slot
+  `logos` del footer in `HUG` restava largo 386 (il `maxWidth` del gruppo dei badge) dentro un container da 360.
+  Quando un nodo ha un tetto, il suo genitore va a `FILL`.
+- **Un `FIXED` a numero crudo tarato sulla tela sfugge al censimento delle larghezze legate**: il frame dei btn-link
+  di foglia-comunicati era 351 e 516 senza variabile. A 414 lasciava 39 vuoti che nessuna altezza mostra; lo ha
+  rivelato uno sbordo di 3 a 360. Si cercano fra i «bloccati» di `stress_rest.py` i `FIXED` senza variabile larghi
+  come la riga di una tela vecchia, e si verifica sul kit prima di chiamarli errori (l'`img` 912 del boxed è giusta).
 - **Una composizione già collaudata diventa un componente clonandola, non ridisegnandola.** `mod-visual-accent` è
   nato dalle sei fasce 08 di `foglia-customerexp`: `clone()` → `createComponentFromNode` → dentro il set → larghezza
   `FIXED` alla tela (il set in verticale le stira a `FILL`) → modo `Responsive` appuntato. Confronto figlio per figlio:

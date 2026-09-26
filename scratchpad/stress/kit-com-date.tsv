@@ -1,0 +1,17 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+comunicati	360	light	0	.card-body .mb-3 .card-date	0	card-date	203.5469	20	12	1172.4063	
+comunicati	360	light	0	.card-body .mb-3 .card-date	1	card-date	200.3906	20	12	1657.9063	
+comunicati	360	light	0	.card-body .mb-3 .card-date	2	card-date	194.5938	20	12	2101.875	
+comunicati	360	light	0	.card-body .mb-3 .tag	0	tag tag-dot	127.1406	24	24	1194.4063	
+comunicati	360	light	0	.card-body .mb-3 .tag	1	tag tag-dot	113.6406	24	223.0938	2099.875	
+comunicati	360	light	0	.card-body .mb-3	0	mb-3	336	48	12	1170.4063	
+comunicati	360	light	0	.card-body .mb-3	1	mb-3	336	24	12	1655.9063	
+comunicati	360	light	0	.card-body .mb-3	2	mb-3	336	24	12	2099.875	
+comunicati	414	light	0	.card-body .mb-3 .card-date	0	card-date	203.5469	20	12	1136	
+comunicati	414	light	0	.card-body .mb-3 .card-date	1	card-date	200.3906	20	12	1597.5	
+comunicati	414	light	0	.card-body .mb-3 .card-date	2	card-date	194.5938	20	12	2041.4688	
+comunicati	414	light	0	.card-body .mb-3 .tag	0	tag tag-dot	127.1406	24	232.0469	1134	
+comunicati	414	light	0	.card-body .mb-3 .tag	1	tag tag-dot	113.6406	24	223.0938	2039.4688	
+comunicati	414	light	0	.card-body .mb-3	0	mb-3	390	24	12	1134	
+comunicati	414	light	0	.card-body .mb-3	1	mb-3	390	24	12	1595.5	
+comunicati	414	light	0	.card-body .mb-3	2	mb-3	390	24	12	2039.4688	

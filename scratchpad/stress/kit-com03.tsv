@@ -1,0 +1,251 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	0	section-wrap	360	249	0	765	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	1	container	360	249	0	765	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	2	row	360	249	0	765	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	3	col-12	360	249	0	765	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	4		336	249	12	765	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	5	h3 visually-hidden	1	1	11	764	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	6	row g-4	360	273	0	741	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	7	col-md-4	360	67	0	765	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	8	form-label	60.625	21	12	767	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	9	form-select	336	40	12	792	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	10		0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	11		0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	12		0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	13		0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	14		0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	15		0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	16		0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	17	col-md-4	360	67	0	856	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	18	form-label	21.2813	21	12	858	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	19	input-group	336	40	12	883	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	20	form-control	289	40	12	883	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	21	input-group-addon	48	40	300	883	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	22		24	24	312	890.5	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	23	icon	24	24	312	890.5	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	24	[object SVGAnimatedString]	24	24	312	892.1406	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	25	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	26	[object SVGAnimatedString]	17.95	19.95	315	894.1406	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	27	col-md-4	360	67	0	947	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	28	form-label	12.7969	21	12	949	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	29	input-group	336	40	12	974	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	30	form-control	289	40	12	974	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	31	input-group-addon	48	40	300	974	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	32		24	24	312	981.5	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	33	icon	24	24	312	981.5	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	34	[object SVGAnimatedString]	24	24	312	983.1406	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	35	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	36	[object SVGAnimatedString]	17.95	19.95	315	985.1406	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	37	section-wrap	360	1233.875	0	1070	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	38	container	360	1233.875	0	1070	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	39	row gap-6	360	1233.875	0	1070	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	40	col-12	360	881.4688	0	1070	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	41	row gap-4	360	881.4688	0	1070	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	42	col-12	360	60.4063	0	1070	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	43	content-heading separator	336	60.4063	12	1070	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	44	heading fw-medium	336	36.4063	12	1094	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	45	col-12	360	461.5	0	1154.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	46	card shadow-none	336	461.5	12	1154.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	47	card-body px-0	336	383.5	12	1154.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	48	card-wrap	336	48	12	1170.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	49	mb-3	336	48	12	1170.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	50	card-date	203.5469	20	12	1172.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	51	tag tag-dot	127.1406	24	24	1194.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	52	card-wrap	336	78	12	1234.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	53	card-title h4 fw-medium	336	78	12	1234.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	54	card-wrap	336	201.5	12	1328.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	55	card-text	336	201.5	12	1328.4063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	56	card-footer px-0	336	78	12	1537.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	57	card-wrap mb-3	336	38	12	1545.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	58	d-flex flex-row flex-wrap gap-2 gap-sm-4	336	38	12	1545.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	59	d-flex me-2	159.3594	38	12	1545.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	60	btn btn-icon btn-sm btn-link	159.3594	38	12	1545.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	61	icon	24	24	12	1552.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	62	[object SVGAnimatedString]	24	24	12	1552.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	63	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	64	[object SVGAnimatedString]	15.375	14.9125	16	1557.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	65	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1545.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	66	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1545.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	67	icon	24	24	187.3594	1552.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	68	[object SVGAnimatedString]	24	24	187.3594	1552.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	69	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	70	[object SVGAnimatedString]	16.325	16.35	191.3594	1556.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	71	col-12	360	311.5625	0	1639.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	72	card shadow-none	336	311.5625	12	1639.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	73	card-body px-0	336	233.5625	12	1639.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	74	card-wrap	336	24	12	1655.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	75	mb-3	336	24	12	1655.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	76	card-date	200.3906	20	12	1657.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	77	card-wrap	336	78	12	1695.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	78	card-title h4 fw-medium	336	78	12	1695.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	79	card-wrap	336	75.5625	12	1789.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	80	card-text	336	75.5625	12	1789.9063	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	81	card-footer px-0	336	78	12	1873.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	82	card-wrap mb-3	336	38	12	1881.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	83	d-flex flex-row flex-wrap gap-2 gap-sm-4	336	38	12	1881.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	84	d-flex me-2	159.3594	38	12	1881.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	85	btn btn-icon btn-sm btn-link	159.3594	38	12	1881.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	86	icon	24	24	12	1888.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	87	[object SVGAnimatedString]	24	24	12	1888.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	88	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	89	[object SVGAnimatedString]	15.375	14.9125	16	1893.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	90	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1881.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	91	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1881.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	92	icon	24	24	187.3594	1888.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	93	[object SVGAnimatedString]	24	24	187.3594	1888.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	94	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	95	[object SVGAnimatedString]	16.325	16.35	191.3594	1892.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	96	col-12	360	304.4063	0	1999.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	97	row gap-4	360	304.4063	0	1999.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	98	col-12	360	60.4063	0	1999.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	99	content-heading separator	336	60.4063	12	1999.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	100	heading fw-medium	336	36.4063	12	2023.4688	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	101	col-12	360	220	0	2083.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	102	card shadow-none	336	220	12	2083.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	103	card-body px-0	336	142	12	2083.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	104	card-wrap	336	24	12	2099.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	105	mb-3	336	24	12	2099.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	106	card-date	194.5938	20	12	2101.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	107	tag tag-dot	113.6406	24	223.0938	2099.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	108	card-wrap	336	78	12	2139.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	109	card-title h4 fw-medium	336	78	12	2139.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	110	card-footer px-0	336	78	12	2225.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	111	card-wrap mb-3	336	38	12	2233.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	112	d-flex flex-row flex-wrap gap-2 gap-sm-4	336	38	12	2233.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	113	d-flex me-2	159.3594	38	12	2233.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	114	btn btn-icon btn-sm btn-link	159.3594	38	12	2233.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	115	icon	24	24	12	2240.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	116	[object SVGAnimatedString]	24	24	12	2240.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	117	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	118	[object SVGAnimatedString]	15.375	14.9126	16	2245.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	119	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	2233.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	120	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	2233.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	121	icon	24	24	187.3594	2240.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	122	[object SVGAnimatedString]	24	24	187.3594	2240.875	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	123	[object SVGAnimatedString]	0	0	0	0	
+comunicati	360	light	0	main section.section:not(.section-module):not(.mb-3) *	124	[object SVGAnimatedString]	16.325	16.3501	191.3594	2244.875	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	0	section-wrap	414	249	0	728.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	1	container	414	249	0	728.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	2	row	414	249	0	728.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	3	col-12	414	249	0	728.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	4		390	249	12	728.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	5	h3 visually-hidden	1	1	11	727.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	6	row g-4	414	273	0	704.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	7	col-md-4	414	67	0	728.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	8	form-label	60.625	21	12	730.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	9	form-select	390	40	12	755.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	10		0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	11		0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	12		0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	13		0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	14		0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	15		0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	16		0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	17	col-md-4	414	67	0	819.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	18	form-label	21.2813	21	12	821.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	19	input-group	390	40	12	846.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	20	form-control	343	40	12	846.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	21	input-group-addon	48	40	354	846.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	22		24	24	366	854.0938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	23	icon	24	24	366	854.0938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	24	[object SVGAnimatedString]	24	24	366	855.7344	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	25	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	26	[object SVGAnimatedString]	17.95	19.95	369	857.7344	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	27	col-md-4	414	67	0	910.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	28	form-label	12.7969	21	12	912.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	29	input-group	390	40	12	937.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	30	form-control	343	40	12	937.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	31	input-group-addon	48	40	354	937.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	32		24	24	366	945.0938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	33	icon	24	24	366	945.0938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	34	[object SVGAnimatedString]	24	24	366	946.7344	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	35	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	36	[object SVGAnimatedString]	17.95	19.95	369	948.7344	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	37	section-wrap	414	1209.875	0	1033.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	38	container	414	1209.875	0	1033.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	39	row gap-6	414	1209.875	0	1033.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	40	col-12	414	857.4688	0	1033.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	41	row gap-4	414	857.4688	0	1033.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	42	col-12	414	60.4063	0	1033.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	43	content-heading separator	390	60.4063	12	1033.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	44	heading fw-medium	390	36.4063	12	1057.5938	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	45	col-12	414	437.5	0	1118	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	46	card shadow-none	390	437.5	12	1118	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	47	card-body px-0	390	359.5	12	1118	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	48	card-wrap	390	24	12	1134	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	49	mb-3	390	24	12	1134	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	50	card-date	203.5469	20	12	1136	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	51	tag tag-dot	127.1406	24	232.0469	1134	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	52	card-wrap	390	78	12	1174	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	53	card-title h4 fw-medium	390	78	12	1174	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	54	card-wrap	390	201.5	12	1268	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	55	card-text	390	201.5	12	1268	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	56	card-footer px-0	390	78	12	1477.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	57	card-wrap mb-3	390	38	12	1485.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	58	d-flex flex-row flex-wrap gap-2 gap-sm-4	390	38	12	1485.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	59	d-flex me-2	159.3594	38	12	1485.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	60	btn btn-icon btn-sm btn-link	159.3594	38	12	1485.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	61	icon	24	24	12	1492.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	62	[object SVGAnimatedString]	24	24	12	1492.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	63	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	64	[object SVGAnimatedString]	15.375	14.9125	16	1497.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	65	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1485.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	66	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1485.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	67	icon	24	24	187.3594	1492.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	68	[object SVGAnimatedString]	24	24	187.3594	1492.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	69	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	70	[object SVGAnimatedString]	16.325	16.35	191.3594	1496.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	71	col-12	414	311.5625	0	1579.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	72	card shadow-none	390	311.5625	12	1579.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	73	card-body px-0	390	233.5625	12	1579.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	74	card-wrap	390	24	12	1595.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	75	mb-3	390	24	12	1595.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	76	card-date	200.3906	20	12	1597.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	77	card-wrap	390	78	12	1635.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	78	card-title h4 fw-medium	390	78	12	1635.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	79	card-wrap	390	75.5625	12	1729.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	80	card-text	390	75.5625	12	1729.5	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	81	card-footer px-0	390	78	12	1813.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	82	card-wrap mb-3	390	38	12	1821.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	83	d-flex flex-row flex-wrap gap-2 gap-sm-4	390	38	12	1821.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	84	d-flex me-2	159.3594	38	12	1821.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	85	btn btn-icon btn-sm btn-link	159.3594	38	12	1821.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	86	icon	24	24	12	1828.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	87	[object SVGAnimatedString]	24	24	12	1828.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	88	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	89	[object SVGAnimatedString]	15.375	14.9125	16	1833.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	90	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1821.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	91	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1821.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	92	icon	24	24	187.3594	1828.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	93	[object SVGAnimatedString]	24	24	187.3594	1828.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	94	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	95	[object SVGAnimatedString]	16.325	16.35	191.3594	1832.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	96	col-12	414	304.4063	0	1939.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	97	row gap-4	414	304.4063	0	1939.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	98	col-12	414	60.4063	0	1939.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	99	content-heading separator	390	60.4063	12	1939.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	100	heading fw-medium	390	36.4063	12	1963.0625	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	101	col-12	414	220	0	2023.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	102	card shadow-none	390	220	12	2023.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	103	card-body px-0	390	142	12	2023.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	104	card-wrap	390	24	12	2039.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	105	mb-3	390	24	12	2039.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	106	card-date	194.5938	20	12	2041.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	107	tag tag-dot	113.6406	24	223.0938	2039.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	108	card-wrap	390	78	12	2079.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	109	card-title h4 fw-medium	390	78	12	2079.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	110	card-footer px-0	390	78	12	2165.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	111	card-wrap mb-3	390	38	12	2173.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	112	d-flex flex-row flex-wrap gap-2 gap-sm-4	390	38	12	2173.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	113	d-flex me-2	159.3594	38	12	2173.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	114	btn btn-icon btn-sm btn-link	159.3594	38	12	2173.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	115	icon	24	24	12	2180.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	116	[object SVGAnimatedString]	24	24	12	2180.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	117	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	118	[object SVGAnimatedString]	15.375	14.9126	16	2185.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	119	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	2173.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	120	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	2173.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	121	icon	24	24	187.3594	2180.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	122	[object SVGAnimatedString]	24	24	187.3594	2180.4688	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	123	[object SVGAnimatedString]	0	0	0	0	
+comunicati	414	light	0	main section.section:not(.section-module):not(.mb-3) *	124	[object SVGAnimatedString]	16.325	16.3501	191.3594	2184.4688	

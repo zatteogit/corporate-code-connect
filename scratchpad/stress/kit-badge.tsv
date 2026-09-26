@@ -1,0 +1,22 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	max-width	height	width	flex	padding-top	padding-bottom	gap	errore
+index	360	light	0	.section-footer-extra img	0	img-fluid partner-badge w-100	190.2656	95.125	12	6257.7188	220px	95.125px	190.266px	0 1 auto	0px	0px	normal	
+index	360	light	0	.section-footer-extra img	1	img-fluid partner-badge w-100	129.7344	60.5313	218.2656	6275.0156	220px	60.5312px	129.734px	0 1 auto	0px	0px	normal	
+index	360	light	0	.section-footer-extra .col-12.order-lg-1 > *	0	d-flex justify-content-center align-items-center justify-content-md-start justif	336	95.125	12	6257.7188	none	95.125px	336px	0 1 auto	0px	0px	normal	
+index	375	light	0	.section-footer-extra img	0	img-fluid partner-badge w-100	199.1875	99.5938	12	6245.1875	220px	99.5938px	199.188px	0 1 auto	0px	0px	normal	
+index	375	light	0	.section-footer-extra img	1	img-fluid partner-badge w-100	135.8125	63.375	227.1875	6263.2969	220px	63.375px	135.812px	0 1 auto	0px	0px	normal	
+index	375	light	0	.section-footer-extra .col-12.order-lg-1 > *	0	d-flex justify-content-center align-items-center justify-content-md-start justif	351	99.5938	12	6245.1875	none	99.5938px	351px	0 1 auto	0px	0px	normal	
+index	390	light	0	.section-footer-extra img	0	img-fluid partner-badge w-100	208.1094	104.0469	12	6207.2656	220px	104.047px	208.109px	0 1 auto	0px	0px	normal	
+index	390	light	0	.section-footer-extra img	1	img-fluid partner-badge w-100	141.8906	66.2031	236.1094	6226.1875	220px	66.2031px	141.891px	0 1 auto	0px	0px	normal	
+index	390	light	0	.section-footer-extra .col-12.order-lg-1 > *	0	d-flex justify-content-center align-items-center justify-content-md-start justif	366	104.0469	12	6207.2656	none	104.047px	366px	0 1 auto	0px	0px	normal	
+index	400	light	0	.section-footer-extra img	0	img-fluid partner-badge w-100	214.0469	107.0156	12	6218.0313	220px	107.016px	214.047px	0 1 auto	0px	0px	normal	
+index	400	light	0	.section-footer-extra img	1	img-fluid partner-badge w-100	145.9531	68.1094	242.0469	6237.4844	220px	68.1094px	145.953px	0 1 auto	0px	0px	normal	
+index	400	light	0	.section-footer-extra .col-12.order-lg-1 > *	0	d-flex justify-content-center align-items-center justify-content-md-start justif	376	107.0156	12	6218.0313	none	107.016px	376px	0 1 auto	0px	0px	normal	
+index	414	light	0	.section-footer-extra img	0	img-fluid partner-badge w-100	220	110	14	6155.1094	220px	110px	220px	0 1 auto	0px	0px	normal	
+index	414	light	0	.section-footer-extra img	1	img-fluid partner-badge w-100	150	70	250	6175.1094	220px	70px	150px	0 1 auto	0px	0px	normal	
+index	414	light	0	.section-footer-extra .col-12.order-lg-1 > *	0	d-flex justify-content-center align-items-center justify-content-md-start justif	390	110	12	6155.1094	none	110px	390px	0 1 auto	0px	0px	normal	
+index	575	light	0	.section-footer-extra img	0	img-fluid partner-badge w-100	220	110	94.5	6093.7656	220px	110px	220px	0 1 auto	0px	0px	normal	
+index	575	light	0	.section-footer-extra img	1	img-fluid partner-badge w-100	150	70	330.5	6113.7656	220px	70px	150px	0 1 auto	0px	0px	normal	
+index	575	light	0	.section-footer-extra .col-12.order-lg-1 > *	0	d-flex justify-content-center align-items-center justify-content-md-start justif	551	110	12	6093.7656	none	110px	551px	0 1 auto	0px	0px	normal	
+index	576	light	0	.section-footer-extra img	0	img-fluid partner-badge w-100	220	110	95	6061.25	220px	110px	220px	0 1 auto	0px	0px	normal	
+index	576	light	0	.section-footer-extra img	1	img-fluid partner-badge w-100	150	70	331	6081.25	220px	70px	150px	0 1 auto	0px	0px	normal	
+index	576	light	0	.section-footer-extra .col-12.order-lg-1 > *	0	d-flex justify-content-center align-items-center justify-content-md-start justif	516	110	30	6061.25	none	110px	516px	0 1 auto	0px	0px	normal	

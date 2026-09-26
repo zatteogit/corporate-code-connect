@@ -1,5 +1,8 @@
 // Scioglimento dei HUG congelati nei telai di Pages (use_figma). Definire in testa: const SIDS = ['<id section>', ...]
 // Rifà il giro FIXED → HUG dove l'altezza o la larghezza non tornano coi figli. Poi passare rastrello.js.
+// ⚠ Anche le WRAP in HUG orizzontale: una WRAP che abbraccia i figli non va mai a capo, quindi la larghezza attesa è la
+// somma. Escluderle lasciava lo slot `tag` delle card largo 43 con dentro una pillola da 129 (26/09): la riga `meta`
+// credeva di stare su una linea e a 360 non andava a capo come il kit (+24 su `comunicati`).
 const OUT=[]; for (const SECTION_ID of SIDS) { const sec = await figma.getNodeByIdAsync(SECTION_ID);
 figma.skipInvisibleInstanceChildren = true;
 const res = [sec.name];
@@ -19,7 +22,7 @@ for (const fr of sec.children) {
     if (n === fr) continue;
     if (!('layoutMode' in n) || n.layoutMode === 'NONE' || n.layoutMode === 'GRID') continue;
     let touched = false;
-    if (n.layoutSizingHorizontal === 'HUG' && n.layoutMode==='HORIZONTAL' && n.layoutWrap!=='WRAP') { const kids = n.children.filter(c=>c.visible && c.layoutPositioning!=='ABSOLUTE'); if (kids.length) { const w = n.paddingLeft+n.paddingRight+kids.reduce((s,c)=>s+c.width,0)+(n.primaryAxisAlignItems==='SPACE_BETWEEN'?0:n.itemSpacing*(kids.length-1)); if (Math.abs(n.width - Math.max(w, n.minWidth||0))>0.6) { try { n.layoutSizingHorizontal='FIXED'; n.layoutSizingHorizontal='HUG'; touched = true; } catch(e){} } } }
+    if (n.layoutSizingHorizontal === 'HUG' && n.layoutMode==='HORIZONTAL') { const kids = n.children.filter(c=>c.visible && c.layoutPositioning!=='ABSOLUTE'); if (kids.length) { const w = n.paddingLeft+n.paddingRight+kids.reduce((s,c)=>s+c.width,0)+(n.primaryAxisAlignItems==='SPACE_BETWEEN'?0:n.itemSpacing*(kids.length-1)); if (Math.abs(n.width - Math.max(w, n.minWidth||0))>0.6) { try { n.layoutSizingHorizontal='FIXED'; n.layoutSizingHorizontal='HUG'; touched = true; } catch(e){} } } }
     if (n.layoutSizingVertical === 'HUG') { const e = expected(n); if (e !== null && Math.abs(n.height - Math.max(e, n.minHeight||0)) > 0.6) { try { n.layoutSizingVertical='FIXED'; n.layoutSizingVertical='HUG'; touched = true; } catch(e){} } }
     if (touched) cnt++;
   }

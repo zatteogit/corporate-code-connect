@@ -1,0 +1,31 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	gap	margin-right	column-gap	errore
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap	0	d-flex flex-row flex-wrap gap-2 gap-sm-4	336	38	12	1545.9063	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap	1	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1545.9063	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap	2	d-flex flex-row flex-wrap gap-2 gap-sm-4	336	38	12	1881.4688	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap	3	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1881.4688	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap	4	d-flex flex-row flex-wrap gap-2 gap-sm-4	336	38	12	2233.875	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap	5	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	2233.875	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	0	d-flex me-2	159.3594	38	12	1545.9063	normal	8px	normal	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	1	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1545.9063	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	2	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1545.9063	4px	0px	4px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	3	d-flex me-2	159.3594	38	12	1881.4688	normal	8px	normal	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	4	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1881.4688	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	5	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1881.4688	4px	0px	4px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	6	d-flex me-2	159.3594	38	12	2233.875	normal	8px	normal	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	7	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	2233.875	8px	0px	8px	
+comunicati	360	light	0	.card-footer .d-flex.flex-wrap > *	8	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	2233.875	4px	0px	4px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap	0	d-flex flex-row flex-wrap gap-2 gap-sm-4	390	38	12	1485.5	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap	1	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1485.5	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap	2	d-flex flex-row flex-wrap gap-2 gap-sm-4	390	38	12	1821.0625	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap	3	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1821.0625	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap	4	d-flex flex-row flex-wrap gap-2 gap-sm-4	390	38	12	2173.4688	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap	5	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	2173.4688	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	0	d-flex me-2	159.3594	38	12	1485.5	normal	8px	normal	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	1	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1485.5	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	2	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1485.5	4px	0px	4px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	3	d-flex me-2	159.3594	38	12	1821.0625	normal	8px	normal	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	4	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	1821.0625	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	5	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	1821.0625	4px	0px	4px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	6	d-flex me-2	159.3594	38	12	2173.4688	normal	8px	normal	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	7	d-flex flex-row flex-wrap gap-2 justify-content-between align-items-center	85.7813	38	187.3594	2173.4688	8px	0px	8px	
+comunicati	414	light	0	.card-footer .d-flex.flex-wrap > *	8	btn btn-icon btn-sm btn-link	85.7813	38	187.3594	2173.4688	4px	0px	4px	
