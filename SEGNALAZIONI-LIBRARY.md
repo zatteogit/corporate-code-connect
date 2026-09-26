@@ -20,3 +20,14 @@ dell'asset, perché un logo non si deforma — ma la resa non è quella del kit.
 **Serve**: la variante del logo che il footer del kit usa davvero (rapporto 8:1), come
 main remoto nella library. Rilevato il 17/09 misurando `dist/pages/index.shtml` e
 `comp-footer-main`.
+
+## 2. I badge dei riconoscimenti non sono nella library esterna
+
+L'intro fotografica del kit mette sopra la foto una card con un badge: `top-employers` (logo raster del kit,
+`logo-top-employers@2x`) e, nel carosello dei riconoscimenti, `webranking-badge@2x.webp` (220 × 110). Nessuno dei
+due è nella library esterna di icone e illustrazioni: nel file sono **raster locali** caricati dal pacchetto del kit
+(CODA 4.49), che è un'eccezione alla regola «solo istanze remote».
+
+**Serve**: i due badge (e in generale i loghi dei riconoscimenti) come main remoti nella library esterna, oppure
+una decisione esplicita che i loghi di terzi restano asset di pagina. Rilevato il 18/09, riscritto qui il 26/09.
+

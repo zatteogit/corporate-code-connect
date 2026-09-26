@@ -9,6 +9,10 @@
 // chiaro (`overlay=light`, nel kit il secondo pannello del `triple`, `visual-object-multi.html:77-82`) scrive
 // `data-pi-overlay="light"` senza tema sul pannello, `data-bs-theme="light"` sul `visual-wrap` del titolo e
 // `"dark"` su quello della CTA.
+//
+// `text-cols` (12 · 9 · 7 · 6) non si legge: è la colonna di testo del `single` nella banda in cui l'istanza sta,
+// guidata dalla variabile `mod-visual/minimal/text-cols` (CODA 4.388). Nel markup la colonna porta sempre tutte e
+// quattro le classi, `col-12 col-md-9 col-lg-7 col-xl-6`, e la banda la sceglie il browser.
 import figma from 'figma'
 
 const instance = figma.selectedInstance

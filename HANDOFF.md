@@ -3651,3 +3651,15 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   Home spento, ridotta con la capsula allargata a «posteitaliane.it». L'URL si cambia dalla toolbar esposta.
 - Tolti da «Extra» i pezzi iOS 27 appoggiati dall'utente (4.386): le utility usano le main Apple remote e reggono. Section
   `utility` riordinata (sbordo di 521 di `browser` chiuso).
+
+## 26/09 notte — Residui chiusi (CODA 4.388–4.389)
+
+- Censimento delle voci aperte della CODA: quasi tutte chiuse con altre parole; restavano 4.373 (c), 4.6, 4.8, 4.49.
+- **Visual minimal** (4.388): colonna di testo dalla griglia di Bootstrap con asse `text-cols` legato alla banda;
+  esatta a ogni tela e a ogni bordo di banda. `text-width` tolta. Code Connect ripubblicato.
+- **Intro fotografica** (4.389): foto predefinita del kit sulle sette varianti; chiude la 4.6.
+- 4.8 registrata in EVOLUTIVE §1, 4.49 in SEGNALAZIONI-LIBRARY §2, 4.373 chiusa.
+- Restano nominati, non inseguibili: `sub-investitori` (modulo vero contro il segnaposto del kit, 4.57),
+  `foglia-customerexp` +14…+18 (arrotondamento delle scatole di testo, 4.295), tabella di foglia-comunicati a 575
+  (`table-layout: auto` del browser, 4.374). Da fare a mano in Figma: i commenti `FATTO-2509`/`CHIUDI-2509`.
+

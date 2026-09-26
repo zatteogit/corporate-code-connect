@@ -1509,6 +1509,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   con la traccia in `HUG` l'altezza collassa (32 invece di 9.166): il figlio va messo a `HUG` in verticale.
   Il `GRID` serve **solo dove l'offset cade in una banda fluida** (xs): un offset simmetrico in una banda a container
   fisso è già esatto come colonna centrata col tetto (88 colonne verificate, CODA 4.381), e lì il `GRID` è solo rischio.
+- **La `span` di una colonna `GRID` non si lega a una variabile e non si sovrascrive su un'istanza** (`Unknown
+  field: 'gridColumnSpan'`; `cannot be overridden in an instance: grid-column-span`; si lega solo il gap). Dove la
+  frazione cambia per banda (`col-12 col-md-9 col-lg-7 col-xl-6`) serve un **asse di variante** per frazione, legato a
+  una STRING di `Responsive`. Le istanze esistenti si portano prima al valore della loro banda con `setProperties`
+  diretto e **poi** si legano: la variabile risolve allo stesso valore e gli override restano (26 visual, 26/09).
+  ⚠ E una griglia a 12 colonne con gap 24 ha un pavimento di **264** (11 gap): a 360 il `.container` di un visual ne
+  ha 240 e la colonna sborda. Dove la colonna è tutta la riga, niente griglia: pila verticale e `FILL`.
 - **L'effetto `GLASS` di Figma (Liquid Glass) non si scrive dal plugin e la REST non ne espone i parametri**: `effects =
   [{type:'GLASS'}]` risponde «Expected [0] to be one of…». Si imita con strati normali (gradiente, bordo chiaro interno,
   ombra) campionando lo scatto dell'originale, e il residuo si dichiara.

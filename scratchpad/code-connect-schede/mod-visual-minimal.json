@@ -17,16 +17,29 @@
     "double",
     "triple"
    ]
+  },
+  "text-cols": {
+   "type": "VARIANT",
+   "defaultValue": "12",
+   "variantOptions": [
+    "7",
+    "12",
+    "9",
+    "6"
+   ]
   }
  },
  "description": "",
  "variants": [
-  "type=single",
-  "type=double",
-  "type=triple"
+  "type=single, text-cols=12",
+  "type=single, text-cols=9",
+  "type=single, text-cols=7",
+  "type=single, text-cols=6",
+  "type=double, text-cols=12",
+  "type=triple, text-cols=12"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "type=single",
+  "name": "type=single, text-cols=12",
   "type": "COMPONENT",
   "children": [
    {
