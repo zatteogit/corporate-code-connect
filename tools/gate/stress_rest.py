@@ -86,7 +86,9 @@ if base:
       print(f'── {banda}')
       for nome, c in sorted(corsa.items()):
           pag = nome.split(' @')[0]
-          b = next((x for k, x in B.items() if k.split(' @')[0] == pag and ' @' in k), None)
+          coda = nome.split(' @')[1].split(' ', 1)[1] if ' ' in nome.split(' @')[1] else ''
+          b = next((x for k, x in B.items() if ' @' in k and k.split(' @')[0] == pag
+                    and (k.split(' @')[1].split(' ', 1)[1] if ' ' in k.split(' @')[1] else '') == coda), None)
           if not b:
               continue
           dF = c['h'] - b['h']
@@ -107,5 +109,20 @@ if base:
           res = (dF - dK) if dK is not None else None
           print(f"{nome:34} w {b['w']:.0f}→{c['w']:.0f}  ΔFigma {dF:+8.1f}  Δkit {dK if dK is None else f'{dK:+8.1f}'}  resto {res if res is None else f'{res:+7.1f}'}"
                 f"  sbordi {len(c['sbordi'])}  bloccati {sum(bloc.values())}")
-          for k, v in bloc.most_common(6):
-              print(f"      {v:4} {k:50} es. {'; '.join(esempi[k])}")
+          if banda == 'xs':
+              for k, v in bloc.most_common(6):
+                  print(f"      {v:4} {k:50} es. {'; '.join(esempi[k])}")
+          else:
+              # nelle bande a container fisso il kit non cambia larghezza sotto il container: qui il difetto è il
+              # contrario, un nodo non a tutta tela che cede con la board (il primo livello sotto una fascia al vivo)
+              ced = []
+              for i, x in c['nodi'].items():
+                  y = b['nodi'].get(i); p = x.get('p')
+                  if not y or x.get('a') or abs(x['w'] - y['w']) < 0.5 or abs(x['w'] - c['w']) < 1:
+                      continue
+                  if p == '__board__' or (p in c['nodi'] and abs(c['nodi'][p]['w'] - c['w']) < 1):
+                      ced.append(f"{x['n'][:30]} {y['w']:.0f}→{x['w']:.0f} [{V.get(x['v'], x['s'])}]")
+              for e in ced[:6]:
+                  print(f"      cede: {e}")
+          for e in c['sbordi'][:4]:
+              print(f"      sborda: {e['n'][:40]} di {e['fuori']}")
