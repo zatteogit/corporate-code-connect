@@ -3649,3 +3649,5 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   l'accessory bar non sono usati nei telai (a scelta dell'utente).
 - Barra degli indirizzi rifatta sull'esempio dell'utente (4.385): toolbar Apple intera + `Scroll Edge Effect`, indicatore
   Home spento, ridotta con la capsula allargata a «posteitaliane.it». L'URL si cambia dalla toolbar esposta.
+- Tolti da «Extra» i pezzi iOS 27 appoggiati dall'utente (4.386): le utility usano le main Apple remote e reggono. Section
+  `utility` riordinata (sbordo di 521 di `browser` chiuso).
