@@ -3417,3 +3417,10 @@ Regola dell'utente: dove una tela raccoglie una parte della pagina dietro un com
 Fatti `cerca @375 — filtri aperti` (Cerca - Produzione) e `foglia-educazione-finanziaria @375 · @744 · @834 — menu
 aperto` (Foglie - Esempi), collaudati contro il DOM aperto (`--prima=` anche in `prod.mjs`). Il campo del form ora
 tiene il testo su una riga e lo ritaglia, come un `input`. Telai del kit invariati (49/54 entro 20).
+
+### Nove commenti del 26/09 (CODA 4.359)
+
+Risposti `FATTO-2609`: icone della tabella (84, verdi/rosse come il kit), drilldown bianco fino al bordo, telai
+`menu` tagliati alla finestra, fasce `content-evidence-dark` di nuovo blu (effetto collaterale della riduzione di
+Theme, censito: unico caso), modale già a 16, textarea con testi lunghi e ritaglio, page Display riordinata.
+Telai del kit 49/54 entro 20.

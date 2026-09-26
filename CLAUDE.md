@@ -1405,6 +1405,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   Con il TEXT a `FILL` + `HEIGHT` il segnaposto «gg/mm/aaaa» di un campo da 143,5 andava su due righe (+24). Il TEXT va
   a `HUG` (`WIDTH_AND_HEIGHT`: scrivere `textAutoResize` su un figlio a `FILL` torna in silenzio a `HEIGHT`) e il frame
   che lo contiene con `clipsContent`. Niente `maxLines` coi puntini: il browser taglia, non mette ellissi.
+- **Spostare una variabile fuori da Theme toglie il suo modo scuro anche a chi lo usava per dipingere.** `body/background/alt`
+  valeva #03338F in `dark` e le fasce `content-evidence-dark` lo usavano per diventare `.bg-primary`: dopo lo spostamento
+  in Semantic (il kit non cambia `.bg-neutral-95` in scuro) le fasce sono tornate grigie sotto testo bianco. Prima di
+  spostare una variabile da Theme si censiscono i suoi consumatori **in modo scuro** (nodo o antenato con Theme appuntato
+  a `dark`): il criterio del DOM dice cosa cambia col tema, non chi ha usato il tema come interruttore di colore.
+- **Un'icona della library esterna scambiata in un componente porta il suo colore di default**: il colore della cella
+  (verde di successo) non passa allo scambio. Si lega il vettore dell'icona scambiata al token giusto, per tutte le
+  istanze (`getInstancesAsync` sulle varianti).
+- **Un telaio che mostra un overlay fisso si taglia alla finestra**: il drilldown è `position: fixed` alto `100vh −
+  header`, e sotto ricompare la pagina senza menu. Il telaio si ferma a header + 904; il collaudo delle altezze lo
+  confronta con la finestra, non con `kit-altezze.tsv`.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
