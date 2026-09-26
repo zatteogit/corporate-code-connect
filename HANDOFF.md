@@ -3632,3 +3632,6 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - **Stress sm…xxl col giro completo** (`tools/figma/stress-giro.js`: resize + scioglimento in larghezza e altezza +
   rastrello, una o due bande per chiamata; `scratchpad/stress/confronta_giro.py` confronta le altezze col base). Basi
   rifotografate il 26/09 pomeriggio (`<banda>-base.json`, le vecchie in `-pre-2609`).
+  Esito (4.379): Δ 0 ai due bordi di sm, md, lg, xl e xxl su tutte le board; board di nuovo alle tele.
+- **Resta aperto**: la pubblicazione della library (decisione dell'utente) e poi Code Connect del menu; il residuo del
+  margine proporzionale della griglia dei manager a xs; l'anteprima del carosello `slides=4`.
