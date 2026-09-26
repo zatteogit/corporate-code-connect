@@ -59,8 +59,7 @@
    "defaultValue": "false",
    "variantOptions": [
     "false",
-    "true",
-    "text"
+    "true"
    ]
   }
  },
@@ -131,9 +130,7 @@
   "type=tertiary, size=default, state=disabled, icon-only=true",
   "type=tertiary, size=sm, state=default, icon-only=true",
   "type=tertiary, size=sm, state=hover, icon-only=true",
-  "type=tertiary, size=sm, state=disabled, icon-only=true",
-  "type=primary, size=sm, state=default, icon-only=text",
-  "type=tertiary, size=sm, state=default, icon-only=text"
+  "type=tertiary, size=sm, state=disabled, icon-only=true"
  ],
  "layerTreeOfFirstVariant": {
   "name": "type=primary, size=default, state=default, icon-only=false",

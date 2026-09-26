@@ -4,9 +4,10 @@
 //
 // Il blocco `tabelle.html` del kit: `.content-heading` (l'istanza comp-intestazione-fascia), `.table-wrap
 // .table-responsive` con la `caption` e la tabella, poi il bottone «Mostra altro» (`x/atom-more`).
-// Le righe vengono dallo slot `rows`: l'intestazione (`.atom-table-heading*`) scrive il `thead`, le altre righe
-// (`.atom-table-row*`) vanno nel `tbody`, come nel kit. La classe `table-striped-even` (la riga pari,
-// `core.css:17884`, vetrina ui-tabelle) si mette sul `table` quando le righe dello slot sono `striped=true`.
+// Le righe vengono dallo slot `rows`, tutte `.atom-table-row` con le celle `.atom-table-cell` nel loro slot: la riga
+// fatta di celle `th-col` scrive il `thead`, le altre vanno nel `tbody`, come nel kit. La classe `table-striped-even`
+// (la riga pari, `core.css:17884`, vetrina ui-tabelle) si mette sul `table` quando ci sono celle `striped=true`;
+// `tbody-light` sul `tbody` quando le `th` di riga sono `th-row-light` (bianche, 500).
 // «Mostra altro» esce solo se `x/atom-more` è visibile nell'istanza, con l'icona 007a-expand-more-m della
 // vetrina (`tabelle.html` ha 001b; Figma e la vetrina hanno 007a).
 import figma from 'figma'
@@ -24,7 +25,19 @@ const righe = slotRighe ? slotRighe.connectedInstances : []
 const fascia = instance.findInstance('comp-intestazione-fascia')
 const intestazione = fascia && fascia.type === 'INSTANCE' ? fascia.executeTemplate().example : ''
 
-const eIntestazione = (r: (typeof righe)[number]) => /^atom-table-heading/.test(r.codeConnectId() || '')
+// Le celle di una riga: le istanze di `.atom-table-cell` nello slot `cells` della riga (proprietà della cella).
+const SLOT_CELLE = 'cells'
+const PROP_TIPO = 'type'
+const PROP_STRIPED = 'striped'
+const celle = (r: (typeof righe)[number]) => {
+  if (r.type !== 'INSTANCE') return []
+  const s = r.getSlot(SLOT_CELLE)
+  return s ? s.connectedInstances.filter((c) => c.codeConnectId() === 'atom-table-cell') : []
+}
+const eIntestazione = (r: (typeof righe)[number]) => {
+  const c = celle(r)
+  return c.length > 0 && c.every((x) => String(x.getPropertyValue(PROP_TIPO)) === 'th-col')
+}
 const thead = righe
   .filter((r) => eIntestazione(r))
   .map((r) => figma.code`
@@ -36,9 +49,8 @@ const tbody = righe
             ${r.executeTemplate().example}`.sections)
   .flat()
 
-// `striped` è una proprietà di .atom-table-row, non di questo modulo: si legge sulle righe dello slot.
-const PROP_RIGA_STRIPED = 'striped'
-const striped = righe.some((r) => !eIntestazione(r) && String(r.getPropertyValue(PROP_RIGA_STRIPED)) === 'true')
+const striped = righe.some((r) => celle(r).some((c) => String(c.getPropertyValue(PROP_STRIPED)) === 'true'))
+const light = righe.some((r) => celle(r).some((c) => String(c.getPropertyValue(PROP_TIPO)) === 'th-row-light'))
 
 const altro = instance.findInstance('x/atom-more')
 const conAltro = altro && altro.type === 'INSTANCE'
@@ -47,8 +59,10 @@ export default {
   example: figma.code`${conIntestazione ? intestazione : ''}
 <div class="table-wrap table-responsive">
     <table class="table table-hover mb-0${striped ? ' table-striped-even' : ''}">${conCaption ? figma.code`
-        <caption class="caption-top">${caption}</caption>` : ''}${thead}
-        <tbody>${tbody}
+        <caption class="caption-top">${caption}</caption>` : ''}${thead.length ? figma.code`
+        <thead>${thead}
+        </thead>` : ''}
+        <tbody${light ? ' class="tbody-light"' : ''}>${tbody}
         </tbody>
     </table>
 </div>${conAltro ? figma.code`

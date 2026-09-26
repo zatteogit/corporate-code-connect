@@ -1,34 +1,25 @@
-// url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=3189-14659
+// url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=18445-86857
 // source=html kit/docs/includes/code/code-html-ui-tabelle.html (vetrina: docs/ui-tabelle.shtml)
 // component=.atom-table-row
 //
-// Una riga del `tbody` del kit: il `th scope="row"` (layer `row-title`) e poi `col − 1` celle `td`
-// (layer `cell-content`). `striped` non ha una classe sulla riga: la striscia la porta la tabella
-// (`table-striped-even` sul `table`, v. mod-tabella); il bordo inferiore è quello della cella di `.table`.
+// Una `tr` del kit. Le celle sono le istanze di `.atom-table-cell` dello slot `cells`, nell'ordine: ognuna scrive
+// il suo `th`/`td`. La riga non sa se sta nel `thead` o nel `tbody`: lo decidono mod-tabella e comp-figure-table
+// guardando le celle (una riga di `th-col` è l'intestazione).
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
-// Numero di celle, intestazione di riga compresa.
-const n = instance.getEnum('col', { '3': 3, '4': 4, '5': 5, '6': 6 }) || 0
-
-// `striped` esclusa: nel kit la striscia è `table-striped-even` sul `table` (nth-of-type), non una classe del `tr`;
-// la legge mod-tabella dalle righe del suo slot.
-
-const titolo = instance.findText('row-title')
-const titoloRiga = titolo && titolo.type === 'TEXT' ? titolo.textContent : ''
-const celle = instance.findLayers((l) => l.type === 'TEXT' && l.name === 'cell-content')
-
-function td(i: number) {
-  const t = celle[i]
-  if (i >= n - 1 || !t || t.type !== 'TEXT') return ''
-  return figma.code`
-    <td>${t.textContent}</td>`
-}
+// `cells` (SLOT) non si interpola intero: le celle si leggono una per una.
+const slot = instance.getSlot('cells')
+const celle = slot ? slot.connectedInstances : []
+const td = celle
+  .filter((c) => c.codeConnectId() === 'atom-table-cell')
+  .map((c) => figma.code`
+    ${c.executeTemplate().example}`.sections)
+  .flat()
 
 export default {
-  example: figma.code`<tr>
-    <th scope="row">${titoloRiga}</th>${td(0)}${td(1)}${td(2)}${td(3)}${td(4)}
+  example: figma.code`<tr>${td}
 </tr>`,
   id: 'atom-table-row',
   metadata: { nestable: true },

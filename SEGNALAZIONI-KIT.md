@@ -545,3 +545,20 @@ Misurato sul DOM a 375 e 1024 (24/09):
 - nella riga di «Membro B» c'è «Nomine e remuneraziojne» (la riga di «Silvia Maria Rovere» dice «remunerazione»).
 
 La library li riproduce com'è il kit (il telaio collauda il kit): si correggono alla fonte.
+
+
+## Il tema scuro arriva a metà su form e tabelle
+
+**Dove**: `core.css:156` (le variabili scure di Bootstrap) contro le regole del kit su form e tabelle.
+Misurato sul DOM (`tools/gate/tema_diff.mjs`, 25/09) mettendo `data-bs-theme=dark` sul documento:
+
+- **form**: etichetta, testo, bordo e testo d'aiuto restano quelli chiari (colori scritti a mano), ma cambiano il
+  `form-control-plaintext` e l'`input-group-text` (#212529 → #DEE2E6), il segnaposto (`--bs-secondary-color`), la
+  chevron della select, il fondo delle checkbox `is-valid`/`is-invalid` (→ #212529) e i colori di validazione di
+  Bootstrap. Il risultato è un campo con l'etichetta scura su fondo scuro e il prefisso chiaro;
+- **tabelle**: diventa scuro solo il fondo dei `td` (`--bs-table-bg` = `--bs-body-bg`, #212529), mentre `th`, testo e
+  bordi restano chiari: testo #1A1C1E su #212529.
+
+Il kit non usa form e tabelle in tema scuro in nessuna pagina, quindi la library li tratta come **senza** tema scuro
+(i loro token stanno in `Component`). Proposta: o regole `[data-bs-theme=dark]` complete per `.form-*` e `.table-wrap`,
+oppure fissare i colori chiari anche per le variabili di Bootstrap dentro quei blocchi.
