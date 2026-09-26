@@ -3661,5 +3661,7 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - 4.8 registrata in EVOLUTIVE §1, 4.49 in SEGNALAZIONI-LIBRARY §2, 4.373 chiusa.
 - Restano nominati, non inseguibili: `sub-investitori` (modulo vero contro il segnaposto del kit, 4.57),
   `foglia-customerexp` +14…+18 (arrotondamento delle scatole di testo, 4.295), tabella di foglia-comunicati a 575
-  (`table-layout: auto` del browser, 4.374). Da fare a mano in Figma: i commenti `FATTO-2509`/`CHIUDI-2509`.
+  (`table-layout: auto` del browser, 4.374). Da fare a mano in Figma: i commenti `FATTO-2509`/`CHIUDI-2509`.- Commenti del 26/09 (4.390-4.391): linea arancione della tabella di foglia-comunicati a 414 (il margine destro c'è
+  anche nel kit); `.doc/*` rifatti sulle schede Foundations. Risposte `FATTO-2609` sui due thread. Commenti aperti: 0
+  (da risolvere a mano i due con la risposta).
 

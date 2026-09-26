@@ -1540,6 +1540,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Code Connect: `findLayers` entra nel contenuto degli slot** (verificato sul render vero del drilldown, 26/09): le voci
   messe per istanza negli slot di `mod-drilldown-menu` arrivano nello snippet. Resta vero che le icone della library
   esterna non sono layer per il runtime.
+- **Se una tabella scorre lo dice il DOM del kit, non la geometria di Figma.** In Figma la tabella di customerexp è
+  `FILL` e larga quanto lo slot, e un censimento «contenuto più largo dello slot» spegneva la linea arancione che il kit
+  mostra. Per `is-scrolling` si misura `.table-responsive` (classe `table-overflow-end`) a ogni tela.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
