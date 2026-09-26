@@ -1507,6 +1507,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (manager a 360 · 414 · 575: 276 · 321 · 455,17, come il sito). Avevo scritto che un margine proporzionale «non si esprime»:
   era sbagliato, avevo guardato solo `FILL` e padding. ⚠ Dentro un `GRID` il figlio diventa `FILL` anche in verticale, e
   con la traccia in `HUG` l'altezza collassa (32 invece di 9.166): il figlio va messo a `HUG` in verticale.
+  Il `GRID` serve **solo dove l'offset cade in una banda fluida** (xs): un offset simmetrico in una banda a container
+  fisso è già esatto come colonna centrata col tetto (88 colonne verificate, CODA 4.381), e lì il `GRID` è solo rischio.
 - **L'effetto `GLASS` di Figma (Liquid Glass) non si scrive dal plugin e la REST non ne espone i parametri**: `effects =
   [{type:'GLASS'}]` risponde «Expected [0] to be one of…». Si imita con strati normali (gradiente, bordo chiaro interno,
   ombra) campionando lo scatto dell'originale, e il residuo si dichiara.
