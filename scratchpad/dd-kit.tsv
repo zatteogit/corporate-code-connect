@@ -1,0 +1,15 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+menu	834	light	0	.section-drilldown-menu .drilldown-section-obj ul li	0	menu-item-active	0	0	0	0	
+menu	834	light	0	.section-drilldown-menu .drilldown-section-obj ul li	1		0	0	0	0	
+menu	834	light	0	.section-drilldown-menu .drilldown-section-obj ul li	2		0	0	0	0	
+menu	834	light	0	.section-drilldown-menu .drilldown-section-obj ul li	3		0	0	0	0	
+menu	834	light	0	.section-drilldown-menu .drilldown-section-obj .heading	0	heading h4 fw-medium d-none d-lg-block	0	0	0	0	
+menu	834	light	0	.section-drilldown-menu .drilldown-section-obj .heading	1	heading h4 fw-medium	0	0	0	0	
+menu	834	light	0	.section-drilldown-menu .drilldown-section-obj .heading	2	heading h4 fw-medium	416	26	89	186	
+menu	1920	light	0	.section-drilldown-menu .drilldown-section-obj ul li	0	menu-item-active	424	32	316	182	
+menu	1920	light	0	.section-drilldown-menu .drilldown-section-obj ul li	1		424	32	316	222	
+menu	1920	light	0	.section-drilldown-menu .drilldown-section-obj ul li	2		424	32	316	262	
+menu	1920	light	0	.section-drilldown-menu .drilldown-section-obj ul li	3		424	32	316	302	
+menu	1920	light	0	.section-drilldown-menu .drilldown-section-obj .heading	0	heading h4 fw-medium d-none d-lg-block	392	26	332	132	
+menu	1920	light	0	.section-drilldown-menu .drilldown-section-obj .heading	1	heading h4 fw-medium	392	26	772	132	
+menu	1920	light	0	.section-drilldown-menu .drilldown-section-obj .heading	2	heading h4 fw-medium	392	26	1212	132	

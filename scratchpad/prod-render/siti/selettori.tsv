@@ -1,0 +1,33 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	display	background-color	padding-top	padding-left	padding-right	position	left	top	@class
+siti	1280	#menu-business	0	section	section side-offcanvas left-side-offcanvas	548	1000	0	0	ChiudiMenu PosteItalianePrimo livello del menù di navigazione sitiI nostri sitiChi siamoPrivatiPremiumBusiness Torna ai nostri sitiTG PosteMenu BusinessSecondo 	block	rgb(255, 255, 255)	84px	48px	24px	fixed	0px	0px	section side-offcanvas left-side-offcanvas
+siti	1280	#menu-business .side-offcanvas-content	0	div	side-offcanvas-content menu-content d-block	476	298	48	84	Menu PosteItalianePrimo livello del menù di navigazione sitiI nostri sitiChi siamoPrivatiPremiumBusiness Torna ai nostri sitiTG PosteMenu BusinessSecondo livell	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	side-offcanvas-content menu-content d-block
+siti	1280	#menu-business .drilldown-section-obj	0	div	drilldown-section-obj menu-business	476	274	48	84	I nostri sitiChi siamoPrivatiPremiumBusiness Torna ai nostri sitiTG Poste	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	drilldown-section-obj menu-business
+siti	1280	#menu-business .drilldown-section-obj	1	div	drilldown-section-obj menu-business	476	128	536	398	Torna ai nostri siti I nostri sitiProfessionisti e piccole impreseMedie e grandi impresePubblica amministrazione	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	drilldown-section-obj menu-business
+siti	1280	#menu-business .drilldown-section-obj h3	0	h3	heading h4 fw-medium	476	26	48	84	I nostri siti	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	heading h4 fw-medium
+siti	1280	#menu-business ul li	0	li	aligned my-3 active	491	32	33	134	Chi siamo	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3 active
+siti	1280	#menu-business ul li	1	li	aligned my-3	491	32	33	182	Privati	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	1280	#menu-business ul li	2	li	aligned my-3	491	32	33	230	Premium	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	1280	#menu-business ul li	3	li	aligned my-3	491	32	33	278	Business Torna ai nostri siti	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	1280	#menu-business ul li	4	li	aligned my-3	491	32	33	326	TG Poste	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	1280	#menu-business ul li	5	li	my-3	476	32	536	398	Professionisti e piccole imprese	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	my-3
+siti	1280	#menu-business ul li	6	li	my-3	476	32	536	446	Medie e grandi imprese	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	my-3
+siti	1280	#menu-business ul li	7	li	my-3	476	32	536	494	Pubblica amministrazione	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	my-3
+siti	1280	#menu-business .btn-close	0	button	btn-close btn-close-menu-business	24	24	504	20	Chiudi	block	rgba(0, 0, 0, 0)	4px	4px	4px	absolute	504px	20px	btn-close btn-close-menu-business
+siti	1280	#menu-business button	0	button	btn-close btn-close-menu-business	24	24	504	20	Chiudi	block	rgba(0, 0, 0, 0)	4px	4px	4px	absolute	504px	20px	btn-close btn-close-menu-business
+siti	1280	#menu-business button	1	button	btn btn-default btn-xs btn-icon btn-return-siti ps-0 ms-n1 d-none	0	0	0	0	Torna ai nostri siti I nostri siti	none	rgba(0, 0, 0, 0)	6px	0px	14px	relative	auto	auto	btn btn-default btn-xs btn-icon btn-return-siti ps-0 ms-n1 d-none
+siti	375	#menu-business	0	section	section side-offcanvas left-side-offcanvas	375	1000	0	0	ChiudiMenu PosteItalianePrimo livello del menù di navigazione sitiI nostri sitiChi siamoPrivatiPremiumBusiness Torna ai nostri sitiTG PosteMenu BusinessSecondo 	block	rgb(255, 255, 255)	84px	48px	24px	fixed	0px	0px	section side-offcanvas left-side-offcanvas
+siti	375	#menu-business .side-offcanvas-content	0	div	side-offcanvas-content menu-content d-block	303	298	48	84	Menu PosteItalianePrimo livello del menù di navigazione sitiI nostri sitiChi siamoPrivatiPremiumBusiness Torna ai nostri sitiTG PosteMenu BusinessSecondo livell	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	side-offcanvas-content menu-content d-block
+siti	375	#menu-business .drilldown-section-obj	0	div	drilldown-section-obj menu-business	303	274	48	84	I nostri sitiChi siamoPrivatiPremiumBusiness Torna ai nostri sitiTG Poste	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	drilldown-section-obj menu-business
+siti	375	#menu-business .drilldown-section-obj	1	div	drilldown-section-obj menu-business	303	152	536	398	Torna ai nostri siti I nostri sitiProfessionisti e piccole impreseMedie e grandi impresePubblica amministrazione	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	drilldown-section-obj menu-business
+siti	375	#menu-business .drilldown-section-obj h3	0	h3	heading h4 fw-medium	303	26	48	84	I nostri siti	block	rgba(0, 0, 0, 0)	0px	0px	0px	static	auto	auto	heading h4 fw-medium
+siti	375	#menu-business ul li	0	li	aligned my-3 active	318	32	33	134	Chi siamo	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3 active
+siti	375	#menu-business ul li	1	li	aligned my-3	318	32	33	182	Privati	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	375	#menu-business ul li	2	li	aligned my-3	318	32	33	230	Premium	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	375	#menu-business ul li	3	li	aligned my-3	318	32	33	278	Business Torna ai nostri siti	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	375	#menu-business ul li	4	li	aligned my-3	318	32	33	326	TG Poste	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	aligned my-3
+siti	375	#menu-business ul li	5	li	my-3	303	56	536	398	Professionisti e piccole imprese	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	my-3
+siti	375	#menu-business ul li	6	li	my-3	303	32	536	470	Medie e grandi imprese	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	my-3
+siti	375	#menu-business ul li	7	li	my-3	303	32	536	518	Pubblica amministrazione	flex	rgba(0, 0, 0, 0)	0px	0px	0px	relative	0px	0px	my-3
+siti	375	#menu-business .btn-close	0	button	btn-close btn-close-menu-business	24	24	331	20	Chiudi	block	rgba(0, 0, 0, 0)	4px	4px	4px	absolute	331px	20px	btn-close btn-close-menu-business
+siti	375	#menu-business button	0	button	btn-close btn-close-menu-business	24	24	331	20	Chiudi	block	rgba(0, 0, 0, 0)	4px	4px	4px	absolute	331px	20px	btn-close btn-close-menu-business
+siti	375	#menu-business button	1	button	btn btn-default btn-xs btn-icon btn-return-siti ps-0 ms-n1 d-none	0	0	0	0	Torna ai nostri siti I nostri siti	none	rgba(0, 0, 0, 0)	6px	0px	14px	relative	auto	auto	btn btn-default btn-xs btn-icon btn-return-siti ps-0 ms-n1 d-none

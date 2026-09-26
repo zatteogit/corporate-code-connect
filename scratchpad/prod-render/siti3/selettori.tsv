@@ -1,0 +1,15 @@
+pagina	larghezza	sel	i	tag	cls	w	h	x	y	testo	display	padding-top	border-top-width	border-top-color	margin-top	@class
+siti3	1280	#menu-business .drilldown-section-obj	0	div	drilldown-section-obj menu-business	476	274	536	84	I nostri sitiChi siamoPrivatiPremiumBusiness Torna ai nostri sitiTG Poste	block	0px	0px	rgb(26, 28, 30)	0px	drilldown-section-obj menu-business
+siti3	1280	#menu-business .drilldown-section-obj	1	div	drilldown-section-obj menu-business	476	190	48	84	Torna ai nostri siti I nostri sitiProfessionisti e piccole impreseMedie e grandi impresePubblica amministrazione	block	0px	0px	rgb(26, 28, 30)	0px	drilldown-section-obj menu-business
+siti3	1280	#menu-business .btn-return-siti	0	button	btn btn-default btn-xs btn-icon btn-return-siti ps-0 ms-n1	126.2656	46	44	84	Torna ai nostri siti I nostri siti	inline-flex	6px	2px	rgba(0, 0, 0, 0)	0px	btn btn-default btn-xs btn-icon btn-return-siti ps-0 ms-n1
+siti3	1280	#menu-business .drilldown-section-obj h3	0	h3	heading h4 fw-medium	476	26	536	84	I nostri siti	block	0px	0px	rgb(3, 51, 143)	0px	heading h4 fw-medium
+siti3	1280	#menu-business ul li	0	li	aligned my-3 active	491	32	521	134	Chi siamo	flex	0px	0px	rgb(0, 71, 187)	16px	aligned my-3 active
+siti3	1280	#menu-business ul li	1	li	aligned my-3	491	32	521	182	Privati	flex	0px	0px	rgb(0, 71, 187)	16px	aligned my-3
+siti3	1280	#menu-business ul li	2	li	aligned my-3	491	32	521	230	Premium	flex	0px	0px	rgb(0, 71, 187)	16px	aligned my-3
+siti3	1280	#menu-business ul li	3	li	aligned my-3	491	32	521	278	Business Torna ai nostri siti	flex	0px	0px	rgb(0, 71, 187)	16px	aligned my-3
+siti3	1280	#menu-business ul li	4	li	aligned my-3	491	32	521	326	TG Poste	flex	0px	0px	rgb(0, 71, 187)	16px	aligned my-3
+siti3	1280	#menu-business ul li	5	li	my-3	476	32	48	146	Professionisti e piccole imprese	flex	0px	0px	rgb(0, 71, 187)	16px	my-3
+siti3	1280	#menu-business ul li	6	li	my-3	476	32	48	194	Medie e grandi imprese	flex	0px	0px	rgb(0, 71, 187)	16px	my-3
+siti3	1280	#menu-business ul li	7	li	my-3	476	32	48	242	Pubblica amministrazione	flex	0px	0px	rgb(0, 71, 187)	16px	my-3
+siti3	1280	#menu-business hr														
+siti3	1280	#menu-business .separator														
