@@ -3665,3 +3665,14 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   anche nel kit); `.doc/*` rifatti sulle schede Foundations. Risposte `FATTO-2609` sui due thread. Commenti aperti: 0
   (da risolvere a mano i due con la risposta).
 
+## 26/09 notte (2) — Pulizia: Foundations, variabili, stili (CODA 4.392–4.397)
+
+- Foundations: tre numeri superati corretti (03, 02, 07); collaudo e nomi citati puliti; pillole della 01 rigenerate.
+- Variabili: ambiti ristretti su 46, 13 descrizioni, orfana della status bar tolta, doppia codifica degli apostrofi
+  normalizzata. L'API non riordina le variabili: i gruppi spezzati si ricompattano a mano.
+- Stili: 14 `.documentation/*` morti tolti, 23 descrizioni, ordine dentro le cartelle; cartelle `utility` e
+  `.documentation` da portare in fondo a mano. Su decisione dell'utente tolti i 7 stili pubblici senza componenti, con
+  le loro righe nella 02 e, a cascata, due token di dimensione e due primitivi (4.397).
+- Tavola: page da (0,0), `.Backup` in ordine, fantasma `x/atom-CTA` sostituito.
+- Resta da decidere: la posizione della page «Layout» (ora subito dopo Foundations).
+

@@ -1625,9 +1625,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (26/09 notte, dopo la pulizia, CODA 4.393-4.396): **441** — `.Primitive` 88 · `Responsive` 178 ·
+- **Variabili locali** (26/09 notte, dopo la pulizia, CODA 4.393-4.397): **437** — `.Primitive` 86 · `Responsive` 176 ·
   `Semantic` 57 · `Theme` 32 · `Component` 86; orfani i cinque gradini `BS/col*` tenuti (`col-inner/2`, `/3`, `/9`, `col/1`, `/12`).
-  Stili di testo 118: 73 pubblici e 45 `.documentation/*`.
+  Stili di testo 111: **66 pubblici** (heading 12 · body 22 · label 7 · asset-specific 21 · utility 4) e 45 `.documentation/*`.
 - **Variabili locali** (26/09 sera, dopo la conversione delle larghezze, CODA 4.371): **445** — `.Primitive` 88 ·
   `Responsive` **181** · `Semantic` 57 · `Theme` 32 · `Component` 87; orfani solo quattro gradini della scala
   Bootstrap (`BS/col-inner/2`, `/3`, `BS/col/1`, `/12`), lasciati alla decisione dell'utente. Il 26/09 mattina: **437** — `.Primitive` 88 · `Responsive` 173 · `Semantic` 57 ·
