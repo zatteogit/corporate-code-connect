@@ -49,11 +49,6 @@
     "children": []
    },
    {
-    "name": "picture",
-    "type": "FRAME",
-    "children": []
-   },
-   {
     "name": ".module-wrap > .module-heading",
     "type": "FRAME",
     "children": [
@@ -67,6 +62,11 @@
       "children": []
      }
     ]
+   },
+   {
+    "name": "picture",
+    "type": "FRAME",
+    "children": []
    },
    {
     "name": ".box-rack",

@@ -66,14 +66,20 @@
         },
         "children": [
          {
-          "name": "webranking-badge@2x (dal kit)",
-          "type": "RECTANGLE",
-          "children": []
-         },
-         {
-          "name": "top-employer-badge@2x 1",
-          "type": "RECTANGLE",
-          "children": []
+          "name": "partner-badges",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "webranking-badge@2x (dal kit)",
+            "type": "RECTANGLE",
+            "children": []
+           },
+           {
+            "name": "top-employer-badge@2x 1",
+            "type": "RECTANGLE",
+            "children": []
+           }
+          ]
          }
         ]
        },
