@@ -3433,3 +3433,18 @@ radio): il kit lo rende a opacità piena, label e testo #909194, bordo tratteggi
 nuovo token `comp-input/label/disabled`, chevron della select disabilitata di nuovo visibile.
 Poi la scheda 10 · Text area ha avuto le tre celle col segnaposto che mancavano (valido, avviso, disabilitato):
 13 varianti su 13, griglia in ordine di stato.
+
+### Residui del registro (CODA 4.361)
+
+- **Sonde**: `--max` predefinito a 50 in `misura_elementi.mjs` e `prod.mjs`, con un avviso quando il tetto taglia.
+- **Varianti xs**: le tre intro rimaste a 360 ora sono a 375; nessun telaio si è mosso (49/54 entro 20).
+- **Barra federata**: la barra della voce attiva era già giusta (0,2 di scarto, misurata con un elemento reale al
+  posto del `::after`). Era sbagliato l'**hover**: `#4270E4`, mentre kit e produzione restano `#1A1C1E` perché la regola
+  ha lo spazio prima di `:hover`. Token di hover riportati al riposo, segnalato al kit. Nuova sonda
+  `tools/gate/hover.mjs`, che usa il puntatore vero.
+- **Consumatori di tutte le variabili**: `tools/figma/consumatori.py` (REST) più `consumatori-proprieta.js` (plugin, per
+  i legami sulle proprietà di componente, che la REST non vede). Su 534 variabili le orfane sono **74**:
+  `.Primitive` 5, `Component` 4, `Responsive` 47, `Semantic` 18. Le ho verificate anche lato plugin, page per page.
+  **Non le ho cancellate**: è da decidere con l'utente.
+- **Registro**: 38 righe senza esito marcate. Le 28 lezioni rimandano a CLAUDE.md, le altre 10 hanno il loro esito.
+  Restano aperte solo le voci da portare al team (4.6, 4.8, 4.49).

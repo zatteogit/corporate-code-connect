@@ -1420,6 +1420,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Un telaio che mostra un overlay fisso si taglia alla finestra**: il drilldown è `position: fixed` alto `100vh −
   header`, e sotto ricompare la pagina senza menu. Il telaio si ferma a header + 904; il collaudo delle altezze lo
   confronta con la finestra, non con `kit-altezze.tsv`.
+- **La REST non vede i legami sulle proprietà di componente, e mescola le variabili esterne alle locali.** Un
+  `breakpoint` legato a una STRING o una booleana legata a `BS/is-md-up` non compaiono nel JSON dei nodi: si contano col
+  plugin (`consumatori-proprieta.js`). E `variables/local` restituisce anche le variabili delle library esterne
+  (`remote: true`): 548 righe invece di 534. Un censimento di orfane fatto solo in REST ne accusa di più.
+- **Un selettore `… :hover` con lo spazio vale per i discendenti, non per il link.** Il blu della barra federata
+  (`.fedbar-object :hover`) scatta solo dove il testo è dentro uno `span`: altrove, nel kit e in produzione, la voce
+  resta `#1A1C1E`. Gli stati `:hover` si misurano con il puntatore vero (`tools/gate/hover.mjs`), non leggendo il CSS e
+  non con `--prima`.
+- **Uno pseudo-elemento su un genitore inline si misura mettendo al suo posto un elemento reale** con lo stesso CSS, nello
+  stesso punto: il blocco contenitore è lo stesso e la scatola la dà il browser (`--prima` di `misura_elementi.mjs`). La
+  ricomposizione dal calcolato aveva dato due misure diverse della stessa barra (4.229).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1491,7 +1502,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (26/09): **cinque** collection, 533 — `.Primitive` 116 · `Responsive` 219 · `Semantic` 75 ·
+- **Variabili locali** (26/09): **cinque** collection, 534 — `.Primitive` 116 · `Responsive` 220 · `Semantic` 75 ·
   `Theme` **32** · `Component` 91 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
@@ -1627,4 +1638,7 @@ editoriali di «Pagine di esempio» restano come sono.
 | `tools/figma/rimappa_variabili.js` (in `use_figma`) | ripunta i legami da un insieme di variabili a un altro (MAP, ROOTS in testa): per spostare variabili fra collection |
 | `tools/figma/tabelle-migra.js` (in `use_figma`) | porta righe di tabella vecchie a `.atom-table-row` + `.atom-table-cell` conservando testi, icone, larghezze legate e padding |
 | `tools/figma/scioglimento.js`, `tools/figma/rastrello.js` (in `use_figma`) | dopo una mutazione di massa: scioglie i `HUG` congelati sui due assi, poi riscrive i testi a un segmento |
+| `FIGMA_TOKEN=… python3 tools/figma/consumatori.py [--cache] [--cerca=] [--proprieta=<json>]` | consumatori di ogni variabile locale (alias, nodi di tutte le page, stili, proprietà di componente) → `scratchpad/figma/consumatori.tsv`, con le orfane |
+| `tools/figma/consumatori-proprieta.js` (in `use_figma`) | i legami variabile → proprietà di componente, che la REST non espone: a lotti di page o section, il JSON va a `consumatori.py --proprieta=` |
+| `node tools/gate/hover.mjs --url=\|--kit= --selettore= [--larghezza=] [--punto=]` | colori dell'elemento e dei discendenti a riposo e con il puntatore sopra, su una pagina del kit o della produzione |
 | `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |

@@ -99,3 +99,7 @@ scratchpad/prod-render/pol-foto/*.src
 scratchpad/prod-render/cas-foto/*.jpg
 scratchpad/prod-render/cas-foto/*.png
 scratchpad/prod-render/cas-foto/*.src
+
+# Cache della REST per il censimento dei consumatori (si rigenera con tools/figma/consumatori.py)
+scratchpad/figma/rest-cache/
+scratchpad/figma/consumatori-dove.json

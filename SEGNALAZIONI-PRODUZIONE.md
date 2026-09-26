@@ -231,6 +231,12 @@ La spaziatura è affidata a `&nbsp;` nel testo invece che al CSS:
 Le foto di «Per saperne di più» (Investitori) esistono solo in `/lg/`: le varianti `/md/` e `/sm/` rispondono 403,
 quindi su mobile si scarica l'immagine grande.
 
+### 3.6 Barra federata senza stato di hover visibile
+
+Al passaggio del mouse «I nostri siti» e «English» restano `#1A1C1E` (misurato il 26/09 con `tools/gate/hover.mjs`).
+Il difetto viene dal CSS del kit, che ha un selettore a discendente: è in `SEGNALAZIONI-KIT.md`, e la produzione si
+sistema insieme al kit. In Figma l'hover della barra coincide col riposo (CODA 4.229).
+
 ---
 
 ## 4. Errori di contenuto
