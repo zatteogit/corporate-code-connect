@@ -1512,6 +1512,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **L'effetto `GLASS` di Figma (Liquid Glass) non si scrive dal plugin e la REST non ne espone i parametri**: `effects =
   [{type:'GLASS'}]` risponde «Expected [0] to be one of…». Si imita con strati normali (gradiente, bordo chiaro interno,
   ombra) campionando lo scatto dell'originale, e il residuo si dichiara.
+  ⚠ Dal 26/09 c'è la strada buona: un'istanza del componente di vetro della library iOS 27 (`BG — Liquid Glass`),
+  `ABSOLUTE` a `STRETCH` sotto il contenuto della capsula. L'effetto non si scrive, ma un componente che lo porta sì.
+- **`importComponentByKeyAsync` fallisce se la library non è abilitata nel file** («Component with key … not found»),
+  anche se un'istanza di quel componente è già sulla tela. La main si prende da lì: `istanza.getMainComponentAsync()`.
+- **Una main cancellata con istanze vive diventa un fantasma, e i suoi figli non si toccano**: `remove()` risponde
+  «Removing this node is not allowed». Si rimette in una section (`section.appendChild(main)`) e da lì si lavora. Un
+  componente di servizio che non deve finire nella library (le barre di Safari) si tiene nel file col **punto** davanti
+  al nome: Figma esclude dalla pubblicazione i componenti che cominciano per `.` o `_`.
+- **Una card assoluta dentro una fascia non la vede nessuna altezza**: l'`.atom-card-overlay` dell'intro fotografica a
+  xs era larga 398 invece di 374 e i telai erano esatti. Un nodo `ABSOLUTE` si collauda con la sua `x` e la sua larghezza
+  contro la sonda, a tutte le larghezze della banda (CODA 4.383).
 - **Un figlio `ABSOLUTE` non segue il `paddingTop` del genitore**: dando 62 alla board per la status bar, l'overlay del
   drilldown è rimasto a y 96, sopra l'header spostato. Dopo un cambio di padding si spostano a mano gli assoluti.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.

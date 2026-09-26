@@ -3635,3 +3635,14 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   Esito (4.379): Δ 0 ai due bordi di sm, md, lg, xl e xxl su tutte le board; board di nuovo alle tele.
 - **Resta aperto**: la pubblicazione della library (decisione dell'utente) e poi Code Connect del menu; il residuo del
   margine proporzionale della griglia dei manager a xs; l'anteprima del carosello `slides=4`.
+
+## 26/09 sera (2) — Library pubblicata, Safari dalla library iOS 27, card sovrapposta a xs (CODA 4.382–4.383)
+
+- L'utente ha pubblicato la library e appoggiato su «Extra» status bar e accessory bar della library iOS 27.
+- Le main di Safari erano fantasmi (cancellate prima della pubblicazione, vive nelle istanze): rimesse nella section
+  browser e rinominate col punto, così restano fuori dalla library. Status bar iOS 27 dentro la nostra a `FILL`; le
+  quattro capsule della barra degli indirizzi con il vetro vero (`BG — Liquid Glass`). Altezze xs invariate.
+- `.atom-card-overlay` dell'intro fotografica a xs: 20 per lato come il `.rack-wrap` (320 · 374 · 535 a 360 · 414 · 575).
+- **Prossimo**: Code Connect di `mod-drilldown-menu` e `mod-side-offcanvas` (la library è pubblicata), verifica sul render
+  vero con `get_code_connect_map`.
+
