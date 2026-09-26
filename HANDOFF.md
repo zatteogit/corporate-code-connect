@@ -3367,3 +3367,46 @@ variabili tolte come mancanti finché non accettano l'aggiornamento: la pubblica
 `.atom-page-item` al posto del tondo con testo del bottone; `.misc-atoms` smembrato; `.atom-visual-accent-element`
 eliminato e titolo di `mod-visual-accent` corretto; tabelle a celle generiche con slot (via le main per pagina).
 Code Connect ripubblicato, collaudo 0 errori e 0 avvisi. Risposte `FATTO-2509` sui cinque commenti.
+
+---
+
+## 26/09 — Le domande aperte, decise e chiuse (CODA 4.357)
+
+PR #2 unita (merge del 26/09); il lavoro di oggi riparte dal main sullo stesso branch.
+
+**Decisioni dell'utente** (dodici domande, risposte in blocco): separatore e pallino scuri al kit, fondo pagina
+resta; via tutte le variabili orfane dopo il censimento; via gli assi del pallino della timeline; campo data con
+l'addon come il kit; gallery «sull'atomo condiviso» (poi non è servito: era già 24 · 24); overlay chiaro del visual;
+CTA xxl del carosello 00 come override sui telai; modale e «Focus intro» da costruire; 21:9/21:5 e trim da verificare
+(poi decido io); `.comp-pill-button` via se senza istanze; grigio «1.2 MB - PDF» resta DLS; barra a pillole chiusa.
+
+**Eseguito**:
+- Theme: `colors/bs-gray/700` (#495057) nuovo primitivo + semantico; separatore scuro lì. Il pallino era un anello:
+  ora cerchio pieno in cella 16 (8 · 5,28 · 2,64), nero al 20 % / bianco al 60 %, passo 16 e larghezza 80 come i
+  `dynamic bullets` di Swiper; le 20 varianti di `.atom-dots` mostrano solo i pallini che esistono (attivo ± 2).
+- Otto variabili orfane cancellate (censimento REST su nodi, alias e stili). Due consumatori nascosti: un titolo
+  (rilegato) e 14 istanze con la main **cancellata** nei mockup «Storia» di `.Backup`, staccate.
+- `.atom-v-steps-indicator` a una forma; `comp-input-field` con `input-group-addon`; `.atom-visual-multiple-element`
+  con l'asse `overlay`; `index @1920` con la CTA centrata e i controlli bloccati come nel kit.
+- Page nuova **«Overlays»** (`18459:201`) con `mod-modal` (content · image), token `mod-modal/*`, anteprime alle
+  quattro tele entro 1 px. **«Focus intro»** in `sez-intro` (Content sections): sei provini a 1024, istanze.
+  Strada facendo: lo stacco titoli → CTA delle due varianti di `mod-intro-boxed` era 32 (override a
+  `global/default-spacer`), ora 24 come il kit.
+- `.atom-pill type=crumb-trim` per il trim delle briciole; `.atom-pill-button` e il vecchio `atom-navigazione-rail`
+  senza più riferimenti vivi (le 12 barre di `.Backup` ora sono `comp-navigazione-rail`).
+- Tre telai di produzione avevano `HUG` congelati (Carriere @1024, Database finanziario @1920, Storia @1920):
+  sciolti con `scioglimento.js` + rastrello, tornano ai valori di prima.
+- Foundations 01 rigenerata dal file con `tools/figma/foundations-01-consumatori.js`. Sonda: `--prima=<js>` per
+  misurare stati che esistono solo dopo un'interazione (la modale aperta).
+- Code Connect: `mod-modal` nuovo; `mod-visual-minimal`, `.atom-pill`, `.atom-breadcrumbs` aggiornati. Collaudo
+  0/0, pubblicato (61), render della modale verificato (footer compreso).
+- Registro: 20 voci vecchie chiuse o marcate superate.
+
+**Collaudi**: telai del kit 49/54 entro 20 (invariato, residui nominati di `sub-investitori` e
+`foglia-customerexp`); Foundations 4 avvisi «celle» noti; variabili 532 (Primitive 116 · Responsive 219 · Semantic 75
+· Theme 32 · Component 90).
+
+**Resta aperto**: pubblicazione della library (decisione dell'utente; ⚠ con Theme ridotto e le orfane tolte, i file
+consumatori vedranno mancanti le variabili cancellate finché non accettano l'aggiornamento); commenti `FATTO-2509` e
+`CHIUDI-2509` da risolvere a mano in Figma; social del footer come vettori; 4 avvisi «celle»; segnalazioni al team
+del kit (`SEGNALAZIONI-KIT.md`).

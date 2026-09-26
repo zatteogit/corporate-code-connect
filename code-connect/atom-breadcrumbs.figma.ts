@@ -4,7 +4,8 @@
 //
 // La briciola del kit: il primo livello porta la chevron indietro (SVG in linea, come nel
 // kit), i livelli II-IV sono `.atom-pill type=crumb` annidate nei frame `II`, `III`, `IV`,
-// ognuna col suo template (`li > a > span`).
+// ognuna col suo template (`li > a > span`). Se un livello è `crumb-trim` la lista prende
+// `breadcrumb-sm-trim-a`, come nella vetrina ui-paths e nei provini delle intro.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -18,9 +19,14 @@ const lvII = instance.findInstance('.atom-pill', { path: ['II'] })
 const lvIII = instance.findInstance('.atom-pill', { path: ['III'] })
 const lvIV = instance.findInstance('.atom-pill', { path: ['IV'] })
 
+const accorciato = (lv: any, acceso: boolean) =>
+  acceso && lv && lv.type === 'INSTANCE' && lv.getPropertyValue('type') === 'crumb-trim'
+const trim = accorciato(lvII, hasII) || accorciato(lvIII, hasIII) || accorciato(lvIV, hasIV)
+const olClass = trim ? 'breadcrumb d-none d-sm-block breadcrumb-sm-trim-a' : 'breadcrumb d-none d-sm-block'
+
 export default {
   example: figma.code`<nav aria-label="breadcrumb">
-    <ol class="breadcrumb d-none d-sm-block">
+    <ol class="${olClass}">
         <li>
             <a href="#" title="${root}">
                 <span class="icon">

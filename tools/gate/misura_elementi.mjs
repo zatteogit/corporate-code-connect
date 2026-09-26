@@ -46,6 +46,10 @@ const SCORRI = Number(arg('scorri', 0))
 // `--risali=N` torna su di N pixel DOPO essere scesi: l'header sticky del kit si
 // rimostra sullo scroll-up, quindi lo stato «scroll» non si vede scendendo e basta.
 const RISALI = Number(arg('risali', 0))
+// `--prima=<js>` esegue uno script nella pagina prima di misurare, e aspetta 800 ms: serve per gli
+// stati che esistono solo dopo un'interazione, come una modale aperta
+// (`--prima="bootstrap.Modal.getOrCreateInstance(document.querySelector('#exampleModal')).show()"`).
+const PRIMA = arg('prima', '')
 if (!SELETTORI.length) { console.error('serve --selettori=".card,.container"'); process.exit(2) }
 let errori = 0
 let immaginiVuote = 0
@@ -152,9 +156,13 @@ try {
             await pg.waitForTimeout(600)
           }
         }
+        if (PRIMA) {
+          await pg.evaluate(codice => { (0, eval)(codice) }, PRIMA)
+          await pg.waitForTimeout(800)
+        }
         await pg.waitForTimeout(400)
 
-        const misure = await pg.evaluate(({ SELETTORI, STILI, MAX }) => {
+        const misure =await pg.evaluate(({ SELETTORI, STILI, MAX }) => {
           const n4 = x => Math.round(x * 10000) / 10000
           const fuori = []
           // Uno pseudo-elemento non ha un riquadro da chiedere al DOM: si scrive

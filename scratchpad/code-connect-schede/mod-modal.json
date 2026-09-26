@@ -1,0 +1,203 @@
+{
+ "generata": "2026-09-26",
+ "figmaName": "mod-modal",
+ "nodeId": "18460:107",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=18460-107",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-footer#18460:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "body#18460:3": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  },
+  "type": {
+   "type": "VARIANT",
+   "defaultValue": "content",
+   "variantOptions": [
+    "content",
+    "image"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "type=content",
+  "type=image"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "type=content",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "col",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": ".modal-header",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "comp-intestazione-fascia",
+        "type": "INSTANCE",
+        "main": "comp-intestazione-fascia / alignment=left, title-level=h2",
+        "props": {
+         "section-caption": "Lorem ipsum",
+         "has-separator": true,
+         "has-caption": true,
+         "has-sub": false,
+         "section-title": "Principi ispiratori",
+         "has-title": true,
+         "alignment": "left",
+         "title-level": "h2"
+        }
+       }
+      ]
+     },
+     {
+      "name": "body",
+      "type": "SLOT",
+      "refs": {
+       "slotContentId": "body"
+      },
+      "children": [
+       {
+        "name": "Consequatur debitis eius impedit soluta magni laboriosam suscipit vel ipsum ducimus.",
+        "type": "TEXT",
+        "text": "Consequatur debitis eius impedit soluta magni laboriosam suscipit vel ipsum ducimus.",
+        "children": []
+       },
+       {
+        "name": ".content",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "Lorem ipsum",
+          "type": "TEXT",
+          "text": "Lorem ipsum",
+          "children": []
+         },
+         {
+          "name": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam veniam, dolore blanditiis aut quidem autem doloribus placeat necessitatibus aperiam, consequatur debitis eius impedit soluta magni..",
+          "type": "TEXT",
+          "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam veniam, dolore blanditiis aut quidem autem doloribus plac",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": ".content",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "Lorem ipsum",
+          "type": "TEXT",
+          "text": "Lorem ipsum",
+          "children": []
+         },
+         {
+          "name": "Placeat necessitatibus aperiam, consequatur debitis eius impedit soluta magni laboriosam suscipit vel ipsum ducimus.",
+          "type": "TEXT",
+          "text": "Placeat necessitatibus aperiam, consequatur debitis eius impedit soluta magni laboriosam suscipit vel ipsum ducimus.",
+          "children": []
+         }
+        ]
+       },
+       {
+        "name": ".content.fs-base",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "Ullam veniam, dolore blanditiis aut quidem autem doloribus placeat, consequatur debitis eius impedit soluta magni laboriosam suscipit velipsum ducimus.",
+          "type": "TEXT",
+          "text": "Ullam veniam, dolore blanditiis aut quidem autem doloribus placeat, consequatur debitis eius impedit soluta magni labori",
+          "children": []
+         },
+         {
+          "name": "ul",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "li",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "Vel ipsum ducimus ullam veniam",
+              "type": "TEXT",
+              "text": "Vel ipsum ducimus ullam veniam",
+              "children": []
+             }
+            ]
+           },
+           {
+            "name": "li",
+            "type": "FRAME",
+            "children": [
+             {
+              "name": "Ullam veniam, dolore blanditiis aut quidem autem doloribus placeat; necessitatibus;",
+              "type": "TEXT",
+              "text": "Ullam veniam, dolore blanditiis aut quidem autem doloribus placeat; necessitatibus;",
+              "children": []
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Ullam veniam, dolore blanditiis aut quidem autem doloribus placeat, consequatur debitis eius impedit soluta magni laboriosam suscipit velipsum ducimus.",
+          "type": "TEXT",
+          "text": "Ullam veniam, dolore blanditiis aut quidem autem doloribus placeat, consequatur debitis eius impedit soluta magni labori",
+          "children": []
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": ".modal-footer",
+      "type": "FRAME",
+      "refs": {
+       "visible": "has-footer"
+      },
+      "children": [
+       {
+        "name": ".atom-button",
+        "type": "INSTANCE",
+        "main": ".atom-button / type=primary, size=sm, state=default, icon-only=false",
+        "props": {
+         "icon-type": "12918:123343",
+         "label": "Cta Label",
+         "has-trailing-icon": false,
+         "show-label": true,
+         "has-leading-icon": false,
+         "type": "primary",
+         "size": "sm",
+         "state": "default",
+         "icon-only": "false"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": ".btn-close",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": ".btn-close → dettaglio/009a-close-m (equivalente di libreria)",
+      "type": "INSTANCE",
+      "main": "dettaglio/009a-close-m"
+     }
+    ]
+   }
+  ]
+ }
+}

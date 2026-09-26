@@ -12,7 +12,7 @@
 // I consumatori di un token si contano UNICI (non per modo): qui non si ricontano, si rigenerano con lo script
 // della 01 quando serve.
 const FOUNDATIONS = '16272:4213';
-const LIBRARY_PAGES = ['17941:16836', '17941:16838', '17941:16839', '13194:219962', '4490:7288', '4292:29517', '17922:95114'];
+const LIBRARY_PAGES = ['17941:16836', '17941:16838', '17941:16839', '13194:219962', '18459:201', '4490:7288', '4292:29517', '17922:95114'];
 const out = []; const warn = (k, s) => out.push(k + ' · ' + s);
 figma.skipInvisibleInstanceChildren = false;
 

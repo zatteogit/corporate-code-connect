@@ -30,7 +30,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultime voci (25/09): Code Connect da pubblicare su decisione dell'utente.
+- Prossimo passo: `HANDOFF.md`, ultima voce (26/09). Code Connect è pubblicato; restano la pubblicazione della
+  library (decisione dell'utente) e i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma.
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
@@ -1369,6 +1370,31 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il tondo col numero della paginazione non è un bottone**: è `.page-item` (`.atom-page-item`). Una forma che serve a
   un solo componente composto non va come valore d'asse di un atomo condiviso: resta sola in una colonna della griglia e
   eredita proprietà (l'etichetta di tutto il set) che non le stanno.
+- **Scrivere `visible = false` su un nodo legato a una booleana ne cambia il default per tutto il set.** Spento il
+  footer della modale con immagine, anche la variante con contenuto l'ha perso (−90 su ogni anteprima). Una forma che
+  una variante non ha si **toglie** da quella variante, non si spegne; e il default si rilegge dopo.
+- **Il nodo di uno SLOT porta il nome della proprietà**: rinominare il nodo (`.modal-body`) rinomina la proprietà, e il
+  template che legge `getSlot('body')` fallisce. Il selettore del kit va nel commento del template, non nel nome.
+- **Il `path` di `findInstance` in Code Connect parte dall'istanza e nomina ogni livello**: `['.modal-footer']` non
+  trova il bottone che sta in `col > .modal-footer`, e il footer sparisce dal render senza errori (`['col',
+  '.modal-footer']`). Si verifica sul render vero, non col collaudo delle proprietà.
+- **Un'istanza con la main cancellata** ha `getMainComponentAsync()` a `null` (diverso da un fantasma, che ha la main
+  staccata): rende ancora, ma porta legami a variabili che così non si possono togliere. Si stacca
+  (`detachInstance`), e il disegno resta identico.
+- **`getNodeByIdAsync` trova nodi di qualunque page**: il nome di una section non dice dove sta. «Storia» sembrava su
+  Navigation ed era su `.Backup`. Prima di scrivere, si risale fino alla `PAGE`.
+- **Un override di legame sulle varianti di un modulo non si vede sulla main dell'atomo.** Le due varianti di
+  `mod-intro-boxed` legavano lo stacco dell'atomo dei titoli a `global/default-spacer` (32) mentre l'atomo dice
+  `BS/spacer/4` (24): nella boxed l'altezza la detta la foto e non si vedeva. Il censimento dei legami si fa anche
+  sulle **varianti dei moduli**, non solo sulle istanze nei telai; una vetrina con i provini del kit lo trova.
+- **Uno stato che esiste solo dopo un'interazione si misura con `--prima=<js>`** (`misura_elementi.mjs`): lo script
+  gira nella pagina prima della misura. È così che si è misurata la modale aperta.
+- **Il velo del visual è per oggetto, non per modulo**: nel kit `data-pi-overlay` sta sul `.visual-object`, e l'unico
+  `light` è il secondo pannello del `triple`. L'asse sta su `.atom-visual-multiple-element`, col pin di Theme per
+  variante; il bottone resta in scuro anche sul velo chiaro (`data-bs-theme="dark"` sul suo wrap).
+- **Il trim delle briciole è un attributo del singolo livello** (`span data-trim="trim"`) più la classe della lista
+  (`breadcrumb-*-trim-a`): in Figma è `.atom-pill type=crumb-trim` scelto per livello, non una booleana della
+  briciola, che avrebbe dovuto sapere quale livello è l'ultimo.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1423,16 +1449,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   da sé (`misura_elementi.mjs --provini=`).
 - **⚠ Le page sono cambiate il 19/09**, prima rinominate dall'utente e poi divise per funzione:
   Cover · **Foundations** · --- · **Pages** · **Content sections** · --- · **Action** ·
-  **Display** · **Input** · **Navigation** · --- · **Layout** ·
+  **Display** · **Input** · **Navigation** · **Overlays** · --- · **Layout** ·
   **Image assets** · **Extra** · --- · **.Backup**. «Components ⚙️», «Moduli», «Menu»,
   «Template», «Pagine del kit», «WIP - Showcase», «Pagine di esempio», «WIP 🚧» e «RFA 2025»
   non esistono più. **La funzione sta nella page, il tier nel prefisso del nome**
   (`.atom-` ⊂ `comp-` ⊂ `mod-`): i due assi non si confondono, ed è il metodo di Poste.it.
-  `Feedback` e `Overlays` non ci sono perché su Corporate sarebbero vuote: si creano al primo
-  componente. Le page si cercano **per id**, non per nome: Foundations `16272:4213` ·
+  `Feedback` non c'è perché su Corporate sarebbe vuota: si crea al primo componente
+  (`Overlays` è nata così il 26/09, con la modale). Le page si cercano **per id**, non per nome: Foundations `16272:4213` ·
   Pages `17348:2023` · Content sections `4292:29517` · Action `17941:16836` ·
   Display `17941:16838` · Input `17941:16839` ·
-  Navigation `13194:219962` · Layout `4490:7288` · Image assets `17922:95113` ·
+  Navigation `13194:219962` · **Overlays `18459:201`** (26/09, la prima componente è `mod-modal`) · Layout `4490:7288` · Image assets `17922:95113` ·
   Extra `17922:95114` · .Backup `11412:33493`.
 - **Le foto delle pagine sono quelle del kit, e stanno su «Image assets»**: 19 foto distinte
   (20 file, `669` in due rapporti) scaricate dagli URL `picsum.photos/id/NNN/w/h` che il kit
@@ -1440,8 +1466,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (25/09, dopo la riduzione di Theme): **cinque** collection — `.Primitive` 114 ·
-  `Responsive` 218 · `Semantic` 74 · `Theme` **38** · `Component` 87. Prima (19/09): 506 in quattro — `.Primitive` 117 ·
+- **Variabili locali** (26/09): **cinque** collection, 532 — `.Primitive` 116 · `Responsive` 219 · `Semantic` 75 ·
+  `Theme` **32** · `Component` 90 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
@@ -1565,7 +1591,7 @@ editoriali di «Pagine di esempio» restano come sono.
 | `FIGMA_TOKEN=… node tools/figma/variabili.mjs [--modo=dark] [--rileggi]` | variabili locali dalla REST → `scratchpad/figma/variabili-locali.tsv` + `.dtcg.json` (un modo per esecuzione) |
 | `python3 tools/figma/join_colori.py` | join per valore palette kit ⇄ colori Figma, con regola dell'ancora → `scratchpad/fondamenta/colori-join.tsv` |
 | `node tools/gate/scatta_pagine.mjs [--pagine=] [--larghezze=] [--rifai] [--solo-misure]` | scatti a scala 1 + `scratchpad/ciclo-schermate/kit-altezze.tsv` |
-| `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine= --selettori= [--stili=] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti). Un selettore che finisce in `::before`/`::after` misura lo pseudo-elemento |
+| `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine=\|--provini= --selettori= [--stili=] [--prima=<js>] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti). Un selettore che finisce in `::before`/`::after` misura lo pseudo-elemento |
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |
 | `tools/figma/foundations-collaudo.js` (in `use_figma`) | collaudo in sola lettura della page Foundations: sovrapposizioni, sbordi, nomi citati, fantasmi, righe di specifica, swatch, celle contro varianti |
@@ -1576,3 +1602,4 @@ editoriali di «Pagine di esempio» restano come sono.
 | `tools/figma/rimappa_variabili.js` (in `use_figma`) | ripunta i legami da un insieme di variabili a un altro (MAP, ROOTS in testa): per spostare variabili fra collection |
 | `tools/figma/tabelle-migra.js` (in `use_figma`) | porta righe di tabella vecchie a `.atom-table-row` + `.atom-table-cell` conservando testi, icone, larghezze legate e padding |
 | `tools/figma/scioglimento.js`, `tools/figma/rastrello.js` (in `use_figma`) | dopo una mutazione di massa: scioglie i `HUG` congelati sui due assi, poi riscrive i testi a un segmento |
+| `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |
