@@ -1543,6 +1543,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Se una tabella scorre lo dice il DOM del kit, non la geometria di Figma.** In Figma la tabella di customerexp è
   `FILL` e larga quanto lo slot, e un censimento «contenuto più largo dello slot» spegneva la linea arancione che il kit
   mostra. Per `is-scrolling` si misura `.table-responsive` (classe `table-overflow-end`) a ogni tela.
+- **⚠ Le descrizioni di variabili e stili si salvano codificate in HTML, e rileggerle e riscriverle le codifica due volte.**
+  Il setter del plugin (e la REST) salva `a'b` come `a&#39;b`, e il getter restituisce `a&#39;b`: uno script che fa
+  `d = x.description; x.description = d.replace(...)` scrive `a&amp;#39;b`. Prima di riscrivere una descrizione letta si
+  decodificano le entità; e l'uscita del connettore codifica a sua volta gli apostrofi, quindi i controlli si fanno coi
+  codici dei caratteri (`String.fromCharCode(38)`), non leggendo il testo restituito.
+- **L'API non riordina le variabili, e riordina male le cartelle di stili.** Né la collection né la variabile hanno un
+  metodo per spostarle; `moveLocalTextStyleAfter` funziona solo dentro la stessa cartella, e `moveLocalTextFolderAfter`
+  non solleva errori e non sposta niente. Gli ordini di gruppo si sistemano a mano nel pannello.
+- **Il collaudo della Foundations non legge la prosa.** «68 varianti», «206 variabili», «70 stili» e le tele del 17/09
+  erano superati con zero rilievi dello script: dopo ogni lotto che cambia conteggi (varianti, variabili, stili, tele)
+  si estraggono le frasi con un numero e si confrontano col file.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
