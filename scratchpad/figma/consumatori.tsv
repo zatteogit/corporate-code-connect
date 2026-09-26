@@ -173,7 +173,6 @@ Component	mod-modal/backdrop	COLOR	0	8	0	0	8	0	0		Overlays	VariableID:18459:200
 Component	mod-modal/border	COLOR	0	10	2	0	8	0	0		Overlays	VariableID:18459:197
 Component	mod-modal/border/corner	FLOAT	0	10	2	0	8	0	0		Overlays	VariableID:18459:199
 Component	mod-modal/surface	COLOR	0	10	2	0	8	0	0		Overlays	VariableID:18459:198
-Component	utility-browser/foreground/default	COLOR	0	0	0	0	0	0	0	sì		VariableID:18435:131
 Responsive	BS/breakpoint/width	FLOAT	1	0	0	0	0	0	0			VariableID:2019:13
 Responsive	BS/col-inner/10	FLOAT	2	0	0	0	0	0	0			VariableID:2152:4708
 Responsive	BS/col-inner/12	FLOAT	9	0	0	0	0	0	0			VariableID:2152:4710
@@ -371,7 +370,7 @@ Semantic	colors/feedback/evidence-95	COLOR	0	21	0	0	21	0	0		Layout	VariableID:17
 Semantic	colors/feedback/success-40	COLOR	7	86	0	86	0	0	0		Display, Pages	VariableID:7530:11474
 Semantic	colors/focus/outline	COLOR	0	17	3	14	0	0	0		Display, Foundations, Input, Pages	VariableID:17901:2151
 Semantic	colors/neutral/0	COLOR	5	726	36	690	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17901:2152
-Semantic	colors/neutral/10	COLOR	15	2255	83	2132	40	0	0		.Backup, Content sections, Extra, Foundations, Input, Menu, Navigation, Pages	VariableID:2826:5924
+Semantic	colors/neutral/10	COLOR	14	2255	83	2132	40	0	0		.Backup, Content sections, Extra, Foundations, Input, Menu, Navigation, Pages	VariableID:2826:5924
 Semantic	colors/neutral/100	COLOR	37	1230	56	1099	75	0	0		.Backup, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Pages	VariableID:2826:5933
 Semantic	colors/neutral/30	COLOR	3	0	0	0	0	0	0			VariableID:2826:5926
 Semantic	colors/neutral/40	COLOR	6	2	2	0	0	0	0		Display, Extra	VariableID:2826:5927
