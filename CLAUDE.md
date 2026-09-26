@@ -1441,6 +1441,23 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Togliere un token può lasciarne orfani altri a cascata**, cioè i bersagli dei suoi alias (quattro `utility/rem/*` il
   26/09). Dopo una cancellazione si rilancia il censimento, e si cercano per nome nei testi delle vetrine le variabili
   tolte: un testo che le cita non è un legame, e il censimento non lo vede (la riga `utility/rem/3,75` della scheda 03).
+- **La larghezza della finestra in Playwright si dà al contesto**: `browser.newContext({ viewport })`. Passata a
+  `context.newPage({ viewport })` viene ignorata **in silenzio** e si misura sempre a 1280×720: la sonda del menu dava la
+  stessa voce a 364 a tutte e sei le tele. Se sei tele danno lo stesso numero, la prima ipotesi è la finestra.
+- **Il posto di un'icona di sfondo è un padding, anche quando l'icona non c'è.** Il kit dà `padding-right: 44` a tutte le
+  voci del drilldown, link e bottoni: il chevron (sfondo a `right 18px center`) c'è solo sui bottoni, il posto sempre.
+  In Figma il testo senza figli era 36 più largo e le voci lunghe non andavano a capo. E la posizione di un'icona di
+  sfondo si prende dai **pixel**, non dal CSS: il tracciato dell'SVG può non essere centrato nel suo riquadro.
+- **Una reazione invalida che c'era già annulla tutto lo script che riscrive le reazioni** (`destination … was
+  rejected`, NAVIGATE verso la schermata stessa). Chi riscrive reazioni in blocco toglie prima le navigazioni verso sé
+  stessi e verso nodi che non esistono più.
+- **`combineAsVariants` vuole i componenti nella page del set**: `createComponent` li crea nella page **corrente**, quindi
+  prima si fa `setCurrentPageAsync` sulla page di destinazione.
+- **La quota del connettore Figma è condivisa** (Enterprise: 20 al minuto, 600 al giorno, con le altre sessioni
+  dell'utente) e a tetto risponde a intermittenza. Le letture vanno in REST col token, comprese le immagini
+  (`/v1/images`, per guardare un telaio senza `get_screenshot`); col connettore solo scritture accorpate.
+- **I file della Community non si leggono** né in REST né col connettore (la pagina pubblica risponde 403 a WebFetch e
+  non ha dati): per confrontarli serve un duplicato in bozza e la sua chiave.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1494,7 +1511,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   sulla QUERY_STRING che `ssi_inline.mjs` non valuta: la sonda ricostruisce l'involucro
   da sé (`misura_elementi.mjs --provini=`).
 - **⚠ Le page sono cambiate il 19/09**, prima rinominate dall'utente e poi divise per funzione:
-  Cover · **Foundations** · --- · **Pages** · **Content sections** · --- · **Action** ·
+  Cover · **Foundations** · --- · **Pages** · **Menu** · **Content sections** · --- · **Action** ·
   **Display** · **Input** · **Navigation** · **Overlays** · --- · **Layout** ·
   **Image assets** · **Extra** · --- · **.Backup**. «Components ⚙️», «Moduli», «Menu»,
   «Template», «Pagine del kit», «WIP - Showcase», «Pagine di esempio», «WIP 🚧» e «RFA 2025»
@@ -1502,7 +1519,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (`.atom-` ⊂ `comp-` ⊂ `mod-`): i due assi non si confondono, ed è il metodo di Poste.it.
   `Feedback` non c'è perché su Corporate sarebbe vuota: si crea al primo componente
   (`Overlays` è nata così il 26/09, con la modale). Le page si cercano **per id**, non per nome: Foundations `16272:4213` ·
-  Pages `17348:2023` · Content sections `4292:29517` · Action `17941:16836` ·
+  Pages `17348:2023` · **Menu `18522:38`** (26/09: i sei telai `menu @…` del kit e i due prototipi) · Content sections `4292:29517` · Action `17941:16836` ·
   Display `17941:16838` · Input `17941:16839` ·
   Navigation `13194:219962` · **Overlays `18459:201`** (26/09, la prima componente è `mod-modal`) · Layout `4490:7288` · Image assets `17922:95113` ·
   Extra `17922:95114` · .Backup `11412:33493`.
@@ -1651,4 +1668,6 @@ editoriali di «Pagine di esempio» restano come sono.
 | `FIGMA_TOKEN=… python3 tools/figma/consumatori.py [--cache] [--cerca=] [--proprieta=<json>]` | consumatori di ogni variabile locale (alias, nodi di tutte le page, stili, proprietà di componente) → `scratchpad/figma/consumatori.tsv`, con le orfane |
 | `tools/figma/consumatori-proprieta.js` (in `use_figma`) | i legami variabile → proprietà di componente, che la REST non espone: a lotti di page o section, il JSON va a `consumatori.py --proprieta=` |
 | `node tools/gate/hover.mjs --url=\|--kit= --selettore= [--larghezza=] [--punto=]` | colori dell'elemento e dei discendenti a riposo e con il puntatore sopra, su una pagina del kit o della produzione |
+| `node tools/gate/menu-prod.mjs [--misure] [--voce=] [--larghezze=]` | il menu di posteitaliane.it: albero dei 32 pannelli del drilldown (→ `scratchpad/menu-prod.json`) o, con `--misure`, voci (riquadro, righe, padding) e comando Menu/Chiudi alle sei tele |
+| `tools/figma/menu-prototipo.js`, `menu-piega.js`, `menu-transizioni.js`, `menu-page.js`, `cookie-banner.js` (in `use_figma`) | il prototipo del menu: voci di produzione negli slot, pagina sotto il menu alla piega, transizioni misurate, page «Menu», banner dei cookie (spento nel prototipo) |
 | `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |

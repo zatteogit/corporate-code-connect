@@ -3464,3 +3464,31 @@ Poi, su richiesta dell'utente, via anche le orfane rimaste (CODA 4.363): i due `
 a cascata in due giri, 19 primitivi. Restano 437 variabili, **zero orfane**. `white/100-alpha-90` resta per la scelta
 del 24/09. La palette della Foundations è allineata: via i gradini tolti, aggiunto `bs-gray/700`, e l'intestazione ha i
 conti veri.
+
+### Il menu: prototipo coi componenti, page «Menu», banner dei cookie (CODA 4.364–4.369)
+
+- **Prototipo** (desktop 1280, mobile 375): tutte le schermate usano `mod-drilldown-menu` (slot per livello) e il nuovo
+  `mod-side-offcanvas` («I nostri siti»). Voci di posteitaliane.it (`tools/gate/menu-prod.mjs` → `menu-prototipo.js`).
+  Niente card mini: la produzione non ne ha. Sotto il menu, la Home di produzione tagliata alla piega
+  (`.proto-home-fold @1280/@375`, componenti di servizio non pubblicati). Transizioni dalle misure
+  (`menu-transizioni.js`): menu 0,4 s ease-in, siti 0,4 s ease-out, `.btn` 0,15 s, voci e hover dell'header istantanei.
+- **`.atom-nav-v-li`**: testo largo `W − 60` come il `padding: 4px 44px 4px 16px` del kit, chevron a 18 dal bordo e
+  centrato, hover sottolineata e senza chevron sui link. Le voci lunghe vanno a capo come in produzione.
+- **Header aperto**: «✕ Chiudi» da md, legato a `comp-header/main/show-label-menu`, anche nei sei telai del kit.
+- **Page «Menu»** (`18522:38`): i sei telai `menu @…` del kit e i due prototipi insieme; il collaudo delle altezze la legge
+  (49/54 entro 20, invariato).
+- **Banner dei cookie**: TrustArc, non del kit. `utility-cookie-banner` in «Extra» → `utility`, fedele alla produzione;
+  nel prototipo c'è in ogni schermata, spento (`cookie-consent`).
+- **Da decidere con l'utente**: le schermate che la produzione non ha più (02.03, 04.03, 07.02, desktop e mobile) e i 6
+  pannelli di produzione senza schermata.
+- **Code Connect**: `mod-drilldown-menu` legge ora slot, titoli dei livelli e `has-layer-2/3`; nuovo
+  `mod-side-offcanvas` sul markup di produzione (nel kit il pannello non c'è). Collaudo 0 errori 0 avvisi, dry-run
+  valido. **Non pubblicato**: va lanciato su decisione dell'utente, poi si verifica il render vero
+  (`get_code_connect_map`), perché non è provato che `findLayers` entri nel contenuto degli slot.
+- **Utility del browser**: il file «Safari (Community)» duplicato dall'utente (`5tlGmjRtutrwrLpGYRPTM7`, © 2026) ha la
+  schermata Safari iPhone 402×874 e la barra degli indirizzi **in basso** (`Toolbar - Bottom - Safari`, 86 / 50 ridotta);
+  niente iPad né Mac, che stanno negli UI kit iOS e iPadOS 27 e macOS 27. La nostra
+  `utility-safari-navigation-bar-iphone` è solo la status bar (402×62). La ricerca nelle library dal file non trova
+  ancora i componenti Apple: da rifare quando la quota del connettore lo permette.
+- **Quota del connettore Figma**: Enterprise, 20 chiamate al minuto e 600 al giorno, condivise con le altre sessioni
+  dell'utente. Le letture si fanno in REST col token (non contano), le scritture in poche chiamate accorpate.

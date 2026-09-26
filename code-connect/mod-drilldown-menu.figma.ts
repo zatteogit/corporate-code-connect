@@ -7,8 +7,12 @@
 // dopo e `false` il link, `state=open|active` dà `li.menu-item-active` (`open` anche `aria-expanded="true"`),
 // `level` dice in quale lista va. Con `layout=single` in Figma c'è solo il livello III: per I e II restano le
 // voci del kit (drilldown-menu.html:16-22, 99-107), perché il markup è lo stesso a ogni larghezza.
-// Titoli (`.atom-nav-menu-heading`) e «Indietro» sono il markup del kit. Le due `.card-mini` vengono dal
-// template di comp-card-mini (in ordine: livello 1 e livello 3 con `columns`, solo il 3 con `single`).
+// Dal 26/09 i livelli sono slot (`layer-1`, `layer-2`, `layer-3` con `columns`, `panel` con `single`) e
+// `has-layer-2`/`has-layer-3` dicono quali colonne sono aperte: una colonna spenta resta nel markup senza pannello
+// visibile, come nel kit prima del clic. I titoli dei livelli si leggono dagli `.atom-nav-menu-heading` negli slot
+// (in ordine di livello); l'«Indietro» del terzo livello porta il titolo del secondo, come nel kit.
+// Le due `.card-mini` vengono dal template di comp-card-mini (in ordine: livello 1 e livello 3 con `columns`, solo
+// il 3 con `single`); dove lo slot non ne ha, non si scrivono (la produzione non ne ha nessuna).
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -16,6 +20,22 @@ const instance = figma.selectedInstance
 // `columns` (da lg, tre livelli affiancati) e `single` (sotto lg, solo il livello attivo col
 // bottone «Indietro») sono lo stesso markup: lo decidono `d-none d-lg-block` e `d-lg-none`.
 const layout = instance.getEnum('layout', { columns: 'columns', single: 'single' })
+const apre2 = layout === 'columns' ? instance.getBoolean('has-layer-2') : true
+const apre3 = layout === 'columns' ? instance.getBoolean('has-layer-3') : true
+
+// titoli dei livelli, nell'ordine degli slot
+const titoli = instance
+  .findLayers((l) => l.type === 'INSTANCE' && l.name === '.atom-nav-menu-heading', { traverseInstances: true })
+  .map((h) => {
+    const t = h.type === 'INSTANCE' ? h.findLayers((l) => l.type === 'TEXT')[0] : undefined
+    return t && t.type === 'TEXT' ? t.textContent : ''
+  })
+const titolo2 = (layout === 'columns' ? titoli[1] : undefined) || 'Azienda'
+const titolo3 = (layout === 'columns' ? titoli[2] : titoli[0]) || 'Chi siamo'
+const slug = (t: string) =>
+  t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '')
+const p2 = slug(titolo2)
+const p3 = slug(titolo3)
 
 type Voce = { label: string; son: boolean; stato: string }
 const voci = instance.findLayers((l) => l.type === 'INSTANCE' && l.name === '.atom-nav-v-li', {
@@ -69,8 +89,8 @@ function lista(elenco: Voce[], pannello: string) {
 }
 const figI = daFigma('I')
 const figII = daFigma('II')
-const livello1 = lista(figI.length ? figI : KIT_I, 'azienda')
-const livello2 = lista(figII.length ? figII : KIT_II, 'chisiamo')
+const livello1 = lista(figI.length ? figI : KIT_I, p2)
+const livello2 = lista(figII.length ? figII : KIT_II, p3)
 const livello3 = lista(daFigma('III'), '')
 
 const cards = instance.findConnectedInstances((n) => n.codeConnectId() === 'comp-card-mini')
@@ -107,7 +127,7 @@ export default {
         <div class="drilldown-layer-wrap-sronly">
           <p class="visually-hidden">Secondo livello del men&ugrave; di navigazione</p>
         </div>
-        <div class="drilldown-layer-wrap drilldown-layer-wrap-visible" id="panel-azienda" aria-hidden="false" aria-labelledby="btn-azienda">
+        ${apre2 ? figma.code`<div class="drilldown-layer-wrap drilldown-layer-wrap-visible" id="panel-${p2}" aria-hidden="false" aria-labelledby="btn-${p2}">
           <div class="drilldown-section-wrap d-lg-none">
             <div class="drilldown-section drilldown-section-pinned">
               <div class="drilldown-section-obj">
@@ -126,9 +146,9 @@ export default {
             <div class="drilldown-section">
               <div class="drilldown-section-obj">
                 <h3 class="heading h4 fw-medium">
-                  <a href="#" title="">Azienda<span class="icon">
+                  <a href="#" title="">${titolo2}<span class="icon">
                       <svg focusable="false">
-                        <title>Azienda</title>
+                        <title>${titolo2}</title>
                         <use xlink:href="/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m" href="/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m"></use>
                       </svg>
                     </span>
@@ -139,24 +159,24 @@ export default {
               </div>
             </div>
           </div>
-        </div>
+        </div>` : figma.code`<div class="drilldown-layer-wrap" aria-hidden="true"></div>`}
       </div>
       <div class="col-md-8 col-lg-4 position-relative" id="layer-03">
         <div class="drilldown-layer-wrap-sronly">
           <p class="visually-hidden">Terzo livello del men&ugrave; di navigazione</p>
         </div>
-        <div aria-hidden="false" aria-labelledby="btn-chisiamo" class="drilldown-layer-wrap drilldown-layer-wrap-visible drilldown-layer-wrap-active" id="panel-chisiamo">
+        ${apre3 ? figma.code`<div aria-hidden="false" aria-labelledby="btn-${p3}" class="drilldown-layer-wrap drilldown-layer-wrap-visible drilldown-layer-wrap-active" id="panel-${p3}">
           <div class="drilldown-section-wrap d-lg-none">
             <div class="drilldown-section drilldown-section-pinned">
               <div class="drilldown-section-obj">
                 <button class="btn btn-icon btn-link btn-sm" aria-hidden="">
                   <span class="icon">
                     <svg focusable="false">
-                      <title>Azienda</title>
+                      <title>${titolo2}</title>
                       <use xlink:href="/dist/assets/core/images/iconset/sprite.svg#008b-navigate-before-m" href="/dist/assets/core/images/iconset/sprite.svg#008b-navigate-before-m"></use>
                     </svg>
                   </span>
-                  Azienda</button>
+                  ${titolo2}</button>
               </div>
             </div>
           </div>
@@ -164,9 +184,9 @@ export default {
             <div class="drilldown-section">
               <div class="drilldown-section-obj">
                 <h3 class="heading h4 fw-medium">
-                  <a href="#" title="">Chi siamo<span class="icon">
+                  <a href="#" title="">${titolo3}<span class="icon">
                       <svg focusable="false">
-                        <title>Chi siamo</title>
+                        <title>${titolo3}</title>
                         <use xlink:href="/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m" href="/dist/assets/core/images/iconset/sprite.svg#001b-arrow-forward-m"></use>
                       </svg>
                     </span>
@@ -182,7 +202,7 @@ export default {
               </div>
             </div>` : ''}
           </div>
-        </div>
+        </div>` : figma.code`<div class="drilldown-layer-wrap" aria-hidden="true"></div>`}
       </div>
     </div>
   </div>

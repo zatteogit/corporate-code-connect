@@ -711,3 +711,18 @@ Home (intro, «In evidenza») e di «Media» (visual, split) della stessa tela.
   il titolo sotto lg. Fondo `#F5F5F7` (su «Media» era `bg-primary-light`). **pagina**.
 - **Frecce del carosello** 38 contro 46: −8 per carosello sotto md (due caroselli). **residuo nominato**.
 - **Icone social del footer** nell'ordine della Home di produzione: residuo già nominato sopra.
+
+## Il menu (drilldown e «I nostri siti», 26/09)
+
+Misurato con `tools/gate/menu-prod.mjs` alle sei tele.
+
+- **Voci**: l'albero di produzione (7 voci di primo livello, 32 pannelli) è diverso dal contenuto d'esempio del kit.
+  Il prototipo usa quello di produzione; i sei telai `menu` del kit restano col contenuto del kit. **pagina**.
+- **Card mini**: il kit ne mette due (primo livello da lg con l'illustrazione, terzo livello col bordo e la foto); la
+  produzione **nessuna** (63 sezioni, zero `.card`). Il prototipo segue la produzione, i telai del kit il kit. **pagina**.
+- **Apertura del menu**: in produzione `transition: all 0.4s ease-in`, nel kit 0s. Sull'header vince la produzione:
+  il prototipo usa 0,4 s. **header**.
+- **Comando a menu aperto**: «✕ Chiudi» (`#mn-btn-ctrl-close`) da md; nel kit c'è solo `#mn-ctrl` «☰ Menu». **header**,
+  nella library.
+- **Banner dei cookie** (TrustArc): esiste solo in produzione, è un servizio esterno. In «Extra» come utility, spento
+  nel prototipo. **non del kit**.
