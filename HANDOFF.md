@@ -3431,4 +3431,5 @@ Default della textarea accorciati: stanno in tre righe anche nell'istanza da 262
 ritaglio. Il disabilitato di textarea, input e select era fatto con l'opacità a 0,5 (il modello di checkbox e
 radio): il kit lo rende a opacità piena, label e testo #909194, bordo tratteggiato. Corretto sulle nove varianti,
 nuovo token `comp-input/label/disabled`, chevron della select disabilitata di nuovo visibile.
-
+Poi la scheda 10 · Text area ha avuto le tre celle col segnaposto che mancavano (valido, avviso, disabilitato):
+13 varianti su 13, griglia in ordine di stato.
