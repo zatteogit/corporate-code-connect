@@ -1501,9 +1501,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Una variante che appunta il modo di una banda e serve anche le bande sopra le porta tutte a quella banda.** Le
   quattro varianti `breakpoint=lg` di `.atom-intro-photo-element` appuntavano lg: nelle board xl e xxl la colonna di
   testo era 320 invece di 380 e 440. Pin tolto (26/09). Si appunta solo una variante che serve **una** banda.
-- **Un margine proporzionale alla finestra non si esprime in Figma.** La `col-10 offset-1` a xs lascia 12 + finestra/12 per
-  lato (42 a 360, 59,9 a 575): nessun padding, `FILL` o tetto lo riproduce, perché l'auto-layout divide solo in parti
-  uguali. Si prende la misura alla board (46,5 a 414) in una variabile che vale solo a xs e si dichiara il residuo ai bordi.
+- **Le colonne Bootstrap con offset si fanno con un auto-layout `GRID`, non con padding o tetti.** Un container a
+  12 colonne `FLEX` uguali, `gridColumnGap` 24 e padding 12 **è** la griglia di Bootstrap: un figlio in `col 2` con
+  `gridColumnSpan` 10 rende `10/12·C − 24` con margine `12 + C/12`, cioè la `col-10 offset-1` esatta a ogni larghezza
+  (manager a 360 · 414 · 575: 276 · 321 · 455,17, come il sito). Avevo scritto che un margine proporzionale «non si esprime»:
+  era sbagliato, avevo guardato solo `FILL` e padding. ⚠ Dentro un `GRID` il figlio diventa `FILL` anche in verticale, e
+  con la traccia in `HUG` l'altezza collassa (32 invece di 9.166): il figlio va messo a `HUG` in verticale.
 - **L'effetto `GLASS` di Figma (Liquid Glass) non si scrive dal plugin e la REST non ne espone i parametri**: `effects =
   [{type:'GLASS'}]` risponde «Expected [0] to be one of…». Si imita con strati normali (gradiente, bordo chiaro interno,
   ombra) campionando lo scatto dell'originale, e il residuo si dichiara.
