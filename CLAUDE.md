@@ -1554,6 +1554,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il collaudo della Foundations non legge la prosa.** «68 varianti», «206 variabili», «70 stili» e le tele del 17/09
   erano superati con zero rilievi dello script: dopo ogni lotto che cambia conteggi (varianti, variabili, stili, tele)
   si estraggono le frasi con un numero e si confrontano col file.
+- **`appendChild` dopo figli fissi allunga da solo `numberOfFixedChildren`.** Aggiungendo la barra di Safari in coda e poi
+  alzando il conteggio di uno, la zona di sicurezza e il banner dei cookie sono diventati fissi. Dopo ogni aggiunta in coda
+  si riscrive il conteggio al valore voluto, e si verifica in REST con `scrollBehavior` dei figli (il plugin non lo espone).
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1576,8 +1579,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   iPad mini/Pro, MacBook Air, Desktop) vanno confermati nel pannello dei preset dell'app.
   360 non è una tela di progetto: si *misura* (lo stress test ci porta le board xs), non si compone. **Le board xs portano
   la status bar di Safari** (CODA 4.376, 4.398): `paddingTop` 62, che sposta la pagina come sul telefono, assoluta e
-  fissa allo scroll (unica figlia fissa; su `menu @414` anche l'overlay). La barra degli indirizzi sta in libreria ma
-  non nelle schermate (decisione dell'utente, 26/09). Il kit non ha la status bar: il collaudo
+  fissa allo scroll (unica figlia fissa; su `menu @414` anche l'overlay). La barra degli indirizzi è montata come su Poste.it
+  (CODA 4.399): ultima figlia in fondo alla board, vincolata in basso, fissa allo scroll e **spenta di serie**, con una
+  `toolbar-safe-area` da 86 spenta nel flusso; si accendono insieme. Il kit non ha la status bar: il collaudo
   delle altezze sottrae il `paddingTop` della board (`stress_rest.py`).
   ⚠ Le varianti `breakpoint=xs` della library sono disegnate su **360**: dove l'altezza di un
   figlio dipende dalla larghezza va bloccato il rapporto (`lockAspectRatio()`), altrimenti a
@@ -1608,9 +1612,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   sulla QUERY_STRING che `ssi_inline.mjs` non valuta: la sonda ricostruisce l'involucro
   da sé (`misura_elementi.mjs --provini=`).
 - **⚠ Le page sono cambiate il 19/09**, prima rinominate dall'utente e poi divise per funzione:
-  Cover · **Foundations** · --- · **Pages** · **Menu** · **Content sections** · --- · **Action** ·
-  **Display** · **Input** · **Navigation** · **Overlays** · --- · **Layout** ·
-  **Image assets** · **Extra** · --- · **.Backup**. «Components ⚙️», «Moduli», «Menu»,
+  Cover · **Foundations** · --- · **Layout** · **Pages** · **Menu** · **Content sections** · --- · **Action** ·
+  **Display** · **Input** · **Navigation** · **Overlays** · --- · **Image assets** · **Extra** · --- · **.Backup**
+  («Layout» dopo Foundations: confermato dall'utente il 26/09). «Components ⚙️», «Moduli», «Menu»,
   «Template», «Pagine del kit», «WIP - Showcase», «Pagine di esempio», «WIP 🚧» e «RFA 2025»
   non esistono più. **La funzione sta nella page, il tier nel prefisso del nome**
   (`.atom-` ⊂ `comp-` ⊂ `mod-`): i due assi non si confondono, ed è il metodo di Poste.it.

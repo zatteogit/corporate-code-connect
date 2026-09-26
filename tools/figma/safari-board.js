@@ -4,9 +4,12 @@
 // fisse allo scroll (numberOfFixedChildren conta gli ultimi figli). Il collaudo delle altezze sottrae il paddingTop.
 // PROTO: schermate del prototipo mobile: status bar a tutta larghezza, altezza 896, barra degli indirizzi in fondo.
 // Ripetibile: salta ciò che è già a posto.
-// ⚠ Dal 26/09 sera (CODA 4.398, decisione dell'utente) la barra degli indirizzi NON si mette più nelle schermate: il
-// componente `.utility-safari-toolbar-bottom-iphone` resta in libreria e lo script mette solo la status bar, unica
-// figlia fissa (overlay del drilldown compreso su `menu @414`: lì i fissi sono 2).
+// ⚠ Dal 26/09 sera (CODA 4.398-4.399, decisioni dell'utente) la barra degli indirizzi è montata come su Poste.it
+// (`h5vaYJomRGgEPKXR1LsfYu`, board «— xs»): ultima figlia, in fondo alla board, vincolata in basso, fissa allo scroll e
+// SPENTA di serie; nel flusso una `toolbar-safe-area` da 86, spenta anche lei (accese insieme, il contenuto non finisce
+// sotto la barra). Figli fissi: status bar e barra (più l'overlay del drilldown su `menu @414`). Lo script qui sotto è
+// quello del 26/09 pomeriggio; per rifare il montaggio attuale v. HANDOFF, 26/09 notte (3).
+// ⚠ `appendChild` dopo figli fissi allunga da solo `numberOfFixedChildren`: dopo, riscriverlo al valore voluto.
 // ⚠ Fuori da PAGINE le board tagliate alla finestra (menu @414): lì la board va a 896 (lo schermo), e l'overlay
 // assoluto del drilldown va spostato sotto l'header (y + 62), perché un figlio ABSOLUTE non segue il paddingTop.
 // ⚠ Le schermate del prototipo avevano un minHeight 900 crudo (tela vecchia): va tolto prima del resize a 896.

@@ -3676,3 +3676,10 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Tavola: page da (0,0), `.Backup` in ordine, fantasma `x/atom-CTA` sostituito.
 - Resta da decidere: la posizione della page «Layout» (ora subito dopo Foundations).
 
+## 26/09 notte (3) — Barra di Safari come su Poste.it (CODA 4.398–4.399)
+
+- Tolta dalle schermate, poi rimessa come su Poste.it su indicazione dell'utente: ultima figlia, in fondo, vincolata in
+  basso, fissa allo scroll e spenta; `toolbar-safe-area` 86 spenta nel flusso. Per mostrarla in una schermata si accendono
+  tutte e due. Figli fissi: 2 (3 su `menu @414`).
+- «Layout» resta dopo Foundations (confermato dall'utente).
+
