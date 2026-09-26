@@ -11,11 +11,11 @@
   },
   "value#7530:4": {
    "type": "TEXT",
-   "defaultValue": "value text"
+   "defaultValue": "Buongiorno, vorrei il bilancio consolidato 2025 in PDF e, se c'è, anche la versione in inglese."
   },
   "placeholder#7530:43": {
    "type": "TEXT",
-   "defaultValue": "placeholder text"
+   "defaultValue": "Scrivi qui la tua richiesta e, se ce l'hai, il numero della pratica."
   },
   "has-supporting-text#8920:0": {
    "type": "BOOLEAN",
@@ -93,7 +93,7 @@
        {
         "name": "placeholder",
         "type": "TEXT",
-        "text": "placeholder text",
+        "text": "Scrivi qui la tua richiesta e, se ce l'hai, il numero della pratica.",
         "refs": {
          "characters": "placeholder"
         },

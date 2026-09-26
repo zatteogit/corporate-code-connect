@@ -1,0 +1,114 @@
+{
+ "generata": "2026-09-26",
+ "figmaName": "mod-side-offcanvas",
+ "nodeId": "18501:10453",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=18501-10453",
+ "type": "COMPONENT",
+ "componentPropertyDefinitions": {
+  "panel#18501:0": {
+   "type": "SLOT",
+   "defaultValue": {
+    "guid": {
+     "sessionID": -1,
+     "localID": -1
+    }
+   }
+  }
+ },
+ "description": "",
+ "layerTree": {
+  "name": "mod-side-offcanvas",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".btn-close",
+    "type": "INSTANCE",
+    "main": "dettaglio/009a-close-m"
+   },
+   {
+    "name": "panel",
+    "type": "SLOT",
+    "refs": {
+     "slotContentId": "panel"
+    },
+    "children": [
+     {
+      "name": ".drilldown-section-obj",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": ".atom-nav-menu-heading",
+        "type": "INSTANCE",
+        "main": ".atom-nav-menu-heading / state=default",
+        "props": {
+         "state": "default"
+        }
+       },
+       {
+        "name": "ul",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-nav-v-li",
+          "type": "INSTANCE",
+          "main": ".atom-nav-v-li / state=active, level=I, has-son=false",
+          "props": {
+           "label": "Chi siamo",
+           "state": "active",
+           "level": "I",
+           "has-son": "false"
+          }
+         },
+         {
+          "name": ".atom-nav-v-li",
+          "type": "INSTANCE",
+          "main": ".atom-nav-v-li / state=default, level=I, has-son=false",
+          "props": {
+           "label": "Privati",
+           "state": "default",
+           "level": "I",
+           "has-son": "false"
+          }
+         },
+         {
+          "name": ".atom-nav-v-li",
+          "type": "INSTANCE",
+          "main": ".atom-nav-v-li / state=default, level=I, has-son=false",
+          "props": {
+           "label": "Premium",
+           "state": "default",
+           "level": "I",
+           "has-son": "false"
+          }
+         },
+         {
+          "name": ".atom-nav-v-li",
+          "type": "INSTANCE",
+          "main": ".atom-nav-v-li / state=default, level=I, has-son=true",
+          "props": {
+           "label": "Business",
+           "state": "default",
+           "level": "I",
+           "has-son": "true"
+          }
+         },
+         {
+          "name": ".atom-nav-v-li",
+          "type": "INSTANCE",
+          "main": ".atom-nav-v-li / state=default, level=I, has-son=false",
+          "props": {
+           "label": "TG Poste",
+           "state": "default",
+           "level": "I",
+           "has-son": "false"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
