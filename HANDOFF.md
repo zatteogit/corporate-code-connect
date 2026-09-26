@@ -3621,3 +3621,14 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Collaudo: `stress_rest.py` sottrae il `paddingTop` della board ed esclude i figli assoluti dalle fasce; base xs identica a
   prima (altezze e fasce). Scatti della piega: `scratchpad/safari/piega.png`, `proto3.png`.
 - Script: `tools/figma/safari-board.js`.
+
+## 26/09 pomeriggio (2) — Varianti alle tele nuove, aperti 4.373, stress sm…xxl (CODA 4.377–4.379)
+
+- **Varianti** (4.377): 14 varianti a tele vecchie portate a 414 / 1368 / 1512 (visual accent, intro, carosello,
+  drilldown single, cookie banner); solo le anteprime cambiano, nessuna istanza eredita la larghezza.
+- **Aperti 4.373** (4.378): griglia dei manager dal layout (tetti xs 9999, pavimento nuovo, margine della `col-10
+  offset-1` a xs dichiarato); caroselli dei comunicati di Home, Investitori, Media con le sole slide visibili; riga
+  `col-12 col-md-6 col-lg-4` della Home col tetto e il pavimento esistenti; pin lg tolto dall'intro boxed.
+- **Stress sm…xxl col giro completo** (`tools/figma/stress-giro.js`: resize + scioglimento in larghezza e altezza +
+  rastrello, una o due bande per chiamata; `scratchpad/stress/confronta_giro.py` confronta le altezze col base). Basi
+  rifotografate il 26/09 pomeriggio (`<banda>-base.json`, le vecchie in `-pre-2609`).
