@@ -1474,7 +1474,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **⚠ Dopo un `resize` delle board il latch è anche di posizione e nelle `WRAP`.** Le row centrate di un carosello
   restavano a x=114 (il centro a 744) in una board da 576, e i FILL di una `WRAP` restavano larghi 744. Lo scioglimento
   (`tools/figma/scioglimento-larghezza.js`, e dentro `stress-larghezza.js`) controlla larghezza **e** x attesa nei
-  genitori verticali e i FILL che sbordano nelle `WRAP`. Il suo predicato scatta su ~600 nodi già a posto a ogni
+  genitori verticali e fa il giro su **tutti** i FILL delle `WRAP`: un FILL rimasto stretto non sborda, quindi un
+  controllo sullo sbordo non lo vede (il visual di `index` restava largo 1200 in una board tornata a 1368, e nessuna
+  altezza lo diceva: l'ha visto lo scatto). Il suo predicato scatta su ~600 nodi già a posto a ogni
   passaggio (falsi positivi): la prova che è stabile è un secondo passaggio con **zero** altezze mosse.
 - **La REST scrive la larghezza legata come `boundVariables.size.x`** (e l'altezza come `size.y`), non `width`: un
   censimento che cerca `width` dice che non c'è niente.

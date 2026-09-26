@@ -49,7 +49,9 @@ for (const f of mosse) (function scendi(n) {
       }
     } else if (n.layoutWrap === 'WRAP') {
       const fill = figli.filter(c => c.layoutSizingHorizontal === 'FILL');
-      if (fill.some(c => c.width > interno + 0.6 || c.x + c.width > n.width + 0.6)) for (const c of fill) if (giro(c)) sciolti++;
+      // sempre: un FILL rimasto stretto (600 in una board tornata da 1200 a 1368) non si riconosce da un controllo
+      // sullo sbordo, e in una WRAP la larghezza attesa dipende dalla riga in cui cade
+      for (const c of fill) if (giro(c)) sciolti++;
     } else {
       const fill = figli.filter(c => c.layoutSizingHorizontal === 'FILL');
       const somma = figli.reduce((t, c) => t + c.width, 0) + (n.primaryAxisAlignItems === 'SPACE_BETWEEN' ? 0 : n.itemSpacing * (figli.length - 1));

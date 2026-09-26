@@ -33,7 +33,7 @@ for (const f of lista) {
         }
       } else if (n.layoutWrap === 'WRAP') {
         const fill = figli.filter(c => c.layoutSizingHorizontal === 'FILL');
-        if (fill.some(c => c.width > interno + 0.6 || c.x + c.width > n.width + 0.6)) for (const c of fill) if (giro(c)) toccati++;
+        for (const c of fill) if (giro(c)) toccati++;   // sempre: un FILL rimasto stretto non sborda, e non si vede
       } else {
         const fill = figli.filter(c => c.layoutSizingHorizontal === 'FILL');
         const somma = figli.reduce((s, c) => s + c.width, 0) + (n.primaryAxisAlignItems === 'SPACE_BETWEEN' ? 0 : n.itemSpacing * (figli.length - 1));

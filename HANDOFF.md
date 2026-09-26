@@ -3554,7 +3554,9 @@ larghezze (`tools/figma/stress-larghezza.js`, `tools/gate/stress_rest.py`, `scra
 **Collaudo delle altezze contro il kit alla base: 44 → 49 su 54 entro 20** (entro 50: 46 → 49). Peggiori prima:
 foglia-customerexp @414 +549,7, sub-investitori @414 +493,6, foglia-comunicati @414 +247,4, foglia-manager @414 +98,2.
 Dopo: restano solo i residui noti di sub-investitori (moduli veri in ogni fascia, 4.57) e sotto +18 tutto il resto.
-Ritorno alla base: un secondo scioglimento non muove nessuna altezza.
+Ritorno alla base: un secondo scioglimento non muove nessuna altezza. Lo scatto di `index @1368` ha però mostrato il
+visual a due oggetti largo 1200 (latch del passaggio a 1200 dentro una `WRAP`, che il controllo sullo sbordo non
+vedeva): ora lo scioglimento fa il giro su tutti i FILL delle `WRAP`; corretti 12 nodi, zero altezze mosse.
 
 **La produzione come riferimento**: rimisurata alle tele nuove (`scratchpad/prod-render/tele-2609/`), ma gli scarti
 erano già di centinaia di px prima della conversione (contenuti del sito diversi dai telai) e non si sono mossi:
