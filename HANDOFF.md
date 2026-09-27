@@ -3694,3 +3694,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Da fare a mano: ripubblicare la library (i 23 stili escono dal pannello di chi la usa).
 - Poi, su richiesta, anche `label/button-*` e le quattro citazioni fra i privati (`.component/button/*`, `.component/blockquote/*`): pubblici 35, privati 31 (CODA 4.402).
 - Rilievo dell'utente: le colonne nella 02 erano tutte uguali. Tolte (un campione per riga); il confronto per banda è ora accanto ai due componenti che cambiano davvero, intro e tab, in una `.doc/example-plate` (CODA 4.403, `tools/figma/tipografia-bande.js`).
+- Anatomia come nella 07 anche su 06 · Card, 10 · Text area e 11 · Radio e checkbox (CODA 4.404, `tools/figma/foundations-anatomia.js`): istanze vere, richiami numerati, legenda letta dai nodi. Residuo aperto: il gap orizzontale di `comp-selection` (24 in Figma, circa 20,5 nel kit, che però non lo usa in nessuna pagina).
