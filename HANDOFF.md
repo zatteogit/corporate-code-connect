@@ -3692,4 +3692,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - 02 · Tipografia a colonne XS…XXL come la Typography di Poste.it (campione per banda, modo `Responsive` appuntato sulla
   cella). Nel kit nessuna misura della scala pubblica cambia col breakpoint: ogni riga è a tutta larghezza, ed è un'informazione.
 - Da fare a mano: ripubblicare la library (i 23 stili escono dal pannello di chi la usa).
-
+- Poi, su richiesta, anche `label/button-*` e le quattro citazioni fra i privati (`.component/button/*`, `.component/blockquote/*`): pubblici 35, privati 31 (CODA 4.402).

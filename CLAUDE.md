@@ -1636,7 +1636,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
 - **Variabili locali** (26/09 notte, dopo la pulizia, CODA 4.393-4.397): **437** — `.Primitive` 86 · `Responsive` 176 ·
   `Semantic` 57 · `Theme` 32 · `Component` 86; orfani i cinque gradini `BS/col*` tenuti (`col-inner/2`, `/3`, `/9`, `col/1`, `/12`).
-  Stili di testo 111: **43 pubblici** (heading 10 · body 22 · label 7 · utility 4), 23 `.component/*` privati (27/09, CODA 4.401)
+  Stili di testo 111: **35 pubblici** (heading 10 · body 18 · label 3 · utility 4), 31 `.component/*` privati (27/09, CODA 4.401-4.402)
   e 45 `.documentation/*`.
 - **Variabili locali** (26/09 sera, dopo la conversione delle larghezze, CODA 4.371): **445** — `.Primitive` 88 ·
   `Responsive` **181** · `Semantic` 57 · `Theme` 32 · `Component` 87; orfani solo quattro gradini della scala
