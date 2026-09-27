@@ -35,6 +35,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
+- **Niente sorveglianza delle PR** (decisione dell'utente, 27/09): non si programmano controlli orari (`send_later`) e non ci si iscrive agli eventi di una PR (`subscribe_pr_activity`), nemmeno su una PR appena aperta. Si guarda la PR solo quando l'utente lo chiede.
 - **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09), **tranne sull'header, dove vince la
   produzione** (24/09): il componente `comp-header-barra-federata` della library e quindi ogni telaio, del kit e di
   produzione, hanno la barra federata di posteitaliane.it; il badge PST invece ha il verde (`positive`) e il grigio
