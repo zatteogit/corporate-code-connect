@@ -3693,3 +3693,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   cella). Nel kit nessuna misura della scala pubblica cambia col breakpoint: ogni riga è a tutta larghezza, ed è un'informazione.
 - Da fare a mano: ripubblicare la library (i 23 stili escono dal pannello di chi la usa).
 - Poi, su richiesta, anche `label/button-*` e le quattro citazioni fra i privati (`.component/button/*`, `.component/blockquote/*`): pubblici 35, privati 31 (CODA 4.402).
+- Rilievo dell'utente: le colonne nella 02 erano tutte uguali. Tolte (un campione per riga); il confronto per banda è ora accanto ai due componenti che cambiano davvero, intro e tab, in una `.doc/example-plate` (CODA 4.403, `tools/figma/tipografia-bande.js`).

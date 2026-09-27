@@ -1561,6 +1561,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   i componenti li usano ma la library non li pubblica, e la 02 mostra solo la scala (heading, body, label, utility). Uno stile
   nuovo che serve a un componente solo nasce lì. ⚠ Nel kit le sole dimensioni che cambiano col breakpoint sono il titolo
   dell'intro e la `.nav-tabs` (ogni `font-size` dentro un `@media` di `core.css`): la scala pubblica è fissa a ogni banda.
+  Per questo la 02 non ha colonne per breakpoint (sei colonne uguali erano rumore, rilievo dell'utente 27/09): il confronto
+  per banda sta accanto ai due componenti (`tools/figma/tipografia-bande.js`). Prima di adottare un formato da Poste.it,
+  guardare se qui i dati lo riempiono.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1781,4 +1784,5 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/gate/hover.mjs --url=\|--kit= --selettore= [--larghezza=] [--punto=]` | colori dell'elemento e dei discendenti a riposo e con il puntatore sopra, su una pagina del kit o della produzione |
 | `node tools/gate/menu-prod.mjs [--misure] [--voce=] [--larghezze=]` | il menu di posteitaliane.it: albero dei 32 pannelli del drilldown (→ `scratchpad/menu-prod.json`) o, con `--misure`, voci (riquadro, righe, padding) e comando Menu/Chiudi alle sei tele |
 | `tools/figma/menu-prototipo.js`, `menu-piega.js`, `menu-transizioni.js`, `menu-page.js`, `cookie-banner.js` (in `use_figma`) | il prototipo del menu: voci di produzione negli slot, pagina sotto il menu alla piega, transizioni misurate, page «Menu», banner dei cookie (spento nel prototipo) |
+| `tools/figma/foundations-02-tipografia.js`, `tools/figma/tipografia-bande.js` (in `use_figma`) | rigenera la 02 dagli stili pubblici (colonne solo per uno stile responsive); piastra «Tipografia per breakpoint» accanto a intro e tab |
 | `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |
