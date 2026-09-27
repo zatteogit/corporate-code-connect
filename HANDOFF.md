@@ -3683,3 +3683,13 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   tutte e due. Figli fissi: 2 (3 su `menu @414`).
 - «Layout» resta dopo Foundations (confermato dall'utente).
 
+## 27/09 — Stili di componente privati, 02 a colonne per breakpoint (CODA 4.401)
+
+- `heading/intro-title` e `heading/heading-2` non sono la stessa cosa: coincidono fino a sm (28), da md l'intro va a 32 (regola
+  del kit solo dentro `.module-intro`). Rinominato `heading-2-intro` e messo fra i privati.
+- Decisione dell'utente: gli stili di componente non stanno nella 02 e non si pubblicano. `.component/*` (23): i vecchi
+  `asset-specific/*`, `visual/title`, `intro/heading-2-intro`. Pubblici 43.
+- 02 · Tipografia a colonne XS…XXL come la Typography di Poste.it (campione per banda, modo `Responsive` appuntato sulla
+  cella). Nel kit nessuna misura della scala pubblica cambia col breakpoint: ogni riga è a tutta larghezza, ed è un'informazione.
+- Da fare a mano: ripubblicare la library (i 23 stili escono dal pannello di chi la usa).
+

@@ -271,14 +271,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   del componente (216). Dopo un reset vanno rimessi, nell'ordine: variante → binding →
   testo, ognuno verificato a parte.
 - **Un override di `lineHeight` o di `textCase` sopravvive al cambio di stile di testo** e
-  vince in silenzio: dopo aver puntato la card a `asset-specific/card/caption` il corpo
+  vince in silenzio: dopo aver puntato la card a `.component/card/caption` il corpo
   restava a una riga perché l'istanza portava ancora `textCase` originale. Si scrivono
   `textCase` e `lineHeight` **anche sul nodo**, e si rilegge in una chiamata separata: il
   valore letto subito dopo la scrittura è spesso ancora quello vecchio.
 - **La `.caption` del kit rende due altezze diverse a seconda di dove sta**: la classe
   dichiara `line-height: 1.25` (20), ma dentro un `.card-wrap` la riga resa è **24**, perché
   la line-box la detta il blocco che la contiene. Fuori dalla card sono 20 davvero. Due
-  stili, non uno: `label/caption` e `asset-specific/card/caption`.
+  stili, non uno: `label/caption` e `.component/card/caption`.
 - **Una booleana di visibilità puntata sul TEXT invece che sul frame che lo avvolge non
   spegne niente**: il frame resta e tiene l'ultima altezza avuta (v. la colonna senza figli).
   `has-title` di `comp-intestazione-fascia` era sul TEXT: a `false` l'intestazione restava
@@ -701,7 +701,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   **maiuscolo**, e `icon-l` + titolo h3 (24/600) + corpo `.fst-italic`. In Figma sono
   `size=large` e `size=medium`.
 - **Uno stile staccato coi valori giusti non si vede finche non lo cerchi**: il corpo della
-  card-icon `size=large` portava i quattro valori di `asset-specific/card/caption` con
+  card-icon `size=large` portava i quattro valori di `.component/card/caption` con
   `textStyleId` vuoto. Si riapplica lo stile **e basta**, e si rilegge a parte.
 - **Figma accende il clip su ogni frame nuovo, il kit lo tiene spento quasi ovunque.** Un
   `clipsContent` a filo mozza l'ombra della card (`0 3px 24px`: 21 sopra, 27 sotto, 24 ai
@@ -1223,7 +1223,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **La tipografia del form del kit è tutta a 400** (DOM di `uiform0003`, 24/09): `.form-label` 14/400/21 `#5D5E61`,
   `.form-control`/`.form-select` 16/400/24, `.form-text` e `.*-feedback` 12/400/18 **corsivi**. La chevron della select
   è uno SVG di sfondo che cambia colore per stato (`#BA1B1B`, `#006D36`, `#909194` da disabilitata). I portatori in
-  Figma sono gli stili `asset-specific/input/*`: si corregge lo stile, non l'istanza.
+  Figma sono gli stili `.component/input/*`: si corregge lo stile, non l'istanza.
 - **Staccare un'istanza dentro una main cambia l'id del nodo**, e ogni override che le istanze avevano su quel nodo
   (una foto, un testo) si perde senza errori. Prima di `detachInstance()` su un figlio di variante si censiscono le
   istanze di quella variante e i loro override su quel nodo.
@@ -1557,6 +1557,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **`appendChild` dopo figli fissi allunga da solo `numberOfFixedChildren`.** Aggiungendo la barra di Safari in coda e poi
   alzando il conteggio di uno, la zona di sicurezza e il banner dei cookie sono diventati fissi. Dopo ogni aggiunta in coda
   si riscrive il conteggio al valore voluto, e si verifica in REST con `scrollBehavior` dei figli (il plugin non lo espone).
+- **Gli stili di testo di componente sono privati** (decisione dell'utente, 27/09): stanno sotto `.component/<componente>/…`,
+  i componenti li usano ma la library non li pubblica, e la 02 mostra solo la scala (heading, body, label, utility). Uno stile
+  nuovo che serve a un componente solo nasce lì. ⚠ Nel kit le sole dimensioni che cambiano col breakpoint sono il titolo
+  dell'intro e la `.nav-tabs` (ogni `font-size` dentro un `@media` di `core.css`): la scala pubblica è fissa a ogni banda.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 
 ## Fatti misurati (non ri-derivare)
@@ -1632,7 +1636,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
 - **Variabili locali** (26/09 notte, dopo la pulizia, CODA 4.393-4.397): **437** — `.Primitive` 86 · `Responsive` 176 ·
   `Semantic` 57 · `Theme` 32 · `Component` 86; orfani i cinque gradini `BS/col*` tenuti (`col-inner/2`, `/3`, `/9`, `col/1`, `/12`).
-  Stili di testo 111: **66 pubblici** (heading 12 · body 22 · label 7 · asset-specific 21 · utility 4) e 45 `.documentation/*`.
+  Stili di testo 111: **43 pubblici** (heading 10 · body 22 · label 7 · utility 4), 23 `.component/*` privati (27/09, CODA 4.401)
+  e 45 `.documentation/*`.
 - **Variabili locali** (26/09 sera, dopo la conversione delle larghezze, CODA 4.371): **445** — `.Primitive` 88 ·
   `Responsive` **181** · `Semantic` 57 · `Theme` 32 · `Component` 87; orfani solo quattro gradini della scala
   Bootstrap (`BS/col-inner/2`, `/3`, `BS/col/1`, `/12`), lasciati alla decisione dell'utente. Il 26/09 mattina: **437** — `.Primitive` 88 · `Responsive` 173 · `Semantic` 57 ·
