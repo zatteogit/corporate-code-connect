@@ -3413,6 +3413,8 @@ Produzione» sotto). La section originale del mockup è nella page `.backup`.
   cambiate «Leggi tutto» e «Vai al comunicato» nelle card del 01; (2) via la dicitura «Tipologia:» dall'etichetta, resta
   il valore («Pagina web», «Articolo stampa»): nel 06/07 l'aveva già fatto qualcuno a mano, nel 08 allineato; (3) il
   secondo CTA prende icona ed etichetta dal tipo di file: in `comp-search-result` è «File pdf» con
-  `UI / Type=PDF, Style=Outlined` della library icone (set `022a480c…`, il più recente dei due omonimi), colore legato
-  ad `atom-button/icon/primary`. Il kit non ha icone per tipo di file (lo sprite ha solo `017a-file-download`): per
-  gli altri formati si sceglie nello stesso set `UI`.
+  `dettaglio/076a-description-m` (scelta dell'utente), colore legato ad `atom-button/icon/primary`. Il kit non ha icone
+  per tipo di file (lo sprite ha solo `017a-file-download`).
+- ⚠ Le frecce dei bottoni di `comp-search-result` erano legate a `🎨 Illu_Cross/Nero` (la trappola nota delle icone
+  prese dalla library illustrazioni): ripuntate ad `atom-button/icon/primary`. Censimento sui 79 bottoni dei telai:
+  102 vettori su `icon/primary`, 48 su `icon/inverted`, zero neri o crudi.
