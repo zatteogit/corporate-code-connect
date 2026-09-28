@@ -3409,3 +3409,10 @@ Produzione» sotto). La section originale del mockup è nella page `.backup`.
   sola fascia del logo (colonne info e social spenti per istanza) e il solo badge Top Employer.
 - ⚠ **L'evidenziazione si misura sul testo con la parola dentro**: la larghezza di un TEXT a misura automatica non
   conta lo spazio finale, quindi `x = larghezza(prima + parola) − larghezza(parola)`, non `larghezza(prima)`.
+- **Richieste di Luigi (commento di Andrea Meriggioli, 28/09)**: (1) la CTA di dettaglio è sempre «Scopri di più» —
+  cambiate «Leggi tutto» e «Vai al comunicato» nelle card del 01; (2) via la dicitura «Tipologia:» dall'etichetta, resta
+  il valore («Pagina web», «Articolo stampa»): nel 06/07 l'aveva già fatto qualcuno a mano, nel 08 allineato; (3) il
+  secondo CTA prende icona ed etichetta dal tipo di file: in `comp-search-result` è «File pdf» con
+  `UI / Type=PDF, Style=Outlined` della library icone (set `022a480c…`, il più recente dei due omonimi), colore legato
+  ad `atom-button/icon/primary`. Il kit non ha icone per tipo di file (lo sprite ha solo `017a-file-download`): per
+  gli altri formati si sceglie nello stesso set `UI`.
