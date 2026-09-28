@@ -3719,3 +3719,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Risposte dell'utente (28/09 sera): «Anatomia» tolte dalle guide; numeri delle misure fuori dalle bande sottili; Code Connect misto (4 asset privati, 2 template, scoperto solo `text-block-element`); censimento dell'icona del bottone fatto (4.415), la decisione è sua.
 - Sera: default dell'icona di `.atom-button` spento con le istanze fermate; la riparazione dei 406 bottoni annidati che l'avevano persa è verificata in REST sul file intero (0 persi su 5.312). `x/atom-more` tertiary. `text-block-element` reso privato invece che tolto (~150 istanze nelle intro): Code Connect a zero scoperti pubblici (4.415-4.417).
 - Code Connect ripubblicato (4.419): schede rigenerate, collaudo pulito, render vero verificato su bottone con e senza icona e su `x/atom-more`.
+- Pillola delle anatomie rinominata in «ANATOMY» sulle 92 coppie e nel motore (4.420).

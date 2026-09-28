@@ -274,7 +274,7 @@ async function anatomy(set, cfg) {
   }
   const vp = isSet ? variantProps(defV) : {};
   const block = frame('block — DOCUMENTATION · ' + set.name + ' anatomy', 'VERTICAL', { fill: '#FFFFFF', pad: [24, 32, 32, 32], gap: 20, radius: 16, stroke: '#F4C99A' });
-  header(block, 'DOCUMENTATION', ORANGE, set.name + ' — anatomy');
+  header(block, 'ANATOMY', ORANGE, set.name + ' — anatomy');
   if (cfg.desc) para(block, cfg.desc, 'Regular', 13, '#1A1C1E', 20);
   // piastra
   const tray = frame('sample tray', 'VERTICAL', { fill: '#FAFAFB', pad: [16, 16, 16, 16], gap: 16, radius: 8, stroke: '#D9D9DE', dash: [6, 4] });
