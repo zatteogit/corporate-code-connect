@@ -5,7 +5,7 @@
 // Il «Mostra altro» sotto una tabella del kit: un `.btn-tertiary` piccolo dentro un blocco centrato col filo sopra, che
 // apre le righe `pi-collapse`. Stesso markup che scrive `mod-tabella` quando il bottone è acceso; l'icona è
 // 007a-expand-more-m della vetrina (`tabelle.html` ha 001b). `style` escluso: ha una sola opzione (`default`).
-// ⚠ In Figma il bottone dentro è `type=link`, nel kit `btn-tertiary`: il template scrive il kit (CODA 4.414).
+// Il bottone dentro è `.atom-button type=tertiary, size=sm` come il kit (portato da `link` il 28/09, CODA 4.416).
 import figma from 'figma'
 
 export default {
