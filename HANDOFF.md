@@ -3367,3 +3367,28 @@ variabili tolte come mancanti finché non accettano l'aggiornamento: la pubblica
 `.atom-page-item` al posto del tondo con testo del bottone; `.misc-atoms` smembrato; `.atom-visual-accent-element`
 eliminato e titolo di `mod-visual-accent` corretto; tabelle a celle generiche con slot (via le main per pagina).
 Code Connect ripubblicato, collaudo 0 errori e 0 avvisi. Risposte `FATTO-2509` sui cinque commenti.
+
+## 28/09 — «Cerca» evolutiva ricomposta con la library (file `vUUJSy2MTyjqWejyzffq7a`)
+
+Il file del mockup non è la library: è un consumatore. L'utente ci ha copiato «Cerca - Produzione»; dal telaio
+`cerca @1368` sono nati i sette telai del mockup (section «Cerca - Evolutive 09/26», page «Page 1», con «Cerca -
+Produzione» sotto). La section originale del mockup è nella page `.backup`.
+
+- **Uguale alla library**: header, intro `mod-intro-boxed` minimal (fondo su `body/background/default` e titolo
+  centrato, come override), `comp-input-search` (value/focus) legato a `page/body-column/lg-8-offset-2` e con la lente
+  come icona del bottone, pannello filtri (solo 06/07), `comp-card-simple-text` none/none/horizontal per i risultati e
+  default per «Potrebbe interessarti», `comp-intestazione-fascia` centrata con la sola caption,
+  `comp-navigazione-pager` (fondo tolto, a tutta riga), `.atom-button` link sm per «Forse cercavi», footer.
+- **Componenti locali** (page «Componenti locali», da decidere se portarli in library): `.atom-search-suggestion`
+  (heading · default · active, proprietà `label`) e `comp-search-suggestions` (tendina con slot `items`, 50 di padding
+  in cima = altezza del campo, `card-shadow`). Né il kit v1.2.2 né la library hanno la tendina dei suggerimenti.
+- **Divergenze dal mockup, dovute alla library**: le pillole «Calendario Finanziario · Tipologia · Area sito» stanno
+  nella riga meta accanto alla data (la card non ha una riga di dettagli sotto l'abstract); l'evidenziazione gialla
+  della parola cercata nei titoli non c'è (Figma non ha lo sfondo sul testo); nell'header «Chiudi» l'icona sta a
+  sinistra dell'etichetta; l'intestazione della tendina non è in corsivo (non c'è uno stile pubblicato Semi Bold
+  Italic 16); il paginatore non ha «prima»/«ultima»; la × del campo è un'icona `ABSOLUTE` nel wrapper, perché
+  `comp-input-search` non ha il bottone per svuotare; il pittogramma dello stato vuoto (SEGNALAZIONI-LIBRARY §2).
+- ⚠ **Variabili non pubblicate**: dal file consumatore si vedono solo 29 variabili di `Semantic` (niente
+  `colors/neutral/100`, `colors/primary/20`…). Si è lavorato con quelle pubblicate (`body/background/default`,
+  `base-text/*`, `mod-modal/backdrop`). `.atom-button` è privato: un'istanza nuova si fa dal main di un bottone
+  annidato (`getMainComponentAsync()`), non con `importComponentByKeyAsync`.
