@@ -3367,3 +3367,54 @@ variabili tolte come mancanti finché non accettano l'aggiornamento: la pubblica
 `.atom-page-item` al posto del tondo con testo del bottone; `.misc-atoms` smembrato; `.atom-visual-accent-element`
 eliminato e titolo di `mod-visual-accent` corretto; tabelle a celle generiche con slot (via le main per pagina).
 Code Connect ripubblicato, collaudo 0 errori e 0 avvisi. Risposte `FATTO-2509` sui cinque commenti.
+
+## 28/09 — «Cerca» evolutiva ricomposta con la library (file `vUUJSy2MTyjqWejyzffq7a`)
+
+Il file del mockup non è la library: è un consumatore. L'utente ci ha copiato «Cerca - Produzione»; dal telaio
+`cerca @1368` sono nati i sette telai del mockup (section «Cerca - Evolutive 09/26», page «Page 1», con «Cerca -
+Produzione» sotto). La section originale del mockup è nella page `.backup`.
+
+- **Uguale alla library**: header, intro `mod-intro-boxed` minimal (fondo su `body/background/default` e titolo
+  centrato, come override), `comp-input-search` (value/focus) legato a `page/body-column/lg-8-offset-2` e con la lente
+  come icona del bottone, pannello filtri (solo 06/07), `comp-card-simple-text` default per «Potrebbe interessarti», `comp-intestazione-fascia` centrata con la sola caption,
+  paginazione del sito (`ul.pagination.custom-pagination`, catturata dall'utente in `.backup`): « ‹ pagine › » in `.atom-button` sm, frecce come caratteri su `tertiary` (« ‹ `disabled`), pagina attiva `primary`, tondi da 38 a passo 51 (gap 13) — non il `comp-navigazione-pager` del kit, che ha le frecce nel cerchio e non ha «prima»/«ultima», `.atom-button` link sm per «Forse cercavi», footer.
+- **Componenti locali** (page «Componenti locali», section appuntata a `Responsive=xl`; si decide dopo se portarli in
+  library): `.atom-search-suggestion` (heading · default · active, proprietà `label`), `comp-search-suggestions`
+  (tendina con slot `items`, 50 di padding in cima = altezza del campo, `card-shadow`) e `comp-search-result`.
+  Né il kit v1.2.2 né la library hanno la tendina dei suggerimenti.
+- **`comp-search-result`**: la voce di risultato del mockup. Stessa anatomia e stessi token di
+  `comp-card-simple-text` none/none (padding `comp-card/default/card-spacer`, gap 16, `heading/heading-4`,
+  `body/body-default`, colori `comp-card/text/*`), ma con le etichette (categoria · Tipologia · Area sito) **sotto
+  l'abstract**, come chiede il mockup: la card della library le tiene nella riga della data. Titolo ed etichette
+  sono slot. I prefissi «Tipologia:» e «Area sito:» sono in `body/body-small` (regolare) e la prima etichetta non ha
+  il pallino, come nel mockup.
+- **Evidenziazione della parola cercata**: Figma non ha lo sfondo sul testo, quindi è un rettangolo `ABSOLUTE`
+  (`atom-button/surface/accent`, alto una riga di `heading-4`) dentro lo slot del titolo, dietro al TEXT: resta
+  attaccato al suo titolo e si posiziona per istanza. La x è misurata sul testo che precede la parola: se il titolo
+  cambia, va ricalcolata.
+- **Il resto resta alle misure di produzione** (decisione dell'utente, 28/09): intro, campo di ricerca (testo 20),
+  pannello filtri, card di «Potrebbe interessarti».
+- **Divergenze che restano**: nell'header «Chiudi» l'icona sta a sinistra dell'etichetta (servirebbe una variante
+  «ricerca aperta» di `mod-header`); l'intestazione della tendina non è in corsivo (manca uno stile pubblicato Semi
+  Bold Italic 16); la × del campo è un'icona `ABSOLUTE` nel wrapper, perché `comp-input-search` non ha il bottone per
+  svuotare; il pittogramma dello stato vuoto (SEGNALAZIONI-LIBRARY §2).
+- ⚠ **Variabili non pubblicate**: dal file consumatore si vedono solo 29 variabili di `Semantic` (niente
+  `colors/neutral/100`, `colors/primary/20`…). Si è lavorato con quelle pubblicate (`body/background/default`,
+  `base-text/*`, `mod-modal/backdrop`). `.atom-button` è privato: un'istanza nuova si fa dal main di un bottone
+  annidato (`getMainComponentAsync()`), non con `importComponentByKeyAsync`.
+- **08 «Media — Poste e TIM»** (dal telaio messo dall'utente in `.backup`): clone del 06 con ricerca «TIM», filtri
+  Media / Articolo stampa (valore della select troncato su una riga, come fa il browser), conteggio tutto in
+  grassetto, cinque `comp-search-result` con data + testata, senza abstract e col solo «Scarica», etichette
+  «Media · Tipologia: Articolo stampa · Area sito: Media» (solo la prima in grassetto, come nel mockup), footer con la
+  sola fascia del logo (colonne info e social spenti per istanza) e il solo badge Top Employer.
+- ⚠ **L'evidenziazione si misura sul testo con la parola dentro**: la larghezza di un TEXT a misura automatica non
+  conta lo spazio finale, quindi `x = larghezza(prima + parola) − larghezza(parola)`, non `larghezza(prima)`.
+- **Richieste di Luigi (commento di Andrea Meriggioli, 28/09)**: (1) la CTA di dettaglio è sempre «Scopri di più» —
+  cambiate «Leggi tutto» e «Vai al comunicato» nelle card del 01; (2) via la dicitura «Tipologia:» dall'etichetta, resta
+  il valore («Pagina web», «Articolo stampa»): nel 06/07 l'aveva già fatto qualcuno a mano, nel 08 allineato; (3) il
+  secondo CTA prende icona ed etichetta dal tipo di file: in `comp-search-result` è «File pdf» con
+  `dettaglio/076a-description-m` (scelta dell'utente), colore legato ad `atom-button/icon/primary`. Il kit non ha icone
+  per tipo di file (lo sprite ha solo `017a-file-download`).
+- ⚠ Le frecce dei bottoni di `comp-search-result` erano legate a `🎨 Illu_Cross/Nero` (la trappola nota delle icone
+  prese dalla library illustrazioni): ripuntate ad `atom-button/icon/primary`. Censimento sui 79 bottoni dei telai:
+  102 vettori su `icon/primary`, 48 su `icon/inverted`, zero neri o crudi.

@@ -20,3 +20,13 @@ dell'asset, perché un logo non si deforma — ma la resa non è quella del kit.
 **Serve**: la variante del logo che il footer del kit usa davvero (rapporto 8:1), come
 main remoto nella library. Rilevato il 17/09 misurando `dist/pages/index.shtml` e
 `comp-footer-main`.
+
+## 2. Il pittogramma dello stato «nessun risultato» di Cerca
+
+Il mockup «UI - Corporate - Cerca» (`vUUJSy2MTyjqWejyzffq7a`, 28/09) mette sopra il messaggio «Siamo spiacenti…»
+un pittogramma con una lente su un grafico a barre, dentro un cerchio da 70. Nel set «Illustrazioni, icone, brand»
+non c'è niente di simile (cercati `ricerca`, `lente`, `grafico`, `997`: il `997` del livello è
+`pilastri/997-innovazione`, che è una lampadina). Nelle schermate ricomposte è
+**`base/025a-search-m` a 32 in un cerchio da 72 su `colors/primary/95`**, col nome del nodo che lo dichiara.
+
+**Serve**: il pittogramma «nessun risultato» come main remoto, o la conferma che la lente basta.
