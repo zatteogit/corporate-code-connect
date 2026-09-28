@@ -3377,7 +3377,7 @@ Produzione» sotto). La section originale del mockup è nella page `.backup`.
 - **Uguale alla library**: header, intro `mod-intro-boxed` minimal (fondo su `body/background/default` e titolo
   centrato, come override), `comp-input-search` (value/focus) legato a `page/body-column/lg-8-offset-2` e con la lente
   come icona del bottone, pannello filtri (solo 06/07), `comp-card-simple-text` default per «Potrebbe interessarti», `comp-intestazione-fascia` centrata con la sola caption,
-  `comp-navigazione-pager` (fondo tolto, a tutta riga), `.atom-button` link sm per «Forse cercavi», footer.
+  paginazione composta come nel telaio «Comunicati - Produzione» della library (`nav > ul.pagination`: `.atom-button` sm, frecce `secondary`, pagina attiva `primary`, le altre `tertiary`, tondi da 38, gap 8, padding 32/16), `.atom-button` link sm per «Forse cercavi», footer.
 - **Componenti locali** (page «Componenti locali», section appuntata a `Responsive=xl`; si decide dopo se portarli in
   library): `.atom-search-suggestion` (heading · default · active, proprietà `label`), `comp-search-suggestions`
   (tendina con slot `items`, 50 di padding in cima = altezza del campo, `card-shadow`) e `comp-search-result`.
@@ -3393,7 +3393,7 @@ Produzione» sotto). La section originale del mockup è nella page `.backup`.
   attaccato al suo titolo e si posiziona per istanza. La x è misurata sul testo che precede la parola: se il titolo
   cambia, va ricalcolata.
 - **Il resto resta alle misure di produzione** (decisione dell'utente, 28/09): intro, campo di ricerca (testo 20),
-  pannello filtri, paginatore (senza «prima»/«ultima»), card di «Potrebbe interessarti».
+  pannello filtri, card di «Potrebbe interessarti».
 - **Divergenze che restano**: nell'header «Chiudi» l'icona sta a sinistra dell'etichetta (servirebbe una variante
   «ricerca aperta» di `mod-header`); l'intestazione della tendina non è in corsivo (manca uno stile pubblicato Semi
   Bold Italic 16); la × del campo è un'icona `ABSOLUTE` nel wrapper, perché `comp-input-search` non ha il bottone per
