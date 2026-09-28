@@ -3402,3 +3402,10 @@ Produzione» sotto). La section originale del mockup è nella page `.backup`.
   `colors/neutral/100`, `colors/primary/20`…). Si è lavorato con quelle pubblicate (`body/background/default`,
   `base-text/*`, `mod-modal/backdrop`). `.atom-button` è privato: un'istanza nuova si fa dal main di un bottone
   annidato (`getMainComponentAsync()`), non con `importComponentByKeyAsync`.
+- **08 «Media — Poste e TIM»** (dal telaio messo dall'utente in `.backup`): clone del 06 con ricerca «TIM», filtri
+  Media / Articolo stampa (valore della select troncato su una riga, come fa il browser), conteggio tutto in
+  grassetto, cinque `comp-search-result` con data + testata, senza abstract e col solo «Scarica», etichette
+  «Media · Tipologia: Articolo stampa · Area sito: Media» (solo la prima in grassetto, come nel mockup), footer con la
+  sola fascia del logo (colonne info e social spenti per istanza) e il solo badge Top Employer.
+- ⚠ **L'evidenziazione si misura sul testo con la parola dentro**: la larghezza di un TEXT a misura automatica non
+  conta lo spazio finale, quindi `x = larghezza(prima + parola) − larghezza(parola)`, non `larghezza(prima)`.
