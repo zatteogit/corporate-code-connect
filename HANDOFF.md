@@ -3720,3 +3720,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Sera: default dell'icona di `.atom-button` spento con le istanze fermate; la riparazione dei 406 bottoni annidati che l'avevano persa è verificata in REST sul file intero (0 persi su 5.312). `x/atom-more` tertiary. `text-block-element` reso privato invece che tolto (~150 istanze nelle intro): Code Connect a zero scoperti pubblici (4.415-4.417).
 - Code Connect ripubblicato (4.419): schede rigenerate, collaudo pulito, render vero verificato su bottone con e senza icona e su `x/atom-more`.
 - Pillola delle anatomie rinominata in «ANATOMY» sulle 92 coppie e nel motore (4.420).
+- Commento sulla rail dei filtri: la variante che deborda ora deborda davvero (4 pillole anno in più nello slot della main, 4.421).
