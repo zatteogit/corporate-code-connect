@@ -3376,18 +3376,28 @@ Produzione» sotto). La section originale del mockup è nella page `.backup`.
 
 - **Uguale alla library**: header, intro `mod-intro-boxed` minimal (fondo su `body/background/default` e titolo
   centrato, come override), `comp-input-search` (value/focus) legato a `page/body-column/lg-8-offset-2` e con la lente
-  come icona del bottone, pannello filtri (solo 06/07), `comp-card-simple-text` none/none/horizontal per i risultati e
-  default per «Potrebbe interessarti», `comp-intestazione-fascia` centrata con la sola caption,
+  come icona del bottone, pannello filtri (solo 06/07), `comp-card-simple-text` default per «Potrebbe interessarti», `comp-intestazione-fascia` centrata con la sola caption,
   `comp-navigazione-pager` (fondo tolto, a tutta riga), `.atom-button` link sm per «Forse cercavi», footer.
-- **Componenti locali** (page «Componenti locali», da decidere se portarli in library): `.atom-search-suggestion`
-  (heading · default · active, proprietà `label`) e `comp-search-suggestions` (tendina con slot `items`, 50 di padding
-  in cima = altezza del campo, `card-shadow`). Né il kit v1.2.2 né la library hanno la tendina dei suggerimenti.
-- **Divergenze dal mockup, dovute alla library**: le pillole «Calendario Finanziario · Tipologia · Area sito» stanno
-  nella riga meta accanto alla data (la card non ha una riga di dettagli sotto l'abstract); l'evidenziazione gialla
-  della parola cercata nei titoli non c'è (Figma non ha lo sfondo sul testo); nell'header «Chiudi» l'icona sta a
-  sinistra dell'etichetta; l'intestazione della tendina non è in corsivo (non c'è uno stile pubblicato Semi Bold
-  Italic 16); il paginatore non ha «prima»/«ultima»; la × del campo è un'icona `ABSOLUTE` nel wrapper, perché
-  `comp-input-search` non ha il bottone per svuotare; il pittogramma dello stato vuoto (SEGNALAZIONI-LIBRARY §2).
+- **Componenti locali** (page «Componenti locali», section appuntata a `Responsive=xl`; si decide dopo se portarli in
+  library): `.atom-search-suggestion` (heading · default · active, proprietà `label`), `comp-search-suggestions`
+  (tendina con slot `items`, 50 di padding in cima = altezza del campo, `card-shadow`) e `comp-search-result`.
+  Né il kit v1.2.2 né la library hanno la tendina dei suggerimenti.
+- **`comp-search-result`**: la voce di risultato del mockup. Stessa anatomia e stessi token di
+  `comp-card-simple-text` none/none (padding `comp-card/default/card-spacer`, gap 16, `heading/heading-4`,
+  `body/body-default`, colori `comp-card/text/*`), ma con le etichette (categoria · Tipologia · Area sito) **sotto
+  l'abstract**, come chiede il mockup: la card della library le tiene nella riga della data. Titolo ed etichette
+  sono slot. I prefissi «Tipologia:» e «Area sito:» sono in `body/body-small` (regolare) e la prima etichetta non ha
+  il pallino, come nel mockup.
+- **Evidenziazione della parola cercata**: Figma non ha lo sfondo sul testo, quindi è un rettangolo `ABSOLUTE`
+  (`atom-button/surface/accent`, alto una riga di `heading-4`) dentro lo slot del titolo, dietro al TEXT: resta
+  attaccato al suo titolo e si posiziona per istanza. La x è misurata sul testo che precede la parola: se il titolo
+  cambia, va ricalcolata.
+- **Il resto resta alle misure di produzione** (decisione dell'utente, 28/09): intro, campo di ricerca (testo 20),
+  pannello filtri, paginatore (senza «prima»/«ultima»), card di «Potrebbe interessarti».
+- **Divergenze che restano**: nell'header «Chiudi» l'icona sta a sinistra dell'etichetta (servirebbe una variante
+  «ricerca aperta» di `mod-header`); l'intestazione della tendina non è in corsivo (manca uno stile pubblicato Semi
+  Bold Italic 16); la × del campo è un'icona `ABSOLUTE` nel wrapper, perché `comp-input-search` non ha il bottone per
+  svuotare; il pittogramma dello stato vuoto (SEGNALAZIONI-LIBRARY §2).
 - ⚠ **Variabili non pubblicate**: dal file consumatore si vedono solo 29 variabili di `Semantic` (niente
   `colors/neutral/100`, `colors/primary/20`…). Si è lavorato con quelle pubblicate (`body/background/default`,
   `base-text/*`, `mod-modal/backdrop`). `.atom-button` è privato: un'istanza nuova si fa dal main di un bottone
