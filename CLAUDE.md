@@ -30,8 +30,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultima voce (28/09: anatomie per componente, CODA 4.412). Aperto: il default con icona
-  della main `.atom-button` (4.408); restano i residui nominati (4.57, 4.295, tabella a 575) e i thread da risolvere a mano.
+- Prossimo passo: `HANDOFF.md`, ultima voce (28/09: anatomie per componente, CODA 4.412). Restano i residui nominati (4.57, 4.295, tabella a 575) e i thread da risolvere a mano.
 - **I commenti dell'utente arrivano mentre si lavora** (28/09: «ogni tanto ti metto commenti, quindi ogni tanto fai check»):
   `python3 tools/gate/commenti.py --aperti` a ogni passaggio di un lavoro lungo, non solo all'inizio.
 
@@ -1594,9 +1593,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   andati a capo alla larghezza nuova, e le misure dell'anatomia della tabella sono uscite 54 più in basso (due righe). Il rastrello
   sui testi annidati non si può fare lì (riscrivere un testo rigenera il sottoalbero e lo script cade): quel che dipende dalla
   geometria si legge **in una chiamata separata** (`tools/figma/anatomie/misure.js`).
+- **⚠ `getInstancesAsync` non è un censimento su questo file**: con Pages non caricata ha dato ~1.000 istanze di `.atom-button`
+  su ~3.300, e due chiamate di fila numeri diversi (1.213 e 499). Prima di cambiare il default di una proprietà si censisce in
+  **REST** (section per section, anche `&version=`), e il riferimento per riparare è una versione della cronologia
+  (`/files/:key/versions`). ⚠ E un valore scritto sul bottone **dentro una main** non arriva alle copie annidate nelle istanze
+  di quella main dopo un cambio di default: 405 bottoni annidati hanno perso l'icona (28/09, CODA 4.415). Dopo ogni cambio di
+  default si confrontano in REST le due versioni, per id.
 - **In primary e secondary l'icona non è obbligatoria e si mette solo se serve davvero** (decisione dell'utente, 28/09): la
   freccia che ripete «vai avanti» è sbagliata. Negli esempi e nelle composizioni nuove i bottoni con etichetta vanno senza icona
-  salvo motivo. Il default della main `.atom-button` è ancora con icona: da decidere col censimento delle istanze (CODA 4.408).
+  salvo motivo. Dal 28/09 il default della main `.atom-button` è **senza** icona; le istanze che l'avevano la portano esplicita (CODA 4.415).
 
 ## Fatti misurati (non ri-derivare)
 
