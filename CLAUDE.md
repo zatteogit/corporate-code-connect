@@ -1498,6 +1498,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   censimento che cerca `width` dice che non c'è niente.
 - **Un'istanza messa in un frame accetta `minWidth` e `maxWidth` propri** (17 accordion e campi il 26/09); a rifiutarli
   (`cannot be overridden in an instance: min-size`) è un **figlio** di istanza. Per un figlio si cambia la main.
+- **⚠ Un `minWidth` più grande del `maxWidth` legato stacca il legame**: Figma porta il `maxWidth` al valore del `minWidth`
+  e toglie il binding, sulla main **e su tutte le istanze** (le 74 del `comp-footer-bottom` lg sono scese da 1024 a 992,
+  28/09). Prima di scrivere un pavimento si legge il tetto risolto **sulla main** (che è al modo xs); se il pavimento lo
+  supera, non si scrive.
 - **Un nodo `ABSOLUTE` non va a `FILL`** (`FILL cannot be set on absolute`): una larghezza fluida con margini fissi, come
   il `calc(100% − 1rem)` della `.rack-wrap`, si fa coi vincoli `STRETCH`. ⚠ E togliere il legame prima di una scrittura
   che poi fallisce lascia il nodo al valore risolto in quel momento (9999 se il tetto era appena passato a 9999).
