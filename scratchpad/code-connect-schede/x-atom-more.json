@@ -24,14 +24,14 @@
    {
     "name": ".atom-button",
     "type": "INSTANCE",
-    "main": ".atom-button / type=link, size=sm, state=default, icon-only=false",
+    "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=false",
     "props": {
      "has-trailing-icon": false,
-     "icon-type": "12918:125943",
-     "show-label": true,
      "label": "Mostra altro",
+     "show-label": true,
+     "icon-type": "12918:125943",
      "has-leading-icon": true,
-     "type": "link",
+     "type": "tertiary",
      "size": "sm",
      "state": "default",
      "icon-only": "false"

@@ -78,7 +78,7 @@
         "main": ".atom-button / type=primary, size=default, state=default, icon-only=true",
         "props": {
          "has-trailing-icon": false,
-         "has-leading-icon": true,
+         "has-leading-icon": false,
          "label": "Button label",
          "show-label": false,
          "icon-type": "12918:123343",

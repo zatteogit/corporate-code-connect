@@ -7,7 +7,7 @@
  "componentPropertyDefinitions": {
   "has-leading-icon#2826:0": {
    "type": "BOOLEAN",
-   "defaultValue": true
+   "defaultValue": false
   },
   "show-label#2826:34": {
    "type": "BOOLEAN",
@@ -140,6 +140,7 @@
     "name": "base/001b-arrow-forward-m",
     "type": "INSTANCE",
     "main": "base/001b-arrow-forward-m",
+    "hidden": true,
     "refs": {
      "visible": "has-leading-icon",
      "mainComponent": "icon-type"

@@ -57,7 +57,7 @@
            "label": "Button label",
            "has-trailing-icon": false,
            "show-label": true,
-           "has-leading-icon": true,
+           "has-leading-icon": false,
            "icon-type": "12918:125961",
            "type": "secondary",
            "size": "sm",
@@ -140,7 +140,7 @@
           "main": ".atom-button / type=secondary, size=sm, state=default, icon-only=true",
           "props": {
            "show-label": true,
-           "has-leading-icon": true,
+           "has-leading-icon": false,
            "label": "Button label",
            "has-trailing-icon": false,
            "icon-type": "12918:123343",
