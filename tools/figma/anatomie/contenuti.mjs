@@ -54,7 +54,7 @@ export const SEZIONI = {
         { title: 'Autore', path: ['figcaption.blockquote-footer'], text: '`cite` nel piè della citazione, in `author`. Il trattino del `::before` il kit lo azzera dentro una `figure`.' },
         { title: 'Virgolette', path: ['icon-blockquote.svg'], text: 'L\'SVG `icon-blockquote` del kit, sfondo del blocco: non è un\'icona del set.' },
       ] },
-    'text-block-element': {
+    '.text-block-element': {
       desc: 'Paragrafi di prosa con un bottone facoltativo, nelle cinque forme che il kit dà al `p` di una `.content`.',
       width: 720,
       parts: [

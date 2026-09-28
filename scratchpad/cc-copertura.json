@@ -1,19 +1,12 @@
 {
- "quando": "2026-09-28T15:53:11",
+ "quando": "2026-09-28T16:28:27",
  "fileKey": "QWgXy1MfSjIrA8SHMT6Snk",
  "page_saltate": [
   "Pages"
  ],
  "vivi": 120,
  "citati": 64,
- "scoperti_pubblici": [
-  {
-   "id": "2572:3711",
-   "name": "text-block-element",
-   "type": "COMPONENT_SET",
-   "page": "Display"
-  }
- ],
+ "scoperti_pubblici": [],
  "scoperti_privati": [
   {
    "id": "18516:38",
@@ -26,6 +19,12 @@
    "name": ".proto-home-fold @414",
    "type": "COMPONENT",
    "page": "Menu"
+  },
+  {
+   "id": "2572:3711",
+   "name": ".text-block-element",
+   "type": "COMPONENT_SET",
+   "page": "Display"
   },
   {
    "id": "16449:129513",
