@@ -1,0 +1,351 @@
+{
+ "quando": "2026-09-28T17:08:25",
+ "fileKey": "QWgXy1MfSjIrA8SHMT6Snk",
+ "page_saltate": [
+  "Pages"
+ ],
+ "vivi": 120,
+ "citati": 64,
+ "scoperti_pubblici": [],
+ "scoperti_privati": [
+  {
+   "id": "18516:38",
+   "name": ".proto-home-fold @1368",
+   "type": "COMPONENT",
+   "page": "Menu"
+  },
+  {
+   "id": "18516:7908",
+   "name": ".proto-home-fold @414",
+   "type": "COMPONENT",
+   "page": "Menu"
+  },
+  {
+   "id": "2572:3711",
+   "name": ".text-block-element",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "16449:129513",
+   "name": ".atom-stock-pill",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "3858:158466",
+   "name": ".atom-PST-card",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "2886:13479",
+   "name": ".atom-PST-graph",
+   "type": "COMPONENT",
+   "page": "Display"
+  },
+  {
+   "id": "17753:2121",
+   "name": ".icon-inline/000-bar-chart-m",
+   "type": "COMPONENT",
+   "page": "Display"
+  },
+  {
+   "id": "3919:129678",
+   "name": ".atom-card-overlay",
+   "type": "COMPONENT",
+   "page": "Display"
+  },
+  {
+   "id": "4337:11181",
+   "name": ".atom-cardset-bg",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "4838:155015",
+   "name": ".atom-v-steps-indicator",
+   "type": "COMPONENT",
+   "page": "Display"
+  },
+  {
+   "id": "6214:71284",
+   "name": ".atom-v-steps-squircle",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "18456:6036",
+   "name": ".atom-visual-multiple-element",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "4347:179983",
+   "name": ".atom-intro-boxed-element",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "4345:178879",
+   "name": ".atom-intro-photo-element",
+   "type": "COMPONENT_SET",
+   "page": "Display"
+  },
+  {
+   "id": "7527:10634",
+   "name": ".atom-selection-element",
+   "type": "COMPONENT_SET",
+   "page": "Input"
+  },
+  {
+   "id": "7530:11469",
+   "name": ".atom-input-feedback-icon",
+   "type": "COMPONENT_SET",
+   "page": "Input"
+  },
+  {
+   "id": "4297:55302",
+   "name": ".atom-nav-v-element",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "17404:2078",
+   "name": ".atom-contextual-object",
+   "type": "COMPONENT",
+   "page": "Navigation"
+  },
+  {
+   "id": "3925:199285",
+   "name": ".atom-nav-v-heading",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "3189:28736",
+   "name": ".atom-nav-v-li",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "7263:139796",
+   "name": ".atom-nav-menu-heading",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4292:36174",
+   "name": ".atom-contextual-share",
+   "type": "COMPONENT",
+   "page": "Navigation"
+  },
+  {
+   "id": "17399:24258",
+   "name": ".atom-contextual-menu-item",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "17431:24141",
+   "name": ".atom-nav-tabs",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "17753:2122",
+   "name": ".atom-list-toggle",
+   "type": "COMPONENT",
+   "page": "Navigation"
+  },
+  {
+   "id": "2886:16902",
+   "name": ".atom-intestazione-tab-item",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4341:10252",
+   "name": ".atom-card-carousel-controls",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4406:9225",
+   "name": ".atom-dot",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4447:84196",
+   "name": ".atom-rail-controls",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4362:185676",
+   "name": ".atom-autoplay-control",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4362:185644",
+   "name": ".atom-dots",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4369:196751",
+   "name": ".atom-16_9img-placeholder",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "4369:196752",
+   "name": ".atom-video-placeholder",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "16826:44711",
+   "name": ".atom-4_3img-placeholder",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "4892:172644",
+   "name": ".atom-1_1img-placeholder",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "5705:121409",
+   "name": ".atom-4_5img-placeholder",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "5705:121368",
+   "name": ".atom-2_3img-placeholder",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "9230:9317",
+   "name": ".atom-1_1ico-placeholder",
+   "type": "COMPONENT_SET",
+   "page": "Image assets"
+  },
+  {
+   "id": "17844:2152",
+   "name": ".illustrazione/pilastri-sostenibilita",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "2261:11435",
+   "name": ".utility-safari-navigation-bar-iphone",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18571:72",
+   "name": ".utility-safari-toolbar-bottom-iphone",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  },
+  {
+   "id": "2261:11434",
+   "name": ".utility-safari-navigation-bar-ipad",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "2572:3850",
+   "name": ".icon-inline/quote",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "4337:7096",
+   "name": ".icon-inline/price-sensitive",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18611:1340",
+   "name": ".doc/sheet-header",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18611:1347",
+   "name": ".doc/section-heading",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18611:1351",
+   "name": ".doc/text-block",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18611:1377",
+   "name": ".doc/example-plate",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18611:1394",
+   "name": ".doc/do-card",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18611:1411",
+   "name": ".doc/dont-card",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18611:1425",
+   "name": ".doc/callout",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18767:185",
+   "name": ".doc/anatomy-callout",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  },
+  {
+   "id": "18767:196",
+   "name": ".doc/anatomy-measure",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  },
+  {
+   "id": "18767:227",
+   "name": ".doc/anatomy-prop",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  },
+  {
+   "id": "18819:251",
+   "name": ".doc/anatomy-value",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  }
+ ],
+ "in_archivio": [
+  {
+   "id": "4166:34517",
+   "name": ".atom-intro-abstract",
+   "type": "COMPONENT",
+   "page": ".Backup"
+  }
+ ],
+ "orfani": []
+}

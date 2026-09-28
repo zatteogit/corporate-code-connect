@@ -1,0 +1,163 @@
+── xs
+comunicati @414                    w 414→360  ΔFigma    +36.0  Δkit    +45.5  resto    -9.5  sbordi 9  bloccati 37
+        29 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         7 FIXED                                              es. .atom-main-menu-item 147; CTA 24; base/007a-expand-more-m 24
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+      sborda: ul — gap 8, pb-3 (16) di 130.0
+      sborda: label.btn.btn-secondary.btn-sm di 53.0
+      sborda: label di 39.0
+      sborda: Label di 39.0
+foglia-comunicati @414             w 414→360  ΔFigma   +379.0  Δkit   +394.7  resto   -15.7  sbordi 29  bloccati 22
+        15 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         5 FIXED                                              es. .atom-main-menu-item 147; i due btn-link, a destra 351; separator 48
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 page/figure-table/width                            es. mod-tabella 445
+      sborda: i due btn-link, a destra di 3.0
+      sborda: mod-tabella di 109.2
+      sborda: table di 109.2
+      sborda: row di 109.2
+foglia-customerexp @414            w 414→360  ΔFigma   +699.8  Δkit   +682.9  resto   +16.9  sbordi 46  bloccati 63
+        15 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+        10 FIXED                                              es. .atom-main-menu-item 147; separator 53; separator 53
+         7 page/figure-table-cda/col-1                        es. .atom-table-cell 141; .atom-table-cell 141; .atom-table-cell 141
+         7 page/figure-table-cda/col-2                        es. .atom-table-cell 156; .atom-table-cell 156; .atom-table-cell 156
+         7 page/figure-table-cda/col-3                        es. .atom-table-cell 75; .atom-table-cell 75; .atom-table-cell 75
+         7 page/figure-table-cda/col-4                        es. .atom-table-cell 74; .atom-table-cell 74; .atom-table-cell 74
+      sborda: .atom-table-cell di 34.2
+      sborda: title di 23.2
+      sborda: .atom-table-cell di 106.7
+      sborda: title di 95.7
+foglia-educazione-finanziaria @414 w 414→360  ΔFigma   +352.4  Δkit   +282.7  resto   +69.8  sbordi 1  bloccati 56
+        46 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         9 FIXED                                              es. .atom-main-menu-item 147; CTA 24; separator 53
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+      sborda: x/atom-cardset-bg di 12.0
+foglia-educazione-finanziaria @414 — menu aperto w 414→360  ΔFigma   +352.4  Δkit   +282.7  resto   +69.8  sbordi 1  bloccati 56
+        46 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         9 FIXED                                              es. .atom-main-menu-item 147; CTA 24; separator 53
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+      sborda: x/atom-cardset-bg di 12.0
+foglia-manager @414                w 414→360  ΔFigma   +127.0  Δkit   +142.9  resto   -15.9  sbordi 0  bloccati 14
+        12 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         1 FIXED                                              es. .atom-main-menu-item 147
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+index @414                         w 414→360  ΔFigma   +101.8  Δkit    +87.7  resto   +14.1  sbordi 19  bloccati 60
+        49 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+        10 FIXED                                              es. .atom-main-menu-item 147; CTA 24; separator 48
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+      sborda: .atom-button di 27.8
+      sborda: label di 13.8
+      sborda: Label di 13.8
+      sborda: .atom-button di 109.5
+menu @414                          w 414→360  ΔFigma     +0.0  Δkit   +142.9  resto  -142.9  sbordi 0  bloccati 17
+        14 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         2 FIXED                                              es. .atom-main-menu-item 147; cta-wrap 166
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+sub-investitori @414               w 414→360  ΔFigma   +234.6  Δkit   +192.8  resto   +41.8  sbordi 3  bloccati 55
+        44 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         8 FIXED                                              es. .atom-main-menu-item 147; separator 48; img 64
+         2 FILL                                               es. col 112; col 112
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+      sborda: x/atom-cardset-bg di 12.0
+      sborda: x/atom-cardset-bg di 12.0
+      sborda: x/atom-cardset-bg di 12.0
+sub-sostenibilita @414             w 414→360  ΔFigma   +125.0  Δkit   +140.5  resto   -15.5  sbordi 2  bloccati 31
+        21 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         9 FIXED                                              es. .atom-main-menu-item 147; separator 48; .atom-1_1ico-placeholder 24
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+      sborda: x/atom-cardset-bg di 12.0
+      sborda: x/atom-cardset-bg di 12.0
+── sm
+comunicati @744                    w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @744             w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-customerexp @744            w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 18  bloccati 18
+      sborda: .atom-table-cell di 83.5
+      sborda: title di 70.5
+      sborda: .atom-table-cell di 83.5
+      sborda: cell-content di 70.5
+foglia-educazione-finanziaria @744 w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+      cede: container 540→480 [BS/container/max-width]
+foglia-educazione-finanziaria @744 — menu aperto w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+      cede: container 540→480 [BS/container/max-width]
+foglia-manager @744                w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @744                         w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 6  bloccati 21
+      cede: Text 648→480 [FILL]
+      cede: Text 648→480 [FILL]
+      sborda: .atom-button di 40.3
+      sborda: label di 26.3
+      sborda: Label di 26.3
+      sborda: .atom-nav-tabs di 257.0
+menu @744                          w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @744               w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+sub-sostenibilita @744             w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 11
+── md
+comunicati @834                    w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @834             w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-customerexp @834            w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 18
+      sborda: picture di 66.0
+foglia-educazione-finanziaria @834 w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+      cede: container 720→672 [BS/container/max-width]
+foglia-educazione-finanziaria @834 — menu aperto w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+      cede: container 720→672 [BS/container/max-width]
+foglia-manager @834                w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @834                         w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 3  bloccati 21
+      cede: col 417→384 [FILL]
+      cede: col 417→384 [FILL]
+      sborda: .atom-nav-tabs di 190.0
+      sborda: .atom-intestazione-tab-item di 190.0
+      sborda: label di 190.0
+menu @834                          w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @834               w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+sub-sostenibilita @834             w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 11
+── lg
+comunicati @1024                   w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @1024            w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-customerexp @1024           w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 2  bloccati 18
+      sborda: img di 268.0
+      sborda: picture di 32.0
+foglia-educazione-finanziaria @1024 w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+      cede: container 928→896 [BS/container/max-width]
+foglia-manager @1024               w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @1024                        w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 21
+      cede: col 512→496 [FILL]
+      cede: col 512→496 [FILL]
+menu @1024                         w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @1024              w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 13
+      sborda: img di 268.0
+sub-sostenibilita @1024            w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 11
+      sborda: img di 268.0
+── xl
+comunicati @1368                   w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @1368            w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-customerexp @1368           w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 2  bloccati 18
+      sborda: img di 134.0
+      sborda: picture di 168.0
+foglia-educazione-finanziaria @1368 w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+      cede: container 1140→1104 [BS/container/max-width]
+foglia-manager @1368               w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @1368                        w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 21
+      cede: col 684→600 [FILL]
+      cede: col 684→600 [FILL]
+menu @1368                         w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @1368              w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 13
+      sborda: img di 134.0
+sub-sostenibilita @1368            w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 11
+      sborda: img di 134.0
+── xxl
+comunicati @1512                   w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @1512            w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-customerexp @1512           w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 3  bloccati 18
+      sborda: img di 4.0
+      sborda: picture di 112.0
+      sborda: .box-rack di 120.0
+foglia-educazione-finanziaria @1512 w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+      cede: container 1320→1304 [BS/container/max-width]
+foglia-manager @1512               w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @1512                        w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 21
+      cede: col 756→700 [FILL]
+      cede: col 756→700 [FILL]
+menu @1512                         w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @1512              w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 13
+      sborda: img di 4.0
+sub-sostenibilita @1512            w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 11
+      sborda: img di 4.0

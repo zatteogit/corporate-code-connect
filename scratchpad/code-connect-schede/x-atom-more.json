@@ -1,0 +1,42 @@
+{
+ "generata": "2026-09-28",
+ "figmaName": "x/atom-more",
+ "nodeId": "4452:84971",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4452-84971",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "style": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "style=default"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "style=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": ".atom-button",
+    "type": "INSTANCE",
+    "main": ".atom-button / type=tertiary, size=sm, state=default, icon-only=false",
+    "props": {
+     "has-trailing-icon": false,
+     "label": "Mostra altro",
+     "show-label": true,
+     "icon-type": "12918:125943",
+     "has-leading-icon": true,
+     "type": "tertiary",
+     "size": "sm",
+     "state": "default",
+     "icon-only": "false"
+    }
+   }
+  ]
+ }
+}

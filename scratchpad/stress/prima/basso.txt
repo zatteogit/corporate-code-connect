@@ -1,0 +1,319 @@
+── xs
+comunicati @414                    w 414→575  ΔFigma    -64.0  Δkit   -242.8  resto  +178.8  sbordi 7  bloccati 18
+        10 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         4 page/row-content-width                             es. row.mb-5 351; row.mb-2 351; row.g-4 — tre col-md-4 351
+         3 FIXED                                              es. .atom-main-menu-item 147; webranking-badge@2x (dal kit 199; top-employer-badge@2x 1 136
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+foglia-comunicati @414             w 414→575  ΔFigma    -64.0  Δkit  -1079.6  resto +1015.6  sbordi 28  bloccati 18
+        11 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         4 FIXED                                              es. .atom-main-menu-item 147; separator 48; webranking-badge@2x (dal kit 199
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 page/row-content-width                             es. row 351
+         1 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 351
+foglia-customerexp @414            w 414→575  ΔFigma     -3.5  Δkit  -1209.0  resto +1205.5  sbordi 44  bloccati 30
+        13 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         6 FIXED                                              es. .atom-main-menu-item 147; .module-wrap > .module-headi 351; .box-rack 168
+         6 page/row-content-width                             es. row g-4 351; row 351; row.g-4 > col-12 351
+         2 ?                                                  es. .module-wrap::before 423; picture 414
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 page/body-column/lg-8-offset-2                     es. col-12 col-lg-8 offset-lg-2 351
+foglia-educazione-finanziaria @414 w 414→575  ΔFigma    -40.0  Δkit   +136.6  resto  -176.6  sbordi 1  bloccati 19
+        11 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         4 FIXED                                              es. .atom-main-menu-item 147; separator 48; webranking-badge@2x (dal kit 199
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 page/row-content-width                             es. row.gx-lg-6 351
+         1 mod-visual/minimal/text-width                      es. col 255
+         1 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 351
+foglia-educazione-finanziaria @414 — menu aperto w 414→575  ΔFigma   +392.0  Δkit   +136.6  resto  +255.4  sbordi 1  bloccati 0
+foglia-manager @414                w 414→575  ΔFigma    +22.5  Δkit   -277.4  resto  +299.9  sbordi 0  bloccati 13
+        10 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         1 FIXED                                              es. .atom-main-menu-item 147
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 351
+index @414                         w 414→575  ΔFigma   -136.0  Δkit   -101.3  resto   -34.7  sbordi 11  bloccati 46
+        30 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         7 FIXED                                              es. .atom-main-menu-item 147; separator 48; separator 48
+         2 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-portrait 351; comp-card-simple-text 351
+         2 FILL                                               es. col 360; col 360
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 mod-cardset/carousel/slide-width/track-inset/1-2-3-4 es. comp-card-icon 351
+menu @414                          w 414→575  ΔFigma     +0.0  Δkit   -277.4  resto  +277.4  sbordi 0  bloccati 14
+        10 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         1 FIXED                                              es. .atom-main-menu-item 147
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 351
+         1 mod-drilldown-menu/strip-width                     es. .drilldown-menu 375
+sub-investitori @414               w 414→575  ΔFigma     -3.5  Δkit    +34.6  resto   -38.0  sbordi 3  bloccati 31
+        19 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         6 FIXED                                              es. .atom-main-menu-item 147; separator 48; separator 48
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+         1 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 351
+         1 page/row-content-width                             es. row.g-4 > col-12 351
+         1 mod-cardset/carousel/slide-width/track-full/1-2-2-2 es. mod-swiper-slide-grid 351
+sub-sostenibilita @414             w 414→575  ΔFigma     -3.5  Δkit   -208.4  resto  +205.0  sbordi 2  bloccati 26
+        16 HUG                                                es. sites-menu 123; .atom-top-menu-action 105; .atom-main-menu-item 32
+         5 FIXED                                              es. .atom-main-menu-item 147; separator 48; separator 48
+         2 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 351; comp-card-icon 351
+         2 page/row-content-width                             es. row 351; row g-4 351
+         1 comp-header/main/logo-width                        es. Poste Italiane 150
+── sm
+comunicati @744                    w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+         4 BS/container/max-width                             es. container 540; container 540; container 540
+         4 page/row-content-width                             es. row.mb-5 516; row.mb-2 516; row.g-4 — tre col-md-4 516
+         1 FILL                                               es. container 540
+foglia-comunicati @744             w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 11
+         4 BS/container/max-width                             es. container 540; container 540; container 540
+         2 FILL                                               es. row 540; row 540
+         2 HUG                                                es. wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row 516
+         1 FIXED                                              es. separator 48
+         1 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 516
+foglia-customerexp @744            w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 18  bloccati 21
+         6 page/row-content-width                             es. row g-4 516; row 516; row.g-4 > col-12 516
+         5 BS/container/max-width                             es. container 540; container 540; row 540
+         3 FIXED                                              es. .module-wrap > .module-headi 516; .box-rack 168; separator 48
+         3 HUG                                                es. wrap 80; .atom-rail-controls 84; row 165
+         2 ?                                                  es. .module-wrap::before 792; picture 744
+         1 page/body-column/lg-8-offset-2                     es. col-12 col-lg-8 offset-lg-2 516
+foglia-educazione-finanziaria @744 w 744→576  ΔFigma    +36.0  Δkit     +0.0  resto   +36.0  sbordi 0  bloccati 11
+         4 HUG                                                es. wrap 215; wrap 80; .atom-rail-controls 84
+         3 BS/container/max-width                             es. container 540; container 540; container 540
+         1 FILL                                               es. container 540
+         1 page/row-content-width                             es. row.gx-lg-6 516
+         1 FIXED                                              es. separator 48
+         1 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 516
+foglia-educazione-finanziaria @744 — menu aperto w 744→576  ΔFigma   +468.0  Δkit     +0.0  resto  +468.0  sbordi 0  bloccati 0
+foglia-manager @744                w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+         6 BS/container/max-width                             es. container 540; container 540; row 540
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 516
+index @744                         w 744→576  ΔFigma    +72.0  Δkit     +0.0  resto   +72.0  sbordi 18  bloccati 37
+        20 HUG                                                es. .atom-button 242; .atom-button 126; .atom-button 75
+         4 BS/container/max-width                             es. container 540; container 540; container 540
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         3 FILL                                               es. container 540; col 744; col 744
+         2 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-portrait 356; comp-card-simple-text 516
+         1 mod-cardset/carousel/slide-width/track-inset/1-2-3-4 es. comp-card-icon 378
+menu @744                          w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 21  bloccati 8
+         6 BS/container/max-width                             es. container 540; container 540; row 540
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 516
+         1 mod-drilldown-menu/strip-width                     es. .drilldown-menu 540
+sub-investitori @744               w 744→576  ΔFigma   +228.0  Δkit     +0.0  resto  +228.0  sbordi 0  bloccati 28
+        15 HUG                                                es. wrap 80; .atom-rail-controls 84; row 165
+         5 BS/container/max-width                             es. container 540; container 540; row 540
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         1 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 378
+         1 page/row-content-width                             es. row.g-4 > col-12 516
+         1 mod-cardset/carousel/slide-width/track-full/1-2-2-2 es. mod-swiper-slide-grid 516
+sub-sostenibilita @744             w 744→576  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 17
+         6 HUG                                                es. wrap 80; .atom-rail-controls 84; row 165
+         5 BS/container/max-width                             es. container 540; container 540; row 540
+         2 FIXED                                              es. separator 48; separator 48
+         2 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 378; comp-card-icon 378
+         2 page/row-content-width                             es. row 516; row g-4 516
+── md
+comunicati @834                    w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+         4 BS/container/max-width                             es. container 720; container 720; container 720
+         4 page/row-content-width                             es. row.mb-5 696; row.mb-2 696; row.g-4 — tre col-md-4 696
+         1 FILL                                               es. container 720
+foglia-comunicati @834             w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 12
+         4 BS/container/max-width                             es. container 720; container 720; container 720
+         2 FILL                                               es. row 720; row 720
+         2 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 336; comp-card-simple-text 336
+         2 HUG                                                es. wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row 696
+         1 FIXED                                              es. separator 48
+foglia-customerexp @834            w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 22
+         6 page/row-content-width                             es. row g-4 696; row 696; row.g-4 > col-12 696
+         5 BS/container/max-width                             es. container 720; container 720; row 720
+         3 FIXED                                              es. .module-wrap > .module-headi 276; .box-rack 168; separator 48
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         2 ?                                                  es. picture 834; .module-wrap::before 324
+         2 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-simple-reactive 336; comp-card-simple-reactive 336
+foglia-educazione-finanziaria @834 w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 12
+         3 BS/container/max-width                             es. container 720; container 720; container 720
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         2 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 336; comp-card-simple-reactive 336
+         1 FILL                                               es. container 720
+         1 page/row-content-width                             es. row.gx-lg-6 696
+         1 mod-visual/minimal/text-width                      es. col 516
+foglia-educazione-finanziaria @834 — menu aperto w 834→768  ΔFigma   +432.0  Δkit     +0.0  resto  +432.0  sbordi 0  bloccati 0
+foglia-manager @834                w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+         6 BS/container/max-width                             es. container 720; container 720; row 720
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 696
+index @834                         w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 8  bloccati 40
+        18 HUG                                                es. .atom-button 242; .atom-button 126; .atom-button 75
+         4 BS/container/max-width                             es. container 720; container 720; container 720
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         4 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-portrait 336; comp-card-portrait 336; comp-card-simple-text 336
+         3 FILL                                               es. container 720; col 417; col 417
+         2 mod-cardset/carousel/slide-width/track-inset/1-2-3-4 es. comp-card-icon 336; comp-card-icon 336
+menu @834                          w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+         6 BS/container/max-width                             es. container 720; container 720; row 720
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 696
+         1 mod-drilldown-menu/strip-width                     es. .drilldown-menu 480
+sub-investitori @834               w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 29
+        13 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 720; container 720; row 720
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         2 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 336; comp-card-icon 336
+         2 mod-cardset/carousel/slide-width/track-full/1-2-2-2 es. mod-swiper-slide-grid 336; mod-swiper-slide-grid 336
+         2 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 336; comp-card-simple-text 336
+sub-sostenibilita @834             w 834→768  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 19
+         6 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 720; container 720; row 720
+         4 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 336; comp-card-icon 336; comp-card-icon 336
+         2 FIXED                                              es. separator 48; separator 48
+         2 page/row-content-width                             es. row 696; row g-4 696
+── lg
+comunicati @1024                   w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+         5 BS/container/max-width                             es. container 960; container 960; container 960
+         4 page/row-content-width                             es. row.mb-5 936; row.mb-2 936; row.g-4 — tre col-md-4 936
+foglia-comunicati @1024            w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+         6 BS/container/max-width                             es. container 960; container 960; row 960
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 296; comp-card-simple-text 296; comp-card-simple-text 296
+         2 HUG                                                es. wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row 936
+         1 FIXED                                              es. separator 48
+foglia-customerexp @1024           w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 2  bloccati 23
+         6 page/row-content-width                             es. row g-4 936; row 936; row.g-4 > col-12 936
+         5 BS/container/max-width                             es. container 960; container 960; container 960
+         3 FIXED                                              es. .module-wrap > .module-headi 376; .box-rack 168; separator 48
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-simple-reactive 296; comp-card-simple-reactive 296; comp-card-simple-reactive 296
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         2 ?                                                  es. picture 1024; .module-wrap::before 424
+foglia-educazione-finanziaria @1024 w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+         4 BS/container/max-width                             es. container 960; container 960; container 960
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 296; comp-card-simple-reactive 296; comp-card-simple-reactive 296
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row.gx-lg-6 936
+         1 mod-visual/minimal/text-width                      es. col 517
+         1 FIXED                                              es. separator 48
+foglia-manager @1024               w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+         6 BS/container/max-width                             es. container 960; container 960; row 960
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 936
+index @1024                        w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 3  bloccati 44
+        18 HUG                                                es. .atom-button 242; .atom-button 126; .atom-button 75
+         6 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-portrait 296; comp-card-portrait 296; comp-card-portrait 296
+         5 BS/container/max-width                             es. container 960; container 960; container 960
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-4 es. comp-card-icon 296; comp-card-icon 296; comp-card-icon 296
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 296; comp-card-simple-reactive 296; comp-card-simple-reactive 296
+menu @1024                         w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+         6 BS/container/max-width                             es. container 960; container 960; row 960
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 936
+         1 mod-drilldown-menu/strip-width                     es. .drilldown-menu 960
+sub-investitori @1024              w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 31
+        13 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 960; container 960; container 960
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 296; comp-card-icon 296; comp-card-icon 296
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 296; comp-card-simple-text 296; comp-card-simple-text 296
+         2 mod-cardset/carousel/slide-width/track-full/1-2-2-2 es. mod-swiper-slide-grid 456; mod-swiper-slide-grid 456
+sub-sostenibilita @1024            w 1024→992  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 26
+        11 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 296; comp-card-icon 296; comp-card-icon 296
+         6 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 960; container 960; container 960
+         2 FIXED                                              es. separator 48; separator 48
+         2 page/row-content-width                             es. row 936; row g-4 936
+── xl
+comunicati @1368                   w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+         5 BS/container/max-width                             es. container 1140; container 1140; container 1140
+         4 page/row-content-width                             es. row.mb-5 1116; row.mb-2 1116; row.g-4 — tre col-md-4 1116
+foglia-comunicati @1368            w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+         6 BS/container/max-width                             es. container 1140; container 1140; row 1140
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 356; comp-card-simple-text 356; comp-card-simple-text 356
+         2 HUG                                                es. wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row 1116
+         1 FIXED                                              es. separator 48
+foglia-customerexp @1368           w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 2  bloccati 23
+         6 page/row-content-width                             es. row g-4 1116; row 1116; row.g-4 > col-12 1116
+         5 BS/container/max-width                             es. container 1140; container 1140; container 1140
+         3 FIXED                                              es. .module-wrap > .module-headi 451; .box-rack 168; separator 48
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-simple-reactive 293; comp-card-simple-reactive 293; comp-card-simple-reactive 293
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         2 ?                                                  es. picture 1368; .module-wrap::before 499
+foglia-educazione-finanziaria @1368 w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+         4 BS/container/max-width                             es. container 1140; container 1140; container 1140
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 356; comp-card-simple-reactive 356; comp-card-simple-reactive 356
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row.gx-lg-6 1116
+         1 mod-visual/minimal/text-width                      es. col 546
+         1 FIXED                                              es. separator 48
+foglia-manager @1368               w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+         6 BS/container/max-width                             es. container 1140; container 1140; row 1140
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 1116
+index @1368                        w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 5  bloccati 44
+        18 HUG                                                es. .atom-button 242; .atom-button 126; .atom-button 75
+         6 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-portrait 356; comp-card-portrait 356; comp-card-portrait 356
+         5 BS/container/max-width                             es. container 1140; container 1140; container 1140
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-4 es. comp-card-icon 293; comp-card-icon 293; comp-card-icon 293
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 356; comp-card-simple-reactive 356; comp-card-simple-reactive 356
+menu @1368                         w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 9  bloccati 8
+         6 BS/container/max-width                             es. container 1140; container 1140; row 1140
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 1116
+         1 mod-drilldown-menu/strip-width                     es. .drilldown-menu 1140
+sub-investitori @1368              w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 25
+         7 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 1140; container 1140; container 1140
+         3 FIXED                                              es. separator 48; separator 48; separator 48
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 293; comp-card-icon 293; comp-card-icon 293
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 356; comp-card-simple-text 356; comp-card-simple-text 356
+         2 mod-cardset/carousel/slide-width/track-full/1-2-2-2 es. mod-swiper-slide-grid 546; mod-swiper-slide-grid 546
+sub-sostenibilita @1368            w 1368→1200  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 26
+        11 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 293; comp-card-icon 293; comp-card-icon 293
+         6 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 1140; container 1140; container 1140
+         2 FIXED                                              es. separator 48; separator 48
+         2 page/row-content-width                             es. row 1116; row g-4 1116
+── xxl
+comunicati @1512                   w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+         5 BS/container/max-width                             es. container 1320; container 1320; container 1320
+         4 page/row-content-width                             es. row.mb-5 1296; row.mb-2 1296; row.g-4 — tre col-md-4 1296
+foglia-comunicati @1512            w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 14
+         6 BS/container/max-width                             es. container 1320; container 1320; row 1320
+         4 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 306; comp-card-simple-text 306; comp-card-simple-text 306
+         2 HUG                                                es. wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row 1296
+         1 FIXED                                              es. separator 48
+foglia-customerexp @1512           w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 3  bloccati 23
+         6 page/row-content-width                             es. row g-4 1296; row 1296; row.g-4 > col-12 1296
+         5 BS/container/max-width                             es. container 1320; container 1320; container 1320
+         3 FIXED                                              es. .module-wrap > .module-headi 416; .box-rack 168; separator 48
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-simple-reactive 343; comp-card-simple-reactive 343; comp-card-simple-reactive 343
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         2 ?                                                  es. picture 1512; .module-wrap::before 464
+foglia-educazione-finanziaria @1512 w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+         4 BS/container/max-width                             es. container 1320; container 1320; container 1320
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 416; comp-card-simple-reactive 416; comp-card-simple-reactive 416
+         3 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         1 page/row-content-width                             es. row.gx-lg-6 1296
+         1 mod-visual/minimal/text-width                      es. col 636
+         1 FIXED                                              es. separator 48
+foglia-manager @1512               w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+         6 BS/container/max-width                             es. container 1320; container 1320; row 1320
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 1296
+index @1512                        w 1512→1400  ΔFigma    +36.0  Δkit     +0.0  resto   +36.0  sbordi 5  bloccati 45
+        16 HUG                                                es. .atom-button 242; .atom-button 126; .atom-button 75
+         8 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-portrait 306; comp-card-portrait 306; comp-card-portrait 306
+         5 BS/container/max-width                             es. container 1320; container 1320; container 1320
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         4 mod-cardset/carousel/slide-width/track-inset/1-2-3-4 es. comp-card-icon 251; comp-card-icon 251; comp-card-icon 251
+         3 mod-cardset/carousel/slide-width/track-full/1-2-3-3 es. comp-card-simple-reactive 416; comp-card-simple-reactive 416; comp-card-simple-reactive 416
+menu @1512                         w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 24  bloccati 8
+         6 BS/container/max-width                             es. container 1320; container 1320; row 1320
+         1 page/row-content-width                             es. row.flex-lg-row-reverse.gx-l 1296
+         1 mod-drilldown-menu/strip-width                     es. .drilldown-menu 1320
+sub-investitori @1512              w 1512→1400  ΔFigma   +156.0  Δkit     +0.0  resto  +156.0  sbordi 1  bloccati 32
+        13 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 1320; container 1320; container 1320
+         4 FIXED                                              es. separator 48; separator 48; separator 48
+         4 mod-cardset/carousel/slide-width/track-full/1-2-3-4 es. comp-card-simple-text 306; comp-card-simple-text 306; comp-card-simple-text 306
+         3 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 343; comp-card-icon 343; comp-card-icon 343
+         2 mod-cardset/carousel/slide-width/track-full/1-2-2-2 es. mod-swiper-slide-grid 636; mod-swiper-slide-grid 636
+sub-sostenibilita @1512            w 1512→1400  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 26
+        11 mod-cardset/carousel/slide-width/track-inset/1-2-3-3 es. comp-card-icon 343; comp-card-icon 343; comp-card-icon 343
+         6 HUG                                                es. row 165; wrap 80; .atom-rail-controls 84
+         5 BS/container/max-width                             es. container 1320; container 1320; container 1320
+         2 FIXED                                              es. separator 48; separator 48
+         2 page/row-content-width                             es. row 1296; row g-4 1296

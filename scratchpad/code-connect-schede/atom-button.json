@@ -1,5 +1,5 @@
 {
- "generata": "2026-09-25",
+ "generata": "2026-09-28",
  "figmaName": ".atom-button",
  "nodeId": "4408:11912",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4408-11912",
@@ -7,7 +7,7 @@
  "componentPropertyDefinitions": {
   "has-leading-icon#2826:0": {
    "type": "BOOLEAN",
-   "defaultValue": true
+   "defaultValue": false
   },
   "show-label#2826:34": {
    "type": "BOOLEAN",
@@ -140,6 +140,7 @@
     "name": "base/001b-arrow-forward-m",
     "type": "INSTANCE",
     "main": "base/001b-arrow-forward-m",
+    "hidden": true,
     "refs": {
      "visible": "has-leading-icon",
      "mainComponent": "icon-type"

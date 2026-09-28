@@ -1,5 +1,5 @@
 {
- "generata": "2026-09-25",
+ "generata": "2026-09-28",
  "figmaName": "comp-footer-bottom",
  "nodeId": "4292:50269",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4292-50269",
@@ -66,14 +66,20 @@
         },
         "children": [
          {
-          "name": "webranking-badge@2x (dal kit)",
-          "type": "RECTANGLE",
-          "children": []
-         },
-         {
-          "name": "top-employer-badge@2x 1",
-          "type": "RECTANGLE",
-          "children": []
+          "name": "partner-badges",
+          "type": "FRAME",
+          "children": [
+           {
+            "name": "webranking-badge@2x (dal kit)",
+            "type": "RECTANGLE",
+            "children": []
+           },
+           {
+            "name": "top-employer-badge@2x 1",
+            "type": "RECTANGLE",
+            "children": []
+           }
+          ]
          }
         ]
        },

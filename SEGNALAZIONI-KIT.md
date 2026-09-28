@@ -562,3 +562,16 @@ Misurato sul DOM (`tools/gate/tema_diff.mjs`, 25/09) mettendo `data-bs-theme=dar
 Il kit non usa form e tabelle in tema scuro in nessuna pagina, quindi la library li tratta come **senza** tema scuro
 (i loro token stanno in `Component`). Proposta: o regole `[data-bs-theme=dark]` complete per `.form-*` e `.table-wrap`,
 oppure fissare i colori chiari anche per le variabili di Bootstrap dentro quei blocchi.
+
+## La barra federata non ha un hover visibile
+
+**Dove**: `core.css:16658` (`.fedbar-object :hover`) e `:16722` (`.pi-targetarea :hover`). Tutte e due le regole hanno
+uno spazio prima di `:hover`, quindi valgono per i **discendenti** del link, non per il link. Il blu `#0047BB`
+arriva solo dove il testo è avvolto in uno `span`, come «Privati» nel kit. Le altre voci del kit («Business»,
+«Premium»…), «I nostri siti» e «English» della produzione hanno il testo come figlio diretto: al passaggio del mouse
+restano `#1A1C1E`. Misurato con un hover vero (`tools/gate/hover.mjs`, 26/09) sul kit (`index`) e su
+posteitaliane.it a 1024.
+
+In Figma l'hover della barra coincide col riposo (`comp-header/text/hover` e `…/icon/hover` = `colors/neutral/10`),
+perché è quello che rendono sia il kit sia il sito. Proposta: scrivere `.fedbar-object:hover` e
+`.pi-targetarea:hover` senza spazio. Se è quello che si vuole, la library torna al blu cambiando i due token.

@@ -61,8 +61,11 @@ const ATTESA = Number(arg('attesa', 4000))   // ms in piu' per il contenuto mont
 // e' `position: relative` prima di fidarsi.
 const SELETTORI = arg('selettori', '') ? arg('selettori', '').split(',').map(s => s.trim()).filter(Boolean) : []
 const STILI = arg('stili', '') ? arg('stili', '').split(',').map(s => s.trim()).filter(Boolean) : []
-const MAX = Number(arg('max', 6))
+const MAX = Number(arg('max', 50)) // un tetto basso taglia la coda in silenzio (CODA 4.53)
 const TESTO = Number(arg('testo', 160))   // caratteri di testo per riga del TSV
+// `--prima=<js>` gira nella pagina dopo il caricamento e prima della misura (poi 800 ms): per gli stati che
+// esistono solo dopo un'interazione, come un accordion aperto. Non manda niente al sito: tocca solo il DOM.
+const PRIMA = arg('prima', '')
 const ATTR = arg('attr', '') ? arg('attr', '').split(',').map(s => s.trim()).filter(Boolean) : []   // attributi del DOM (src, currentSrc, data-pi-overlay…)
 mkdirSync(OUT, { recursive: true })
 
@@ -122,6 +125,10 @@ try {
         })
         if (/NON/.test(fermato)) throw new Error('carosello non sulla slide 0 (' + fermato + ')')
         await pg.addStyleTag({ content: '*,*::before,*::after{animation:none!important;transition:none!important}' })
+        if (PRIMA) {
+          await pg.evaluate(codice => { (0, eval)(codice) }, PRIMA)
+          await pg.waitForTimeout(800)
+        }
         await pg.waitForTimeout(400)
 
         const misure = await pg.evaluate(() => {
@@ -152,8 +159,10 @@ try {
             for (const s of sel) {
               const m = /^(.*?)::(before|after)$/.exec(s)
               const base = m ? m[1] : s
-              const nodi = [...document.querySelectorAll(base)].slice(0, max)
+              const tutti = [...document.querySelectorAll(base)]
+              const nodi = tutti.slice(0, max)
               if (!nodi.length) { out.push({ sel: s, i: '', vuoto: true }); continue }
+              if (tutti.length > max) out.push({ sel: s, i: '', taglio: `${tutti.length} elementi, misurati ${max}` })
               nodi.forEach((n, i) => {
                 const cs = getComputedStyle(n, m ? '::' + m[2] : null)
                 const box = n.getBoundingClientRect()
@@ -175,7 +184,10 @@ try {
             }
             return out
           }, { sel: SELETTORI, stili: STILI, max: MAX, testo: TESTO, attr: ATTR })
-          for (const r of righe) selRighe.push({ pagina: nome, larghezza: L, ...r })
+          for (const r of righe) {
+            if (r.taglio) { process.stderr.write(`⚠ tetto --max a ${nome} @${L}: ${r.sel}: ${r.taglio}\n`); continue }
+            selRighe.push({ pagina: nome, larghezza: L, ...r })
+          }
         }
         if (!SOLO_MISURE) await pg.screenshot({ path: png, fullPage: true, clip: { x: 0, y: 0, width: L, height: misure.doc } })
         esito.push({ nome, url, larghezza: L, fermato, bannerTolti, immaginiAZero: zero.length, ...misure })

@@ -1,0 +1,101 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-comunicati	360	light	0	figure table	0	table table-hover table-bordered	445.1875	529	12	2836.9688	
+foglia-comunicati	360	light	0	figure table thead th	0		123.8906	106	12.5	2837.4688	
+foglia-comunicati	360	light	0	figure table thead th	1		106.7656	106	136.3906	2837.4688	
+foglia-comunicati	360	light	0	figure table thead th	2		106.7656	106	243.1563	2837.4688	
+foglia-comunicati	360	light	0	figure table thead th	3		106.7656	106	349.9219	2837.4688	
+foglia-comunicati	360	light	0	figure table tbody tr:first-child > *	0		123.8906	52	12.5	2943.4688	
+foglia-comunicati	360	light	0	figure table tbody tr:first-child > *	1		106.7656	52	136.3906	2943.4688	
+foglia-comunicati	360	light	0	figure table tbody tr:first-child > *	2		106.7656	52	243.1563	2943.4688	
+foglia-comunicati	360	light	0	figure table tbody tr:first-child > *	3		106.7656	52	349.9219	2943.4688	
+foglia-comunicati	414	light	0	figure table	0	table table-hover table-bordered	445.1875	529	12	2599.0625	
+foglia-comunicati	414	light	0	figure table thead th	0		123.8906	106	12.5	2599.5625	
+foglia-comunicati	414	light	0	figure table thead th	1		106.7656	106	136.3906	2599.5625	
+foglia-comunicati	414	light	0	figure table thead th	2		106.7656	106	243.1563	2599.5625	
+foglia-comunicati	414	light	0	figure table thead th	3		106.7656	106	349.9219	2599.5625	
+foglia-comunicati	414	light	0	figure table tbody tr:first-child > *	0		123.8906	52	12.5	2705.5625	
+foglia-comunicati	414	light	0	figure table tbody tr:first-child > *	1		106.7656	52	136.3906	2705.5625	
+foglia-comunicati	414	light	0	figure table tbody tr:first-child > *	2		106.7656	52	243.1563	2705.5625	
+foglia-comunicati	414	light	0	figure table tbody tr:first-child > *	3		106.7656	52	349.9219	2705.5625	
+foglia-comunicati	575	light	0	figure table	0	table table-hover table-bordered	551	448	12	2082.2813	
+foglia-comunicati	575	light	0	figure table thead th	0		179.0938	106	12.5	2082.7813	
+foglia-comunicati	575	light	0	figure table thead th	1		118	106	191.5938	2082.7813	
+foglia-comunicati	575	light	0	figure table thead th	2		118.875	106	309.5938	2082.7813	
+foglia-comunicati	575	light	0	figure table thead th	3		134.0313	106	428.4688	2082.7813	
+foglia-comunicati	575	light	0	figure table tbody tr:first-child > *	0		179.0938	52	12.5	2188.7813	
+foglia-comunicati	575	light	0	figure table tbody tr:first-child > *	1		118	52	191.5938	2188.7813	
+foglia-comunicati	575	light	0	figure table tbody tr:first-child > *	2		118.875	52	309.5938	2188.7813	
+foglia-comunicati	575	light	0	figure table tbody tr:first-child > *	3		134.0313	52	428.4688	2188.7813	
+foglia-comunicati	744	light	0	figure table	0	table table-hover table-bordered	516	502	114	2213.8438	
+foglia-comunicati	744	light	0	figure table thead th	0		160.8281	106	114.5	2214.3438	
+foglia-comunicati	744	light	0	figure table thead th	1		114.2813	106	275.3281	2214.3438	
+foglia-comunicati	744	light	0	figure table thead th	2		114.875	106	389.6094	2214.3438	
+foglia-comunicati	744	light	0	figure table thead th	3		125.0156	106	504.4844	2214.3438	
+foglia-comunicati	744	light	0	figure table tbody tr:first-child > *	0		160.8281	52	114.5	2320.3438	
+foglia-comunicati	744	light	0	figure table tbody tr:first-child > *	1		114.2813	52	275.3281	2320.3438	
+foglia-comunicati	744	light	0	figure table tbody tr:first-child > *	2		114.875	52	389.6094	2320.3438	
+foglia-comunicati	744	light	0	figure table tbody tr:first-child > *	3		125.0156	52	504.4844	2320.3438	
+foglia-comunicati	834	light	0	figure table	0	table table-hover table-bordered	696	394	69	1886.1719	
+foglia-comunicati	834	light	0	figure table thead th	0		254.75	79	69.5	1886.6719	
+foglia-comunicati	834	light	0	figure table thead th	1		133.4063	79	324.25	1886.6719	
+foglia-comunicati	834	light	0	figure table thead th	2		135.4844	79	457.6563	1886.6719	
+foglia-comunicati	834	light	0	figure table thead th	3		171.3594	79	593.1406	1886.6719	
+foglia-comunicati	834	light	0	figure table tbody tr:first-child > *	0		254.75	52	69.5	1965.6719	
+foglia-comunicati	834	light	0	figure table tbody tr:first-child > *	1		133.4063	52	324.25	1965.6719	
+foglia-comunicati	834	light	0	figure table tbody tr:first-child > *	2		135.4844	52	457.6563	1965.6719	
+foglia-comunicati	834	light	0	figure table tbody tr:first-child > *	3		171.3594	52	593.1406	1965.6719	
+foglia-customerexp	360	light	0	figure table	0	table table-bordered	604.5313	527.0938	12	4361.875	
+foglia-customerexp	360	light	0	figure table thead th	0	text-center w-25	140.625	52	12.5	4362.375	
+foglia-customerexp	360	light	0	figure table thead th	1	text-center w-25	156.375	52	153.125	4362.375	
+foglia-customerexp	360	light	0	figure table thead th	2	text-center	75.1563	52	309.5	4362.375	
+foglia-customerexp	360	light	0	figure table thead th	3	text-center	73.5313	52	384.6563	4362.375	
+foglia-customerexp	360	light	0	figure table thead th	4	text-center w-25	157.8438	52	458.1875	4362.375	
+foglia-customerexp	360	light	0	figure table tbody tr:first-child > *	0		140.625	79	12.5	4414.375	
+foglia-customerexp	360	light	0	figure table tbody tr:first-child > *	1		156.375	79	153.125	4414.375	
+foglia-customerexp	360	light	0	figure table tbody tr:first-child > *	2	text-center	75.1563	79	309.5	4414.375	
+foglia-customerexp	360	light	0	figure table tbody tr:first-child > *	3	text-center	73.5313	79	384.6563	4414.375	
+foglia-customerexp	360	light	0	figure table tbody tr:first-child > *	4		157.8438	79	458.1875	4414.375	
+foglia-customerexp	414	light	0	figure table	0	table table-bordered	604.5313	527.0938	12	3979.2656	
+foglia-customerexp	414	light	0	figure table thead th	0	text-center w-25	140.625	52	12.5	3979.7656	
+foglia-customerexp	414	light	0	figure table thead th	1	text-center w-25	156.375	52	153.125	3979.7656	
+foglia-customerexp	414	light	0	figure table thead th	2	text-center	75.1563	52	309.5	3979.7656	
+foglia-customerexp	414	light	0	figure table thead th	3	text-center	73.5313	52	384.6563	3979.7656	
+foglia-customerexp	414	light	0	figure table thead th	4	text-center w-25	157.8438	52	458.1875	3979.7656	
+foglia-customerexp	414	light	0	figure table tbody tr:first-child > *	0		140.625	79	12.5	4031.7656	
+foglia-customerexp	414	light	0	figure table tbody tr:first-child > *	1		156.375	79	153.125	4031.7656	
+foglia-customerexp	414	light	0	figure table tbody tr:first-child > *	2	text-center	75.1563	79	309.5	4031.7656	
+foglia-customerexp	414	light	0	figure table tbody tr:first-child > *	3	text-center	73.5313	79	384.6563	4031.7656	
+foglia-customerexp	414	light	0	figure table tbody tr:first-child > *	4		157.8438	79	458.1875	4031.7656	
+foglia-customerexp	575	light	0	figure table	0	table table-bordered	604.5313	527.0938	12	3506.6875	
+foglia-customerexp	575	light	0	figure table thead th	0	text-center w-25	140.625	52	12.5	3507.1875	
+foglia-customerexp	575	light	0	figure table thead th	1	text-center w-25	156.375	52	153.125	3507.1875	
+foglia-customerexp	575	light	0	figure table thead th	2	text-center	75.1563	52	309.5	3507.1875	
+foglia-customerexp	575	light	0	figure table thead th	3	text-center	73.5313	52	384.6563	3507.1875	
+foglia-customerexp	575	light	0	figure table thead th	4	text-center w-25	157.8438	52	458.1875	3507.1875	
+foglia-customerexp	575	light	0	figure table tbody tr:first-child > *	0		140.625	79	12.5	3559.1875	
+foglia-customerexp	575	light	0	figure table tbody tr:first-child > *	1		156.375	79	153.125	3559.1875	
+foglia-customerexp	575	light	0	figure table tbody tr:first-child > *	2	text-center	75.1563	79	309.5	3559.1875	
+foglia-customerexp	575	light	0	figure table tbody tr:first-child > *	3	text-center	73.5313	79	384.6563	3559.1875	
+foglia-customerexp	575	light	0	figure table tbody tr:first-child > *	4		157.8438	79	458.1875	3559.1875	
+foglia-customerexp	744	light	0	figure table	0	table table-bordered	604.5313	527.0938	114	3629.625	
+foglia-customerexp	744	light	0	figure table thead th	0	text-center w-25	140.625	52	114.5	3630.125	
+foglia-customerexp	744	light	0	figure table thead th	1	text-center w-25	156.375	52	255.125	3630.125	
+foglia-customerexp	744	light	0	figure table thead th	2	text-center	75.1563	52	411.5	3630.125	
+foglia-customerexp	744	light	0	figure table thead th	3	text-center	73.5313	52	486.6563	3630.125	
+foglia-customerexp	744	light	0	figure table thead th	4	text-center w-25	157.8438	52	560.1875	3630.125	
+foglia-customerexp	744	light	0	figure table tbody tr:first-child > *	0		140.625	79	114.5	3682.125	
+foglia-customerexp	744	light	0	figure table tbody tr:first-child > *	1		156.375	79	255.125	3682.125	
+foglia-customerexp	744	light	0	figure table tbody tr:first-child > *	2	text-center	75.1563	79	411.5	3682.125	
+foglia-customerexp	744	light	0	figure table tbody tr:first-child > *	3	text-center	73.5313	79	486.6563	3682.125	
+foglia-customerexp	744	light	0	figure table tbody tr:first-child > *	4		157.8438	79	560.1875	3682.125	
+foglia-customerexp	834	light	0	figure table	0	table table-bordered	696	500.0938	69	3410.5938	
+foglia-customerexp	834	light	0	figure table thead th	0	text-center w-25	173.75	52	69.5	3411.0938	
+foglia-customerexp	834	light	0	figure table thead th	1	text-center w-25	173.75	52	243.25	3411.0938	
+foglia-customerexp	834	light	0	figure table thead th	2	text-center	87.8125	52	417	3411.0938	
+foglia-customerexp	834	light	0	figure table thead th	3	text-center	85.9375	52	504.8125	3411.0938	
+foglia-customerexp	834	light	0	figure table thead th	4	text-center w-25	173.75	52	590.75	3411.0938	
+foglia-customerexp	834	light	0	figure table tbody tr:first-child > *	0		173.75	79	69.5	3463.0938	
+foglia-customerexp	834	light	0	figure table tbody tr:first-child > *	1		173.75	79	243.25	3463.0938	
+foglia-customerexp	834	light	0	figure table tbody tr:first-child > *	2	text-center	87.8125	79	417	3463.0938	
+foglia-customerexp	834	light	0	figure table tbody tr:first-child > *	3	text-center	85.9375	79	504.8125	3463.0938	
+foglia-customerexp	834	light	0	figure table tbody tr:first-child > *	4		173.75	79	590.75	3463.0938	

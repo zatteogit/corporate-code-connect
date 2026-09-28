@@ -30,10 +30,13 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultime voci (25/09): Code Connect da pubblicare su decisione dell'utente.
+- Prossimo passo: `HANDOFF.md`, ultima voce (28/09: anatomie per componente, CODA 4.412). Restano i residui nominati (4.57, 4.295, tabella a 575) e i thread da risolvere a mano.
+- **I commenti dell'utente arrivano mentre si lavora** (28/09: «ogni tanto ti metto commenti, quindi ogni tanto fai check»):
+  `python3 tools/gate/commenti.py --aperti` a ogni passaggio di un lavoro lungo, non solo all'inizio.
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
+- **Niente sorveglianza delle PR** (decisione dell'utente, 27/09): non si programmano controlli orari (`send_later`) e non ci si iscrive agli eventi di una PR (`subscribe_pr_activity`), nemmeno su una PR appena aperta. Si guarda la PR solo quando l'utente lo chiede.
 - **Fra produzione e kit vince il kit** (decisione dell'utente, 23/09), **tranne sull'header, dove vince la
   produzione** (24/09): il componente `comp-header-barra-federata` della library e quindi ogni telaio, del kit e di
   produzione, hanno la barra federata di posteitaliane.it; il badge PST invece ha il verde (`positive`) e il grigio
@@ -45,6 +48,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   il taglio a 4 righe) restano come fatti misurati, non come ricette. **Eccezione, decisione dell'utente del 24/09:
   le card si pareggiano e non lasciano buchi a destra, in tutti i telai (kit e produzione), nei caroselli e nelle
   griglie** — anche se il kit da solo non pareggia (v. la prova prima del caricamento, più sotto).
+- **Ciò che il layout nasconde dietro un comando va disegnato anche aperto** (decisione dell'utente, 26/09). Quando a
+  una tela una parte della pagina è raccolta in un accordion o in una tendina per ragioni di spazio (i filtri di
+  «Cerca» a 375, il menu contestuale sotto lg), accanto al telaio chiuso si mette il gemello `… — filtri aperti` /
+  `… — menu aperto`, stessa tela, collaudato contro il DOM aperto (`--prima=<js>` delle sonde). Non valgono come
+  «nascosto dal layout» le immagini `d-none d-lg-flex` (spariscono e basta) né gli accordion di contenuto chiusi a
+  ogni larghezza.
 - **Tre eccezioni alla fedeltà di colore, decise dall'utente il 24/09: vince la library** dove il kit eredita Bootstrap
   di serie o non ridefinisce il tema scuro — l'hover dei bottoni in scuro (`#C5CEE1`, 4.183), il testo della card in
   scuro (`#FDFDFD`, 4.203), i colori di stato del form tutti DLS (4.185). Sono divergenze dichiarate, non residui.
@@ -264,14 +273,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   del componente (216). Dopo un reset vanno rimessi, nell'ordine: variante → binding →
   testo, ognuno verificato a parte.
 - **Un override di `lineHeight` o di `textCase` sopravvive al cambio di stile di testo** e
-  vince in silenzio: dopo aver puntato la card a `asset-specific/card/caption` il corpo
+  vince in silenzio: dopo aver puntato la card a `.component/card/caption` il corpo
   restava a una riga perché l'istanza portava ancora `textCase` originale. Si scrivono
   `textCase` e `lineHeight` **anche sul nodo**, e si rilegge in una chiamata separata: il
   valore letto subito dopo la scrittura è spesso ancora quello vecchio.
 - **La `.caption` del kit rende due altezze diverse a seconda di dove sta**: la classe
   dichiara `line-height: 1.25` (20), ma dentro un `.card-wrap` la riga resa è **24**, perché
   la line-box la detta il blocco che la contiene. Fuori dalla card sono 20 davvero. Due
-  stili, non uno: `label/caption` e `asset-specific/card/caption`.
+  stili, non uno: `label/caption` e `.component/card/caption`.
 - **Una booleana di visibilità puntata sul TEXT invece che sul frame che lo avvolge non
   spegne niente**: il frame resta e tiene l'ultima altezza avuta (v. la colonna senza figli).
   `has-title` di `comp-intestazione-fascia` era sul TEXT: a `false` l'intestazione restava
@@ -348,10 +357,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Prima di chiamare «metrica del font» uno scarto di una riga, forzare il ricalcolo.** Il
   +24,06 di `sub-sostenibilita` a xxl era un layout vecchio: dopo il rastrello la card torna a
   due righe come il browser e la pagina chiude a −0,94 (v. CODA 4.98).
-- **`BS/viewport/default-width` *è* il set di tele**: cambiare le tele di progetto vuol dire
-  ritararlo, perché a xs quel valore fa anche da container e da lì scendono i 24 `BS/col/*` e
-  `BS/col-inner/*`. Valeva 414 · 744 · 834 · 1024 · 1368 · 1728 (il set precedente); ora
-  375 · 744 · 834 · 1024 · 1280 · 1920, con `col/12` = 375 e `col-inner/12` = 351 a xs.
+- **`BS/viewport/default-width` è il set di tele** (414 · 744 · 834 · 1024 · 1368 · 1512 dal 26/09, con
+  `default-height` 896 · 1133 · 1194 · 1366 · 912 · 982), e **nessun'altra variabile deve dipenderne**. ⚠ La
+  regola del 17/09 («cambiare le tele vuol dire ritararlo, e da lì scendono i `BS/col/*`») descriveva proprio il
+  difetto: v. «Un valore tarato sulla tela è sbagliato».
 - **Un token di colonna usato come `maxWidth` è inerte quando il contenitore è più stretto**:
   è per questo che i 24 token tarati su 390 potevano essere **+15** a xs senza che nessuna
   fascia lo mostrasse. Un errore su un `max-*` si vede solo dove quel massimo morde davvero
@@ -684,13 +693,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   cerchio pieno con un pallino bianco. La checkbox invece si riempie davvero.
 - **Il disabilitato dei controlli di selezione e un `opacity: .5`**, e sta su due nodi —
   l input e l etichetta — non su un colore.
+- **Il disabilitato dei campi non è un'opacità** (a differenza dei controlli di selezione): input, select e textarea
+  restano a opacità piena, con fondo bianco, bordo 2 tratteggiato `#C6C6C9`, valore e segnaposto `#909194`, e la label
+  va a `#909194` perché il markup le mette `.disabled` (`.form-label.disabled`, `core.css:18151`). La chevron della
+  select resta visibile. Copiare lo stato da checkbox e radio è l'errore: c'era su nove varianti (26/09).
 - **La textarea del kit ha il bordo intero e raggio 4**; l input ha solo il bordo inferiore e
   raggio 0. Sono due geometrie diverse, non una svista.
 - **La card-icon ha due forme**: `icon-xl` + titolo h2 (28/600/#03338F) + corpo `.caption`
   **maiuscolo**, e `icon-l` + titolo h3 (24/600) + corpo `.fst-italic`. In Figma sono
   `size=large` e `size=medium`.
 - **Uno stile staccato coi valori giusti non si vede finche non lo cerchi**: il corpo della
-  card-icon `size=large` portava i quattro valori di `asset-specific/card/caption` con
+  card-icon `size=large` portava i quattro valori di `.component/card/caption` con
   `textStyleId` vuoto. Si riapplica lo stile **e basta**, e si rilegge a parte.
 - **Figma accende il clip su ogni frame nuovo, il kit lo tiene spento quasi ovunque.** Un
   `clipsContent` a filo mozza l'ombra della card (`0 3px 24px`: 21 sopra, 27 sotto, 24 ai
@@ -788,6 +801,9 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   secondo. Prima di qualunque ricerca su un frame di pagina si fa
   `await figma.setCurrentPageAsync(page)`; e uno script che scrive va scritto perche **ripeterlo
   sia innocuo** (cerca cio che non e ancora a posto, non cio che c e).
+  ⚠ Il primo giro può anche tornare **parziale**, non vuoto: su `sub-investitori @414` `findAll` ha dato 20 testi
+  su 72 e li ho creduti «fuori dagli slot»; al secondo giro erano 72, slot compresi (26/09). Su Pages, dove la page
+  non si apre, si chiama `findAll` due volte e si lavora sulla seconda lista.
 - **Una regola CSS con `:has(+ .section-bg)` non e una proprieta del modulo.** I 32 sotto la foto
   dell intro boxed valgono su `foglia-customerexp` e non su `sub-investitori`, che ha lo stesso
   identico include: dipende dalla fascia **successiva**. Metterli sul componente rompe le pagine
@@ -897,6 +913,8 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   stessi nomi di famiglia (kit `secondary` e `error`, library `accent` e `feedback/alert`) —
   il confronto resta **per valore**. E la rampa `success` del kit prende il gradino 90 da
   **`vivid-green`**, non da `forest-green`: una rampa può mescolare due famiglie primitive.
+- ⚠ **Superata dalla decisione dell'utente del 26/09**: i semantici senza consumatori si tolgono anche loro, e la scala
+  del kit in `Semantic` contiene solo i gradini che la library usa. La voce che segue resta come storia.
 - **Un primitivo senza consumatori si lega creando il semantico che manca, non cancellandolo** —
   ma solo se ha un'àncora. Un semantico senza consumatori è normale: è superficie d'API, ed è il
   livello a cui il kit pubblica la sua scala. Un **primitivo** senza consumatori è peso morto.
@@ -1207,7 +1225,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **La tipografia del form del kit è tutta a 400** (DOM di `uiform0003`, 24/09): `.form-label` 14/400/21 `#5D5E61`,
   `.form-control`/`.form-select` 16/400/24, `.form-text` e `.*-feedback` 12/400/18 **corsivi**. La chevron della select
   è uno SVG di sfondo che cambia colore per stato (`#BA1B1B`, `#006D36`, `#909194` da disabilitata). I portatori in
-  Figma sono gli stili `asset-specific/input/*`: si corregge lo stile, non l'istanza.
+  Figma sono gli stili `.component/input/*`: si corregge lo stile, non l'istanza.
 - **Staccare un'istanza dentro una main cambia l'id del nodo**, e ogni override che le istanze avevano su quel nodo
   (una foto, un testo) si perde senza errori. Prima di `detachInstance()` su un figlio di variante si censiscono le
   istanze di quella variante e i loro override su quel nodo.
@@ -1328,6 +1346,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   (`get_code_connect_map` su un nodo), non col `parse` né col collaudo delle proprietà.
 - **Prima lo scioglimento, poi il rastrello, e il rastrello per ultimo.** Sciogliere i `HUG` su un telaio con testi
   congelati *fissa* le altezze sbagliate (`comunicati @1280` da 2292 a 2445); il rastrello dopo le riporta giuste.
+- **Una prova di larghezza misura solo dopo il giro completo**: resize → scioglimento in larghezza → scioglimento in
+  altezza → rastrello → misura. Col solo scioglimento in larghezza a 360 i titoli delle card andavano su tre righe
+  e le card restavano alte come a 414: +78 su un carosello che era giusto (26/09).
+- **Un figlio `FILL` in un genitore `HUG` non riempie niente: il genitore abbraccia il tetto del figlio.** Lo slot
+  `logos` del footer in `HUG` restava largo 386 (il `maxWidth` del gruppo dei badge) dentro un container da 360.
+  Quando un nodo ha un tetto, il suo genitore va a `FILL`.
+- **Un `FIXED` a numero crudo tarato sulla tela sfugge al censimento delle larghezze legate**: il frame dei btn-link
+  di foglia-comunicati era 351 e 516 senza variabile. A 414 lasciava 39 vuoti che nessuna altezza mostra; lo ha
+  rivelato uno sbordo di 3 a 360. Si cercano fra i «bloccati» di `stress_rest.py` i `FIXED` senza variabile larghi
+  come la riga di una tela vecchia, e si verifica sul kit prima di chiamarli errori (l'`img` 912 del boxed è giusta).
 - **Una composizione già collaudata diventa un componente clonandola, non ridisegnandola.** `mod-visual-accent` è
   nato dalle sei fasce 08 di `foglia-customerexp`: `clone()` → `createComponentFromNode` → dentro il set → larghezza
   `FIXED` alla tela (il set in verticale le stira a `FILL`) → modo `Responsive` appuntato. Confronto figlio per figlio:
@@ -1369,39 +1397,245 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Il tondo col numero della paginazione non è un bottone**: è `.page-item` (`.atom-page-item`). Una forma che serve a
   un solo componente composto non va come valore d'asse di un atomo condiviso: resta sola in una colonna della griglia e
   eredita proprietà (l'etichetta di tutto il set) che non le stanno.
+- **Scrivere `visible = false` su un nodo legato a una booleana ne cambia il default per tutto il set.** Spento il
+  footer della modale con immagine, anche la variante con contenuto l'ha perso (−90 su ogni anteprima). Una forma che
+  una variante non ha si **toglie** da quella variante, non si spegne; e il default si rilegge dopo.
+- **Il nodo di uno SLOT porta il nome della proprietà**: rinominare il nodo (`.modal-body`) rinomina la proprietà, e il
+  template che legge `getSlot('body')` fallisce. Il selettore del kit va nel commento del template, non nel nome.
+- **Il `path` di `findInstance` in Code Connect parte dall'istanza e nomina ogni livello**: `['.modal-footer']` non
+  trova il bottone che sta in `col > .modal-footer`, e il footer sparisce dal render senza errori (`['col',
+  '.modal-footer']`). Si verifica sul render vero, non col collaudo delle proprietà.
+- **Un'istanza con la main cancellata** ha `getMainComponentAsync()` a `null` (diverso da un fantasma, che ha la main
+  staccata): rende ancora, ma porta legami a variabili che così non si possono togliere. Si stacca
+  (`detachInstance`), e il disegno resta identico.
+- **`getNodeByIdAsync` trova nodi di qualunque page**: il nome di una section non dice dove sta. «Storia» sembrava su
+  Navigation ed era su `.Backup`. Prima di scrivere, si risale fino alla `PAGE`.
+- **Un override di legame sulle varianti di un modulo non si vede sulla main dell'atomo.** Le due varianti di
+  `mod-intro-boxed` legavano lo stacco dell'atomo dei titoli a `global/default-spacer` (32) mentre l'atomo dice
+  `BS/spacer/4` (24): nella boxed l'altezza la detta la foto e non si vedeva. Il censimento dei legami si fa anche
+  sulle **varianti dei moduli**, non solo sulle istanze nei telai; una vetrina con i provini del kit lo trova.
+- **Uno stato che esiste solo dopo un'interazione si misura con `--prima=<js>`** (`misura_elementi.mjs`): lo script
+  gira nella pagina prima della misura. È così che si è misurata la modale aperta.
+- **Il velo del visual è per oggetto, non per modulo**: nel kit `data-pi-overlay` sta sul `.visual-object`, e l'unico
+  `light` è il secondo pannello del `triple`. L'asse sta su `.atom-visual-multiple-element`, col pin di Theme per
+  variante; il bottone resta in scuro anche sul velo chiaro (`data-bs-theme="dark"` sul suo wrap).
+- **Il trim delle briciole è un attributo del singolo livello** (`span data-trim="trim"`) più la classe della lista
+  (`breadcrumb-*-trim-a`): in Figma è `.atom-pill type=crumb-trim` scelto per livello, non una booleana della
+  briciola, che avrebbe dovuto sapere quale livello è l'ultimo.
+- **Un `input` del browser non va mai a capo: il testo del campo in Figma deve stare su una riga e il `wrap` ritagliare.**
+  Con il TEXT a `FILL` + `HEIGHT` il segnaposto «gg/mm/aaaa» di un campo da 143,5 andava su due righe (+24). Il TEXT va
+  a `HUG` (`WIDTH_AND_HEIGHT`: scrivere `textAutoResize` su un figlio a `FILL` torna in silenzio a `HEIGHT`) e il frame
+  che lo contiene con `clipsContent`. Niente `maxLines` coi puntini: il browser taglia, non mette ellissi.
+- **Spostare una variabile fuori da Theme toglie il suo modo scuro anche a chi lo usava per dipingere.** `body/background/alt`
+  valeva #03338F in `dark` e le fasce `content-evidence-dark` lo usavano per diventare `.bg-primary`: dopo lo spostamento
+  in Semantic (il kit non cambia `.bg-neutral-95` in scuro) le fasce sono tornate grigie sotto testo bianco. Prima di
+  spostare una variabile da Theme si censiscono i suoi consumatori **in modo scuro** (nodo o antenato con Theme appuntato
+  a `dark`): il criterio del DOM dice cosa cambia col tema, non chi ha usato il tema come interruttore di colore.
+- **Un'icona della library esterna scambiata in un componente porta il suo colore di default**: il colore della cella
+  (verde di successo) non passa allo scambio. Si lega il vettore dell'icona scambiata al token giusto, per tutte le
+  istanze (`getInstancesAsync` sulle varianti).
+- **Un telaio che mostra un overlay fisso si taglia alla finestra**: il drilldown è `position: fixed` alto `100vh −
+  header`, e sotto ricompare la pagina senza menu. Il telaio si ferma a header + 904; il collaudo delle altezze lo
+  confronta con la finestra, non con `kit-altezze.tsv`.
+- **La REST non vede i legami sulle proprietà di componente, e mescola le variabili esterne alle locali.** Un
+  `breakpoint` legato a una STRING o una booleana legata a `BS/is-md-up` non compaiono nel JSON dei nodi: si contano col
+  plugin (`consumatori-proprieta.js`). E `variables/local` restituisce anche le variabili delle library esterne
+  (`remote: true`): 548 righe invece di 534. Un censimento di orfane fatto solo in REST ne accusa di più.
+- **Un selettore `… :hover` con lo spazio vale per i discendenti, non per il link.** Il blu della barra federata
+  (`.fedbar-object :hover`) scatta solo dove il testo è dentro uno `span`: altrove, nel kit e in produzione, la voce
+  resta `#1A1C1E`. Gli stati `:hover` si misurano con il puntatore vero (`tools/gate/hover.mjs`), non leggendo il CSS e
+  non con `--prima`.
+- **Uno pseudo-elemento su un genitore inline si misura mettendo al suo posto un elemento reale** con lo stesso CSS, nello
+  stesso punto: il blocco contenitore è lo stesso e la scatola la dà il browser (`--prima` di `misura_elementi.mjs`). La
+  ricomposizione dal calcolato aveva dato due misure diverse della stessa barra (4.229).
+- **Una variabile cancellata può restare «citata» fuori dal file.** La REST la restituisce con `deletedButReferenced:
+  true` anche quando nessun nodo del file la usa più (verificato lato plugin su tutte le page): la citano i file che usano
+  la library **pubblicata**. `.Primitive` non si pubblica, quindi lì non succede; per `Responsive`, `Semantic`, `Theme` e
+  `Component` una cancellazione tocca i file collegati alla prossima pubblicazione. Prima di togliere una variabile
+  pubblicata, guardare gli usi nella scheda Libraries di Figma.
+- **Togliere un token può lasciarne orfani altri a cascata**, cioè i bersagli dei suoi alias (quattro `utility/rem/*` il
+  26/09). Dopo una cancellazione si rilancia il censimento, e si cercano per nome nei testi delle vetrine le variabili
+  tolte: un testo che le cita non è un legame, e il censimento non lo vede (la riga `utility/rem/3,75` della scheda 03).
+- **La larghezza della finestra in Playwright si dà al contesto**: `browser.newContext({ viewport })`. Passata a
+  `context.newPage({ viewport })` viene ignorata **in silenzio** e si misura sempre a 1280×720: la sonda del menu dava la
+  stessa voce a 364 a tutte e sei le tele. Se sei tele danno lo stesso numero, la prima ipotesi è la finestra.
+- **Il posto di un'icona di sfondo è un padding, anche quando l'icona non c'è.** Il kit dà `padding-right: 44` a tutte le
+  voci del drilldown, link e bottoni: il chevron (sfondo a `right 18px center`) c'è solo sui bottoni, il posto sempre.
+  In Figma il testo senza figli era 36 più largo e le voci lunghe non andavano a capo. E la posizione di un'icona di
+  sfondo si prende dai **pixel**, non dal CSS: il tracciato dell'SVG può non essere centrato nel suo riquadro.
+- **Una reazione invalida che c'era già annulla tutto lo script che riscrive le reazioni** (`destination … was
+  rejected`, NAVIGATE verso la schermata stessa). Chi riscrive reazioni in blocco toglie prima le navigazioni verso sé
+  stessi e verso nodi che non esistono più.
+- **`combineAsVariants` vuole i componenti nella page del set**: `createComponent` li crea nella page **corrente**, quindi
+  prima si fa `setCurrentPageAsync` sulla page di destinazione.
+- **La quota del connettore Figma è condivisa** (Enterprise: 20 al minuto, 600 al giorno, con le altre sessioni
+  dell'utente) e a tetto risponde a intermittenza. Le letture vanno in REST col token, comprese le immagini
+  (`/v1/images`, per guardare un telaio senza `get_screenshot`); col connettore solo scritture accorpate.
+- **I file della Community non si leggono** né in REST né col connettore (la pagina pubblica risponde 403 a WebFetch e
+  non ha dati): per confrontarli serve un duplicato in bozza e la sua chiave.
+- **Un valore tarato sulla tela è sbagliato** (decisione dell'utente, 26/09). Le larghezze le dà il layout: `FILL`,
+  `HUG`, `WRAP`. Una variabile di `Responsive` su una larghezza è legittima solo come **tetto** che il kit dichiara
+  (container, colonna di una banda a container fisso, `max-width` di una card), legata a `maxWidth` di un nodo `FILL`,
+  e **a xs vale 9999** perché lì il container è fluido. Il margine del container (12 per lato) sta sul genitore
+  (`BS/container/margin`), e il contenuto si centra: niente padding che valgono `(tela − container)/2`. In una `WRAP`
+  con più colonne serve anche un **pavimento** (`page/column-floor/*`: 276 a xs, poi alias del tetto), altrimenti a xs
+  le colonne si affiancano. Dove il numero di card di un carosello è `slidesPerView`, le card vanno a `FILL` e la
+  larghezza di slide viene da sé. Prova: la board portata ai due bordi della banda deve dare le altezze del kit
+  (`tools/figma/stress-larghezza.js` + `tools/gate/stress_rest.py`).
+- **Lo stress test ai bordi di banda trova quello che il collaudo alla tela non vede.** Con `inset-x` tarato su 1280 e
+  1920, a 1368 e 1512 le row dei caroselli erano 1204 e 888 invece di 1116 e 1296, e il collaudo delle altezze non se
+  n'era accorto (card a misura fissa). Ai bordi delle bande fisse ogni scarto di altezza è un difetto, perché il kit
+  non si muove; a xs il confronto è `Δ Figma` contro `Δ kit` fra le stesse due larghezze.
+- **⚠ Dopo un `resize` delle board il latch è anche di posizione e nelle `WRAP`.** Le row centrate di un carosello
+  restavano a x=114 (il centro a 744) in una board da 576, e i FILL di una `WRAP` restavano larghi 744. Lo scioglimento
+  (`tools/figma/scioglimento-larghezza.js`, e dentro `stress-larghezza.js`) controlla larghezza **e** x attesa nei
+  genitori verticali e fa il giro su **tutti** i FILL delle `WRAP`: un FILL rimasto stretto non sborda, quindi un
+  controllo sullo sbordo non lo vede (il visual di `index` restava largo 1200 in una board tornata a 1368, e nessuna
+  altezza lo diceva: l'ha visto lo scatto). Il suo predicato scatta su ~600 nodi già a posto a ogni
+  passaggio (falsi positivi): la prova che è stabile è un secondo passaggio con **zero** altezze mosse.
+- **La REST scrive la larghezza legata come `boundVariables.size.x`** (e l'altezza come `size.y`), non `width`: un
+  censimento che cerca `width` dice che non c'è niente.
+- **Un'istanza messa in un frame accetta `minWidth` e `maxWidth` propri** (17 accordion e campi il 26/09); a rifiutarli
+  (`cannot be overridden in an instance: min-size`) è un **figlio** di istanza. Per un figlio si cambia la main.
+- **⚠ Un `minWidth` più grande del `maxWidth` legato stacca il legame**: Figma porta il `maxWidth` al valore del `minWidth`
+  e toglie il binding, sulla main **e su tutte le istanze** (le 74 del `comp-footer-bottom` lg sono scese da 1024 a 992,
+  28/09). Prima di scrivere un pavimento si legge il tetto risolto **sulla main** (che è al modo xs); se il pavimento lo
+  supera, non si scrive.
+- **Un nodo `ABSOLUTE` non va a `FILL`** (`FILL cannot be set on absolute`): una larghezza fluida con margini fissi, come
+  il `calc(100% − 1rem)` della `.rack-wrap`, si fa coi vincoli `STRETCH`. ⚠ E togliere il legame prima di una scrittura
+  che poi fallisce lascia il nodo al valore risolto in quel momento (9999 se il tetto era appena passato a 9999).
+- **Una variante che appunta il modo di una banda e serve anche le bande sopra le porta tutte a quella banda.** Le
+  quattro varianti `breakpoint=lg` di `.atom-intro-photo-element` appuntavano lg: nelle board xl e xxl la colonna di
+  testo era 320 invece di 380 e 440. Pin tolto (26/09). Si appunta solo una variante che serve **una** banda.
+- **Le colonne Bootstrap con offset si fanno con un auto-layout `GRID`, non con padding o tetti.** Un container a
+  12 colonne `FLEX` uguali, `gridColumnGap` 24 e padding 12 **è** la griglia di Bootstrap: un figlio in `col 2` con
+  `gridColumnSpan` 10 rende `10/12·C − 24` con margine `12 + C/12`, cioè la `col-10 offset-1` esatta a ogni larghezza
+  (manager a 360 · 414 · 575: 276 · 321 · 455,17, come il sito). Avevo scritto che un margine proporzionale «non si esprime»:
+  era sbagliato, avevo guardato solo `FILL` e padding. ⚠ Dentro un `GRID` il figlio diventa `FILL` anche in verticale, e
+  con la traccia in `HUG` l'altezza collassa (32 invece di 9.166): il figlio va messo a `HUG` in verticale.
+  Il `GRID` serve **solo dove l'offset cade in una banda fluida** (xs): un offset simmetrico in una banda a container
+  fisso è già esatto come colonna centrata col tetto (88 colonne verificate, CODA 4.381), e lì il `GRID` è solo rischio.
+- **La `span` di una colonna `GRID` non si lega a una variabile e non si sovrascrive su un'istanza** (`Unknown
+  field: 'gridColumnSpan'`; `cannot be overridden in an instance: grid-column-span`; si lega solo il gap). Dove la
+  frazione cambia per banda (`col-12 col-md-9 col-lg-7 col-xl-6`) serve un **asse di variante** per frazione, legato a
+  una STRING di `Responsive`. Le istanze esistenti si portano prima al valore della loro banda con `setProperties`
+  diretto e **poi** si legano: la variabile risolve allo stesso valore e gli override restano (26 visual, 26/09).
+  ⚠ E una griglia a 12 colonne con gap 24 ha un pavimento di **264** (11 gap): a 360 il `.container` di un visual ne
+  ha 240 e la colonna sborda. Dove la colonna è tutta la riga, niente griglia: pila verticale e `FILL`.
+- **L'effetto `GLASS` di Figma (Liquid Glass) non si scrive dal plugin e la REST non ne espone i parametri**: `effects =
+  [{type:'GLASS'}]` risponde «Expected [0] to be one of…». Si imita con strati normali (gradiente, bordo chiaro interno,
+  ombra) campionando lo scatto dell'originale, e il residuo si dichiara.
+  ⚠ Dal 26/09 c'è la strada buona: un'istanza del componente di vetro della library iOS 27 (`BG — Liquid Glass`),
+  `ABSOLUTE` a `STRETCH` sotto il contenuto della capsula. L'effetto non si scrive, ma un componente che lo porta sì.
+- **Prima di ricostruire un pezzo di una library esterna, cercare il componente composto che lo contiene già.** Avevo
+  rifatto a mano le capsule della barra di Safari con il vetro di iOS 27; la library ha `Toolbar - Bottom - Safari`
+  intera, con la proprietà `URL` e lo `Scroll Edge Effect` da mettere sotto (l'esempio dell'utente, 26/09). E le misure
+  interne di un componente altrui sono tarate sul suo testo d'esempio: dove non reggono il nostro (la capsula da 96 per
+  «apple.com») si stacca **solo** la variante che lo richiede.
+- **`importComponentByKeyAsync` fallisce se la library non è abilitata nel file** («Component with key … not found»),
+  anche se un'istanza di quel componente è già sulla tela. La main si prende da lì: `istanza.getMainComponentAsync()`.
+- **Una main cancellata con istanze vive diventa un fantasma, e i suoi figli non si toccano**: `remove()` risponde
+  «Removing this node is not allowed». Si rimette in una section (`section.appendChild(main)`) e da lì si lavora. Un
+  componente di servizio che non deve finire nella library (le barre di Safari) si tiene nel file col **punto** davanti
+  al nome: Figma esclude dalla pubblicazione i componenti che cominciano per `.` o `_`.
+- **Una card assoluta dentro una fascia non la vede nessuna altezza**: l'`.atom-card-overlay` dell'intro fotografica a
+  xs era larga 398 invece di 374 e i telai erano esatti. Un nodo `ABSOLUTE` si collauda con la sua `x` e la sua larghezza
+  contro la sonda, a tutte le larghezze della banda (CODA 4.383).
+- **Un figlio `ABSOLUTE` non segue il `paddingTop` del genitore**: dando 62 alla board per la status bar, l'overlay del
+  drilldown è rimasto a y 96, sopra l'header spostato. Dopo un cambio di padding si spostano a mano gli assoluti.
+- **Code Connect: `findLayers` entra nel contenuto degli slot** (verificato sul render vero del drilldown, 26/09): le voci
+  messe per istanza negli slot di `mod-drilldown-menu` arrivano nello snippet. Resta vero che le icone della library
+  esterna non sono layer per il runtime.
+- **Se una tabella scorre lo dice il DOM del kit, non la geometria di Figma.** In Figma la tabella di customerexp è
+  `FILL` e larga quanto lo slot, e un censimento «contenuto più largo dello slot» spegneva la linea arancione che il kit
+  mostra. Per `is-scrolling` si misura `.table-responsive` (classe `table-overflow-end`) a ogni tela.
+- **⚠ Le descrizioni di variabili e stili si salvano codificate in HTML, e rileggerle e riscriverle le codifica due volte.**
+  Il setter del plugin (e la REST) salva `a'b` come `a&#39;b`, e il getter restituisce `a&#39;b`: uno script che fa
+  `d = x.description; x.description = d.replace(...)` scrive `a&amp;#39;b`. Prima di riscrivere una descrizione letta si
+  decodificano le entità; e l'uscita del connettore codifica a sua volta gli apostrofi, quindi i controlli si fanno coi
+  codici dei caratteri (`String.fromCharCode(38)`), non leggendo il testo restituito.
+- **L'API non riordina le variabili, e riordina male le cartelle di stili.** Né la collection né la variabile hanno un
+  metodo per spostarle; `moveLocalTextStyleAfter` funziona solo dentro la stessa cartella, e `moveLocalTextFolderAfter`
+  non solleva errori e non sposta niente. Gli ordini di gruppo si sistemano a mano nel pannello.
+- **Il collaudo della Foundations non legge la prosa.** «68 varianti», «206 variabili», «70 stili» e le tele del 17/09
+  erano superati con zero rilievi dello script: dopo ogni lotto che cambia conteggi (varianti, variabili, stili, tele)
+  si estraggono le frasi con un numero e si confrontano col file.
+- **`appendChild` dopo figli fissi allunga da solo `numberOfFixedChildren`.** Aggiungendo la barra di Safari in coda e poi
+  alzando il conteggio di uno, la zona di sicurezza e il banner dei cookie sono diventati fissi. Dopo ogni aggiunta in coda
+  si riscrive il conteggio al valore voluto, e si verifica in REST con `scrollBehavior` dei figli (il plugin non lo espone).
+- **Gli stili di testo di componente sono privati** (decisione dell'utente, 27/09): stanno sotto `.component/<componente>/…`,
+  i componenti li usano ma la library non li pubblica, e la 02 mostra solo la scala (heading, body, label, utility). Uno stile
+  nuovo che serve a un componente solo nasce lì. ⚠ Nel kit le sole dimensioni che cambiano col breakpoint sono il titolo
+  dell'intro e la `.nav-tabs` (ogni `font-size` dentro un `@media` di `core.css`): la scala pubblica è fissa a ogni banda.
+  Per questo la 02 non ha colonne per breakpoint (sei colonne uguali erano rumore, rilievo dell'utente 27/09): il confronto
+  per banda sta accanto ai due componenti (`tools/figma/tipografia-bande.js`). Prima di adottare un formato da Poste.it,
+  guardare se qui i dati lo riempiono.
+- **Un prototipo preso per tipo dentro una tavola con istanze è un pezzo d'istanza.** Per il tratteggio dei richiami
+  dell'Anatomia ho preso il primo `VECTOR` della riga della 07: era la freccia del bottone (0,025 px, nessun paint), e le
+  linee sono uscite invisibili senza errori. Un nodo di riferimento (linea, pallino, separatore) si prende **per id**.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
+- **Le guide dei componenti stanno nella section del componente, non nella Foundations** (decisione dell'utente, 28/09),
+  impaginate come su Poste.it: **spiegazioni a sinistra, componenti a destra**. Il titolo della guida è **in inglese**, col
+  nome della section (Button, Cards, Fields…); i titoli dei capitoli sono **asciutti** (Utilizzo, Tipologie, Taglie,
+  Stati, Varianti, Da fare, da evitare), non frasi. L'anatomia non è un capitolo della guida: sta nella coppia accanto al set
+  (decisione dell'utente, 28/09). Nei testi **solo ciò che l'inspect non dice**: classe del kit, proprietà
+  che governa una parte, comportamento per banda, dove il kit lo usa, decisioni; mai altezze, raggi, padding, esadecimali o
+  nomi di stile. Ogni indicazione dichiara la fonte: «Dal kit HTML», «Raccomandazione», «Decisione del gg/mm». Varianti e
+  proprietà si leggono dai componenti (`tools/figma/guide/`), non si ricopiano.
+- **Ogni componente ha la sua anatomia accanto al set, come su Poste.it** (decisione dell'utente, 28/09): la guida di famiglia
+  resta a sinistra, a destra una colonna di coppie `pair · <nome>` (anatomia + set). Nell'anatomia le **misure si vedono** (padding
+  rosa «/», gap blu «\\», richiesta dell'utente; il numero esce dalla banda quando la banda è più sottile, `.doc/anatomy-value`) ma i **testi** restano senza valori da inspect; i chip di proprietà e di mode si
+  **leggono dal file**, non si scrivono. L'istanza è a **scala 1** («che è sto coso gigante?»): 2× solo sotto i 48×48.
+- ⚠ **Un `VECTOR` con molti sottotracciati ha più `vectorPaths`**: scriverne uno solo (`vectorPaths = [{data}]` letto da
+  `vectorPaths[0]`) cancella gli altri senza errori, e il tratteggio del gap è diventato un segmento 2×2. Si legge e si trasforma
+  **tutto** l'array. E Figma riscrive il tracciato coi comandi staccati dai numeri (`M 6 0 L 0 6`): chi lo analizza non assume `M6`.
+- **La geometria di un'istanza appena ridimensionata non è quella che resterà**: nella stessa chiamata i testi non sono ancora
+  andati a capo alla larghezza nuova, e le misure dell'anatomia della tabella sono uscite 54 più in basso (due righe). Il rastrello
+  sui testi annidati non si può fare lì (riscrivere un testo rigenera il sottoalbero e lo script cade): quel che dipende dalla
+  geometria si legge **in una chiamata separata** (`tools/figma/anatomie/misure.js`).
+- **⚠ `getInstancesAsync` non è un censimento su questo file**: con Pages non caricata ha dato ~1.000 istanze di `.atom-button`
+  su ~3.300, e due chiamate di fila numeri diversi (1.213 e 499). Prima di cambiare il default di una proprietà si censisce in
+  **REST** (section per section, anche `&version=`), e il riferimento per riparare è una versione della cronologia
+  (`/files/:key/versions`). ⚠ E un valore scritto sul bottone **dentro una main** non arriva alle copie annidate nelle istanze
+  di quella main dopo un cambio di default: 405 bottoni annidati hanno perso l'icona (28/09, CODA 4.415). Dopo ogni cambio di
+  default si confrontano in REST le due versioni, per id.
+- **In primary e secondary l'icona non è obbligatoria e si mette solo se serve davvero** (decisione dell'utente, 28/09): la
+  freccia che ripete «vai avanti» è sbagliata. Negli esempi e nelle composizioni nuove i bottoni con etichetta vanno senza icona
+  salvo motivo. Dal 28/09 il default della main `.atom-button` è **senza** icona; le istanze che l'avevano la portano esplicita (CODA 4.415).
 
 ## Fatti misurati (non ri-derivare)
 
 - **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
   La collection Figma si chiama **`Responsive`** e ha i sei modi `xs sm md lg xl xxl`
   (186 variabili). Nei testi più vecchi compare come «Layout»: è la stessa.
-- **Le tele di pagina sono sei, una per modo** (decisione dell'utente, 17/09):
-  **375** (xs) · **744** (sm) · **834** (md) · **1024** (lg) · **1280** (xl) · **1920** (xxl).
-  Scelte incrociando due vincoli posti dall'utente: la larghezza più rappresentativa degli
-  utilizzatori italiani e la presenza fra i device di prototipazione di Figma.
-  Le quote sono di Statcounter per l'Italia, agosto 2026 — mobile 375×812 **15,12 %** (prima),
-  414×896 12,37 %, 360×800 7,51 %, 390×844 7,48 %; desktop 1920×1080 **22,07 %** (prima),
-  1536×864 11,54 %, 1366×768 7,57 %, 1280×720 3,78 %; tablet 800×1280 10,46 %,
-  1280×800 10,33 %, 768×1024 8,93 % (v. `PIANO-FASE-3.md` per i riferimenti).
-  1280 tiene xl perché 1536 e 1366 cadono anch'esse in xl e 1280 è la tela che Figma
-  presenta; 744 e 834 restano perché sono le uniche larghezze di tablet dentro sm e md.
+- **Le tele di pagina sono sei, una per modo** (decisione dell'utente, 26/09, che sostituisce quella del 17/09):
+  **414×896** (xs) · **744×1133** (sm) · **834×1194** (md) · **1024×1366** (lg) · **1368×912** (xl) ·
+  **1512×982** (xxl), tutte preset di prototipazione di Figma. Quote StatCounter Global Stats, Italia, agosto 2026:
+  mobile 375×812 15,12 %, **414×896 12,37 %**, 360×800 7,51 %, 390×844 7,48 %; desktop 1920×1080 22,07 %,
+  1536×864 11,54 %, **1366×768 7,57 %**, 1280×720 3,78 %; tablet 800×1280 10,46 %, 1280×800 10,33 %, 768×1024 8,93 %.
+  xl: 1366 vale quasi il doppio di 1280 ed è a 2 px dal preset 1368. xxl: nessun preset è largo 1920, 1536 è a 24 px
+  da 1512, e da 1400 il container è fisso a 1320 (1512 e 1920 cambiano solo i margini e ciò che va al vivo). xs: 414
+  scelto dall'utente. Ogni board appunta il modo della sua banda e lega `minWidth`/`maxWidth` a `BS/viewport/min-width`
+  e `max-width` (360·576·768·992·1200·1400 e 575·767·991·1199·1399·3000). Larghezze di **verifica**, non board:
+  360 e 375 sotto xs, 1920 sopra xxl. ⚠ Era sbagliato quel che si scriveva il 17/09 («1536 cade in xl»): 1536 è xxl.
   ⚠ **L'identità dei preset Figma non è verificata**: l'API dei plugin non espone
   `prototypeDevice` e la pagina di aiuto di Figma non elenca le misure. I nomi (iPhone,
   iPad mini/Pro, MacBook Air, Desktop) vanno confermati nel pannello dei preset dell'app.
-  La tela da **360 è stata tolta**: era servita in fase di sviluppo del kit per provare la
-  tenuta alle larghezze minime, non è una tela di progetto. Si può ancora *misurare* a 360
-  (la sonda lo fa), ma non si compone. Alcuni frame xs includono
-  `utility-safari-navigation-bar-iphone` (62px) che il kit non ha.
+  360 non è una tela di progetto: si *misura* (lo stress test ci porta le board xs), non si compone. **Le board xs portano
+  la status bar di Safari** (CODA 4.376, 4.398): `paddingTop` 62, che sposta la pagina come sul telefono, assoluta e
+  fissa allo scroll (unica figlia fissa; su `menu @414` anche l'overlay). La barra degli indirizzi è montata come su Poste.it
+  (CODA 4.399): ultima figlia in fondo alla board, vincolata in basso, fissa allo scroll e **spenta di serie**, con una
+  `toolbar-safe-area` da 86 spenta nel flusso; si accendono insieme. Il kit non ha la status bar: il collaudo
+  delle altezze sottrae il `paddingTop` della board (`stress_rest.py`).
   ⚠ Le varianti `breakpoint=xs` della library sono disegnate su **360**: dove l'altezza di un
   figlio dipende dalla larghezza va bloccato il rapporto (`lockAspectRatio()`), altrimenti a
   375 la variante resta alta come a 360 — succedeva all'immagine del boxed.
-- **Geometria del kit alle sei tele canoniche** (misurata sul DOM):
-  container **375 · 540 · 720 · 960 · 1140 · 1320**; riga = container − 24;
-  `BS/container/inset-x` **12 · 114 · 69 · 44 · 82 · 312**;
-  slide a traccia piena (03a) **351 · 516 · 336 · 296 · 356 · 306**;
-  slide col rientro delle frecce (05a) **351 · 516 · 336 · 296 · 292,66 · 342,66**;
-  larghezza della timeline **351 · 516 · 696 · 936 · 926 · 1076**.
+- **Geometria del kit per banda** (misurata sul DOM, 26/09, ai due bordi di ogni banda): container **fluido a xs**
+  (= finestra), poi **540 · 720 · 960 · 1140 · 1320** fissi; riga = container − 24; gutter 24 ovunque. Slide a traccia
+  piena = `(riga − 24·(n−1))/n` (a xs la riga intera); col rientro delle frecce (05a) da xl la zona delle slide è
+  **926** e **1076** (95 e 110 per lato: `mod-cardset/carousel/track-inset/inset-x`). Timeline: la riga, da xl
+  **926 · 1076** (`col-xl-10`). ⚠ **Nelle bande a container fisso le altezze del kit sono identiche ai due bordi**
+  (su tutte le dieci pagine, `scratchpad/ciclo-schermate/kit-bande.json`): solo xs cambia con la larghezza.
 - **Le altezze dei campi del form non vengono dal padding: sono dichiarate.**
   `.form-control:not(textarea) { height: 2.5rem }` → **40**, e
   `.form-control-lg.input-search { min-height: calc(1.5em + 1rem + …) }` → **50** a fs 20.
@@ -1422,17 +1656,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   sulla QUERY_STRING che `ssi_inline.mjs` non valuta: la sonda ricostruisce l'involucro
   da sé (`misura_elementi.mjs --provini=`).
 - **⚠ Le page sono cambiate il 19/09**, prima rinominate dall'utente e poi divise per funzione:
-  Cover · **Foundations** · --- · **Pages** · **Content sections** · --- · **Action** ·
-  **Display** · **Input** · **Navigation** · --- · **Layout** ·
-  **Image assets** · **Extra** · --- · **.Backup**. «Components ⚙️», «Moduli», «Menu»,
+  Cover · **Foundations** · --- · **Layout** · **Pages** · **Menu** · **Content sections** · --- · **Action** ·
+  **Display** · **Input** · **Navigation** · **Overlays** · --- · **Image assets** · **Extra** · --- · **.Backup**
+  («Layout» dopo Foundations: confermato dall'utente il 26/09). «Components ⚙️», «Moduli», «Menu»,
   «Template», «Pagine del kit», «WIP - Showcase», «Pagine di esempio», «WIP 🚧» e «RFA 2025»
   non esistono più. **La funzione sta nella page, il tier nel prefisso del nome**
   (`.atom-` ⊂ `comp-` ⊂ `mod-`): i due assi non si confondono, ed è il metodo di Poste.it.
-  `Feedback` e `Overlays` non ci sono perché su Corporate sarebbero vuote: si creano al primo
-  componente. Le page si cercano **per id**, non per nome: Foundations `16272:4213` ·
-  Pages `17348:2023` · Content sections `4292:29517` · Action `17941:16836` ·
+  `Feedback` non c'è perché su Corporate sarebbe vuota: si crea al primo componente
+  (`Overlays` è nata così il 26/09, con la modale). Le page si cercano **per id**, non per nome: Foundations `16272:4213` ·
+  Pages `17348:2023` · **Menu `18522:38`** (26/09: i sei telai `menu @…` del kit e i due prototipi) · Content sections `4292:29517` · Action `17941:16836` ·
   Display `17941:16838` · Input `17941:16839` ·
-  Navigation `13194:219962` · Layout `4490:7288` · Image assets `17922:95113` ·
+  Navigation `13194:219962` · **Overlays `18459:201`** (26/09, la prima componente è `mod-modal`) · Layout `4490:7288` · Image assets `17922:95113` ·
   Extra `17922:95114` · .Backup `11412:33493`.
 - **Le foto delle pagine sono quelle del kit, e stanno su «Image assets»**: 19 foto distinte
   (20 file, `669` in due rapporti) scaricate dagli URL `picsum.photos/id/NNN/w/h` che il kit
@@ -1440,8 +1674,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   segnaposto del grafico. Quando si tocca un fill immagine di una pagina si riusa l'`imageHash`
   di lì, non si carica un doppione. ⚠ E si **rimappano** i paint, non si riscrive l'array:
   `fills = [...]` cancella il velo dei `visual-object` e il suo binding.
-- **Variabili locali** (25/09, dopo la riduzione di Theme): **cinque** collection — `.Primitive` 114 ·
-  `Responsive` 218 · `Semantic` 74 · `Theme` **38** · `Component` 87. Prima (19/09): 506 in quattro — `.Primitive` 117 ·
+- **Variabili locali** (26/09 notte, dopo la pulizia, CODA 4.393-4.397): **437** — `.Primitive` 86 · `Responsive` 176 ·
+  `Semantic` 57 · `Theme` 32 · `Component` 86; orfani i cinque gradini `BS/col*` tenuti (`col-inner/2`, `/3`, `/9`, `col/1`, `/12`).
+  Stili di testo 111: **35 pubblici** (heading 10 · body 18 · label 3 · utility 4), 31 `.component/*` privati (27/09, CODA 4.401-4.402)
+  e 45 `.documentation/*`.
+- **Variabili locali** (26/09 sera, dopo la conversione delle larghezze, CODA 4.371): **445** — `.Primitive` 88 ·
+  `Responsive` **181** · `Semantic` 57 · `Theme` 32 · `Component` 87; orfani solo quattro gradini della scala
+  Bootstrap (`BS/col-inner/2`, `/3`, `BS/col/1`, `/12`), lasciati alla decisione dell'utente. Il 26/09 mattina: **437** — `.Primitive` 88 · `Responsive` 173 · `Semantic` 57 ·
+  `Theme` **32** · `Component` 87, **zero orfane** dopo le pulizie del 26/09 (CODA 4.362-4.363); prima 534 (il 25/09, dopo la riduzione di Theme: 114 · 218 · 74 · 38 · 87). Prima (19/09): 506 in quattro — `.Primitive` 117 ·
   `Responsive` 186 · `Semantic` 60 · `Theme` 143 (censite il 19/09, dopo la rimozione dei 12
   primitivi morti, i 13 semantici nuovi e la scala `opacity/*`; il conto di 415 su cinque
   collection era vecchio, e `Data` e `Layout` non esistono: la collection responsive si chiama
@@ -1565,14 +1805,25 @@ editoriali di «Pagine di esempio» restano come sono.
 | `FIGMA_TOKEN=… node tools/figma/variabili.mjs [--modo=dark] [--rileggi]` | variabili locali dalla REST → `scratchpad/figma/variabili-locali.tsv` + `.dtcg.json` (un modo per esecuzione) |
 | `python3 tools/figma/join_colori.py` | join per valore palette kit ⇄ colori Figma, con regola dell'ancora → `scratchpad/fondamenta/colori-join.tsv` |
 | `node tools/gate/scatta_pagine.mjs [--pagine=] [--larghezze=] [--rifai] [--solo-misure]` | scatti a scala 1 + `scratchpad/ciclo-schermate/kit-altezze.tsv` |
-| `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine= --selettori= [--stili=] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti). Un selettore che finisce in `::before`/`::after` misura lo pseudo-elemento |
+| `node tools/gate/misura_elementi.mjs --pagine=\|--vetrine=\|--provini= --selettori= [--stili=] [--prima=<js>] [--out=]` | riquadri e stili calcolati di selettori del kit, alle sette larghezze (la sonda dei componenti). Un selettore che finisce in `::before`/`::after` misura lo pseudo-elemento |
 | `python3 tools/gate/blocchi.py`, `scostamento.py` | diff a blocchi e scostamento fra due PNG |
 | `FIGMA_TOKEN=… python3 tools/gate/commenti.py --aperti` | commenti del file (default: main) |
 | `tools/figma/foundations-collaudo.js` (in `use_figma`) | collaudo in sola lettura della page Foundations: sovrapposizioni, sbordi, nomi citati, fantasmi, righe di specifica, swatch, celle contro varianti |
-| `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo=]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |
+| `node tools/gate/prod.mjs --pagine= --larghezze= [--solo-misure] [--selettori= --stili= --attr= --max= --testo= --prima=<js>]` | la produzione (posteitaliane.it) col protocollo delle sonde: fasce, stacchi e, con `--selettori`, riquadri, testi, stili e attributi → `selettori.tsv` |
 | `FIGMA_TOKEN=… python3 tools/figma/cc_schede.py [--extra=ID:nome]` | schede dei componenti per Code Connect (proprietà, varianti, livelli) → `scratchpad/code-connect-schede/` |
 | `python3 tools/figma/cc_collaudo.py [--severo]` | template Code Connect contro le schede: proprietà lette ⇄ dichiarate, opzioni di variante, `id` |
 | `node tools/gate/tema_diff.mjs [--larghezza=1024]` | colori di ogni elemento del kit (pagine + provini) in chiaro e con `data-bs-theme=dark` → `scratchpad/tema/diff.tsv`: l'ancora di `Theme` |
 | `tools/figma/rimappa_variabili.js` (in `use_figma`) | ripunta i legami da un insieme di variabili a un altro (MAP, ROOTS in testa): per spostare variabili fra collection |
 | `tools/figma/tabelle-migra.js` (in `use_figma`) | porta righe di tabella vecchie a `.atom-table-row` + `.atom-table-cell` conservando testi, icone, larghezze legate e padding |
 | `tools/figma/scioglimento.js`, `tools/figma/rastrello.js` (in `use_figma`) | dopo una mutazione di massa: scioglie i `HUG` congelati sui due assi, poi riscrive i testi a un segmento |
+| `FIGMA_TOKEN=… python3 tools/figma/consumatori.py [--cache] [--cerca=] [--proprieta=<json>]` | consumatori di ogni variabile locale (alias, nodi di tutte le page, stili, proprietà di componente) → `scratchpad/figma/consumatori.tsv`, con le orfane |
+| `tools/figma/consumatori-proprieta.js` (in `use_figma`) | i legami variabile → proprietà di componente, che la REST non espone: a lotti di page o section, il JSON va a `consumatori.py --proprieta=` |
+| `node tools/gate/hover.mjs --url=\|--kit= --selettore= [--larghezza=] [--punto=]` | colori dell'elemento e dei discendenti a riposo e con il puntatore sopra, su una pagina del kit o della produzione |
+| `node tools/gate/menu-prod.mjs [--misure] [--voce=] [--larghezze=]` | il menu di posteitaliane.it: albero dei 32 pannelli del drilldown (→ `scratchpad/menu-prod.json`) o, con `--misure`, voci (riquadro, righe, padding) e comando Menu/Chiudi alle sei tele |
+| `tools/figma/menu-prototipo.js`, `menu-piega.js`, `menu-transizioni.js`, `menu-page.js`, `cookie-banner.js` (in `use_figma`) | il prototipo del menu: voci di produzione negli slot, pagina sotto il menu alla piega, transizioni misurate, page «Menu», banner dei cookie (spento nel prototipo) |
+| `tools/figma/foundations-02-tipografia.js`, `tools/figma/tipografia-bande.js` (in `use_figma`) | rigenera la 02 dagli stili pubblici (colonne solo per uno stile responsive); piastra «Tipografia per breakpoint» accanto a intro e tab |
+| `tools/figma/foundations-anatomia.js` (in `use_figma`) | ⚠ superato dal 28/09 (le «Anatomia» delle guide sono tolte, v. `tools/figma/anatomie/`). Era: sezione «Anatomia» di una guida di componente (button, cards, fields, textarea, selection controls): istanze vere, richiami numerati, legenda che dice ruolo, classe e proprietà (niente valori da inspect); il modello è la sezione della guida del bottone, clonata prima di rifarla |
+| `node tools/figma/anatomie/componi.mjs <section>[,…] [nome,…]` | stampa lo script use_figma che costruisce (o rifà) le coppie anatomia + set per le section scelte da `tools/figma/anatomie/contenuti.mjs` (motore `costruisci.js`); il secondo argomento limita ai componenti nominati. Dopo, in una chiamata a parte, lo stesso comando con `--misure` (ridisegna misure e richiami sulla geometria assestata) e poi `tools/figma/anatomie/riallinea.js` rimette in colonna le coppie e controlla le sovrapposizioni. `doc-componenti.mjs` rifà i tre `.doc/anatomy-*` (solo se non hanno istanze) |
+| `node tools/figma/guide/componi.mjs <chiavi>` | stampa lo script use_figma che costruisce (o rifà) le guide di famiglia scelte da `tools/figma/guide/contenuti.mjs`, con i componenti `.doc/*`: guide a sinistra, componenti a destra |
+| `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py` | collaudo REST delle guide: sovrapposizioni nelle section, guide fuori colonna, nomi citati che non esistono, valori da inspect rimasti nei testi |
+| `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |

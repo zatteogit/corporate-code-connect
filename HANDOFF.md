@@ -3367,3 +3367,355 @@ variabili tolte come mancanti finché non accettano l'aggiornamento: la pubblica
 `.atom-page-item` al posto del tondo con testo del bottone; `.misc-atoms` smembrato; `.atom-visual-accent-element`
 eliminato e titolo di `mod-visual-accent` corretto; tabelle a celle generiche con slot (via le main per pagina).
 Code Connect ripubblicato, collaudo 0 errori e 0 avvisi. Risposte `FATTO-2509` sui cinque commenti.
+
+---
+
+## 26/09 — Le domande aperte, decise e chiuse (CODA 4.357)
+
+PR #2 unita (merge del 26/09); il lavoro di oggi riparte dal main sullo stesso branch.
+
+**Decisioni dell'utente** (dodici domande, risposte in blocco): separatore e pallino scuri al kit, fondo pagina
+resta; via tutte le variabili orfane dopo il censimento; via gli assi del pallino della timeline; campo data con
+l'addon come il kit; gallery «sull'atomo condiviso» (poi non è servito: era già 24 · 24); overlay chiaro del visual;
+CTA xxl del carosello 00 come override sui telai; modale e «Focus intro» da costruire; 21:9/21:5 e trim da verificare
+(poi decido io); `.comp-pill-button` via se senza istanze; grigio «1.2 MB - PDF» resta DLS; barra a pillole chiusa.
+
+**Eseguito**:
+- Theme: `colors/bs-gray/700` (#495057) nuovo primitivo + semantico; separatore scuro lì. Il pallino era un anello:
+  ora cerchio pieno in cella 16 (8 · 5,28 · 2,64), nero al 20 % / bianco al 60 %, passo 16 e larghezza 80 come i
+  `dynamic bullets` di Swiper; le 20 varianti di `.atom-dots` mostrano solo i pallini che esistono (attivo ± 2).
+- Otto variabili orfane cancellate (censimento REST su nodi, alias e stili). Due consumatori nascosti: un titolo
+  (rilegato) e 14 istanze con la main **cancellata** nei mockup «Storia» di `.Backup`, staccate.
+- `.atom-v-steps-indicator` a una forma; `comp-input-field` con `input-group-addon`; `.atom-visual-multiple-element`
+  con l'asse `overlay`; `index @1920` con la CTA centrata e i controlli bloccati come nel kit.
+- Page nuova **«Overlays»** (`18459:201`) con `mod-modal` (content · image), token `mod-modal/*`, anteprime alle
+  quattro tele entro 1 px. **«Focus intro»** in `sez-intro` (Content sections): sei provini a 1024, istanze.
+  Strada facendo: lo stacco titoli → CTA delle due varianti di `mod-intro-boxed` era 32 (override a
+  `global/default-spacer`), ora 24 come il kit.
+- `.atom-pill type=crumb-trim` per il trim delle briciole; `.atom-pill-button` e il vecchio `atom-navigazione-rail`
+  senza più riferimenti vivi (le 12 barre di `.Backup` ora sono `comp-navigazione-rail`).
+- Tre telai di produzione avevano `HUG` congelati (Carriere @1024, Database finanziario @1920, Storia @1920):
+  sciolti con `scioglimento.js` + rastrello, tornano ai valori di prima.
+- Foundations 01 rigenerata dal file con `tools/figma/foundations-01-consumatori.js`. Sonda: `--prima=<js>` per
+  misurare stati che esistono solo dopo un'interazione (la modale aperta).
+- Code Connect: `mod-modal` nuovo; `mod-visual-minimal`, `.atom-pill`, `.atom-breadcrumbs` aggiornati. Collaudo
+  0/0, pubblicato (61), render della modale verificato (footer compreso).
+- Registro: 20 voci vecchie chiuse o marcate superate.
+
+**Collaudi**: telai del kit 49/54 entro 20 (invariato, residui nominati di `sub-investitori` e
+`foglia-customerexp`); Foundations 4 avvisi «celle» noti; variabili 532 (Primitive 116 · Responsive 219 · Semantic 75
+· Theme 32 · Component 90).
+
+**Resta aperto**: pubblicazione della library (decisione dell'utente; ⚠ con Theme ridotto e le orfane tolte, i file
+consumatori vedranno mancanti le variabili cancellate finché non accettano l'aggiornamento); commenti `FATTO-2509` e
+`CHIUDI-2509` da risolvere a mano in Figma; social del footer come vettori; 4 avvisi «celle»; segnalazioni al team
+del kit (`SEGNALAZIONI-KIT.md`).
+
+### Versioni aperte delle parti nascoste dal layout (CODA 4.358)
+
+Regola dell'utente: dove una tela raccoglie una parte della pagina dietro un comando, si disegna anche aperta.
+Fatti `cerca @375 — filtri aperti` (Cerca - Produzione) e `foglia-educazione-finanziaria @375 · @744 · @834 — menu
+aperto` (Foglie - Esempi), collaudati contro il DOM aperto (`--prima=` anche in `prod.mjs`). Il campo del form ora
+tiene il testo su una riga e lo ritaglia, come un `input`. Telai del kit invariati (49/54 entro 20).
+
+### Nove commenti del 26/09 (CODA 4.359)
+
+Risposti `FATTO-2609`: icone della tabella (84, verdi/rosse come il kit), drilldown bianco fino al bordo, telai
+`menu` tagliati alla finestra, fasce `content-evidence-dark` di nuovo blu (effetto collaterale della riduzione di
+Theme, censito: unico caso), modale già a 16, textarea con testi lunghi e ritaglio, page Display riordinata.
+Telai del kit 49/54 entro 20.
+
+### Textarea e disabilitato del form (CODA 4.360)
+
+Default della textarea accorciati: stanno in tre righe anche nell'istanza da 262 del Do/Don't, niente più
+ritaglio. Il disabilitato di textarea, input e select era fatto con l'opacità a 0,5 (il modello di checkbox e
+radio): il kit lo rende a opacità piena, label e testo #909194, bordo tratteggiato. Corretto sulle nove varianti,
+nuovo token `comp-input/label/disabled`, chevron della select disabilitata di nuovo visibile.
+Poi la scheda 10 · Text area ha avuto le tre celle col segnaposto che mancavano (valido, avviso, disabilitato):
+13 varianti su 13, griglia in ordine di stato.
+
+### Residui del registro (CODA 4.361)
+
+- **Sonde**: `--max` predefinito a 50 in `misura_elementi.mjs` e `prod.mjs`, con un avviso quando il tetto taglia.
+- **Varianti xs**: le tre intro rimaste a 360 ora sono a 375; nessun telaio si è mosso (49/54 entro 20).
+- **Barra federata**: la barra della voce attiva era già giusta (0,2 di scarto, misurata con un elemento reale al
+  posto del `::after`). Era sbagliato l'**hover**: `#4270E4`, mentre kit e produzione restano `#1A1C1E` perché la regola
+  ha lo spazio prima di `:hover`. Token di hover riportati al riposo, segnalato al kit. Nuova sonda
+  `tools/gate/hover.mjs`, che usa il puntatore vero.
+- **Consumatori di tutte le variabili**: `tools/figma/consumatori.py` (REST) più `consumatori-proprieta.js` (plugin, per
+  i legami sulle proprietà di componente, che la REST non vede). Su 534 variabili le orfane sono **74**:
+  `.Primitive` 5, `Component` 4, `Responsive` 47, `Semantic` 18. Le ho verificate anche lato plugin, page per page.
+  **Non le ho cancellate**: è da decidere con l'utente.
+- **Registro**: 38 righe senza esito marcate. Le 28 lezioni rimandano a CLAUDE.md, le altre 10 hanno il loro esito.
+  Restano aperte solo le voci da portare al team (4.6, 4.8, 4.49).
+
+### 57 variabili orfane tolte (CODA 4.362)
+
+Su conferma dell'utente sono state tolte 57 variabili: i 5 primitivi, 47 di `Responsive`, 2 di `Component` e 4
+primitivi `utility/rem/*` rimasti orfani a cascata. Restano i 18 semantici (la scala del kit) e
+`comp-card/surface/primary`/`accent`, da decidere a parte. Totale: **476** variabili.
+
+⚠ Per la pubblicazione: la REST segna tre variabili (`atom-v-steps/breakpoint`, `mod-cardset/default/breakpoint`,
+`mod-v-steps/img-max-width`) come cancellate ma ancora citate. Nel file non le usa nessuno, quindi le usano file
+collegati alla library, che le perderanno alla prossima pubblicazione. Prima di pubblicare conviene guardare gli usi
+nella scheda Libraries di Figma.
+
+Poi, su richiesta dell'utente, via anche le orfane rimaste (CODA 4.363): i due `comp-card/surface/*`, i 18 semantici e,
+a cascata in due giri, 19 primitivi. Restano 437 variabili, **zero orfane**. `white/100-alpha-90` resta per la scelta
+del 24/09. La palette della Foundations è allineata: via i gradini tolti, aggiunto `bs-gray/700`, e l'intestazione ha i
+conti veri.
+
+### Il menu: prototipo coi componenti, page «Menu», banner dei cookie (CODA 4.364–4.369)
+
+- **Prototipo** (desktop 1280, mobile 375): tutte le schermate usano `mod-drilldown-menu` (slot per livello) e il nuovo
+  `mod-side-offcanvas` («I nostri siti»). Voci di posteitaliane.it (`tools/gate/menu-prod.mjs` → `menu-prototipo.js`).
+  Niente card mini: la produzione non ne ha. Sotto il menu, la Home di produzione tagliata alla piega
+  (`.proto-home-fold @1280/@375`, componenti di servizio non pubblicati). Transizioni dalle misure
+  (`menu-transizioni.js`): menu 0,4 s ease-in, siti 0,4 s ease-out, `.btn` 0,15 s, voci e hover dell'header istantanei.
+- **`.atom-nav-v-li`**: testo largo `W − 60` come il `padding: 4px 44px 4px 16px` del kit, chevron a 18 dal bordo e
+  centrato, hover sottolineata e senza chevron sui link. Le voci lunghe vanno a capo come in produzione.
+- **Header aperto**: «✕ Chiudi» da md, legato a `comp-header/main/show-label-menu`, anche nei sei telai del kit.
+- **Page «Menu»** (`18522:38`): i sei telai `menu @…` del kit e i due prototipi insieme; il collaudo delle altezze la legge
+  (49/54 entro 20, invariato).
+- **Banner dei cookie**: TrustArc, non del kit. `utility-cookie-banner` in «Extra» → `utility`, fedele alla produzione;
+  nel prototipo c'è in ogni schermata, spento (`cookie-consent`).
+- **Da decidere con l'utente**: le schermate che la produzione non ha più (02.03, 04.03, 07.02, desktop e mobile) e i 6
+  pannelli di produzione senza schermata.
+- **Code Connect**: `mod-drilldown-menu` legge ora slot, titoli dei livelli e `has-layer-2/3`; nuovo
+  `mod-side-offcanvas` sul markup di produzione (nel kit il pannello non c'è). Collaudo 0 errori 0 avvisi, dry-run
+  valido. **Non pubblicato**: va lanciato su decisione dell'utente, poi si verifica il render vero
+  (`get_code_connect_map`), perché non è provato che `findLayers` entri nel contenuto degli slot.
+- **Utility del browser**: il file «Safari (Community)» duplicato dall'utente (`5tlGmjRtutrwrLpGYRPTM7`, © 2026) ha la
+  schermata Safari iPhone 402×874 e la barra degli indirizzi **in basso** (`Toolbar - Bottom - Safari`, 86 / 50 ridotta);
+  niente iPad né Mac, che stanno negli UI kit iOS e iPadOS 27 e macOS 27. La nostra
+  `utility-safari-navigation-bar-iphone` è solo la status bar (402×62). La ricerca nelle library dal file non trova
+  ancora i componenti Apple: da rifare quando la quota del connettore lo permette.
+- **Quota del connettore Figma**: Enterprise, 20 chiamate al minuto e 600 al giorno, condivise con le altre sessioni
+  dell'utente. Le letture si fanno in REST col token (non contano), le scritture in poche chiamate accorpate.
+
+## 26/09 sera — Tele nuove, stress test ai bordi di banda, larghezze dal layout (CODA 4.370–4.373)
+
+### Le tele (decisione dell'utente)
+
+| banda | limiti | container | board | preset Figma | perché |
+|---|---|---|---|---|---|
+| xs | 0 (360 di progetto) – 575 | fluido | **414×896** | iPhone 11 Pro Max / XR | scelta dell'utente; 414×896 è la seconda risoluzione mobile in Italia (12,37 %) |
+| sm | 576 – 767 | 540 | **744×1133** | iPad mini 8.3 | nessuna risoluzione della top 6 cade in sm; unico preset attuale nella banda |
+| md | 768 – 991 | 720 | **834×1194** | iPad Pro 11" | il più vicino al gruppo 800–820 dei tablet (800×1280 10,46 %) |
+| lg | 992 – 1199 | 960 | **1024×1366** | iPad Pro 12.9" | nessuna risoluzione desktop della top 4 cade in lg |
+| xl | 1200 – 1399 | 1140 | **1368×912** | Surface Pro 4 | 1366×768 (7,57 % dei desktop) vale quasi il doppio di 1280×720 (3,78 %), a 2 px dal preset |
+| xxl | ≥ 1400 | 1320 | **1512×982** | MacBook Pro 14" | nessun preset è largo 1920; 1536×864 (11,54 %) è a 24 px; da 1400 il container è fisso |
+
+Fonti: StatCounter Global Stats, *Screen Resolution Stats Italy*, agosto 2026 (mobile, tablet, desktop:
+https://gs.statcounter.com/screen-resolution-stats/mobile/italy · …/tablet/italy · …/desktop/italy); preset di
+prototipazione di Figma (pannello *Frame* dell'app; i nomi dei preset d'archivio vanno confermati lì, l'API non li
+espone). Le soglie delle bande sono quelle di Bootstrap 5, verificate sul DOM di `index` ai due lati di ogni soglia
+(`scratchpad/bp-dom.tsv`). Larghezze di verifica, non board: 360 e 375 sotto xs, 1920 sopra xxl.
+
+### La regola
+
+«Se sono tarati su una misura in particolare, è SBAGLIATO» (l'utente). Le larghezze le dà il layout; una variabile
+responsive su una larghezza è solo un **tetto** del kit, su `maxWidth` di un nodo `FILL`, con **xs senza tetto**
+(9999). Il censimento (`tools/figma/larghezze_legate.py`) ne aveva trovati circa 2.600 tarati sulla tela.
+
+### Difetti per causa, prima → dopo
+
+Stress test: board portate ai due bordi di ogni banda, confronto del Δ di altezza con quello del kit fra le stesse due
+larghezze (`tools/figma/stress-larghezza.js`, `tools/gate/stress_rest.py`, `scratchpad/stress/`).
+
+1. **Padding tarato sulla tela (`BS/container/inset-x`)**: il contenuto cedeva con la board nelle bande fisse, e alla
+   base xl/xxl le row erano 1204 e 888 invece di 1116 e 1296 (tarate su 1280 e 1920). Δ ai bordi bassi prima: index
+   +72 (576) e +36 (1400), sub-investitori +228 (576) e +156 (1400), foglia-educazione-finanziaria +36 (576). **Dopo: 0.**
+2. **Colonne, row e slide tarate a 375** (351 a xs): a xs le board non si adattavano. Resto (Δ Figma − Δ kit):
+
+   | pagina | 414→360 prima | dopo | 414→575 prima | dopo |
+   |---|---|---|---|---|
+   | comunicati | −9,5 | −9,5 | +178,8 | +0,8 |
+   | foglia-comunicati | −394,7 | −15,7 | +1.015,6 | +48,6 |
+   | foglia-customerexp | −711,9 | +16,9 | +1.205,5 | +36,9 |
+   | foglia-educazione-finanziaria | −210,7 | +69,8 | −176,6 | +56,5 |
+   | foglia-manager | −171,9 | −15,9 | +299,9 | −30,1 |
+   | index | −51,7 | +14,1 | −34,7 | +0,7 |
+   | sub-investitori | −185,8 | +41,8 | −38,0 | −14,7 |
+   | sub-sostenibilita | −169,5 | −15,5 | +205,0 | −30,0 |
+
+   (`menu` è un telaio tagliato alla finestra: non ha un'altezza del kit da seguire.)
+3. **Rientro dei caroselli con le frecce fuori**: portate le card a `FILL`, a xl/xxl la zona delle slide era la riga
+   intera (foglia-customerexp +35,6 e +41,2). Rientro 95/110 per lato da xl: tornata a +17,5/+18.
+4. **Latch dopo il resize** (larghezze nei `FILL`, posizioni nei genitori centrati, `FILL` nelle `WRAP`): alla base
+   xs sub-sostenibilita, foglia-manager e foglia-comunicati −30, foglia-educazione-finanziaria +57,7, tutti verso il kit.
+5. **Pin di modo su una variante che serve più bande**: `.atom-intro-photo-element` `breakpoint=lg` appuntava lg, e a
+   xl/xxl la colonna di testo restava 320. Pin tolto.
+6. **Drilldown tarato su 1280/1920** (`inset-left` 70/300): a 1368/1512 il pannello era fuori dal container. Striscia =
+   container centrata; a md la `col-md-8` resta a sinistra con 240 a destra.
+7. **Tetti e pavimenti inventati**: `comp-card/default/card-max-width` (426 a sm, il kit dice 378 per la card-icon) e
+   `BS/col-inner/2` come `min-width` dei campi del form (il kit non ne ha). Tolti.
+
+**Collaudo delle altezze contro il kit alla base: 44 → 49 su 54 entro 20** (entro 50: 46 → 49). Peggiori prima:
+foglia-customerexp @414 +549,7, sub-investitori @414 +493,6, foglia-comunicati @414 +247,4, foglia-manager @414 +98,2.
+Dopo: restano solo i residui noti di sub-investitori (moduli veri in ogni fascia, 4.57) e sotto +18 tutto il resto.
+Ritorno alla base: un secondo scioglimento non muove nessuna altezza. Lo scatto di `index @1368` ha però mostrato il
+visual a due oggetti largo 1200 (latch del passaggio a 1200 dentro una `WRAP`, che il controllo sullo sbordo non
+vedeva): ora lo scioglimento fa il giro su tutti i FILL delle `WRAP`; corretti 12 nodi, zero altezze mosse.
+
+**La produzione come riferimento**: rimisurata alle tele nuove (`scratchpad/prod-render/tele-2609/`), ma gli scarti
+erano già di centinaia di px prima della conversione (contenuti del sito diversi dai telai) e non si sono mossi:
+non fa da gate. Unica eccezione, glossario @414: +1.854 → +139.
+
+### Aperti (4.373)
+
+Manager-grid di produzione da rimisurare; slide con meno o più card delle visibili; testo del visual a lg (banda
+fluida per i 96 di padding, dichiarato); pin da censire su `.atom-intro-boxed-element` e `comp-footer-bottom`;
+quattro gradini orfani della scala Bootstrap (decide l'utente); varianti di Content sections alle tele vecchie;
+Safari sui telai mobile (dopo questo lavoro, come deciso). Nessuna pubblicazione della library.
+
+### Residui xs scomposti fascia per fascia (CODA 4.374)
+
+Metodo: lo stress test salva le altezze delle fasce (`tools/gate/stress_rest.py`, campo `fasce`), e
+`scratchpad/stress/fasce_cmp.py 360` (o `575`) mette il Δ di ogni fascia fra 414 e il bordo accanto al Δ della
+`section` del kit. ⚠ **Procedura della prova**: resize (`stress-larghezza.js`, scioglimento in larghezza compreso) →
+scioglimento in altezza (`scioglimento.js`) → rastrello (`rastrello.js`) → REST. Senza gli ultimi due la prova
+misura dei latch: la prima corsa a 360 dava +78 sul carosello 04b di sub-investitori perché le card erano rimaste a
+178 coi titoli su tre righe.
+
+| causa | dove | prima → dopo (resto a 360) |
+|---|---|---|
+| badge del footer `FIXED` alla misura di 375 → gruppo in scala (`FILL`, max 386, rapporto bloccato, figli `SCALE`) | 205 footer (lo slot `logos` è sovrascritto per istanza) | il footer segue il kit (Δ −14,2 contro −14,9) |
+| slot `logos` in `HUG` con dentro un `FILL` → `FILL` | 6 footer (xs, menu, foglia-manager) | foglia-manager −14,9 → −0,1 |
+| pillole `ABSOLUTE` negli slot `tag` → in flusso | 30 card su 956 | la `meta` torna a capo come nel kit |
+| gap verticale della `meta` → 0 | main delle card | comunicati +8,3 → +0,2 |
+| tabella `comp-figure-table` a `FILL` col minimo di contenuto | foglia-comunicati | residuo dichiarato a 575 (colonne uguali in Figma, `table-layout: auto` nel kit) |
+| `mod-visual-accent` xs da scatola fissa ad auto-layout | foglia-customerexp | −1,2 (interlinea) |
+| «i due btn-link, a destra» `FIXED` 351/516 → `FILL` | foglia-comunicati xs, sm | sbordo di 3 a 360 chiuso; a 414 lasciava 39 vuoti |
+
+Il −10 del footer a 414 non era un difetto: la base era stata fotografata prima della correzione dei badge.
+
+**A 360 ora**: resto entro ±2,7 su sette pagine su otto; sub-investitori +10,9, tutto nell'infografica (modulo vero contro
+il segnaposto `img-fluid` del kit, 4.57). **Gate alla base** invariato: 43/48 entro 20, 36/48 entro 5 (48 = otto pagine
+per sei tele; il menu è tagliato alla finestra). Fuori: sub-investitori (4.57) e foglia-customerexp +14…+18 (4.295,
+arrotondamento di scatola, non scala con le righe).
+
+**Censimento dei `FIXED` senza variabile che non seguono la board** («bloccati» di `stress_rest.py`): badge del footer,
+`img` 912×390 dell'intro boxed (il kit la rende a misura naturale a 1024, 1368 e 1512), `.box-rack`, `cta-wrap` del
+menu, `.module-heading` del visual accent (costanti nelle bande a container fisso). Tutti legittimi; l'unico tarato era
+il frame dei btn-link.
+
+Le board di produzione a 414 si sono mosse con i badge e le pillole (comunicati −341,6, codice-etico −171,6,
+calendario −145,6, eventi −142,6, glossario −61,6, trend e storia −25,6, home e investitori +27, le altre +10,4): la
+produzione non fa da gate (v. sopra), il dato serve solo a sapere che i telai sono cambiati.
+
+## 26/09 pomeriggio — Decisioni dell'utente e barre di Safari (CODA 4.375–4.376)
+
+**Decisioni** (4.375): i quattro gradini orfani `BS/col*` si tengono (descrizione aggiornata; il valore xs tarato su 375 di
+tutta la scala è inerte, verificato sui consumatori); `page/manager-grid/*` si rimisura sul sito e si converte; Code Connect
+del menu si pubblica dopo la library; ordine: Safari → Content sections → aperti 4.373 → stress sm…xxl. Safari solo a xs,
+disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato e accettato).
+
+**Barre di Safari** (4.376):
+- `utility-safari-toolbar-bottom-iphone` (`18571:72`, Extra › browser): default 86 / minimized 50, indicatore Home, proprietà
+  `url`. Icone Apple in SVG (REST `images?format=svg&svg_outline_text=true` sul file `5tlGmjRtutrwrLpGYRPTM7`), testo in SF Pro.
+  Il vetro è imitato: l'effetto `GLASS` non passa dal plugin.
+- `utility-safari-navigation-bar-iphone` alla geometria di Apple 27 (padding 24, `SPACE_BETWEEN`).
+- 32 board xs di pagina: `paddingTop` 62 + status bar in cima + barra degli indirizzi a 810, fisse. `menu @414` a 896 con
+  l'overlay spostato sotto l'header. 32 schermate del prototipo mobile: 414×896, status bar a tutta larghezza, `area-top` a 62.
+- Collaudo: `stress_rest.py` sottrae il `paddingTop` della board ed esclude i figli assoluti dalle fasce; base xs identica a
+  prima (altezze e fasce). Scatti della piega: `scratchpad/safari/piega.png`, `proto3.png`.
+- Script: `tools/figma/safari-board.js`.
+
+## 26/09 pomeriggio (2) — Varianti alle tele nuove, aperti 4.373, stress sm…xxl (CODA 4.377–4.379)
+
+- **Varianti** (4.377): 14 varianti a tele vecchie portate a 414 / 1368 / 1512 (visual accent, intro, carosello,
+  drilldown single, cookie banner); solo le anteprime cambiano, nessuna istanza eredita la larghezza.
+- **Aperti 4.373** (4.378): griglia dei manager dal layout (tetti xs 9999, pavimento nuovo, margine della `col-10
+  offset-1` a xs dichiarato); caroselli dei comunicati di Home, Investitori, Media con le sole slide visibili; riga
+  `col-12 col-md-6 col-lg-4` della Home col tetto e il pavimento esistenti; pin lg tolto dall'intro boxed.
+- **Stress sm…xxl col giro completo** (`tools/figma/stress-giro.js`: resize + scioglimento in larghezza e altezza +
+  rastrello, una o due bande per chiamata; `scratchpad/stress/confronta_giro.py` confronta le altezze col base). Basi
+  rifotografate il 26/09 pomeriggio (`<banda>-base.json`, le vecchie in `-pre-2609`).
+  Esito (4.379): Δ 0 ai due bordi di sm, md, lg, xl e xxl su tutte le board; board di nuovo alle tele.
+- **Resta aperto**: la pubblicazione della library (decisione dell'utente) e poi Code Connect del menu; il residuo del
+  margine proporzionale della griglia dei manager a xs; l'anteprima del carosello `slides=4`.
+
+## 26/09 sera (2) — Library pubblicata, Safari dalla library iOS 27, card sovrapposta a xs (CODA 4.382–4.383)
+
+- L'utente ha pubblicato la library e appoggiato su «Extra» status bar e accessory bar della library iOS 27.
+- Le main di Safari erano fantasmi (cancellate prima della pubblicazione, vive nelle istanze): rimesse nella section
+  browser e rinominate col punto, così restano fuori dalla library. Status bar iOS 27 dentro la nostra a `FILL`; le
+  quattro capsule della barra degli indirizzi con il vetro vero (`BG — Liquid Glass`). Altezze xs invariate.
+- `.atom-card-overlay` dell'intro fotografica a xs: 20 per lato come il `.rack-wrap` (320 · 374 · 535 a 360 · 414 · 575).
+- Code Connect del menu pubblicato (4.384): `mod-drilldown-menu` e `mod-side-offcanvas`, collaudo 0/0, render vero verificato
+  sul prototipo (le voci arrivano dagli slot).
+- **Resta**: i commenti `FATTO-2509`/`CHIUDI-2509` da risolvere a mano in Figma; lo stato ridotto della barra di Safari e
+  l'accessory bar non sono usati nei telai (a scelta dell'utente).
+- Barra degli indirizzi rifatta sull'esempio dell'utente (4.385): toolbar Apple intera + `Scroll Edge Effect`, indicatore
+  Home spento, ridotta con la capsula allargata a «posteitaliane.it». L'URL si cambia dalla toolbar esposta.
+- Tolti da «Extra» i pezzi iOS 27 appoggiati dall'utente (4.386): le utility usano le main Apple remote e reggono. Section
+  `utility` riordinata (sbordo di 521 di `browser` chiuso).
+
+## 26/09 notte — Residui chiusi (CODA 4.388–4.389)
+
+- Censimento delle voci aperte della CODA: quasi tutte chiuse con altre parole; restavano 4.373 (c), 4.6, 4.8, 4.49.
+- **Visual minimal** (4.388): colonna di testo dalla griglia di Bootstrap con asse `text-cols` legato alla banda;
+  esatta a ogni tela e a ogni bordo di banda. `text-width` tolta. Code Connect ripubblicato.
+- **Intro fotografica** (4.389): foto predefinita del kit sulle sette varianti; chiude la 4.6.
+- 4.8 registrata in EVOLUTIVE §1, 4.49 in SEGNALAZIONI-LIBRARY §2, 4.373 chiusa.
+- Restano nominati, non inseguibili: `sub-investitori` (modulo vero contro il segnaposto del kit, 4.57),
+  `foglia-customerexp` +14…+18 (arrotondamento delle scatole di testo, 4.295), tabella di foglia-comunicati a 575
+  (`table-layout: auto` del browser, 4.374). Da fare a mano in Figma: i commenti `FATTO-2509`/`CHIUDI-2509`.- Commenti del 26/09 (4.390-4.391): linea arancione della tabella di foglia-comunicati a 414 (il margine destro c'è
+  anche nel kit); `.doc/*` rifatti sulle schede Foundations. Risposte `FATTO-2609` sui due thread. Commenti aperti: 0
+  (da risolvere a mano i due con la risposta).
+
+## 26/09 notte (2) — Pulizia: Foundations, variabili, stili (CODA 4.392–4.397)
+
+- Foundations: tre numeri superati corretti (03, 02, 07); collaudo e nomi citati puliti; pillole della 01 rigenerate.
+- Variabili: ambiti ristretti su 46, 13 descrizioni, orfana della status bar tolta, doppia codifica degli apostrofi
+  normalizzata. L'API non riordina le variabili: i gruppi spezzati si ricompattano a mano.
+- Stili: 14 `.documentation/*` morti tolti, 23 descrizioni, ordine dentro le cartelle; cartelle `utility` e
+  `.documentation` da portare in fondo a mano. Su decisione dell'utente tolti i 7 stili pubblici senza componenti, con
+  le loro righe nella 02 e, a cascata, due token di dimensione e due primitivi (4.397).
+- Tavola: page da (0,0), `.Backup` in ordine, fantasma `x/atom-CTA` sostituito.
+- Resta da decidere: la posizione della page «Layout» (ora subito dopo Foundations).
+
+## 26/09 notte (3) — Barra di Safari come su Poste.it (CODA 4.398–4.399)
+
+- Tolta dalle schermate, poi rimessa come su Poste.it su indicazione dell'utente: ultima figlia, in fondo, vincolata in
+  basso, fissa allo scroll e spenta; `toolbar-safe-area` 86 spenta nel flusso. Per mostrarla in una schermata si accendono
+  tutte e due. Figli fissi: 2 (3 su `menu @414`).
+- «Layout» resta dopo Foundations (confermato dall'utente).
+
+## 27/09 — Stili di componente privati, 02 a colonne per breakpoint (CODA 4.401)
+
+- `heading/intro-title` e `heading/heading-2` non sono la stessa cosa: coincidono fino a sm (28), da md l'intro va a 32 (regola
+  del kit solo dentro `.module-intro`). Rinominato `heading-2-intro` e messo fra i privati.
+- Decisione dell'utente: gli stili di componente non stanno nella 02 e non si pubblicano. `.component/*` (23): i vecchi
+  `asset-specific/*`, `visual/title`, `intro/heading-2-intro`. Pubblici 43.
+- 02 · Tipografia a colonne XS…XXL come la Typography di Poste.it (campione per banda, modo `Responsive` appuntato sulla
+  cella). Nel kit nessuna misura della scala pubblica cambia col breakpoint: ogni riga è a tutta larghezza, ed è un'informazione.
+- Da fare a mano: ripubblicare la library (i 23 stili escono dal pannello di chi la usa).
+- Poi, su richiesta, anche `label/button-*` e le quattro citazioni fra i privati (`.component/button/*`, `.component/blockquote/*`): pubblici 35, privati 31 (CODA 4.402).
+- Rilievo dell'utente: le colonne nella 02 erano tutte uguali. Tolte (un campione per riga); il confronto per banda è ora accanto ai due componenti che cambiano davvero, intro e tab, in una `.doc/example-plate` (CODA 4.403, `tools/figma/tipografia-bande.js`).
+- Anatomia come nella 07 anche su 06 · Card, 10 · Text area e 11 · Radio e checkbox (CODA 4.404, `tools/figma/foundations-anatomia.js`): istanze vere, richiami numerati, legenda letta dai nodi. Residuo aperto: il gap orizzontale di `comp-selection` (24 in Figma, circa 20,5 nel kit, che però non lo usa in nessuna pagina).
+- Gap orizzontale di `comp-selection` a 20,5 come il kit; Anatomie di 07 e 09 rifatte con lo stesso script delle nuove (richiami che puntavano al vuoto, istanze che sbordavano, legenda senza icona finale): ora tutte e cinque le Anatomie (06, 07, 09, 10, 11) escono da `tools/figma/foundations-anatomia.js` (CODA 4.405).
+- Library pubblicata dall'utente. Code Connect ricontrollato (schede, collaudo severo, dry-run, render vero): unico difetto il gruppo orizzontale di `comp-selection` senza `form-check-inline`, corretto e ripubblicato (CODA 4.406).
+
+## 28/09 — Guide di famiglia nelle page dei componenti (CODA 4.407–4.408)
+
+- Le schede 06, 07, 09, 10, 11 non sono più Foundations: sono guide nelle section dei loro componenti (Action › button, Display › cards, Input › fields e selection controls). La Foundations tiene 01–04.
+- Testi riscritti col criterio dell'utente: niente che l'inspect già dice (misure, raggi, esadecimali, nomi di stile), niente consigli senza ancora. Ogni indicazione dice la fonte: «Dal kit HTML», «Raccomandazione», «Decisione del gg/mm».
+- 17 guide nuove sul modello di Poste.it (In breve · Uso e breakpoint con «Dove si usa» · Da fare, da evitare · Buone pratiche). Varianti e proprietà dell'«In breve» si leggono dai componenti, non si scrivono.
+- Impaginazione come su Poste.it: guide a sinistra, componenti a destra (`placeLeft` in `tools/figma/guide/costruisci.js`).
+- Commenti dell'utente applicati: titoli in inglese, capitoli asciutti, niente ♿. Decisione: in primary e secondary l'icona solo se serve. Aperto: il default con icona della main `.atom-button`.
+- Per rifare o aggiungere una guida: si scrive in `tools/figma/guide/contenuti.mjs`, `node tools/figma/guide/componi.mjs <chiavi>` stampa lo script, poi `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py`.
+
+
+## 28/09 — Anatomie per componente (CODA 4.409–4.412)
+
+- `comp-footer-bottom` sistemato sulla main (commento dell'utente); lezione: un `minWidth` più grande del `maxWidth` legato stacca il legame su main e istanze (4.410).
+- Copertura Code Connect (`tools/figma/cc_copertura.py`): zero orfani, **7 componenti pubblici scoperti** che aspettano una decisione (template o punto davanti al nome) (4.411).
+- Tutti i 92 componenti hanno la coppia anatomia + set, a destra della guida (4.412). Chip di proprietà e mode letti dal file, misure a vista (padding rosa «/», gap blu «\\»), scala 1 salvo gli atomi da icona.
+- Per rifare: si scrive in `tools/figma/anatomie/contenuti.mjs`, `node tools/figma/anatomie/componi.mjs <section> [nomi]` stampa lo script (< 49 kB); in una chiamata a parte lo stesso comando con `--misure` (misure e richiami sulla geometria assestata), poi `riallinea.js`, poi `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py`.
+- Commenti del pomeriggio: misure della tabella spostate di 54 (lette prima dell'assestamento, ora secondo passaggio su tutte e 92) e ✕ delle tabelle verdi invece che rosse (96 rilegate a `error-40`, 4.413).
+- Aperti: le cinque «Anatomia» dentro le guide ora sono doppioni (toglierle?); i 7 scoperti di Code Connect; il default con icona di `.atom-button` (4.408); i thread risolti da chiudere a mano.
+- Risposte dell'utente (28/09 sera): «Anatomia» tolte dalle guide; numeri delle misure fuori dalle bande sottili; Code Connect misto (4 asset privati, 2 template, scoperto solo `text-block-element`); censimento dell'icona del bottone fatto (4.415), la decisione è sua.
+- Sera: default dell'icona di `.atom-button` spento con le istanze fermate; la riparazione dei 406 bottoni annidati che l'avevano persa è verificata in REST sul file intero (0 persi su 5.312). `x/atom-more` tertiary. `text-block-element` reso privato invece che tolto (~150 istanze nelle intro): Code Connect a zero scoperti pubblici (4.415-4.417).
+- Code Connect ripubblicato (4.419): schede rigenerate, collaudo pulito, render vero verificato su bottone con e senza icona e su `x/atom-more`.

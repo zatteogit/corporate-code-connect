@@ -1,0 +1,81 @@
+{
+ "generata": "2026-09-28",
+ "figmaName": "text-block-element",
+ "nodeId": "2572:3711",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=2572-3711",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "has-CTA#2903:207": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "p-type": {
+   "type": "VARIANT",
+   "defaultValue": "default",
+   "variantOptions": [
+    "default",
+    "abstract",
+    "evidence",
+    "quote",
+    "note"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "p-type=default",
+  "p-type=abstract",
+  "p-type=evidence",
+  "p-type=quote",
+  "p-type=note"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "p-type=default",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "text",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "p",
+      "type": "TEXT",
+      "text": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue massa enim fringilla sed volutpat eu morbi. Bibendum",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "text",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "p",
+      "type": "TEXT",
+      "text": "Lorem ipsum dolor sit amet consectetur. Pellentesque lobortis augue massa enim fringilla sed volutpat eu morbi. Bibendum",
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": ".atom-button",
+    "type": "INSTANCE",
+    "main": ".atom-button / type=primary, size=default, state=default, icon-only=false",
+    "props": {
+     "icon-type": "12918:123343",
+     "label": "Button label",
+     "has-trailing-icon": true,
+     "show-label": true,
+     "has-leading-icon": false,
+     "type": "primary",
+     "size": "default",
+     "state": "default",
+     "icon-only": "false"
+    },
+    "refs": {
+     "visible": "has-CTA"
+    }
+   }
+  ]
+ }
+}

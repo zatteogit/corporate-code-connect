@@ -2,15 +2,18 @@
 // source=html kit/dist/includes/object/card-simple-comunicato-01.shtml
 // component=.atom-pill
 //
-// Tre forme del kit: `type=tag` è `.tag.tag-dot` (card-simple-comunicato-01.shtml), `default` è
+// Quattro forme del kit: `type=tag` è `.tag.tag-dot` (card-simple-comunicato-01.shtml), `default` è
 // il `.tag` pieno (code-html-ui-card-simple-comunicato-case-02.html), `crumb` è il `li` della
-// briciola (code-html-ui-paths-breadcrumb.html). L'etichetta è la proprietà `label`.
+// briciola (code-html-ui-paths-breadcrumb.html), `crumb-trim` è lo stesso `li` accorciato a «...»
+// (`span data-trim="trim"`, stessa vetrina: la lista porta `breadcrumb-sm-trim-a`, e al passaggio
+// l'etichetta torna piena). L'etichetta è la proprietà `label`.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
 const type = instance.getEnum('type', {
   crumb: 'crumb',
+  'crumb-trim': 'crumb-trim',
   default: 'default',
   tag: 'tag',
 })
@@ -18,7 +21,13 @@ const type = instance.getEnum('type', {
 const label = instance.getString('label')
 
 const example =
-  type === 'crumb'
+  type === 'crumb-trim'
+    ? figma.code`<li>
+    <a href="#" title="${label}">
+        <span data-trim="trim">${label}</span>
+    </a>
+</li>`
+    : type === 'crumb'
     ? figma.code`<li>
     <a href="#" title="${label}">
         <span>${label}</span>

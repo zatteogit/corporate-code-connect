@@ -1,0 +1,442 @@
+collection	variabile	tipo	alias	nodi	main	istanza	tela	stili	proprieta	orfana	pagine	id
+.Primitive	colors/black/0	COLOR	2	2	0	0	2	0	0		Foundations	VariableID:2790:3067
+.Primitive	colors/bs-gray/700	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:18453:38
+.Primitive	colors/forest-green/40	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3028
+.Primitive	colors/greyscale/10	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3026
+.Primitive	colors/greyscale/30	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3043
+.Primitive	colors/greyscale/40	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3044
+.Primitive	colors/greyscale/60	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3045
+.Primitive	colors/greyscale/70	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3093
+.Primitive	colors/greyscale/80	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3046
+.Primitive	colors/greyscale/90	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3047
+.Primitive	colors/greyscale/95	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3048
+.Primitive	colors/greyscale/97	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:17017:39
+.Primitive	colors/greyscale/98	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:17017:40
+.Primitive	colors/greyscale/99	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3041
+.Primitive	colors/ice-blue/97	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3040
+.Primitive	colors/luminous-yellow/87	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3025
+.Primitive	colors/luminous-yellow/95	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3036
+.Primitive	colors/orange/50	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3029
+.Primitive	colors/orange/95	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:9374:167684
+.Primitive	colors/orange/outline-onlight	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:17066:116269
+.Primitive	colors/red/40	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3030
+.Primitive	colors/ultramarine-blue/20	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3039
+.Primitive	colors/ultramarine-blue/25	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:9374:167685
+.Primitive	colors/ultramarine-blue/33	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3024
+.Primitive	colors/ultramarine-blue/50	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3038
+.Primitive	colors/ultramarine-blue/60	COLOR	1	2	0	0	2	0	0		Foundations	VariableID:2790:3063
+.Primitive	colors/ultramarine-blue/95	COLOR	1	1	0	0	1	0	0		Foundations	VariableID:2790:3034
+.Primitive	colors/white/100	COLOR	2	2	0	0	2	0	0		Foundations	VariableID:2790:3027
+.Primitive	colors/white/100-alpha-90	COLOR	0	1	0	0	1	0	0		Foundations	VariableID:2790:3066
+.Primitive	opacity/0	FLOAT	1	0	0	0	0	0	0			VariableID:17378:783
+.Primitive	opacity/12	FLOAT	1	0	0	0	0	0	0			VariableID:17905:40
+.Primitive	opacity/17-5	FLOAT	1	0	0	0	0	0	0			VariableID:18459:196
+.Primitive	opacity/20	FLOAT	3	0	0	0	0	0	0			VariableID:17905:41
+.Primitive	opacity/40	FLOAT	1	0	0	0	0	0	0			VariableID:17905:42
+.Primitive	opacity/50	FLOAT	2	0	0	0	0	0	0			VariableID:18343:38
+.Primitive	opacity/60	FLOAT	2	0	0	0	0	0	0			VariableID:17905:43
+.Primitive	opacity/80	FLOAT	1	0	0	0	0	0	0			VariableID:17905:44
+.Primitive	opacity/88	FLOAT	1	0	0	0	0	0	0			VariableID:17905:45
+.Primitive	opacity/90	FLOAT	1	0	0	0	0	0	0			VariableID:17905:46
+.Primitive	radius/0	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3845
+.Primitive	radius/1	FLOAT	1	916	0	916	0	0	0		Pages	VariableID:3128:3846
+.Primitive	radius/2	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3847
+.Primitive	radius/3	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3848
+.Primitive	radius/5	FLOAT	1	0	0	0	0	0	0			VariableID:3128:3849
+.Primitive	shadow/blur/1	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3085
+.Primitive	shadow/color/2	COLOR	1	0	0	0	0	0	0			VariableID:2793:4867
+.Primitive	shadow/direction/0	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3081
+.Primitive	shadow/direction/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:165169
+.Primitive	shadow/spread/0	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3087
+.Primitive	stroke/0	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3089
+.Primitive	stroke/2	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3091
+.Primitive	stroke/3	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3092
+.Primitive	stroke/4	FLOAT	1	0	0	0	0	0	0			VariableID:4959:221923
+.Primitive	text/font-family/default	STRING	1	38	0	3	35	0	0		.Backup	VariableID:2790:3103
+.Primitive	text/font-size/10	FLOAT	1	0	0	0	0	0	0			VariableID:2793:4876
+.Primitive	text/font-size/11	FLOAT	2	0	0	0	0	0	0			VariableID:2793:4875
+.Primitive	text/font-size/12	FLOAT	1	0	0	0	0	0	0			VariableID:2826:5128
+.Primitive	text/font-size/13	FLOAT	1	0	0	0	0	0	0			VariableID:7536:156574
+.Primitive	text/font-size/2	FLOAT	1	0	0	0	0	0	0			VariableID:2799:348
+.Primitive	text/font-size/3	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4882
+.Primitive	text/font-size/5	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4880
+.Primitive	text/font-size/6	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4879
+.Primitive	text/font-size/7	FLOAT	2	0	0	0	0	0	0			VariableID:5246:134473
+.Primitive	text/font-size/8	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4878
+.Primitive	text/font-size/9	FLOAT	2	0	0	0	0	0	0			VariableID:12627:79059
+.Primitive	text/font-style/italic	STRING	1	0	0	0	0	0	0			VariableID:2799:332
+.Primitive	text/font-style/light-italic	STRING	1	0	0	0	0	0	0			VariableID:2799:331
+.Primitive	text/font-weight/bold	STRING	1	30	0	3	27	0	0		.Backup	VariableID:2790:3102
+.Primitive	text/font-weight/medium	STRING	1	0	0	0	0	0	0			VariableID:2790:3101
+.Primitive	text/font-weight/regular	STRING	1	0	0	0	0	0	0			VariableID:2790:3099
+.Primitive	text/font-weight/semibold	STRING	1	8	0	0	8	0	0		.Backup	VariableID:2790:3100
+.Primitive	utility/rem/,25	FLOAT	2	0	0	0	0	0	0			VariableID:2790:3071
+.Primitive	utility/rem/,5	FLOAT	2	0	0	0	0	0	0			VariableID:2790:3072
+.Primitive	utility/rem/,75	FLOAT	2	0	0	0	0	0	0			VariableID:2803:370
+.Primitive	utility/rem/,875	FLOAT	1	0	0	0	0	0	0			VariableID:2826:5129
+.Primitive	utility/rem/0	FLOAT	1	0	0	0	0	0	0			VariableID:2790:3070
+.Primitive	utility/rem/1	FLOAT	3	0	0	0	0	0	0			VariableID:2790:3073
+.Primitive	utility/rem/1,125	FLOAT	1	0	0	0	0	0	0			VariableID:12627:79058
+.Primitive	utility/rem/1,25	FLOAT	1	18	0	0	18	0	0		.Backup	VariableID:2794:4877
+.Primitive	utility/rem/1,5	FLOAT	3	0	0	0	0	0	0			VariableID:2790:3074
+.Primitive	utility/rem/1,75	FLOAT	1	0	0	0	0	0	0			VariableID:5246:134472
+.Primitive	utility/rem/2	FLOAT	3	0	0	0	0	0	0			VariableID:2790:3075
+.Primitive	utility/rem/2,25	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4881
+.Primitive	utility/rem/2,75	FLOAT	1	0	0	0	0	0	0			VariableID:2794:4883
+.Primitive	utility/rem/3	FLOAT	1	0	0	0	0	0	0			VariableID:2808:4541
+.Primitive	utility/rem/3,25	FLOAT	1	0	0	0	0	0	0			VariableID:2799:349
+.Primitive	utility/rem/4	FLOAT	1	0	0	0	0	0	0			VariableID:2945:13704
+.Primitive	utility/rem/5	FLOAT	1	0	0	0	0	0	0			VariableID:2945:13705
+Component	atom-accordion/element-bottom-border/active	COLOR	0	15	1	14	0	0	0		Content sections, Display, Pages	VariableID:18435:39
+Component	atom-accordion/element-bottom-border/default	COLOR	0	134	1	133	0	0	0		.Backup, Content sections, Display, Pages	VariableID:18435:40
+Component	atom-button/border/corner	FLOAT	0	1	1	0	0	0	0		Navigation	VariableID:18435:41
+Component	atom-button/border/width	FLOAT	0	676	30	461	185	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Menu, Navigation, Pages	VariableID:18435:42
+Component	atom-button/icon/accent	COLOR	0	432	0	432	0	0	0		.Backup, Action, Content sections, Display, Foundations, Image assets, Menu, Navigation, Pages	VariableID:18435:43
+Component	atom-button/icon/accent-hover	COLOR	0	6	0	6	0	0	0		Action, Foundations	VariableID:18435:44
+Component	atom-button/icon/disabled	COLOR	0	391	0	391	0	0	0		.Backup, Action, Content sections, Foundations, Navigation, Pages	VariableID:18435:45
+Component	atom-button/icon/inverted-hover	COLOR	0	18	0	18	0	0	0		Action, Foundations	VariableID:18435:46
+Component	atom-button/surface/accent	COLOR	0	393	12	320	61	0	0		.Backup, Action, Content sections, Foundations, Navigation, Pages	VariableID:18435:47
+Component	atom-button/surface/accent-hover	COLOR	0	6	4	0	2	0	0		Action, Foundations	VariableID:18435:48
+Component	atom-button/surface/basic	COLOR	0	9	4	0	5	0	0		.Backup, Action, Foundations	VariableID:18435:49
+Component	atom-button/surface/hover	COLOR	0	12	8	0	4	0	0		Action, Foundations	VariableID:18435:50
+Component	atom-button/surface/inverted	COLOR	0	6	4	0	2	0	0		Action, Foundations	VariableID:18435:51
+Component	atom-button/surface/transparent	COLOR	0	28	2	26	0	0	0		.Backup, Content sections, Display, Foundations, Image assets, Menu, Navigation, Pages	VariableID:18435:52
+Component	atom-label/accent	COLOR	0	90	4	86	0	0	0		.Backup, Action, Content sections, Foundations, Pages	VariableID:18435:54
+Component	atom-label/accent-hover	COLOR	0	3	2	1	0	0	0		Action, Foundations	VariableID:18435:55
+Component	atom-label/disabled	COLOR	0	48	12	36	0	0	0		Action, Foundations, Pages	VariableID:18435:56
+Component	atom-label/inverted-hover	COLOR	0	6	4	2	0	0	0		Action, Foundations	VariableID:18435:57
+Component	atom-nav-tabs/text/disabled	COLOR	0	11	2	9	0	0	0		Navigation, Pages	VariableID:18435:58
+Component	atom-selection-element/default	COLOR	0	48	18	30	0	0	0		Foundations, Input	VariableID:18435:59
+Component	atom-selection-element/error	COLOR	0	15	9	6	0	0	0		Foundations, Input	VariableID:18435:60
+Component	atom-selection-element/valid	COLOR	0	15	9	6	0	0	0		Foundations, Input	VariableID:18435:61
+Component	atom-selection-element/warning	COLOR	0	15	9	6	0	0	0		Foundations, Input	VariableID:18435:62
+Component	atom-stock-pill/negative	COLOR	0	134	1	133	0	0	0		Display, Pages	VariableID:18435:63
+Component	atom-stock-pill/positive	COLOR	0	160	1	159	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:18435:64
+Component	atom-table/border/default	COLOR	0	508	11	497	0	0	0		Content sections, Display, Pages	VariableID:18435:65
+Component	atom-table/surface/default	COLOR	0	396	6	390	0	0	0		Content sections, Display, Pages	VariableID:18435:66
+Component	atom-table/surface/heading	COLOR	0	109	2	107	0	0	0		Content sections, Display, Pages	VariableID:18435:67
+Component	atom-table/surface/striped	COLOR	0	3	3	0	0	0	0		Display	VariableID:18435:68
+Component	atom-table/text/default	COLOR	0	422	6	416	0	0	0		Content sections, Display, Pages	VariableID:18435:69
+Component	atom-thumbnail/border/active	COLOR	0	5	5	0	0	0	0		Navigation	VariableID:18435:70
+Component	comp-card/border/bordered	COLOR	0	10	3	6	1	0	0		Display, Foundations, Menu, Navigation	VariableID:18435:77
+Component	comp-card/border/corner	FLOAT	0	292	12	156	124	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:18435:78
+Component	comp-card/border/default	COLOR	0	949	39	504	406	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:18435:79
+Component	comp-card/surface/background-transparent	COLOR	0	131	5	126	0	0	0		.Backup, Content sections, Display, Foundations, Pages	VariableID:18435:81
+Component	comp-card/surface/default	COLOR	0	2072	60	905	1107	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:18435:82
+Component	comp-card/surface/hover	COLOR	0	1	1	0	0	0	0		Navigation	VariableID:18435:83
+Component	comp-header/icon/background-default	COLOR	1	273	1	272	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:18435:86
+Component	comp-header/icon/background-hover	COLOR	0	1	1	0	0	0	0		Navigation	VariableID:18435:87
+Component	comp-header/icon/default	COLOR	0	1092	0	1092	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:18435:88
+Component	comp-header/icon/hover	COLOR	0	2	0	2	0	0	0		Navigation	VariableID:18435:89
+Component	comp-header/text/active	COLOR	0	1	1	0	0	0	0		Navigation	VariableID:18435:90
+Component	comp-header/text/active-indicator	COLOR	0	1	1	0	0	0	0		Navigation	VariableID:18435:91
+Component	comp-header/text/default	COLOR	0	1361	5	1356	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:18435:92
+Component	comp-header/text/hover	COLOR	0	2	2	0	0	0	0		Navigation	VariableID:18435:93
+Component	comp-input/field-border/active	COLOR	0	14	9	5	0	0	0		Foundations, Input	VariableID:18435:94
+Component	comp-input/field-border/default	COLOR	0	135	13	122	0	0	0		Foundations, Input, Pages	VariableID:18435:95
+Component	comp-input/field-border/disabled	COLOR	0	13	9	4	0	0	0		Foundations, Input	VariableID:18435:96
+Component	comp-input/field-border/error	COLOR	0	15	9	6	0	0	0		Foundations, Input	VariableID:18435:97
+Component	comp-input/field-border/valid	COLOR	0	13	9	4	0	0	0		Foundations, Input	VariableID:18435:98
+Component	comp-input/field-border/warning	COLOR	0	13	9	4	0	0	0		Foundations, Input	VariableID:18435:99
+Component	comp-input/field-surface/disabled	COLOR	0	13	9	4	0	0	0		Foundations, Input	VariableID:18435:100
+Component	comp-input/icon/default	COLOR	0	108	0	108	0	0	0		Foundations, Input, Pages	VariableID:18435:101
+Component	comp-input/icon/disabled	COLOR	0	2	0	2	0	0	0		Foundations, Input	VariableID:18435:102
+Component	comp-input/icon/error	COLOR	0	18	10	8	0	0	0		Foundations, Input	VariableID:18435:103
+Component	comp-input/icon/inverted	COLOR	0	61	5	56	0	0	0		Foundations, Input	VariableID:18435:104
+Component	comp-input/icon/valid	COLOR	0	16	10	6	0	0	0		Foundations, Input	VariableID:18435:105
+Component	comp-input/icon/warning	COLOR	0	14	10	4	0	0	0		Foundations, Input	VariableID:18435:106
+Component	comp-input/label/default	COLOR	0	108	27	81	0	0	0		Foundations, Input, Pages	VariableID:18435:107
+Component	comp-input/label/disabled	COLOR	0	13	9	4	0	0	0		Foundations, Input	VariableID:18477:154
+Component	comp-input/label/error	COLOR	0	15	9	6	0	0	0		Foundations, Input	VariableID:18435:108
+Component	comp-input/label/valid	COLOR	0	13	9	4	0	0	0		Foundations, Input	VariableID:18435:109
+Component	comp-input/label/warning	COLOR	0	15	9	4	2	0	0		.Backup, Foundations, Input	VariableID:18435:110
+Component	comp-input/placeholder/default	COLOR	0	111	22	89	0	0	0		Foundations, Input, Pages	VariableID:18435:111
+Component	comp-input/supporting-text/default	COLOR	0	182	42	140	0	0	0		Foundations, Input, Pages	VariableID:18435:112
+Component	comp-input/supporting-text/error	COLOR	0	11	7	4	0	0	0		Foundations, Input	VariableID:18435:113
+Component	comp-input/supporting-text/valid	COLOR	0	9	7	2	0	0	0		Foundations, Input	VariableID:18435:114
+Component	comp-input/supporting-text/warning	COLOR	0	9	7	2	0	0	0		Foundations, Input	VariableID:18435:115
+Component	comp-input/value/default	COLOR	0	56	32	24	0	0	0		Foundations, Input	VariableID:18435:116
+Component	comp-input/value/disabled	COLOR	0	17	13	4	0	0	0		Foundations, Input	VariableID:18435:117
+Component	comp-input/value/error	COLOR	0	8	4	4	0	0	0		Foundations, Input	VariableID:18435:118
+Component	comp-input/value/valid	COLOR	0	8	4	4	0	0	0		Foundations, Input	VariableID:18435:119
+Component	comp-input/value/warning	COLOR	0	8	4	4	0	0	0		Foundations, Input	VariableID:18435:120
+Component	comp-intestazione/link	COLOR	0	6	0	6	0	0	0		.Backup	VariableID:18435:121
+Component	comp-intestazione/separator	COLOR	0	1128	4	1109	15	0	0		.Backup, Content sections, Display, Menu, Overlays, Pages	VariableID:18435:122
+Component	comp-intro/abstract/surface	COLOR	0	143	0	143	0	0	0		.Backup, Content sections, Display, Menu, Pages	VariableID:18435:123
+Component	comp-intro/headings-col/surface	COLOR	0	6	0	0	6	0	0		.Backup	VariableID:18435:124
+Component	comp-nav-v/active-indicator	COLOR	0	12	1	11	0	0	0		.Backup, Content sections, Navigation, Pages	VariableID:18435:125
+Component	mod-drilldown-menu/backdrop-dim	COLOR	1	0	0	0	0	0	0			VariableID:18435:127
+Component	mod-drilldown-menu/layer-1	COLOR	0	132	4	128	0	0	0		Menu, Navigation	VariableID:18435:128
+Component	mod-drilldown-menu/layer-2	COLOR	0	33	1	32	0	0	0		Menu, Navigation	VariableID:18435:129
+Component	mod-drilldown-menu/layer-3	COLOR	0	33	1	32	0	0	0		Menu, Navigation	VariableID:18435:130
+Component	mod-modal/backdrop	COLOR	0	8	0	0	8	0	0		Overlays	VariableID:18459:200
+Component	mod-modal/border	COLOR	0	10	2	0	8	0	0		Overlays	VariableID:18459:197
+Component	mod-modal/border/corner	FLOAT	0	10	2	0	8	0	0		Overlays	VariableID:18459:199
+Component	mod-modal/surface	COLOR	0	10	2	0	8	0	0		Overlays	VariableID:18459:198
+Responsive	BS/breakpoint/width	FLOAT	1	0	0	0	0	0	0			VariableID:2019:13
+Responsive	BS/col-inner/10	FLOAT	2	0	0	0	0	0	0			VariableID:2152:4708
+Responsive	BS/col-inner/12	FLOAT	9	0	0	0	0	0	0			VariableID:2152:4710
+Responsive	BS/col-inner/2	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4700
+Responsive	BS/col-inner/3	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4701
+Responsive	BS/col-inner/4	FLOAT	1	52	2	47	3	0	0		.Backup, Content sections, Display, Pages	VariableID:2152:4702
+Responsive	BS/col-inner/5	FLOAT	1	23	3	20	0	0	0		.Backup, Content sections, Display, Pages	VariableID:2152:4703
+Responsive	BS/col-inner/6	FLOAT	2	0	0	0	0	0	0			VariableID:2152:4704
+Responsive	BS/col-inner/8	FLOAT	3	0	0	0	0	0	0			VariableID:2152:4706
+Responsive	BS/col-inner/9	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4707
+Responsive	BS/col/1	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4749
+Responsive	BS/col/12	FLOAT	0	0	0	0	0	0	0	sì		VariableID:2152:4760
+Responsive	BS/col/4	FLOAT	0	67	1	66	0	0	0		Content sections, Display, Menu, Pages	VariableID:2152:4752
+Responsive	BS/container/default-width	FLOAT	2	0	0	0	0	0	0			VariableID:2018:7
+Responsive	BS/container/margin	FLOAT	0	2404	55	1545	804	1	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:2026:22
+Responsive	BS/container/max-width	FLOAT	0	1768	35	1526	207	0	0		.Backup, Content sections, Display, Layout, Menu, Navigation, Pages	VariableID:2018:9
+Responsive	BS/container/min-width	FLOAT	0	1130	13	982	135	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:2018:11
+Responsive	BS/grid/column-count	FLOAT	0	1715	43	1544	128	2	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:2019:3
+Responsive	BS/grid/gutter	FLOAT	0	2751	86	2509	156	2	0		.Backup, Content sections, Display, Foundations, Input, Menu, Navigation, Pages	VariableID:2019:2
+Responsive	BS/is-lg-up	BOOLEAN	0	271	1	270	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17741:39
+Responsive	BS/is-sm-up	BOOLEAN	0	208	2	206	0	0	0		.Backup, Content sections, Menu, Pages	VariableID:18267:72857
+Responsive	BS/spacer/0	FLOAT	1	886	9	877	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:2808:4533
+Responsive	BS/spacer/1	FLOAT	0	18763	571	17297	895	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:2808:4535
+Responsive	BS/spacer/2	FLOAT	1	14931	597	13556	778	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:2808:4536
+Responsive	BS/spacer/3	FLOAT	2	15608	363	14494	751	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:2808:4537
+Responsive	BS/spacer/4	FLOAT	0	3339	104	1594	1641	3	0		.Backup, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:6120:66402
+Responsive	BS/spacer/5	FLOAT	3	1101	57	1011	33	0	0		.Backup, Content sections, Display, Extra, Input, Menu, Navigation, Pages	VariableID:2808:4538
+Responsive	BS/spacer/6	FLOAT	1	232	27	171	34	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:2808:4539
+Responsive	BS/spacer/7	FLOAT	1	207	9	155	43	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:2808:4540
+Responsive	BS/spacer/8	FLOAT	0	1	0	0	1	0	0		Display	VariableID:2962:4676
+Responsive	BS/two-columns/stack-floor	FLOAT	0	82	10	72	0	0	0		Content sections, Pages	VariableID:17544:2790
+Responsive	BS/viewport/default-height	FLOAT	0	31	0	0	31	0	0		Menu	VariableID:2019:12
+Responsive	BS/viewport/default-width	FLOAT	1	62	0	0	62	0	0		.Backup, Layout, Menu	VariableID:2018:8
+Responsive	BS/viewport/max-width	FLOAT	0	824	13	412	399	0	0		.Backup, Content sections, Display, Layout, Menu, Navigation, Overlays, Pages	VariableID:2019:14
+Responsive	BS/viewport/min-width	FLOAT	0	548	6	104	438	0	0		.Backup, Content sections, Layout, Menu, Navigation, Overlays, Pages	VariableID:2018:13
+Responsive	area-top/padding-t	FLOAT	0	9	0	0	9	0	0		.Backup	VariableID:10675:102525
+Responsive	atom-button/CTA-spacer	FLOAT	0	292	3	289	0	0	0		.Backup, Display, Foundations, Pages	VariableID:10508:170246
+Responsive	atom-carousel-bar/breakpoint	STRING	0	300	13	287	0	0	0		.Backup, Content sections, Pages	VariableID:4600:110269
+Responsive	atom-icon/size/base	FLOAT	0	11273	164	10957	152	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:9233:14736
+Responsive	atom-icon/size/l	FLOAT	0	10	5	5	0	0	0		Display, Foundations, Image assets, Menu, Navigation	VariableID:9233:14735
+Responsive	atom-icon/size/m	FLOAT	0	1	1	0	0	0	0		Image assets	VariableID:12938:97204
+Responsive	atom-list-toggle/item-gap	FLOAT	0	7	0	0	7	0	0		Navigation, Pages	VariableID:17756:2135
+Responsive	atom-list-toggle/padding-bottom	FLOAT	0	7	0	0	7	0	0		Navigation, Pages	VariableID:17753:2118
+Responsive	atom-swiper-slide-grid/breakpoint	STRING	0	23	3	20	0	0	0		Content sections, Pages	VariableID:17383:2133
+Responsive	base-text/default-p-spacing	FLOAT	0	10194	157	9645	392	13	0		.Backup, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:4653:154194
+Responsive	comp-card-icon/max-width	FLOAT	0	203	3	134	66	0	0		.Backup, Display, Foundations, Pages	VariableID:17527:38
+Responsive	comp-card-portrait/max-width	FLOAT	0	135	28	101	6	0	0		.Backup, Content sections, Display, Foundations, Pages	VariableID:17534:17669
+Responsive	comp-card/cta-row-gap	FLOAT	0	321	3	318	0	0	0		Display, Pages	VariableID:17628:46134
+Responsive	comp-card/default/card-spacer	FLOAT	0	1748	45	1223	480	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:4534:190265
+Responsive	comp-card/default/elevation/blur	FLOAT	0	1888	84	1004	800	1	0		.Backup, Content sections, Display, Foundations, Menu, Pages	VariableID:4490:120747
+Responsive	comp-card/default/elevation/color	COLOR	0	1888	84	1004	800	1	0		.Backup, Content sections, Display, Foundations, Menu, Pages	VariableID:4490:120748
+Responsive	comp-card/default/elevation/spread	FLOAT	0	1888	84	1004	800	1	0		.Backup, Content sections, Display, Foundations, Menu, Pages	VariableID:4490:120746
+Responsive	comp-card/default/elevation/x	FLOAT	0	1888	84	1004	800	1	0		.Backup, Content sections, Display, Foundations, Menu, Pages	VariableID:4490:120744
+Responsive	comp-card/default/elevation/y	FLOAT	0	1888	84	1004	800	1	0		.Backup, Content sections, Display, Foundations, Menu, Pages	VariableID:4490:120745
+Responsive	comp-card/icon/width-in-md-6-lg-4	FLOAT	0	54	0	0	54	0	0		Pages	VariableID:18218:93582
+Responsive	comp-footer-main/block-padding-y	FLOAT	0	210	5	205	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17494:27360
+Responsive	comp-footer-main/brand-gap	FLOAT	0	210	4	206	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17493:39
+Responsive	comp-footer-main/col-1/width	FLOAT	0	107	2	105	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17494:27357
+Responsive	comp-footer-main/col-2/width	FLOAT	0	107	2	105	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17494:27358
+Responsive	comp-footer-main/col-3/width	FLOAT	0	107	2	105	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17494:27359
+Responsive	comp-footer-main/col-stack-floor	FLOAT	0	138	2	136	0	0	0		.Backup, Menu, Navigation, Pages	VariableID:18291:83384
+Responsive	comp-footer-main/rows-gap	FLOAT	0	103	2	101	0	0	0		.Backup, Menu, Navigation, Pages	VariableID:17493:38
+Responsive	comp-footer/breakpoint	STRING	0	413	2	410	1	0	0		.Backup, Content sections, Menu, Pages	VariableID:8679:134395
+Responsive	comp-footer/logo/height	FLOAT	0	210	4	206	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17298:39
+Responsive	comp-graph/breakpoint	STRING	0	19	1	18	0	0	0		Content sections, Pages	VariableID:3858:159038
+Responsive	comp-graph/show-nav-item	BOOLEAN	0	84	8	76	0	0	0		Content sections, Display, Pages	VariableID:3858:158609
+Responsive	comp-header-barra-federata/sites-padding-left	FLOAT	0	271	0	271	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:18267:72858
+Responsive	comp-header-barra-federata/sites-padding-right	FLOAT	0	271	0	271	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:18267:72859
+Responsive	comp-header/main/container-height	FLOAT	0	544	6	538	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:3722:44002
+Responsive	comp-header/main/logo-height	FLOAT	0	271	1	269	1	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:3722:44004
+Responsive	comp-header/main/logo-width	FLOAT	0	270	1	269	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:3722:44003
+Responsive	comp-header/main/menu-icon-bg	COLOR	0	272	0	272	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:3722:44005
+Responsive	comp-header/main/show-label-menu	BOOLEAN	0	268	0	268	0	0	0		.Backup, Content sections, Menu, Pages	VariableID:3722:44000
+Responsive	comp-header/main/show-label-search	BOOLEAN	0	272	0	272	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:3722:44001
+Responsive	comp-intro/card-overlay/width	FLOAT	0	104	6	98	0	0	0		.Backup, Content sections, Display, Menu, Pages	VariableID:17720:38
+Responsive	global/default-spacer	FLOAT	0	1784	61	1531	192	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:2808:4534
+Responsive	headings/font-size/display-5	FLOAT	0	1	0	0	1	1	0		Foundations	VariableID:17066:116272
+Responsive	headings/font-size/display-6	FLOAT	0	1	0	0	1	1	0		Foundations	VariableID:17066:116271
+Responsive	headings/font-size/heading-1	FLOAT	0	1	0	0	1	1	0		Foundations	VariableID:17066:116270
+Responsive	headings/font-size/heading-2	FLOAT	1	1207	13	1139	55	4	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Overlays, Pages	VariableID:3880:69405
+Responsive	headings/font-size/heading-2-lg	FLOAT	1	0	0	0	0	0	0			VariableID:18328:98489
+Responsive	headings/font-size/heading-3	FLOAT	0	1299	15	1213	71	3	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Overlays, Pages	VariableID:17071:116076
+Responsive	headings/font-size/heading-4	FLOAT	0	1807	26	1647	134	2	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:17071:116077
+Responsive	headings/font-size/heading-5	FLOAT	0	628	18	568	42	2	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Overlays, Pages	VariableID:17071:116078
+Responsive	mod-cardset/carousel/show-2nd-col	BOOLEAN	0	5	1	0	4	0	0		.Backup, Content sections	VariableID:4592:137658
+Responsive	mod-cardset/carousel/show-3rd-col	BOOLEAN	0	31	2	29	0	0	0		.Backup, Content sections	VariableID:4592:137659
+Responsive	mod-cardset/carousel/show-4th-col	BOOLEAN	0	4	0	0	4	0	0		.Backup	VariableID:4592:137660
+Responsive	mod-cardset/carousel/slide-width/track-full/1-2-3-3	FLOAT	0	21	0	21	0	0	0		Pages	VariableID:17508:38
+Responsive	mod-cardset/carousel/slide-width/track-inset/1-2-3-3	FLOAT	0	6	0	6	0	0	0		Pages	VariableID:17483:38
+Responsive	mod-cardset/carousel/slides-123	STRING	0	33	0	0	33	0	0		Pages	VariableID:17456:39
+Responsive	mod-cardset/carousel/slides-1234	STRING	0	24	0	0	24	0	0		Pages	VariableID:17456:38
+Responsive	mod-cardset/carousel/track-inset/inset-x	FLOAT	0	48	0	48	0	0	0		Pages	VariableID:18542:38
+Responsive	mod-cardset/carousel/track-over/padding-top	FLOAT	0	8	2	0	6	0	0		Content sections, Pages	VariableID:17534:46310
+Responsive	mod-cardset/carousel/track-radius	FLOAT	0	248	6	242	0	0	0		.Backup, Content sections, Pages	VariableID:17874:2826
+Responsive	mod-cardset/carousel/track/gap-controls	FLOAT	0	246	6	0	240	0	0		.Backup, Content sections, Pages	VariableID:17466:2790
+Responsive	mod-cardset/carousel/track/gap-heading	FLOAT	0	308	6	242	60	0	0		.Backup, Content sections, Pages	VariableID:17466:2789
+Responsive	mod-cardset/carousel/track/margin-top-from-xl	FLOAT	0	4	0	0	4	0	0		Pages	VariableID:18044:25836
+Responsive	mod-cardset/default/card-row-spacer	FLOAT	0	34	1	23	10	0	0		.Backup, Content sections	VariableID:4534:195491
+Responsive	mod-drilldown-menu/backdrop	COLOR	0	66	2	0	64	0	0		Menu, Navigation	VariableID:18343:43
+Responsive	mod-drilldown-menu/card-inset-right	FLOAT	0	12	3	9	0	0	0		Menu, Navigation	VariableID:18351:38
+Responsive	mod-drilldown-menu/has-card-picture	BOOLEAN	0	8	2	6	0	0	0		Menu, Navigation	VariableID:18343:46
+Responsive	mod-drilldown-menu/heading-gap	FLOAT	0	124	4	120	0	0	0		Menu, Navigation	VariableID:18343:45
+Responsive	mod-drilldown-menu/layer-width	FLOAT	0	99	3	96	0	0	0		Menu, Navigation	VariableID:18498:9658
+Responsive	mod-drilldown-menu/strip-pad-end	FLOAT	0	66	2	64	0	0	0		Menu, Navigation	VariableID:18543:329
+Responsive	mod-gallery/preview-padding-top	FLOAT	0	17	1	16	0	0	0		.Backup, Content sections, Pages	VariableID:17615:38
+Responsive	mod-intro/abstract/width	FLOAT	0	144	1	143	0	0	0		.Backup, Content sections, Display, Menu, Pages	VariableID:4166:33930
+Responsive	mod-intro/background/breakpoint	STRING	0	5	0	5	0	0	0		.Backup	VariableID:4347:180649
+Responsive	mod-intro/boxed/bg-color	STRING	0	113	2	111	0	0	0		Content sections, Menu, Pages	VariableID:17460:2852
+Responsive	mod-intro/boxed/breakpoint	STRING	0	133	2	131	0	0	0		.Backup, Content sections, Menu, Pages	VariableID:4166:34120
+Responsive	mod-intro/boxed/minimal-has-img	STRING	0	39	1	38	0	0	0		Content sections, Menu, Pages	VariableID:17460:2853
+Responsive	mod-intro/default/show-breadcrumbs	BOOLEAN	0	20	1	19	0	0	0		Display, Menu, Pages	VariableID:4236:57649
+Responsive	mod-intro/heading-2/font-size	FLOAT	0	266	0	265	1	1	0		.Backup, Content sections, Display, Foundations, Menu, Pages	VariableID:17264:38
+Responsive	mod-intro/headings/width	FLOAT	0	12	0	0	12	0	0		.Backup	VariableID:4319:94045
+Responsive	mod-intro/photo/col-width	FLOAT	0	48	4	20	24	0	0		.Backup, Content sections, Display, Pages	VariableID:18051:49587
+Responsive	mod-masonry-gallery/show-2nd-col	BOOLEAN	0	1	1	0	0	0	0		Content sections	VariableID:4892:186262
+Responsive	mod-masonry-gallery/show-3rd-col	BOOLEAN	0	1	1	0	0	0	0		Content sections	VariableID:4892:186263
+Responsive	mod-modal/content-inset-x	FLOAT	0	5	1	4	0	0	0		Overlays	VariableID:18459:195
+Responsive	mod-modal/dialog-width	FLOAT	0	8	0	0	8	0	0		Overlays	VariableID:18459:194
+Responsive	mod-v-steps/breakpoint	STRING	0	42	6	36	0	0	0		.Backup, Content sections	VariableID:4838:147664
+Responsive	mod-v-steps/max-width	FLOAT	0	18	0	0	18	0	0		Pages	VariableID:4822:122427
+Responsive	mod-visual/minimal/text-cols	STRING	0	26	0	0	26	0	0		.Backup, Pages	VariableID:18607:38
+Responsive	page/body-column/lg-10-offset-1	FLOAT	0	192	2	33	157	0	0		Menu, Pages	VariableID:17621:2217
+Responsive	page/body-column/lg-4-gutter-48	FLOAT	1	24	0	0	24	0	0		Layout, Menu, Pages	VariableID:17591:38
+Responsive	page/body-column/lg-6	FLOAT	1	84	0	0	84	0	0		Pages	VariableID:17563:42434
+Responsive	page/body-column/lg-8-gutter-48	FLOAT	1	24	0	0	24	0	0		Layout, Menu, Pages	VariableID:17591:39
+Responsive	page/body-column/lg-8-inner-half	FLOAT	1	56	0	0	56	0	0		Pages	VariableID:17605:21332
+Responsive	page/body-column/lg-8-offset-2	FLOAT	0	36	0	0	36	0	0		Pages	VariableID:17557:38
+Responsive	page/body-column/lg-8-offset-2-nested-text	FLOAT	0	6	0	0	6	0	0		Pages	VariableID:18120:37032
+Responsive	page/body-column/md-4	FLOAT	1	15	0	0	15	0	0		Pages	VariableID:17628:47312
+Responsive	page/body-column/md-6	FLOAT	1	12	0	0	12	0	0		Pages	VariableID:17571:38
+Responsive	page/body-column/md-6-lg-4	FLOAT	1	72	0	0	72	0	0		Pages	VariableID:18218:93581
+Responsive	page/body-column/xl-10-offset-1	FLOAT	0	18	0	0	18	0	0		Pages	VariableID:17634:24325
+Responsive	page/card-set/heading-gap-extra	FLOAT	0	9	0	0	9	0	0		Pages	VariableID:17618:23796
+Responsive	page/column-floor/col-2	FLOAT	0	21	0	0	21	0	0		Pages	VariableID:18540:45
+Responsive	page/column-floor/col-3	FLOAT	0	14	0	0	14	0	0		Pages	VariableID:18540:44
+Responsive	page/column-floor/lg-4-gutter-48	FLOAT	0	12	0	0	12	0	0		Layout	VariableID:18540:38
+Responsive	page/column-floor/lg-6	FLOAT	0	54	0	0	54	0	0		Pages	VariableID:18540:40
+Responsive	page/column-floor/lg-8-gutter-48	FLOAT	0	12	0	0	12	0	0		Layout	VariableID:18540:39
+Responsive	page/column-floor/lg-8-inner-half	FLOAT	0	36	0	0	36	0	0		Pages	VariableID:18540:42
+Responsive	page/column-floor/manager-grid	FLOAT	0	162	0	0	162	0	0		Pages	VariableID:18580:2659
+Responsive	page/column-floor/md-4	FLOAT	0	18	0	0	18	0	0		Pages	VariableID:18540:43
+Responsive	page/column-floor/md-6	FLOAT	0	12	0	0	12	0	0		Pages	VariableID:18540:41
+Responsive	page/column-floor/md-6-lg-4	FLOAT	0	72	0	0	72	0	0		Pages	VariableID:18540:46
+Responsive	page/cta-gap/mt-3-lg-4	FLOAT	0	47	2	33	12	0	0		Menu, Pages	VariableID:18057:27116
+Responsive	page/figure-table-cda/col-1	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2245
+Responsive	page/figure-table-cda/col-2	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2246
+Responsive	page/figure-table-cda/col-3	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2247
+Responsive	page/figure-table-cda/col-4	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2248
+Responsive	page/figure-table-cda/col-5	FLOAT	0	49	0	49	0	0	0		Display, Pages	VariableID:17677:2249
+Responsive	page/figure-table/col-1	FLOAT	0	36	0	36	0	0	0		Pages	VariableID:17643:39
+Responsive	page/figure-table/col-2	FLOAT	0	36	0	36	0	0	0		Pages	VariableID:17643:40
+Responsive	page/figure-table/col-3	FLOAT	0	36	0	36	0	0	0		Pages	VariableID:17643:41
+Responsive	page/figure-table/col-4	FLOAT	0	36	0	36	0	0	0		Pages	VariableID:17643:42
+Responsive	page/figure-table/width	FLOAT	0	6	0	6	0	0	0		Pages	VariableID:17643:38
+Responsive	page/glossary/search-width	FLOAT	0	6	0	0	6	0	0		Pages	VariableID:18163:46036
+Responsive	page/manager-grid/card-width	FLOAT	1	108	0	0	108	0	0		Pages	VariableID:18133:62501
+Responsive	page/row-content-width	FLOAT	0	857	20	496	341	0	0		.Backup, Content sections, Menu, Pages	VariableID:17563:42435
+Responsive	page/search-filters/col-2	FLOAT	1	12	0	0	12	0	0		Pages	VariableID:18171:50240
+Responsive	page/search-filters/col-3	FLOAT	1	10	0	0	10	0	0		Pages	VariableID:18171:50239
+Responsive	page/section-gap	FLOAT	0	425	0	0	425	0	0		Layout, Menu, Pages	VariableID:17498:6304
+Responsive	page/section-gap-before-context	FLOAT	0	6	0	0	6	0	0		Pages	VariableID:17949:48188
+Responsive	page/section-gap-before-context-track	FLOAT	0	60	0	0	60	0	0		Pages	VariableID:18113:33117
+Responsive	page/section-gap-before-track	FLOAT	0	230	2	33	195	0	0		Menu, Pages	VariableID:17949:39
+Responsive	page/section-gap-double	FLOAT	0	65	2	33	30	0	0		Menu, Pages	VariableID:17949:38
+Responsive	page/section-gap-double-before-track	FLOAT	0	126	0	0	126	0	0		Pages	VariableID:17949:40
+Responsive	page/two-columns/stack-floor-in-column	FLOAT	0	62	4	46	12	0	0		.Backup, Content sections, Pages	VariableID:17608:38
+Responsive	section-bg/padding-top-with-track	FLOAT	0	12	0	0	12	0	0		Pages	VariableID:17513:14487
+Responsive	section-bg/padding-y	FLOAT	0	72	0	0	72	0	0		Pages	VariableID:17513:14486
+Responsive	section/section-spacer	FLOAT	0	64	0	0	64	0	0		.Backup	VariableID:3878:41412
+Responsive	text/font-size/blockquote-footer	FLOAT	0	1	0	0	1	1	0		Foundations	VariableID:18328:98498
+Responsive	text/font-size/body-default	FLOAT	0	3728	46	2270	1412	16	0		.Backup, Content sections, Display, Extra, Foundations, Menu, Overlays, Pages	VariableID:17071:116079
+Responsive	text/font-size/body-extrasmall	FLOAT	0	266	66	151	49	7	0		Display, Foundations, Input, Menu, Pages	VariableID:17071:116082
+Responsive	text/font-size/body-large	FLOAT	0	1095	33	928	134	9	0		.Backup, Action, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:17071:116081
+Responsive	text/font-size/body-note	FLOAT	0	479	70	391	18	5	0		.Backup, Content sections, Display, Foundations, Input, Menu, Navigation, Pages	VariableID:17071:116083
+Responsive	text/font-size/body-small	FLOAT	0	15538	263	14986	289	18	0		.Backup, Action, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:17071:116080
+Responsive	text/font-size/drilldown-card-text	FLOAT	0	17	2	14	1	1	0		Display, Foundations, Menu, Navigation	VariableID:18346:124938
+Responsive	text/font-size/visual-title	FLOAT	0	241	7	233	1	1	0		.Backup, Content sections, Display, Foundations, Pages	VariableID:17075:116077
+Responsive	textblock/max-width	FLOAT	0	35	0	0	35	0	0		.Backup	VariableID:4504:58976
+Semantic	base-text/inverted	COLOR	0	310	6	304	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:18435:71
+Semantic	base-text/link	COLOR	0	118	8	33	77	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:18435:72
+Semantic	body/background/alt	COLOR	0	481	11	441	29	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:18435:73
+Semantic	body/background/alt-2	COLOR	0	271	1	270	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:18435:74
+Semantic	body/background/default-transparent	COLOR	1	0	0	0	0	0	0			VariableID:18435:75
+Semantic	body/background/neutral	COLOR	0	285	11	108	166	0	0		.Backup, Content sections, Display, Menu, Pages	VariableID:18435:76
+Semantic	border/default	FLOAT	0	292	19	273	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:3128:3842
+Semantic	border/medium	FLOAT	1	2425	60	2361	4	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:3128:3843
+Semantic	border/none	FLOAT	0	23	2	21	0	0	0		Display, Menu, Pages	VariableID:3128:3859
+Semantic	border/thick	FLOAT	0	1	1	0	0	0	0		Navigation	VariableID:4959:221924
+Semantic	colors/brand/blu-poste	COLOR	0	1133	20	1030	83	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:4418:31590
+Semantic	colors/brand/giallo-poste	COLOR	0	795	11	744	40	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:4418:31589
+Semantic	colors/bs-gray/700	COLOR	1	0	0	0	0	0	0			VariableID:18453:39
+Semantic	colors/feedback/error-40	COLOR	6	0	0	0	0	0	0			VariableID:7527:4113
+Semantic	colors/feedback/evidence-40	COLOR	3	0	0	0	0	0	0			VariableID:7530:11498
+Semantic	colors/feedback/evidence-95	COLOR	0	21	0	0	21	0	0		Layout	VariableID:17901:2150
+Semantic	colors/feedback/success-40	COLOR	7	86	0	86	0	0	0		Display, Pages	VariableID:7530:11474
+Semantic	colors/focus/outline	COLOR	0	17	3	14	0	0	0		Display, Foundations, Input, Pages	VariableID:17901:2151
+Semantic	colors/neutral/0	COLOR	5	726	36	690	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:17901:2152
+Semantic	colors/neutral/10	COLOR	14	2255	83	2132	40	0	0		.Backup, Content sections, Extra, Foundations, Input, Menu, Navigation, Pages	VariableID:2826:5924
+Semantic	colors/neutral/100	COLOR	37	1230	56	1099	75	0	0		.Backup, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Pages	VariableID:2826:5933
+Semantic	colors/neutral/30	COLOR	3	0	0	0	0	0	0			VariableID:2826:5926
+Semantic	colors/neutral/40	COLOR	6	2	2	0	0	0	0		Display, Extra	VariableID:2826:5927
+Semantic	colors/neutral/60	COLOR	5	0	0	0	0	0	0			VariableID:2826:5928
+Semantic	colors/neutral/70	COLOR	0	205	1	0	204	0	0		Display, Layout	VariableID:2826:5929
+Semantic	colors/neutral/80	COLOR	5	13	4	9	0	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:2826:5930
+Semantic	colors/neutral/90	COLOR	6	2347	19	2251	77	0	0		.Backup, Content sections, Display, Foundations, Layout, Menu, Navigation, Pages	VariableID:2826:5931
+Semantic	colors/neutral/95	COLOR	4	96	8	25	63	0	0		.Backup, Layout, Menu, Navigation	VariableID:2927:34317
+Semantic	colors/neutral/97	COLOR	2	253	7	242	4	0	0		.Backup, Content sections, Display, Pages	VariableID:17017:42
+Semantic	colors/neutral/98	COLOR	2	35	4	31	0	0	0		.Backup, Menu, Navigation	VariableID:17017:43
+Semantic	colors/neutral/99	COLOR	2	190	0	0	190	0	0		Menu, Pages	VariableID:2826:5932
+Semantic	colors/primary/20	COLOR	0	3040	2	3038	0	0	0		.Backup, Content sections, Display, Foundations, Pages	VariableID:2826:5935
+Semantic	colors/primary/25	COLOR	18	28	3	25	0	0	0		Display, Foundations, Menu, Pages	VariableID:17263:56433
+Semantic	colors/primary/33	COLOR	8	96	0	84	12	0	0		Pages	VariableID:2826:5936
+Semantic	colors/primary/50	COLOR	6	2	2	0	0	0	0		Navigation	VariableID:3717:43867
+Semantic	colors/primary/60	COLOR	4	0	0	0	0	0	0			VariableID:4957:208489
+Semantic	colors/primary/95	COLOR	0	51	0	0	51	0	0		Layout, Pages	VariableID:17901:2141
+Semantic	colors/primary/97	COLOR	1	271	3	268	0	0	0		.Backup, Content sections, Menu, Navigation, Pages	VariableID:3027:4818
+Semantic	colors/secondary/87	COLOR	2	34	6	10	18	0	0		.Backup, Content sections, Pages	VariableID:2826:5937
+Semantic	colors/secondary/95	COLOR	2	0	0	0	0	0	0			VariableID:4712:174644
+Semantic	corner/full	FLOAT	1	8317	241	7284	792	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Menu, Navigation, Overlays, Pages	VariableID:3128:3852
+Semantic	corner/rounded	FLOAT	0	164	10	147	7	0	0		.Backup, Content sections, Display, Menu, Pages	VariableID:4892:166615
+Semantic	corner/smooth	FLOAT	2	1983	107	872	1004	0	0		.Backup, Content sections, Display, Foundations, Input, Menu, Pages	VariableID:3128:3844
+Semantic	corner/straight	FLOAT	0	1	1	0	0	0	0		Content sections	VariableID:3128:3851
+Semantic	corner/subtle	FLOAT	0	877	45	832	0	0	0		.Backup, Content sections, Display, Foundations, Input, Menu, Pages	VariableID:15180:1890
+Semantic	elevation/blur/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159149
+Semantic	elevation/color/2	COLOR	1	0	0	0	0	0	0			VariableID:4592:159153
+Semantic	elevation/spread/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159151
+Semantic	elevation/x/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159144
+Semantic	elevation/y/2	FLOAT	1	0	0	0	0	0	0			VariableID:4592:159146
+Semantic	typography/font-family/default	STRING	0	27871	578	23792	3501	73	0		.Backup, Action, Content sections, Display, Extra, Foundations, Image assets, Input, Layout, Menu, Navigation, Overlays, Pages	VariableID:18328:98490
+Semantic	typography/font-style/bold	STRING	0	846	14	763	69	8	0		.Backup, Content sections, Display, Extra, Foundations, Image assets, Menu, Navigation, Pages	VariableID:18328:98494
+Semantic	typography/font-style/italic	STRING	0	273	64	206	3	3	0		.Backup, Display, Foundations, Input, Pages	VariableID:18328:98496
+Semantic	typography/font-style/light-italic	STRING	0	32	4	25	3	3	0		Display, Foundations, Menu, Pages	VariableID:18328:98497
+Semantic	typography/font-style/medium	STRING	0	4706	61	4034	611	12	0		.Backup, Content sections, Display, Extra, Foundations, Layout, Menu, Navigation, Overlays, Pages	VariableID:18328:98492
+Semantic	typography/font-style/regular	STRING	0	10099	323	7342	2434	20	0		.Backup, Content sections, Display, Extra, Foundations, Image assets, Input, Layout, Menu, Navigation, Overlays, Pages	VariableID:18328:98491
+Semantic	typography/font-style/semibold	STRING	0	12102	118	11463	521	27	0		.Backup, Action, Content sections, Display, Extra, Foundations, Layout, Menu, Navigation, Overlays, Pages	VariableID:18328:98493
+Theme	atom-breadcrumbs/darker	COLOR	0	74	0	74	0	0	0		.Backup, Content sections, Display, Menu, Pages	VariableID:4353:183253
+Theme	atom-button/border/default	COLOR	0	674	26	461	187	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Menu, Navigation, Pages	VariableID:3085:9178
+Theme	atom-button/border/hover	COLOR	0	6	4	0	2	0	0		Action, Foundations	VariableID:4434:79054
+Theme	atom-button/icon/hover	COLOR	0	28	0	28	0	0	0		Action, Foundations, Navigation	VariableID:4409:12998
+Theme	atom-button/icon/inverted	COLOR	0	1289	1	1288	0	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:3085:9050
+Theme	atom-button/icon/primary	COLOR	0	9408	1	9258	149	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Menu, Navigation, Pages	VariableID:3085:9047
+Theme	atom-button/surface/primary	COLOR	0	873	55	649	169	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:3126:9903
+Theme	atom-dot/active	COLOR	0	517	1	516	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:3128:8560
+Theme	atom-dot/default	COLOR	0	2066	2	2064	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:3135:8561
+Theme	atom-icon/default	COLOR	0	239	6	232	1	0	0		.Backup, Content sections, Display, Pages	VariableID:3141:13928
+Theme	atom-icon/lighter	COLOR	0	998	3	995	0	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:3359:25248
+Theme	atom-label/default	COLOR	0	136	3	133	0	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:4367:189719
+Theme	atom-label/hover	COLOR	0	16	13	3	0	0	0		Action, Foundations, Navigation	VariableID:4712:173664
+Theme	atom-label/inverted	COLOR	0	591	3	588	0	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Menu, Navigation, Overlays, Pages	VariableID:3085:11275
+Theme	atom-label/lighter	COLOR	0	822	10	812	0	0	0		.Backup, Content sections, Display, Foundations, Navigation, Pages	VariableID:3141:17821
+Theme	atom-label/primary	COLOR	0	4753	18	4659	76	0	0		.Backup, Action, Content sections, Display, Extra, Foundations, Menu, Navigation, Pages	VariableID:3085:9828
+Theme	atom-separator/default	COLOR	0	29	8	14	7	0	0		.Backup, Content sections, Display, Navigation, Pages	VariableID:4452:84870
+Theme	atom-textblock-element/border/evidence	COLOR	0	26	3	23	0	0	0		.Backup, Content sections, Display, Pages	VariableID:3141:13743
+Theme	base-text/darker	COLOR	1	1564	35	1415	114	0	0		.Backup, Content sections, Display, Foundations, Input, Menu, Navigation, Overlays, Pages	VariableID:12474:73502
+Theme	base-text/default	COLOR	1	2522	53	860	1609	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Overlays, Pages	VariableID:3079:7323
+Theme	base-text/lighter	COLOR	1	983	9	944	30	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:3079:8909
+Theme	base-text/primary	COLOR	0	166	19	81	66	0	0		.Backup, Content sections, Display, Menu, Navigation, Pages	VariableID:3079:7324
+Theme	body/background/default	COLOR	1	444	21	227	196	0	0		.Backup, Content sections, Display, Layout, Menu, Pages	VariableID:3085:8911
+Theme	comp-card/icon/primary	COLOR	0	298	20	278	0	0	0		.Backup, Display, Extra, Foundations, Image assets, Menu, Navigation, Pages	VariableID:3118:6335
+Theme	comp-card/text/darker	COLOR	0	1158	12	1110	36	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:4253:62930
+Theme	comp-card/text/default	COLOR	0	1501	14	1451	36	0	0		.Backup, Content sections, Display, Foundations, Menu, Navigation, Pages	VariableID:3120:10538
+Theme	comp-card/text/lighter	COLOR	0	1139	16	1108	15	0	0		.Backup, Content sections, Display, Foundations, Menu, Pages	VariableID:3120:10540
+Theme	comp-card/text/primary	COLOR	0	259	3	241	15	0	0		.Backup, Display, Foundations, Pages	VariableID:3120:10541
+Theme	comp-intestazione/default	COLOR	0	1149	8	1132	9	0	0		.Backup, Content sections, Display, Menu, Overlays, Pages	VariableID:3141:16129
+Theme	comp-intestazione/lighter	COLOR	0	1472	13	1456	3	0	0		.Backup, Content sections, Display, Menu, Overlays, Pages	VariableID:3141:16131
+Theme	comp-intestazione/primary	COLOR	0	1427	7	1399	21	0	0		.Backup, Content sections, Display, Menu, Overlays, Pages	VariableID:3141:16132
+Theme	mod-visual/overlay	COLOR	0	62	11	51	0	0	0		Content sections, Display, Pages	VariableID:17551:2790

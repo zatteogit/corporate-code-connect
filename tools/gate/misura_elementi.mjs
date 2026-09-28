@@ -32,7 +32,7 @@ const PORTA = Number(arg('porta', 8279))
 const LARG = arg('larghezze', '360,414,744,834,1024,1368,1728').split(',').map(Number)
 const SELETTORI = arg('selettori', '').split(';').flatMap(s => s.split(',')).map(s => s.trim()).filter(Boolean)
 const STILI = arg('stili', '').split(',').map(s => s.trim()).filter(Boolean)
-const MAX = Number(arg('max', 6))          // quanti elementi per selettore
+const MAX = Number(arg('max', 50))         // quanti elementi per selettore (un tetto basso taglia la coda in silenzio: v. CODA 4.53)
 const OUT = arg('out', '')
 // `--tema=dark` mette l'attributo che il kit ascolta (`[data-bs-theme=dark]`) sul
 // documento, e misura lo stesso provino nel tema scuro. Serve per confrontare i due
@@ -46,6 +46,10 @@ const SCORRI = Number(arg('scorri', 0))
 // `--risali=N` torna su di N pixel DOPO essere scesi: l'header sticky del kit si
 // rimostra sullo scroll-up, quindi lo stato «scroll» non si vede scendendo e basta.
 const RISALI = Number(arg('risali', 0))
+// `--prima=<js>` esegue uno script nella pagina prima di misurare, e aspetta 800 ms: serve per gli
+// stati che esistono solo dopo un'interazione, come una modale aperta
+// (`--prima="bootstrap.Modal.getOrCreateInstance(document.querySelector('#exampleModal')).show()"`).
+const PRIMA = arg('prima', '')
 if (!SELETTORI.length) { console.error('serve --selettori=".card,.container"'); process.exit(2) }
 let errori = 0
 let immaginiVuote = 0
@@ -152,11 +156,16 @@ try {
             await pg.waitForTimeout(600)
           }
         }
+        if (PRIMA) {
+          await pg.evaluate(codice => { (0, eval)(codice) }, PRIMA)
+          await pg.waitForTimeout(800)
+        }
         await pg.waitForTimeout(400)
 
-        const misure = await pg.evaluate(({ SELETTORI, STILI, MAX }) => {
+        const misure =await pg.evaluate(({ SELETTORI, STILI, MAX }) => {
           const n4 = x => Math.round(x * 10000) / 10000
           const fuori = []
+          const tagli = []
           // Uno pseudo-elemento non ha un riquadro da chiedere al DOM: si scrive
           // `.sel::before`, si interroga l'host e si ricompone la scatola dal
           // calcolato (content + padding + bordo), perché è lì che il kit mette
@@ -169,6 +178,7 @@ try {
             let els = []
             try { els = [...document.querySelectorAll(selHost)] } catch (e) { fuori.push({ sel, errore: 'selettore non valido' }); continue }
             if (!els.length) { fuori.push({ sel, errore: 'nessun elemento' }); continue }
+            if (els.length > MAX) tagli.push(`${sel}: ${els.length} elementi, misurati ${MAX}`)
             els.slice(0, MAX).forEach((el, i) => {
               const r = el.getBoundingClientRect()
               const cs = getComputedStyle(el, pseudo)
@@ -195,10 +205,11 @@ try {
               })
             })
           }
-          return fuori
+          return { fuori, tagli }
         }, { SELETTORI, STILI, MAX })
 
-        for (const m of misure) righe.push({ pagina: nome, larghezza: L, tema: TEMA, scroll: RISALI ? `${SCORRI}-${RISALI}` : SCORRI, ...m })
+        for (const t of misure.tagli) console.error(`⚠ tetto --max a ${nome} @${L}: ${t}`)
+        for (const m of misure.fuori) righe.push({ pagina: nome, larghezza: L, tema: TEMA, scroll: RISALI ? `${SCORRI}-${RISALI}` : SCORRI, ...m })
       } catch (e) {
         righe.push({ pagina: nome, larghezza: L, tema: TEMA, errore: e.message })
         errori++

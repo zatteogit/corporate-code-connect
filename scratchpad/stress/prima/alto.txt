@@ -1,0 +1,180 @@
+── sm
+comunicati @744                    w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @744             w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 11
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+foglia-customerexp @744            w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 15  bloccati 21
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      sborda: .atom-table-cell di 83.5
+      sborda: title di 70.5
+      sborda: .atom-table-cell di 83.5
+      sborda: cell-content di 70.5
+foglia-educazione-finanziaria @744 w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 11
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+foglia-educazione-finanziaria @744 — menu aperto w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 11
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+foglia-manager @744                w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @744                         w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 3  bloccati 37
+      cede: .atom-list-toggle 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      sborda: .atom-nav-tabs di 120.0
+      sborda: .atom-intestazione-tab-item di 120.0
+      sborda: label di 120.0
+menu @744                          w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @744               w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 22
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+sub-sostenibilita @744             w 744→767  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 17
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+      cede: row 516→539 [FILL]
+── md
+comunicati @834                    w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @834             w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 12
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+foglia-customerexp @834            w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 22
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+foglia-educazione-finanziaria @834 w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 12
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+foglia-educazione-finanziaria @834 — menu aperto w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 12
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+foglia-manager @834                w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @834                         w 834→991  ΔFigma    -72.0  Δkit     +0.0  resto   -72.0  sbordi 0  bloccati 40
+      cede: .atom-list-toggle 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+menu @834                          w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @834               w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 23
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+sub-sostenibilita @834             w 834→991  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 19
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+      cede: row 696→853 [FILL]
+── lg
+comunicati @1024                   w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @1024            w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+foglia-customerexp @1024           w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 23
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      sborda: img di 164.5
+foglia-educazione-finanziaria @1024 w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+      cede: container 928→960 [BS/container/max-width]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+foglia-manager @1024               w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @1024                        w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 44
+      cede: .atom-list-toggle 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+menu @1024                         w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @1024              w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 25
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      sborda: img di 164.5
+sub-sostenibilita @1024            w 1024→1199  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 26
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      cede: row 936→1111 [FILL]
+      sborda: img di 164.5
+── xl
+comunicati @1368                   w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @1368            w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+foglia-customerexp @1368           w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 23
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      sborda: img di 34.5
+foglia-educazione-finanziaria @1368 w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+foglia-manager @1368               w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @1368                        w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 44
+      cede: .atom-list-toggle 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+menu @1368                         w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 8
+sub-investitori @1368              w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 25
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      sborda: img di 34.5
+sub-sostenibilita @1368            w 1368→1399  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 1  bloccati 26
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      cede: row 1204→1235 [FILL]
+      sborda: img di 34.5
+── xxl
+comunicati @1512                   w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 9
+foglia-comunicati @1512            w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 14
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+foglia-customerexp @1512           w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 23
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+foglia-educazione-finanziaria @1512 w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 13
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+foglia-manager @1512               w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+index @1512                        w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 45
+      cede: .atom-list-toggle 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+menu @1512                         w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 7
+sub-investitori @1512              w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 32
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: mod-v-steps 888→1076 [mod-v-steps/max-width]
+      cede: row 888→1296 [FILL]
+sub-sostenibilita @1512            w 1512→1920  ΔFigma     +0.0  Δkit     +0.0  resto    +0.0  sbordi 0  bloccati 26
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]
+      cede: row 888→1296 [FILL]

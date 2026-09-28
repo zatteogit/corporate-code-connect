@@ -1,0 +1,16 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	padding-top	padding-bottom	padding-left	padding-right	errore
+foglia-customerexp	360	light	0	.module-display .module-wrap::before	0	module-wrap pb-5 pb-md-0	408	545.219	-12	8465.4531	0px	0px	0px	0px	
+foglia-customerexp	360	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	96	8712.6719	8px	8px	8px	8px	
+foglia-customerexp	360	light	0	.module-display .module-heading .heading	0	heading fw-medium	304	109.2188	28	8497.4531	0px	0px	0px	0px	
+foglia-customerexp	360	light	0	.module-display .section-wrap	0	section-wrap	360	481.2188	0	8465.4531	32px	0px	0px	0px	
+foglia-customerexp	360	light	0	.module-display .img-module img	0		768	300	-204	8646.6719	0px	0px	0px	0px	
+foglia-customerexp	414	light	0	.module-display .module-wrap::before	0	module-wrap pb-5 pb-md-0	462	545.219	-12	7785.2813	0px	0px	0px	0px	
+foglia-customerexp	414	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	123	8032.5	8px	8px	8px	8px	
+foglia-customerexp	414	light	0	.module-display .module-heading .heading	0	heading fw-medium	358	109.2188	28	7817.2813	0px	0px	0px	0px	
+foglia-customerexp	414	light	0	.module-display .section-wrap	0	section-wrap	414	481.2188	0	7785.2813	32px	0px	0px	0px	
+foglia-customerexp	414	light	0	.module-display .img-module img	0		768	300	-177	7966.5	0px	0px	0px	0px	
+foglia-customerexp	575	light	0	.module-display .module-wrap::before	0	module-wrap pb-5 pb-md-0	623	508.812	-12	6754.0313	0px	0px	0px	0px	
+foglia-customerexp	575	light	0	.module-display .box-rack	0	box-rack d-inline-flex rounded-circle shadow	168	168	203.5	6964.8438	8px	8px	8px	8px	
+foglia-customerexp	575	light	0	.module-display .module-heading .heading	0	heading fw-medium	519	72.8125	28	6786.0313	0px	0px	0px	0px	
+foglia-customerexp	575	light	0	.module-display .section-wrap	0	section-wrap	575	444.8125	0	6754.0313	32px	0px	0px	0px	
+foglia-customerexp	575	light	0	.module-display .img-module img	0		768	300	-96.5	6898.8438	0px	0px	0px	0px	

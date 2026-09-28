@@ -1,5 +1,5 @@
 {
- "generata": "2026-09-25",
+ "generata": "2026-09-28",
  "figmaName": ".atom-pill",
  "nodeId": "9943:162287",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=9943-162287",
@@ -15,7 +15,8 @@
    "variantOptions": [
     "crumb",
     "default",
-    "tag"
+    "tag",
+    "crumb-trim"
    ]
   }
  },
@@ -23,7 +24,8 @@
  "variants": [
   "type=crumb",
   "type=tag",
-  "type=default"
+  "type=default",
+  "type=crumb-trim"
  ],
  "layerTreeOfFirstVariant": {
   "name": "type=crumb",

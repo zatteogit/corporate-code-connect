@@ -1,0 +1,39 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+foglia-comunicati	414	light	0	.content-heading	0	content-heading separator	390	259.625	12	236.4063	
+foglia-comunicati	414	light	0	.content-heading	1	content-heading	390	41.5938	12	3458.625	
+foglia-comunicati	414	light	0	.content-heading	2	content-heading separator text-center	390	120.8125	12	5284.0469	
+foglia-comunicati	414	light	0	main .content	0	content	390	201.5	12	520.0313	
+foglia-comunicati	414	light	0	main .content	1	content d-flex flex-column gap-3	390	1669.75	12	745.5313	
+foglia-comunicati	414	light	0	main .content	2	content	390	282.25	12	3556.2188	
+foglia-comunicati	414	light	0	main .content	3	content fs-base	390	106.3906	12	3886.4688	
+foglia-comunicati	414	light	0	main .content	4	content fs-base	390	152.7969	12	4016.8594	
+foglia-comunicati	414	light	0	main .content	5	content fs-base	390	80.7969	12	4193.6563	
+foglia-comunicati	414	light	0	main .content	6	content fs-base	390	108.7969	12	4298.4531	
+foglia-comunicati	414	light	0	main .content	7	content fs-base	390	48	12	4431.25	
+foglia-comunicati	414	light	0	main .content	8	content fs-base	390	684.7969	12	4503.25	
+foglia-comunicati	414	light	0	figure	0	figure-table figure-table-bordered	390	963.3438	12	2447.2813	
+foglia-comunicati	414	light	0	figure	1	text-start	390	282.25	12	3556.2188	
+foglia-comunicati	414	light	0	figure table	0	table table-hover table-bordered	445.1875	529	12	2599.0625	
+foglia-comunicati	414	light	0	.figure-description	0	figure-description	390	81	12	2502.0625	
+foglia-comunicati	414	light	0	.figure-extra	0	figure-extra	390	282.5625	12	3128.0625	
+foglia-comunicati	414	light	0	blockquote	0	blockquote	342	240	60	3556.2188	
+foglia-comunicati	414	light	0	.table-responsive	0	table-wrap table-responsive table-overflow-end	390	529	12	2599.0625	
+foglia-comunicati	575	light	0	.content-heading	0	content-heading separator	551	223.2188	12	236.4063	
+foglia-comunicati	575	light	0	.content-heading	1	content-heading	551	41.5938	12	2795.7813	
+foglia-comunicati	575	light	0	.content-heading	2	content-heading separator text-center	551	120.8125	12	4294.4063	
+foglia-comunicati	575	light	0	main .content	0	content	551	125.9375	12	483.625	
+foglia-comunicati	575	light	0	main .content	1	content d-flex flex-column gap-3	551	1291.9375	12	633.5625	
+foglia-comunicati	575	light	0	main .content	2	content	551	192.25	12	2893.375	
+foglia-comunicati	575	light	0	main .content	3	content fs-base	551	85.5938	12	3133.625	
+foglia-comunicati	575	light	0	main .content	4	content fs-base	551	128.7969	12	3243.2188	
+foglia-comunicati	575	light	0	main .content	5	content fs-base	551	80.7969	12	3396.0156	
+foglia-comunicati	575	light	0	main .content	6	content fs-base	551	108.7969	12	3500.8125	
+foglia-comunicati	575	light	0	main .content	7	content fs-base	551	48	12	3633.6094	
+foglia-comunicati	575	light	0	main .content	8	content fs-base	551	492.7969	12	3705.6094	
+foglia-comunicati	575	light	0	figure	0	figure-table figure-table-bordered	551	790.2813	12	1957.5	
+foglia-comunicati	575	light	0	figure	1	text-start	551	192.25	12	2893.375	
+foglia-comunicati	575	light	0	figure table	0	table table-hover table-bordered	551	448	12	2082.2813	
+foglia-comunicati	575	light	0	.figure-description	0	figure-description	551	54	12	2012.2813	
+foglia-comunicati	575	light	0	.figure-extra	0	figure-extra	551	217.5	12	2530.2813	
+foglia-comunicati	575	light	0	blockquote	0	blockquote	503	150	60	2893.375	
+foglia-comunicati	575	light	0	.table-responsive	0	table-wrap table-responsive	551	448	12	2082.2813	

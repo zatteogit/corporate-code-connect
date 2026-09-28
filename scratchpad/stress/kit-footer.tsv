@@ -1,0 +1,49 @@
+pagina	larghezza	tema	scroll	sel	i	cls	w	h	x	y	errore
+index	360	light	0	.section-footer-info	0	section section-footer section-footer-info	360	473.5938	0	5760.125	
+index	360	light	0	.section-footer-extra	0	section section-footer section-footer-extra	360	271.125	0	6233.7188	
+index	360	light	0	.base-footer	0	d-flex base-footer	336	64	12	6416.8438	
+index	360	light	0	.footer-media-area	0	footer-media-area	128	24	116	5784.125	
+index	360	light	0	.footer-media-area	1	footer-media-area	208	32	76	5824.125	
+index	360	light	0	.footer-media-area img	0	img-fluid	128	16	116	5789.7656	
+index	360	light	0	.footer-column	0	footer-column list-unstyled	336	176	12	5908.9219	
+index	360	light	0	.footer-column	1	footer-column list-unstyled	336	56	12	6145.7188	
+index	360	light	0	.section-footer-info .col-12	0	col-12	360	425.5938	0	5784.125	
+index	360	light	0	.section-footer-info .col-12	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	360	72	0	5784.125	
+index	360	light	0	.section-footer-info .col-12	2	col-12 col-md-6 col-lg-4 col-xl-5	360	212.7969	0	5880.125	
+index	360	light	0	.section-footer-info .col-12	3	col-12 col-md-6 col-lg-4	360	92.7969	0	6116.9219	
+index	360	light	0	.section-footer-extra .row > *	0	col-sm-12	360	271.125	0	6233.7188	
+index	360	light	0	.section-footer-extra .row > *	1	col-12	360	223.125	0	6257.7188	
+index	360	light	0	.section-footer-extra .row > *	2	col-12 col-lg-6 col-xl-5 order-lg-1	360	95.125	0	6257.7188	
+index	360	light	0	.section-footer-extra .row > *	3	col-12 col-lg-6 col-xl-7 order-lg-0	360	104	0	6376.8438	
+index	414	light	0	.section-footer-info	0	section section-footer section-footer-info	414	473.5938	0	5657.5156	
+index	414	light	0	.section-footer-extra	0	section section-footer section-footer-extra	414	286	0	6131.1094	
+index	414	light	0	.base-footer	0	d-flex base-footer	390	64	12	6329.1094	
+index	414	light	0	.footer-media-area	0	footer-media-area	128	24	143	5681.5156	
+index	414	light	0	.footer-media-area	1	footer-media-area	208	32	103	5721.5156	
+index	414	light	0	.footer-media-area img	0	img-fluid	128	16	143	5687.1563	
+index	414	light	0	.footer-column	0	footer-column list-unstyled	390	176	12	5806.3125	
+index	414	light	0	.footer-column	1	footer-column list-unstyled	390	56	12	6043.1094	
+index	414	light	0	.section-footer-info .col-12	0	col-12	414	425.5938	0	5681.5156	
+index	414	light	0	.section-footer-info .col-12	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	414	72	0	5681.5156	
+index	414	light	0	.section-footer-info .col-12	2	col-12 col-md-6 col-lg-4 col-xl-5	414	212.7969	0	5777.5156	
+index	414	light	0	.section-footer-info .col-12	3	col-12 col-md-6 col-lg-4	414	92.7969	0	6014.3125	
+index	414	light	0	.section-footer-extra .row > *	0	col-sm-12	414	286	0	6131.1094	
+index	414	light	0	.section-footer-extra .row > *	1	col-12	414	238	0	6155.1094	
+index	414	light	0	.section-footer-extra .row > *	2	col-12 col-lg-6 col-xl-5 order-lg-1	414	110	0	6155.1094	
+index	414	light	0	.section-footer-extra .row > *	3	col-12 col-lg-6 col-xl-7 order-lg-0	414	104	0	6289.1094	
+index	575	light	0	.section-footer-info	0	section section-footer section-footer-info	575	449.5938	0	5620.1719	
+index	575	light	0	.section-footer-extra	0	section section-footer section-footer-extra	575	246	0	6069.7656	
+index	575	light	0	.base-footer	0	d-flex base-footer	444.2344	24	65.375	6267.7656	
+index	575	light	0	.footer-media-area	0	footer-media-area	128	24	223.5	5644.1719	
+index	575	light	0	.footer-media-area	1	footer-media-area	208	32	183.5	5684.1719	
+index	575	light	0	.footer-media-area img	0	img-fluid	128	16	223.5	5649.8125	
+index	575	light	0	.footer-column	0	footer-column list-unstyled	551	152	12	5768.9688	
+index	575	light	0	.footer-column	1	footer-column list-unstyled	551	56	12	5981.7656	
+index	575	light	0	.section-footer-info .col-12	0	col-12	575	401.5938	0	5644.1719	
+index	575	light	0	.section-footer-info .col-12	1	col-12 col-lg-4 col-xl-3 d-flex flex-column align-items-center align-items-md-st	575	72	0	5644.1719	
+index	575	light	0	.section-footer-info .col-12	2	col-12 col-md-6 col-lg-4 col-xl-5	575	188.7969	0	5740.1719	
+index	575	light	0	.section-footer-info .col-12	3	col-12 col-md-6 col-lg-4	575	92.7969	0	5952.9688	
+index	575	light	0	.section-footer-extra .row > *	0	col-sm-12	575	246	0	6069.7656	
+index	575	light	0	.section-footer-extra .row > *	1	col-12	575	198	0	6093.7656	
+index	575	light	0	.section-footer-extra .row > *	2	col-12 col-lg-6 col-xl-5 order-lg-1	575	110	0	6093.7656	
+index	575	light	0	.section-footer-extra .row > *	3	col-12 col-lg-6 col-xl-7 order-lg-0	575	64	0	6227.7656	

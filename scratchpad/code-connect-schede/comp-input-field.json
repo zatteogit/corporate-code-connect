@@ -1,5 +1,5 @@
 {
- "generata": "2026-09-25",
+ "generata": "2026-09-28",
  "figmaName": "comp-input-field",
  "nodeId": "7525:124846",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=7525-124846",
@@ -153,14 +153,22 @@
       ]
      },
      {
-      "name": "base/005a-info-m",
-      "type": "INSTANCE",
-      "main": "base/005a-info-m",
+      "name": "input-group-addon",
+      "type": "FRAME",
       "hidden": true,
       "refs": {
-       "visible": "has-trailing-icon",
-       "mainComponent": "trailing-icon"
-      }
+       "visible": "has-trailing-icon"
+      },
+      "children": [
+       {
+        "name": "base/005a-info-m",
+        "type": "INSTANCE",
+        "main": "base/005a-info-m",
+        "refs": {
+         "mainComponent": "trailing-icon"
+        }
+       }
+      ]
      }
     ]
    },

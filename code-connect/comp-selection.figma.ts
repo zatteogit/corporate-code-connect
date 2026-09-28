@@ -3,22 +3,29 @@
 // component=comp-selection
 //
 // Il gruppo di radio o checkbox del kit è un `fieldset` con `legend.form-label` e i
-// `.form-check` in colonna (code-html-ui-form-generica.html). Gli item arrivano dallo slot
+// `.form-check` in colonna (code-html-ui-form-generica.html), o in riga con `form-check-inline`. Gli item arrivano dallo slot
 // `options` (`.atom-radio-item` / `.atom-checkbox-item`, ognuno col suo template).
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
 const label = instance.getString('label')
+// In orizzontale il kit mette `form-check-inline` su ogni `.form-check` (margin-right 16 più il glifo spazio fra due
+// inline-block: i 20,5 della variante, CODA 4.405). Il gruppo aggiunge la classe al codice che gli item producono.
+const inline = instance.getEnum('orientation', { vertical: false, horizontal: true })
 // Gli item dello slot uno per uno, col loro template: lo slot interpolato intero usciva come JSX.
 const slot = instance.getSlot('options')
 const options = slot
-  ? slot.connectedInstances.map((o) => figma.code`
-    ${o.executeTemplate().example}`.sections).flat()
+  ? slot.connectedInstances.map((o) => {
+      const example = o.executeTemplate().example.map((s) =>
+        inline && s.type === 'CODE'
+          ? { ...s, code: s.code.replace('class="form-check"', 'class="form-check form-check-inline"') }
+          : s)
+      return figma.code`
+    ${example}`.sections
+    }).flat()
   : ''
 // `type` escluso: radio o checkbox lo dicono gli item nello slot, non il gruppo.
-// `orientation` escluso: il kit mostra solo gruppi in colonna; in orizzontale Bootstrap
-// userebbe `form-check-inline` su ogni item, che il gruppo non può scrivere.
 
 export default {
   example: figma.code`<fieldset>

@@ -5,9 +5,14 @@
 // `type=single` è il `.visual.mode-minimal` del kit (un pannello con `.container` dentro); `double` e `triple`
 // sono i due provini della vetrina multi: `.visual.mode-multi` con due `col-md-6` (classe senza CSS nel kit,
 // rende come `.visual`) e `.visual` con tre `col-xl-4`. Nei due multipli ogni pannello è una
-// .atom-visual-multiple-element: titolo e CTA si leggono lì (`show-text`, `show-CTA`). Nel `triple` il pannello
-// chiaro è il secondo (`visual-object-multi.html:77-82`): `data-pi-overlay="light"` senza tema sul pannello,
-// `data-bs-theme="light"` sul `visual-wrap` del titolo e `"dark"` su quello della CTA.
+// .atom-visual-multiple-element: titolo, CTA e velo si leggono lì (`show-text`, `show-CTA`, `overlay`). Il velo
+// chiaro (`overlay=light`, nel kit il secondo pannello del `triple`, `visual-object-multi.html:77-82`) scrive
+// `data-pi-overlay="light"` senza tema sul pannello, `data-bs-theme="light"` sul `visual-wrap` del titolo e
+// `"dark"` su quello della CTA.
+//
+// `text-cols` (12 · 9 · 7 · 6) non si legge: è la colonna di testo del `single` nella banda in cui l'istanza sta,
+// guidata dalla variabile `mod-visual/minimal/text-cols` (CODA 4.388). Nel markup la colonna porta sempre tutte e
+// quattro le classi, `col-12 col-md-9 col-lg-7 col-xl-6`, e la banda la sceglie il browser.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
@@ -36,9 +41,10 @@ const pannelli = instance.findLayers((l) => l.type === 'INSTANCE' && l.name === 
 
 const vero = (v: unknown) => v === true || v === 'true'
 
-function pannello(i: number, colonna: string, sfondo: string, chiaro = false) {
+function pannello(i: number, colonna: string, sfondo: string) {
   const p = pannelli[i]
   if (!p || p.type !== 'INSTANCE') return ''
+  const chiaro = p.getPropertyValue('overlay') === 'light'
   const conTesto = vero(p.getPropertyValue(PROP_TESTO))
   const conBottone = vero(p.getPropertyValue(PROP_CTA))
   return figma.code`
@@ -101,7 +107,7 @@ const double = figma.code`<section class="section section-visual">
 const triple = figma.code`<section class="section section-visual">
     <div class="section-wrap">
       <div class="visual">
-        <div class="row g-0">${pannello(0, 'col-12 col-md-6 col-xl-4', 'https://picsum.photos/id/883/864/400')}${pannello(1, 'col-12 col-md-6 col-xl-4', 'https://picsum.photos/id/678/864/400', true)}${pannello(2, 'col-12 col-xl-4', 'https://picsum.photos/id/919/864/400')}
+        <div class="row g-0">${pannello(0, 'col-12 col-md-6 col-xl-4', 'https://picsum.photos/id/883/864/400')}${pannello(1, 'col-12 col-md-6 col-xl-4', 'https://picsum.photos/id/678/864/400')}${pannello(2, 'col-12 col-xl-4', 'https://picsum.photos/id/919/864/400')}
         </div>
       </div>
     </div>

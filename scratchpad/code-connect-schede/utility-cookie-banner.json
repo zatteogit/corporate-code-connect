@@ -1,0 +1,87 @@
+{
+ "generata": "2026-09-28",
+ "figmaName": "utility-cookie-banner",
+ "nodeId": "18521:61",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=18521-61",
+ "type": "COMPONENT_SET",
+ "componentPropertyDefinitions": {
+  "layout": {
+   "type": "VARIANT",
+   "defaultValue": "stacked",
+   "variantOptions": [
+    "stacked",
+    "inline"
+   ]
+  }
+ },
+ "description": "",
+ "variants": [
+  "layout=stacked",
+  "layout=inline"
+ ],
+ "layerTreeOfFirstVariant": {
+  "name": "layout=stacked",
+  "type": "COMPONENT",
+  "children": [
+   {
+    "name": "p.truste-title",
+    "type": "TEXT",
+    "text": "Poste Italiane dà valore alla tua privacy",
+    "children": []
+   },
+   {
+    "name": "p",
+    "type": "TEXT",
+    "text": "Questo sito web utilizza cookie tecnici, anche di terze parti (per consentire la corretta e fluida funzionalità del sito",
+    "children": []
+   },
+   {
+    "name": "a#truste-show-consent",
+    "type": "TEXT",
+    "text": "Gestisci preferenze",
+    "children": []
+   },
+   {
+    "name": "#truste-consent-buttons",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "button.truste-button",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "Accetto",
+        "type": "TEXT",
+        "text": "Accetto",
+        "children": []
+       }
+      ]
+     },
+     {
+      "name": "button.truste-button",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "Non accetto",
+        "type": "TEXT",
+        "text": "Non accetto",
+        "children": []
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "a.truste-close-icon",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "Vector",
+      "type": "VECTOR",
+      "children": []
+     }
+    ]
+   }
+  ]
+ }
+}
