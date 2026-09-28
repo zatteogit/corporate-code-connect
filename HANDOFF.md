@@ -3377,7 +3377,7 @@ Produzione» sotto). La section originale del mockup è nella page `.backup`.
 - **Uguale alla library**: header, intro `mod-intro-boxed` minimal (fondo su `body/background/default` e titolo
   centrato, come override), `comp-input-search` (value/focus) legato a `page/body-column/lg-8-offset-2` e con la lente
   come icona del bottone, pannello filtri (solo 06/07), `comp-card-simple-text` default per «Potrebbe interessarti», `comp-intestazione-fascia` centrata con la sola caption,
-  paginazione composta come nel telaio «Comunicati - Produzione» della library (`nav > ul.pagination`: `.atom-button` sm, frecce `secondary`, pagina attiva `primary`, le altre `tertiary`, tondi da 38, gap 8, padding 32/16), `.atom-button` link sm per «Forse cercavi», footer.
+  paginazione del sito (`ul.pagination.custom-pagination`, catturata dall'utente in `.backup`): « ‹ pagine › » in `.atom-button` sm, frecce come caratteri su `tertiary` (« ‹ `disabled`), pagina attiva `primary`, tondi da 38 a passo 51 (gap 13) — non il `comp-navigazione-pager` del kit, che ha le frecce nel cerchio e non ha «prima»/«ultima», `.atom-button` link sm per «Forse cercavi», footer.
 - **Componenti locali** (page «Componenti locali», section appuntata a `Responsive=xl`; si decide dopo se portarli in
   library): `.atom-search-suggestion` (heading · default · active, proprietà `label`), `comp-search-suggestions`
   (tendina con slot `items`, 50 di padding in cima = altezza del campo, `card-shadow`) e `comp-search-result`.
