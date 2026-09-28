@@ -1,10 +1,11 @@
-// Sezione «Anatomia» di una scheda Foundations, come quella della 07 · Bottone (CODA 4.404, 27/09).
+// Sezione «Anatomia» di una guida di componente, come quella di guide · button (ex 07 · Bottone; CODA 4.404, 27/09).
 // Da incollare in use_figma cambiando solo CASO. Ripetibile: la sezione si riconosce dal nome e si rifà.
 //
 // Clona l'Anatomia della 07 (intestazione, piastra «Specimen», richiami, legenda delle parti), mette nella piastra
 // istanze vere dei componenti e posa i richiami numerati accanto alle parti, trovate per percorso di nomi dentro
-// l'istanza. I numeri delle descrizioni (stili, altezze, raggi) si leggono dai nodi: la prosa scritta a mano è solo il
-// riferimento al kit.
+// l'istanza. Le legende dicono il ruolo della parte, la classe del kit e la proprietà che la governa, non i valori che
+// l'inspect già dà (decisione dell'utente, 28/09): sono gli stessi testi di tools/figma/guide/contenuti.mjs.
+// Dal 28/09 le schede non stanno più sulla Foundations ma nelle page dei componenti: la page si ricava dalla scheda.
 const TEMPLATE_SHEET = '17897:4122'; // 07 · Bottone: la sua sezione Anatomia fa da modello
 const CASI = {
   button: {
@@ -21,12 +22,12 @@ const CASI = {
         { n: 5, path: [], side: 'top', at: 0.35 },
       ] },
     ],
-    legend: async (q) => [
-      ['Contenitore', `\`.btn\`: altezza dichiarata ${q.h(0, [])} (\`.btn-sm\` 38, prop \`size\`), raggio ${q.radius(0)}, padding ${q.padX(0)} ai lati con ${q.gap(0, [])} fra icona ed etichetta. Senza etichetta (\`icon-only\`) è il tondo \`.btn-cta\` 46 × 46.`],
-      ['Icona iniziale', `${q.iconW(0)} × ${q.iconW(0)}, istanza della library delle icone, scelta con \`icon-type\` e accesa con \`has-leading-icon\`. Prende il colore dell'etichetta.`],
-      ['Etichetta', `Stile ${await q.style(0, ['label', 'Label'])}, su una riga: il \`.btn\` ha l'altezza dichiarata e non va a capo.`],
-      ['Icona finale', `La stessa icona dopo l'etichetta, con \`has-trailing-icon\`. Nel kit si usano tutte e due: «Approfondisci», per esempio, ha l'icona finale 19 volte e quella iniziale 5.`],
-      ['Bordo', `Solo \`secondary\`: ${q.stroke(1, [])} px interno, compreso nel padding (il kit ha 14 + 2). \`primary\` e \`primary-accent\` sono pieni; da disabilitati tutti i tipi vanno a fondo e bordo trasparenti con testo \`#C6C6C9\`.`],
+    legend: async () => [
+      ["Contenitore", "`.btn`, alto per dichiarazione (non per padding) nelle due taglie. Senza etichetta (`icon-only`) è il tondo `.btn-cta`."],
+      ["Icona iniziale", "Icona del set della library, scelta con `icon-type` e accesa con `has-leading-icon`. Prende il colore dell'etichetta."],
+      ["Etichetta", "Una riga: il `.btn` ha l'altezza dichiarata, e un'etichetta troppo lunga esce dal bordo invece di andare a capo."],
+      ["Icona finale", "La stessa icona dopo l'etichetta (`has-trailing-icon`). Il lato non dipende dall'etichetta: «Approfondisci» nel kit ha l'icona finale 19 volte e quella iniziale 5."],
+      ["Bordo", "Solo `secondary` ha il bordo, compreso nella misura del bottone. `primary` e `primary-accent` sono pieni."],
     ],
   },
   input: {
@@ -44,13 +45,13 @@ const CASI = {
         { n: 6, find: 'suffix', side: 'top' },
       ] },
     ],
-    legend: async (q) => [
-      ['Etichetta', `\`.form-label\`, stile ${await q.style(0, ['label'])}, \`#5D5E61\`; ${q.gap(0, [])} sopra il campo. Negli stati prende l'icona di stato a sinistra.`],
-      ['Prefisso', `\`.input-group-text\` prima del valore, stile ${await q.style(0, ['field'], 'prefix')}; prop \`prefix/suffix=prefix\`.`],
-      ['Valore e segnaposto', `Stile ${await q.style(0, ['field'], 'placeholder text')}, su una riga: un \`input\` non va a capo, il campo ritaglia.`],
-      ['Testo di supporto', `\`.form-text\`, stile ${await q.style(0, ['supporting-text'])}, corsivo, \`#5D5E61\`; ${q.gap(0, [], 1)} sotto il campo. Negli stati diventa il messaggio di errore o di conferma.`],
-      ['Campo', `\`.form-control\`: alto ${q.h(0, ['field'])} per dichiarazione, solo bordo inferiore e raggio 0. ${q.strokeB(0, ['field'])} px \`#909194\` a riposo, ${q.strokeB(1, ['field'])} px \`#0047BB\` a fuoco; da disabilitato 2 px tratteggiato \`#C6C6C9\`.`],
-      ['Suffisso', `Come il prefisso, dopo il valore; prop \`prefix/suffix=suffix\`.`],
+    legend: async () => [
+      ["Etichetta", "`.form-label`, sempre sopra il campo. Negli stati prende l'icona di stato a sinistra."],
+      ["Prefisso", "`.input-group-text` prima del valore (`prefix/suffix=prefix`)."],
+      ["Valore e segnaposto", "Una riga sola: un `input` non va a capo, il testo lungo lo taglia il campo."],
+      ["Testo di supporto", "`.form-text`, facoltativo (`has-supporting-text`). Negli stati diventa il messaggio di errore, di avviso o di conferma."],
+      ["Campo", "`.form-control` con il solo bordo inferiore. Fuoco e disabilitato cambiano lo spessore del bordo; errore e conferma solo il colore."],
+      ["Suffisso", "Come il prefisso, dopo il valore; prop `prefix/suffix=suffix`."],
     ],
   },
   card: {
@@ -66,13 +67,13 @@ const CASI = {
       ] },
       { main: '2637:390', width: 336, parts: [{ n: 6, image: true, side: 'right' }] },
     ],
-    legend: async (q) => [
-      ['Contenitore', `\`.card\`: fondo bianco, raggio ${q.radius(0)}, ombra \`0 3px 24px\` al 12 %${(await q.effect(0)) ? ' (stile ' + (await q.effect(0)) + ')' : ''}, nessun bordo. Padding ${q.pad(0)}: il \`.card-body\` 16/16/8 e il \`.card-footer\` 8/16/16 fanno un solo stacco da 16 fra corpo e piede.`],
-      ['Meta', `\`.card-date\` (${await q.style(0, ['top', 'meta', 'date'])}), \`#5D5E61\`, in una riga da 24 che detta il \`.card-wrap\`; il \`.tag.tag-dot\` segue a 16,5 (12 di margine più il glifo spazio).`],
-      ['Titolo', `\`.card-title\`, stile ${await q.style(0, ['body', 'title'])}; ${q.gap(0, ['body'])} di margine sotto (\`--bs-card-title-spacer-y\`).`],
-      ['Testo', `\`.card-text\`, stile ${await q.style(0, ['body', 'abstract'])}, senza interlettera: il \`p\` della card non porta classi \`.fs-*\`.`],
-      ['CTA', `${await q.main(0, ['bottom', 'cta-wrap', '.atom-button'])}, alto ${q.h(0, ['bottom', 'cta-wrap', '.atom-button'])}. Quando le card si pareggiano resta in fondo.`],
-      ['Immagine', `\`.picture-wrap\`: raggio 16 16 0 0 e \`overflow: hidden\`. Il rapporto è un asse del componente (16:9, 1:1, 4:3, 3:2, 9:10).`],
+    legend: async () => [
+      ["Contenitore", "`.card`: fondo, ombra e raggio li porta il componente; `elevation=none` toglie l'ombra. Senza piè di pagina il corpo ha lo stesso respiro sui quattro lati."],
+      ["Meta", "La data (`.card-date`) e il tag con il pallino, sulla stessa riga; si spengono insieme con `has-meta`."],
+      ["Titolo", "`.card-title`. Nella card reattiva il titolo può essere la CTA stessa (`CTA-position=title`): allora va a capo come un link."],
+      ["Testo", "`.card-text`, l'abstract, facoltativo (`has-abstract`). Il kit non lo tronca: va a capo quante righe servono."],
+      ["CTA", "Uno o due link nel `.card-footer` (`has-1st-CTA`, `has-2nd-CTA`), in colonna o in riga (`cta-direction`). Quando le card si pareggiano resta in fondo."],
+      ["Immagine", "`.picture-wrap` in testa alla card reattiva; il rapporto è l'asse `img-ratio`."],
     ],
   },
   textarea: {
@@ -86,11 +87,11 @@ const CASI = {
       ] },
       { main: '7530:4213', width: 334, parts: [{ n: 2, path: ['wrap', 'text-area'], side: 'right' }] },
     ],
-    legend: async (q) => [
-      ['Etichetta', `\`.form-label\`, stile ${await q.style(0, ['label'])}, \`#5D5E61\`; ${q.gap(0, [])} sopra il campo.`],
-      ['Campo', `\`textarea.form-control\`: bordo intero e raggio ${q.radius(1, ['wrap', 'text-area'])} (l’input ha solo il bordo sotto e raggio 0). ${q.stroke(0, ['wrap', 'text-area'])} px a riposo, ${q.stroke(1, ['wrap', 'text-area'])} px a fuoco (\`#0047BB\`), in errore e da valido; da disabilitata 2 px tratteggiato \`#C6C6C9\`.`],
-      ['Valore e segnaposto', `Stile ${await q.style(0, ['wrap', 'text-area', 'value'])}; l’esempio ha tre righe, campo alto ${q.h(0, ['wrap', 'text-area'])}.`],
-      ['Testo di supporto', `\`.form-text\`, stile ${await q.style(0, ['supporting-text'])}, corsivo, \`#5D5E61\`; ${q.gap(0, [], 1)} sotto il campo. Negli stati diventa il messaggio di errore o di conferma.`],
+    legend: async () => [
+      ["Etichetta", "`.form-label`, sopra il campo, come nel campo input."],
+      ["Campo", "`textarea.form-control`: a differenza dell'input ha il bordo sui quattro lati e gli angoli arrotondati. Stati e colori sono quelli dell'input."],
+      ["Valore e segnaposto", "Il testo va a capo e il campo cresce con le righe; l'esempio del kit ne ha tre."],
+      ["Testo di supporto", "`.form-text`, facoltativo (`has-supporting-text`). Negli stati diventa il messaggio di errore, di avviso o di conferma."],
     ],
   },
   selection: {
@@ -105,11 +106,11 @@ const CASI = {
       ] },
       { main: '7527:10785', width: 360, parts: [{ n: 2, find: '.atom-selection-element', side: 'left' }] },
     ],
-    legend: async (q) => [
-      ['Legenda', `Il titolo del gruppo, stile ${await q.style(0, ['Legend'])}; ${q.gap(0, [])} sopra le voci.`],
-      ['Controllo', `\`.form-check-input\` ${await q.find(0, '.atom-selection-element')}. Radio: cerchio bianco con un pallino da 12 \`#0047BB\` quando è scelto. Checkbox: raggio 4,5 (0,25 em), e scelta si riempie di \`#0047BB\`. Da disabilitato è un’opacità 0,5 su controllo ed etichetta.`],
-      ['Etichetta', `\`.form-check-label\`, stile ${await q.styleText(0, 'Label')}, a 26 dal bordo del gruppo.`],
-      ['Gruppo', `Voci a ${q.gap(0, ['wrap'])} in verticale; in orizzontale (variante orientation) a 20,5: \`.form-check-inline\` ha \`margin-right: 1rem\` più il glifo spazio fra due \`inline-block\`.`],
+    legend: async () => [
+      ["Legenda", "Il titolo del gruppo: `legend.form-label` in un `fieldset`."],
+      ["Controllo", "`.form-check-input`. La radio scelta è un cerchio bianco con il pallino colorato; la checkbox scelta si riempie. Il blu è quello dei controlli di selezione, non quello dei bottoni. Da disabilitati controllo ed etichetta sbiadiscono insieme."],
+      ["Etichetta", "`.form-check-label`, a destra del controllo: è la proprietà `value` della voce."],
+      ["Gruppo", "Le voci in colonna, o in riga con `form-check-inline` (asse `orientation`)."],
     ],
   },
 };
@@ -117,9 +118,9 @@ const CASO = 'card'; // 'button' | 'input' | 'card' | 'textarea' | 'selection'
 const C = CASI[CASO];
 const M = 56; // margine attorno all'istanza, dove stanno i richiami
 
-const page = await figma.getNodeByIdAsync('16272:4213');
-await figma.setCurrentPageAsync(page);
 const sheet = await figma.getNodeByIdAsync(C.sheet);
+let page = sheet; while (page.type !== 'PAGE') page = page.parent;
+await figma.setCurrentPageAsync(page);
 // modello: la sezione Anatomia della 07 (per id della scheda, non del nodo: la 07 stessa si rigenera con questo script)
 const tpl = (await figma.getNodeByIdAsync(TEMPLATE_SHEET)).children.find(c => c.name === 'Anatomia');
 const fonts = new Map();
@@ -201,7 +202,7 @@ q.effect = async i => insts[i].effectStyleId ? (await figma.getStyleByIdAsync(in
 q.main = async (i, p) => { const m = await pathFind(insts[i], p).getMainComponentAsync(); return '`.atom-button` ' + m.name.replace(/, /g, ' · '); };
 q.find = async (i, name) => { const se = insts[i].findOne(n => n.name === name); return se ? Math.round(se.width) + '×' + Math.round(se.height) : '—'; };
 
-const legend = await C.legend(q);
+const legend = await C.legend();
 const parts = sec.findOne(n => n.name === 'parts');
 const partProto = parts.children[0].clone();
 for (const c of [...parts.children]) c.remove();

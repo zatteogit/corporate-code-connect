@@ -30,8 +30,10 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultima voce (26/09 notte: residui chiusi, CODA 4.388-4.391). Voci aperte della CODA:
-  nessuna; restano solo i residui nominati (4.57, 4.295, tabella a 575) e due thread `FATTO-2609` da risolvere a mano.
+- Prossimo passo: `HANDOFF.md`, ultima voce (28/09: guide di famiglia, CODA 4.407-4.408). Aperto: il default con icona
+  della main `.atom-button` (4.408); restano i residui nominati (4.57, 4.295, tabella a 575) e i thread da risolvere a mano.
+- **I commenti dell'utente arrivano mentre si lavora** (28/09: «ogni tanto ti metto commenti, quindi ogni tanto fai check»):
+  `python3 tools/gate/commenti.py --aperti` a ogni passaggio di un lavoro lungo, non solo all'inizio.
 
 ## Regole non negoziabili (ereditate da Poste.it)
 
@@ -1569,6 +1571,16 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   dell'Anatomia ho preso il primo `VECTOR` della riga della 07: era la freccia del bottone (0,025 px, nessun paint), e le
   linee sono uscite invisibili senza errori. Un nodo di riferimento (linea, pallino, separatore) si prende **per id**.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
+- **Le guide dei componenti stanno nella section del componente, non nella Foundations** (decisione dell'utente, 28/09),
+  impaginate come su Poste.it: **spiegazioni a sinistra, componenti a destra**. Il titolo della guida è **in inglese**, col
+  nome della section (Button, Cards, Fields…); i titoli dei capitoli sono **asciutti** (Utilizzo, Anatomia, Tipologie, Taglie,
+  Stati, Varianti, Da fare, da evitare), non frasi. Nei testi **solo ciò che l'inspect non dice**: classe del kit, proprietà
+  che governa una parte, comportamento per banda, dove il kit lo usa, decisioni; mai altezze, raggi, padding, esadecimali o
+  nomi di stile. Ogni indicazione dichiara la fonte: «Dal kit HTML», «Raccomandazione», «Decisione del gg/mm». Varianti e
+  proprietà si leggono dai componenti (`tools/figma/guide/`), non si ricopiano.
+- **In primary e secondary l'icona non è obbligatoria e si mette solo se serve davvero** (decisione dell'utente, 28/09): la
+  freccia che ripete «vai avanti» è sbagliata. Negli esempi e nelle composizioni nuove i bottoni con etichetta vanno senza icona
+  salvo motivo. Il default della main `.atom-button` è ancora con icona: da decidere col censimento delle istanze (CODA 4.408).
 
 ## Fatti misurati (non ri-derivare)
 
@@ -1789,5 +1801,7 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/gate/menu-prod.mjs [--misure] [--voce=] [--larghezze=]` | il menu di posteitaliane.it: albero dei 32 pannelli del drilldown (→ `scratchpad/menu-prod.json`) o, con `--misure`, voci (riquadro, righe, padding) e comando Menu/Chiudi alle sei tele |
 | `tools/figma/menu-prototipo.js`, `menu-piega.js`, `menu-transizioni.js`, `menu-page.js`, `cookie-banner.js` (in `use_figma`) | il prototipo del menu: voci di produzione negli slot, pagina sotto il menu alla piega, transizioni misurate, page «Menu», banner dei cookie (spento nel prototipo) |
 | `tools/figma/foundations-02-tipografia.js`, `tools/figma/tipografia-bande.js` (in `use_figma`) | rigenera la 02 dagli stili pubblici (colonne solo per uno stile responsive); piastra «Tipografia per breakpoint» accanto a intro e tab |
-| `tools/figma/foundations-anatomia.js` (in `use_figma`) | sezione «Anatomia» di una scheda Foundations (06, 07, 09, 10, 11): istanze vere, richiami numerati, legenda letta dai nodi; il modello è la sezione della 07, clonata prima di rifarla |
+| `tools/figma/foundations-anatomia.js` (in `use_figma`) | sezione «Anatomia» di una guida di componente (button, cards, fields, textarea, selection controls): istanze vere, richiami numerati, legenda che dice ruolo, classe e proprietà (niente valori da inspect); il modello è la sezione della guida del bottone, clonata prima di rifarla |
+| `node tools/figma/guide/componi.mjs <chiavi>` | stampa lo script use_figma che costruisce (o rifà) le guide di famiglia scelte da `tools/figma/guide/contenuti.mjs`, con i componenti `.doc/*`: guide a sinistra, componenti a destra |
+| `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py` | collaudo REST delle guide: sovrapposizioni nelle section, guide fuori colonna, nomi citati che non esistono, valori da inspect rimasti nei testi |
 | `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |

@@ -3697,3 +3697,13 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Anatomia come nella 07 anche su 06 · Card, 10 · Text area e 11 · Radio e checkbox (CODA 4.404, `tools/figma/foundations-anatomia.js`): istanze vere, richiami numerati, legenda letta dai nodi. Residuo aperto: il gap orizzontale di `comp-selection` (24 in Figma, circa 20,5 nel kit, che però non lo usa in nessuna pagina).
 - Gap orizzontale di `comp-selection` a 20,5 come il kit; Anatomie di 07 e 09 rifatte con lo stesso script delle nuove (richiami che puntavano al vuoto, istanze che sbordavano, legenda senza icona finale): ora tutte e cinque le Anatomie (06, 07, 09, 10, 11) escono da `tools/figma/foundations-anatomia.js` (CODA 4.405).
 - Library pubblicata dall'utente. Code Connect ricontrollato (schede, collaudo severo, dry-run, render vero): unico difetto il gruppo orizzontale di `comp-selection` senza `form-check-inline`, corretto e ripubblicato (CODA 4.406).
+
+## 28/09 — Guide di famiglia nelle page dei componenti (CODA 4.407–4.408)
+
+- Le schede 06, 07, 09, 10, 11 non sono più Foundations: sono guide nelle section dei loro componenti (Action › button, Display › cards, Input › fields e selection controls). La Foundations tiene 01–04.
+- Testi riscritti col criterio dell'utente: niente che l'inspect già dice (misure, raggi, esadecimali, nomi di stile), niente consigli senza ancora. Ogni indicazione dice la fonte: «Dal kit HTML», «Raccomandazione», «Decisione del gg/mm».
+- 17 guide nuove sul modello di Poste.it (In breve · Uso e breakpoint con «Dove si usa» · Da fare, da evitare · Buone pratiche). Varianti e proprietà dell'«In breve» si leggono dai componenti, non si scrivono.
+- Impaginazione come su Poste.it: guide a sinistra, componenti a destra (`placeLeft` in `tools/figma/guide/costruisci.js`).
+- Commenti dell'utente applicati: titoli in inglese, capitoli asciutti, niente ♿. Decisione: in primary e secondary l'icona solo se serve. Aperto: il default con icona della main `.atom-button`.
+- Per rifare o aggiungere una guida: si scrive in `tools/figma/guide/contenuti.mjs`, `node tools/figma/guide/componi.mjs <chiavi>` stampa lo script, poi `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py`.
+
