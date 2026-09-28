@@ -1,53 +1,17 @@
 {
- "quando": "2026-09-28T13:46:13",
+ "quando": "2026-09-28T15:53:11",
  "fileKey": "QWgXy1MfSjIrA8SHMT6Snk",
  "page_saltate": [
   "Pages"
  ],
- "vivi": 116,
- "citati": 62,
+ "vivi": 120,
+ "citati": 64,
  "scoperti_pubblici": [
   {
    "id": "2572:3711",
    "name": "text-block-element",
    "type": "COMPONENT_SET",
    "page": "Display"
-  },
-  {
-   "id": "4452:84971",
-   "name": "x/atom-more",
-   "type": "COMPONENT_SET",
-   "page": "Display"
-  },
-  {
-   "id": "17753:2121",
-   "name": "icon-inline/000-bar-chart-m",
-   "type": "COMPONENT",
-   "page": "Display"
-  },
-  {
-   "id": "17844:2152",
-   "name": "illustrazione/pilastri-sostenibilita",
-   "type": "COMPONENT",
-   "page": "Image assets"
-  },
-  {
-   "id": "2572:3850",
-   "name": "icon-inline/quote",
-   "type": "COMPONENT",
-   "page": "Extra"
-  },
-  {
-   "id": "4337:7096",
-   "name": "icon-inline/price-sensitive",
-   "type": "COMPONENT",
-   "page": "Extra"
-  },
-  {
-   "id": "18521:61",
-   "name": "utility-cookie-banner",
-   "type": "COMPONENT_SET",
-   "page": "Extra"
   }
  ],
  "scoperti_privati": [
@@ -78,6 +42,12 @@
   {
    "id": "2886:13479",
    "name": ".atom-PST-graph",
+   "type": "COMPONENT",
+   "page": "Display"
+  },
+  {
+   "id": "17753:2121",
+   "name": ".icon-inline/000-bar-chart-m",
    "type": "COMPONENT",
    "page": "Display"
   },
@@ -142,9 +112,9 @@
    "page": "Navigation"
   },
   {
-   "id": "7263:139796",
-   "name": ".atom-nav-menu-heading",
-   "type": "COMPONENT_SET",
+   "id": "17404:2078",
+   "name": ".atom-contextual-object",
+   "type": "COMPONENT",
    "page": "Navigation"
   },
   {
@@ -156,6 +126,12 @@
   {
    "id": "3189:28736",
    "name": ".atom-nav-v-li",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "7263:139796",
+   "name": ".atom-nav-menu-heading",
    "type": "COMPONENT_SET",
    "page": "Navigation"
   },
@@ -172,20 +148,8 @@
    "page": "Navigation"
   },
   {
-   "id": "17404:2078",
-   "name": ".atom-contextual-object",
-   "type": "COMPONENT",
-   "page": "Navigation"
-  },
-  {
    "id": "17431:24141",
    "name": ".atom-nav-tabs",
-   "type": "COMPONENT_SET",
-   "page": "Navigation"
-  },
-  {
-   "id": "2886:16902",
-   "name": ".atom-intestazione-tab-item",
    "type": "COMPONENT_SET",
    "page": "Navigation"
   },
@@ -196,14 +160,14 @@
    "page": "Navigation"
   },
   {
-   "id": "4341:10252",
-   "name": ".atom-card-carousel-controls",
+   "id": "2886:16902",
+   "name": ".atom-intestazione-tab-item",
    "type": "COMPONENT_SET",
    "page": "Navigation"
   },
   {
-   "id": "4362:185644",
-   "name": ".atom-dots",
+   "id": "4341:10252",
+   "name": ".atom-card-carousel-controls",
    "type": "COMPONENT_SET",
    "page": "Navigation"
   },
@@ -222,6 +186,12 @@
   {
    "id": "4362:185676",
    "name": ".atom-autoplay-control",
+   "type": "COMPONENT_SET",
+   "page": "Navigation"
+  },
+  {
+   "id": "4362:185644",
+   "name": ".atom-dots",
    "type": "COMPONENT_SET",
    "page": "Navigation"
   },
@@ -268,6 +238,12 @@
    "page": "Image assets"
   },
   {
+   "id": "17844:2152",
+   "name": ".illustrazione/pilastri-sostenibilita",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
    "id": "2261:11435",
    "name": ".utility-safari-navigation-bar-iphone",
    "type": "COMPONENT",
@@ -282,6 +258,18 @@
   {
    "id": "2261:11434",
    "name": ".utility-safari-navigation-bar-ipad",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "2572:3850",
+   "name": ".icon-inline/quote",
+   "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "4337:7096",
+   "name": ".icon-inline/price-sensitive",
    "type": "COMPONENT",
    "page": "Extra"
   },
@@ -325,6 +313,30 @@
    "id": "18611:1425",
    "name": ".doc/callout",
    "type": "COMPONENT",
+   "page": "Extra"
+  },
+  {
+   "id": "18767:185",
+   "name": ".doc/anatomy-callout",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  },
+  {
+   "id": "18767:196",
+   "name": ".doc/anatomy-measure",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  },
+  {
+   "id": "18767:227",
+   "name": ".doc/anatomy-prop",
+   "type": "COMPONENT_SET",
+   "page": "Extra"
+  },
+  {
+   "id": "18819:251",
+   "name": ".doc/anatomy-value",
+   "type": "COMPONENT_SET",
    "page": "Extra"
   }
  ],

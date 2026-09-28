@@ -1577,14 +1577,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
 - **Le guide dei componenti stanno nella section del componente, non nella Foundations** (decisione dell'utente, 28/09),
   impaginate come su Poste.it: **spiegazioni a sinistra, componenti a destra**. Il titolo della guida è **in inglese**, col
-  nome della section (Button, Cards, Fields…); i titoli dei capitoli sono **asciutti** (Utilizzo, Anatomia, Tipologie, Taglie,
-  Stati, Varianti, Da fare, da evitare), non frasi. Nei testi **solo ciò che l'inspect non dice**: classe del kit, proprietà
+  nome della section (Button, Cards, Fields…); i titoli dei capitoli sono **asciutti** (Utilizzo, Tipologie, Taglie,
+  Stati, Varianti, Da fare, da evitare), non frasi. L'anatomia non è un capitolo della guida: sta nella coppia accanto al set
+  (decisione dell'utente, 28/09). Nei testi **solo ciò che l'inspect non dice**: classe del kit, proprietà
   che governa una parte, comportamento per banda, dove il kit lo usa, decisioni; mai altezze, raggi, padding, esadecimali o
   nomi di stile. Ogni indicazione dichiara la fonte: «Dal kit HTML», «Raccomandazione», «Decisione del gg/mm». Varianti e
   proprietà si leggono dai componenti (`tools/figma/guide/`), non si ricopiano.
 - **Ogni componente ha la sua anatomia accanto al set, come su Poste.it** (decisione dell'utente, 28/09): la guida di famiglia
   resta a sinistra, a destra una colonna di coppie `pair · <nome>` (anatomia + set). Nell'anatomia le **misure si vedono** (padding
-  rosa «/», gap blu «\\», richiesta dell'utente) ma i **testi** restano senza valori da inspect; i chip di proprietà e di mode si
+  rosa «/», gap blu «\\», richiesta dell'utente; il numero esce dalla banda quando la banda è più sottile, `.doc/anatomy-value`) ma i **testi** restano senza valori da inspect; i chip di proprietà e di mode si
   **leggono dal file**, non si scrivono. L'istanza è a **scala 1** («che è sto coso gigante?»): 2× solo sotto i 48×48.
 - ⚠ **Un `VECTOR` con molti sottotracciati ha più `vectorPaths`**: scriverne uno solo (`vectorPaths = [{data}]` letto da
   `vectorPaths[0]`) cancella gli altri senza errori, e il tratteggio del gap è diventato un segmento 2×2. Si legge e si trasforma
@@ -1816,7 +1817,7 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/gate/menu-prod.mjs [--misure] [--voce=] [--larghezze=]` | il menu di posteitaliane.it: albero dei 32 pannelli del drilldown (→ `scratchpad/menu-prod.json`) o, con `--misure`, voci (riquadro, righe, padding) e comando Menu/Chiudi alle sei tele |
 | `tools/figma/menu-prototipo.js`, `menu-piega.js`, `menu-transizioni.js`, `menu-page.js`, `cookie-banner.js` (in `use_figma`) | il prototipo del menu: voci di produzione negli slot, pagina sotto il menu alla piega, transizioni misurate, page «Menu», banner dei cookie (spento nel prototipo) |
 | `tools/figma/foundations-02-tipografia.js`, `tools/figma/tipografia-bande.js` (in `use_figma`) | rigenera la 02 dagli stili pubblici (colonne solo per uno stile responsive); piastra «Tipografia per breakpoint» accanto a intro e tab |
-| `tools/figma/foundations-anatomia.js` (in `use_figma`) | sezione «Anatomia» di una guida di componente (button, cards, fields, textarea, selection controls): istanze vere, richiami numerati, legenda che dice ruolo, classe e proprietà (niente valori da inspect); il modello è la sezione della guida del bottone, clonata prima di rifarla |
+| `tools/figma/foundations-anatomia.js` (in `use_figma`) | ⚠ superato dal 28/09 (le «Anatomia» delle guide sono tolte, v. `tools/figma/anatomie/`). Era: sezione «Anatomia» di una guida di componente (button, cards, fields, textarea, selection controls): istanze vere, richiami numerati, legenda che dice ruolo, classe e proprietà (niente valori da inspect); il modello è la sezione della guida del bottone, clonata prima di rifarla |
 | `node tools/figma/anatomie/componi.mjs <section>[,…] [nome,…]` | stampa lo script use_figma che costruisce (o rifà) le coppie anatomia + set per le section scelte da `tools/figma/anatomie/contenuti.mjs` (motore `costruisci.js`); il secondo argomento limita ai componenti nominati. Dopo, in una chiamata a parte, lo stesso comando con `--misure` (ridisegna misure e richiami sulla geometria assestata) e poi `tools/figma/anatomie/riallinea.js` rimette in colonna le coppie e controlla le sovrapposizioni. `doc-componenti.mjs` rifà i tre `.doc/anatomy-*` (solo se non hanno istanze) |
 | `node tools/figma/guide/componi.mjs <chiavi>` | stampa lo script use_figma che costruisce (o rifà) le guide di famiglia scelte da `tools/figma/guide/contenuti.mjs`, con i componenti `.doc/*`: guide a sinistra, componenti a destra |
 | `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py` | collaudo REST delle guide: sovrapposizioni nelle section, guide fuori colonna, nomi citati che non esistono, valori da inspect rimasti nei testi |

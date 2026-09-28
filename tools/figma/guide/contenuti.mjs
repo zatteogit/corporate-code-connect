@@ -493,7 +493,6 @@ export const GUIDE = [
     edits: {
       '18317:168812': 'Button',
       '16496:77112': 'Utilizzo',
-      '18663:1418': 'Anatomia',
       '16496:77171': 'Tipologie',
       '16496:77225': 'Taglie',
       '16496:77284': 'Stati',
@@ -519,14 +518,8 @@ export const GUIDE = [
       '16496:77349': 'Tema scuro: nel kit `data-bs-theme="dark"` sul contenitore porta i bottoni su fondo scuro. In Figma si appunta il modo dark di Theme sul frame che li contiene; non si sceglie un altro tipo.',
       '16496:77361': 'Raccomandazione — Un solo bottone pieno per area, affiancato da un secondary per l\'azione alternativa.',
       '16496:77365': 'Raccomandazione — Due bottoni pieni nella stessa vista non dicono quale azione conta di più.',
-      // anatomia
-      '18663:1491': '`.btn`, alto per dichiarazione (non per padding) nelle due taglie. Senza etichetta (`icon-only`) è il tondo `.btn-cta`.',
-      '18663:1494': 'Icona del set della library, scelta con `icon-type` e accesa con `has-leading-icon`. Prende il colore dell\'etichetta.',
-      '18663:1497': 'Una riga: il `.btn` ha l\'altezza dichiarata, e un\'etichetta troppo lunga esce dal bordo invece di andare a capo.',
-      '18663:1500': 'La stessa icona dopo l\'etichetta (`has-trailing-icon`). Il lato non dipende dall\'etichetta: «Approfondisci» nel kit ha l\'icona finale 19 volte e quella iniziale 5.',
-      '18663:1503': 'Solo `secondary` ha il bordo, compreso nella misura del bottone. `primary` e `primary-accent` sono pieni.',
     },
-    remove: ['16496:77235'], // la tabella di specifica di «Dimensioni»: valori da inspect
+    remove: ['16496:77235', '18663:1416'], // la tabella di specifica di «Dimensioni» (valori da inspect); Anatomia: tolta il 28/09, ora è la coppia anatomia + set accanto (decisione dell'utente)
     chapters: [
       { before: 'Do / Don\'t', title: 'Dove si usa', lead: 'Contato sul DOM delle dieci pagine del kit HTML.', blocks: [
         { type: 'table', rows: [
@@ -548,10 +541,9 @@ export const GUIDE = [
     ],
   },
   {
-    key: 'cards', page: DISPLAY, sheet: '16315:119374', name: 'guide · cards',
+    key: 'cards', page: DISPLAY, sheet: '16315:119374', name: 'guide · cards', remove: ['18655:1332'], // Anatomia: tolta il 28/09, ora è la coppia anatomia + set accanto (decisione dell'utente)
     edits: {
       '16315:119380': 'Cards',
-      '18655:1334': 'Anatomia',
       '16315:119381': 'Le card del kit: un contenitore che raggruppa i contenuti per righe (`.card-wrap`) e non ha margini propri. Sette componenti: la card simple nelle sue configurazioni (`comp-card-simple-text`, `comp-card-simple-reactive` con la foto, `comp-card-link` per il download), la card ritratto, la card icona, la card mini del menu e la card picture.',
       '18655:1447': '`.card`: fondo, ombra e raggio li porta il componente; `elevation=none` toglie l\'ombra. Senza piè di pagina il corpo ha lo stesso respiro sui quattro lati.',
       '18655:1450': 'La data (`.card-date`) e il tag con il pallino, sulla stessa riga; si spengono insieme con `has-meta`.',
@@ -596,10 +588,9 @@ export const GUIDE = [
     ],
   },
   {
-    key: 'fields', page: INPUT, sheet: '17897:4124', name: 'guide · fields',
+    key: 'fields', page: INPUT, sheet: '17897:4124', name: 'guide · fields', remove: ['18663:91138'], // Anatomia: tolta il 28/09, ora è la coppia anatomia + set accanto (decisione dell'utente)
     edits: {
       '18318:1254': 'Fields',
-      '18663:91140': 'Anatomia',
       '16496:77920': 'Varianti',
       '16496:77961': 'Da fare, da evitare',
       '18318:1255': 'Il campo di testo del form del kit (`.form-control`), in stile Material: solo il bordo inferiore, l\'etichetta sopra e il testo di supporto sotto. Prefisso e suffisso sono gli addon di Bootstrap (`.input-group-text`). Nella stessa section: la ricerca e la select.',
@@ -639,10 +630,9 @@ export const GUIDE = [
     ],
   },
   {
-    key: 'textarea', page: INPUT, sheet: '17897:4125', name: 'guide · textarea',
+    key: 'textarea', page: INPUT, sheet: '17897:4125', name: 'guide · textarea', remove: ['18657:1374'], // Anatomia: tolta il 28/09, ora è la coppia anatomia + set accanto (decisione dell'utente)
     edits: {
       '18318:1266': 'Textarea',
-      '18657:1376': 'Anatomia',
       '16496:78195': 'Stati',
       '16496:78214': 'Da fare, da evitare',
       '18657:1455': '`.form-label`, sopra il campo, come nel campo input.',
@@ -659,10 +649,9 @@ export const GUIDE = [
     ],
   },
   {
-    key: 'selection', page: INPUT, sheet: '17897:4126', name: 'guide · selection controls',
+    key: 'selection', page: INPUT, sheet: '17897:4126', name: 'guide · selection controls', remove: ['18657:91097'], // Anatomia: tolta il 28/09, ora è la coppia anatomia + set accanto (decisione dell'utente)
     edits: {
       '18318:1275': 'Selection controls',
-      '18657:91099': 'Anatomia',
       '16496:78270': 'Varianti',
       '18358:92861': 'Stati',
       '16496:78289': 'Da fare, da evitare',

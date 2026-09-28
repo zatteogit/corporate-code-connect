@@ -18,7 +18,7 @@ async function ridisegna(CASI) {
     if (!inst) { out.push(name + ': specimen senza istanza'); continue; }
     const note = spec.parent.findOne(n => n.type === 'TEXT' && /ingrandita/.test(n.characters));
     SCALE = Number(spec.getSharedPluginData('anatomie', 'scale')) || (note ? Number((note.characters.match(/ingrandita (\d+)/) || [])[1]) || 1 : 1);
-    const old = spec.children.filter(c => c.name.startsWith('misura ·') || c.name.startsWith('richiamo '));
+    const old = spec.children.filter(c => c.name.startsWith('misura ·') || c.name.startsWith('valore ·') || c.name.startsWith('richiamo '));
     for (const o of old) o.remove();
     let parts = cfg.parts;
     if (!parts) parts = [{ title: 'Contenitore', path: [] }].concat(inst.children.filter(c => c.visible && c.layoutPositioning !== 'ABSOLUTE').slice(0, 5).map(c => ({ title: c.name, path: [c.name] })));
@@ -32,7 +32,7 @@ async function ridisegna(CASI) {
     for (const r of resolved) if (r.path.length && r.node.parent.id === inst.id) measuresOf(r.node, spec, false);
     const used = { left: [], right: [], top: [], bottom: [] };
     resolved.forEach((r, i) => { if (!callout(spec, i + 1, r.node, inst, used)) out.push(name + ': richiamo ' + (i + 1) + ' senza posto'); });
-    const now = spec.children.filter(c => c.name.startsWith('misura ·') || c.name.startsWith('richiamo ')).length;
+    const now = spec.children.filter(c => c.name.startsWith('misura ·') || c.name.startsWith('valore ·') || c.name.startsWith('richiamo ')).length;
     if (now !== old.length) out.push(name + ': ' + old.length + ' → ' + now + ' segni');
   }
   SCALE = 1;

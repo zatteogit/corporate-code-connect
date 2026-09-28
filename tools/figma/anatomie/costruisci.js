@@ -17,7 +17,7 @@
 // const LISTA = [{ section: '…', ordine, solo, componenti: { '<nome>': { desc, variant, props, width, scale, parts: [{ title, path|find|child, text }] } } }];
 const PURPLE = '#8638E5', PINK = '#A83060', BLUE = '#1A5FA8', ORANGE = '#E8730C';
 const TIER_COL = { ATOM: '#0B7A75', COMPONENT: '#7B61FF', MODULE: '#B5157D', UTILITY: '#5D5E61' };
-const DOC = { callout: '18767:185', measure: '18767:196', prop: '18767:227' };
+const DOC = { callout: '18767:185', measure: '18767:196', prop: '18767:227', value: '18819:251' };
 const W_MIN = 760;
 
 figma.skipInvisibleInstanceChildren = false;
@@ -182,30 +182,56 @@ function chip(c) {
 // ── la piastra: istanza, richiami, misure ──
 let SCALE = 1;
 function box(n, ref) { const a = n.absoluteBoundingBox, b = ref.absoluteBoundingBox; return { x: a.x - b.x, y: a.y - b.y, w: a.width, h: a.height }; }
-function measure(parent, kind, value, x, y, w, h) {
+// side: da che parte sta la banda (top, bottom, left, right) o il verso del gap (gap-h: fra figli affiancati, gap-v: fra
+// figli impilati). Se la banda è più sottile del numero, il numero esce dalla banda (.doc/anatomy-value) e non copre il
+// contenuto (rilievo dell'utente del 28/09): sopra, sotto o di lato alla banda; i gap in una fila sotto o a destra
+// dell'istanza, allineati al loro gap. I numeri messi fuori non si sovrappongono fra loro.
+const PLACED = {};
+function measure(parent, kind, value, x, y, w, h, side) {
   if (w < 0.5 || h < 0.5) return;
+  const label = String(Math.round(value / SCALE * 100) / 100);
   const m = docVar('measure', 'kind=' + kind).createInstance();
-  const k = Object.keys(m.componentProperties).find(k => k.startsWith('value'));
-  m.setProperties({ [k]: String(Math.round(value / SCALE * 100) / 100) });
+  const pr = {}; for (const k of Object.keys(m.componentProperties)) { if (k.startsWith('value')) pr[k] = label; }
+  m.setProperties(pr);
   parent.appendChild(m); m.layoutPositioning = 'ABSOLUTE'; m.resize(w, h); m.x = x; m.y = y;
   m.name = 'misura · ' + kind + ' ' + value;
+  const v = docVar('value', 'kind=' + kind).createInstance();
+  const kv = Object.keys(v.componentProperties).find(k => k.startsWith('value')); v.setProperties({ [kv]: label });
+  const bw = v.width, bh = v.height;
+  const fits = side === 'left' || side === 'right' || side === 'gap-h' ? w >= bw + 2 : h >= bh + 2;
+  if (fits) { v.remove(); return; }
+  const kh = Object.keys(m.componentProperties).find(k => k.startsWith('has-badge')); m.setProperties({ [kh]: false });
+  parent.appendChild(v); v.layoutPositioning = 'ABSOLUTE'; v.name = 'valore · ' + kind + ' ' + value;
+  const inst = parent.children.find(c => c.type === 'INSTANCE' && !c.name.startsWith('misura') && !c.name.startsWith('richiamo') && !c.name.startsWith('valore'));
+  const I = box(inst, parent);
+  let vx, vy, dx = 0, dy = 0;
+  if (side === 'top') { vx = x + w / 2 - bw / 2; vy = y - bh - 2; dy = -(bh + 2); }
+  else if (side === 'bottom') { vx = x + w / 2 - bw / 2; vy = y + h + 2; dy = bh + 2; }
+  else if (side === 'left') { vx = x - bw - 2; vy = y + h / 2 - bh / 2; dx = -(bw + 2); }
+  else if (side === 'right') { vx = x + w + 2; vy = y + h / 2 - bh / 2; dx = bw + 2; }
+  else if (side === 'gap-h') { vx = x + w / 2 - bw / 2; vy = I.y + I.h + 2; dy = bh + 2; }
+  else { vx = I.x + I.w + 2; vy = y + h / 2 - bh / 2; dx = bw + 2; }
+  const placed = PLACED[parent.id] || (PLACED[parent.id] = []);
+  const hit = (px, py) => placed.some(r => px < r[0] + r[2] && r[0] < px + bw && py < r[1] + r[3] && r[1] < py + bh);
+  for (let i = 0; i < 6 && hit(vx, vy); i++) { vx += dx; vy += dy; }
+  placed.push([vx, vy, bw, bh]); v.x = vx; v.y = vy;
 }
 function measuresOf(node, spec, withGap) {
   if (!node.layoutMode || node.layoutMode === 'NONE' || node.layoutMode === 'GRID') return;
   const b = box(node, spec);
   const [t, r, bo, l] = [node.paddingTop, node.paddingRight, node.paddingBottom, node.paddingLeft];
-  if (t > 0) measure(spec, 'band', t, b.x, b.y, b.w, t);
-  if (bo > 0) measure(spec, 'band', bo, b.x, b.y + b.h - bo, b.w, bo);
-  if (l > 0) measure(spec, 'band', l, b.x, b.y + t, l, b.h - t - bo);
-  if (r > 0) measure(spec, 'band', r, b.x + b.w - r, b.y + t, r, b.h - t - bo);
+  if (t > 0) measure(spec, 'band', t, b.x, b.y, b.w, t, 'top');
+  if (bo > 0) measure(spec, 'band', bo, b.x, b.y + b.h - bo, b.w, bo, 'bottom');
+  if (l > 0) measure(spec, 'band', l, b.x, b.y + t, l, b.h - t - bo, 'left');
+  if (r > 0) measure(spec, 'band', r, b.x + b.w - r, b.y + t, r, b.h - t - bo, 'right');
   if (!withGap || node.primaryAxisAlignItems === 'SPACE_BETWEEN') return;
   const kids = node.children.filter(c => c.visible && c.layoutPositioning !== 'ABSOLUTE');
   for (let i = 1; i < kids.length; i++) {
     const a = box(kids[i - 1], spec), c = box(kids[i], spec);
     if (node.layoutMode === 'HORIZONTAL' && node.layoutWrap !== 'WRAP') {
-      const g = c.x - (a.x + a.w); if (g >= 1) measure(spec, 'gap', node.itemSpacing, a.x + a.w, b.y + t, g, b.h - t - bo);
+      const g = c.x - (a.x + a.w); if (g >= 1) measure(spec, 'gap', node.itemSpacing, a.x + a.w, b.y + t, g, b.h - t - bo, 'gap-h');
     } else if (node.layoutMode === 'VERTICAL') {
-      const g = c.y - (a.y + a.h); if (g >= 1) measure(spec, 'gap', node.itemSpacing, b.x + l, a.y + a.h, b.w - l - r, g);
+      const g = c.y - (a.y + a.h); if (g >= 1) measure(spec, 'gap', node.itemSpacing, b.x + l, a.y + a.h, b.w - l - r, g, 'gap-v');
     }
   }
 }

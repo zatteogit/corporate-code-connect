@@ -20,7 +20,7 @@ const solid = (h, o = 1) => [{ type: 'SOLID', color: hex(h), opacity: o }];
 const PURPLE = '#8638E5', PINK = '#A83060', BLUE = '#1A5FA8', CHIP = '#F1EAFF', GLYPH = '#9747FF';
 const log = [];
 
-for (const name of ['.doc/anatomy-callout', '.doc/anatomy-measure', '.doc/anatomy-prop']) {
+for (const name of ['.doc/anatomy-callout', '.doc/anatomy-measure', '.doc/anatomy-value', '.doc/anatomy-prop']) {
   const old = sec.children.find(c => c.name === name);
   if (!old) continue;
   let n = 0; for (const v of old.children) n += (await v.getInstancesAsync()).length;
@@ -89,12 +89,32 @@ for (const [k, col] of [['band', PINK], ['gap', BLUE]]) {
 const measure = figma.combineAsVariants(kinds, page);
 measure.name = '.doc/anatomy-measure';
 const pVal = measure.addComponentProperty('value', 'TEXT', '16');
-for (const v of measure.children) v.findOne(n => n.name === 'value').componentPropertyReferences = { characters: pVal };
+const pBadge = measure.addComponentProperty('has-badge', 'BOOLEAN', true); // spento quando il numero esce dalla banda
+for (const v of measure.children) {
+  v.findOne(n => n.name === 'value').componentPropertyReferences = { characters: pVal };
+  v.findOne(n => n.name === 'badge').componentPropertyReferences = { visible: pBadge };
+}
 measure.layoutMode = 'HORIZONTAL'; measure.itemSpacing = 40; measure.counterAxisAlignItems = 'CENTER';
 measure.paddingLeft = measure.paddingRight = measure.paddingTop = measure.paddingBottom = 40;
 measure.primaryAxisSizingMode = 'AUTO'; measure.counterAxisSizingMode = 'AUTO';
 measure.strokes = solid(PURPLE); measure.dashPattern = [10, 5]; measure.cornerRadius = 5;
 measure.description = 'Misura a vista delle anatomie: band = padding, gap = spazio fra i figli. Il valore è quello del componente, letto dal generatore.';
+
+// ── valore: il solo numero, messo fuori dalla banda quando la banda è più sottile (rilievo dell'utente, 28/09) ──
+const vals = [];
+for (const v of measure.children) {
+  const c = comp(v.name); c.layoutMode = 'HORIZONTAL'; c.primaryAxisSizingMode = 'AUTO'; c.counterAxisSizingMode = 'AUTO';
+  const b = v.findOne(n => n.name === 'badge').clone(); c.appendChild(b); vals.push(c);
+}
+const value = figma.combineAsVariants(vals, page);
+value.name = '.doc/anatomy-value';
+const pV2 = value.addComponentProperty('value', 'TEXT', '16');
+for (const v of value.children) v.findOne(n => n.name === 'value').componentPropertyReferences = { characters: pV2 };
+value.layoutMode = 'HORIZONTAL'; value.itemSpacing = 40; value.counterAxisAlignItems = 'CENTER';
+value.paddingLeft = value.paddingRight = value.paddingTop = value.paddingBottom = 40;
+value.primaryAxisSizingMode = 'AUTO'; value.counterAxisSizingMode = 'AUTO';
+value.strokes = solid(PURPLE); value.dashPattern = [10, 5]; value.cornerRadius = 5;
+value.description = 'Il numero di una misura messo fuori dalla banda, quando la banda è più sottile del numero.';
 
 // ── proprietà: chip col glifo del tipo di proprietà, il nome e (facoltativo) il valore ──
 const types = [];
@@ -125,10 +145,10 @@ prop.strokes = solid(PURPLE); prop.dashPattern = [10, 5]; prop.cornerRadius = 5;
 prop.description = 'Chip di proprietà delle anatomie: variant, boolean, text, slot, swap, mode (collection di variabili e bande in cui la parte cambia).';
 
 // in fila dopo gli altri componenti della section
-let x = Math.max(...sec.children.filter(c => !['.doc/anatomy-callout', '.doc/anatomy-measure', '.doc/anatomy-prop'].includes(c.name)).map(c => c.x + c.width)) + 80;
+let x = Math.max(...sec.children.filter(c => !['.doc/anatomy-callout', '.doc/anatomy-measure', '.doc/anatomy-value', '.doc/anatomy-prop'].includes(c.name)).map(c => c.x + c.width)) + 80;
 const y0 = 160;
-for (const s of [callout, measure, prop]) { place(s, x, y0); x += s.width + 80; }
+for (const s of [callout, measure, value, prop]) { place(s, x, y0); x += s.width + 80; }
 sec.resizeWithoutConstraints(Math.max(sec.width, x + 80), sec.height);
-return JSON.stringify({ log, callout: callout.id, measure: measure.id, prop: prop.id, sec: [sec.width, sec.height] });
+return JSON.stringify({ log, callout: callout.id, measure: measure.id, value: value.id, prop: prop.id, sec: [sec.width, sec.height] });
 `;
 process.stdout.write(script);
