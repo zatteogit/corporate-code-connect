@@ -3707,3 +3707,12 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Commenti dell'utente applicati: titoli in inglese, capitoli asciutti, niente ♿. Decisione: in primary e secondary l'icona solo se serve. Aperto: il default con icona della main `.atom-button`.
 - Per rifare o aggiungere una guida: si scrive in `tools/figma/guide/contenuti.mjs`, `node tools/figma/guide/componi.mjs <chiavi>` stampa lo script, poi `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py`.
 
+
+## 28/09 — Anatomie per componente (CODA 4.409–4.412)
+
+- `comp-footer-bottom` sistemato sulla main (commento dell'utente); lezione: un `minWidth` più grande del `maxWidth` legato stacca il legame su main e istanze (4.410).
+- Copertura Code Connect (`tools/figma/cc_copertura.py`): zero orfani, **7 componenti pubblici scoperti** che aspettano una decisione (template o punto davanti al nome) (4.411).
+- Tutti i 92 componenti hanno la coppia anatomia + set, a destra della guida (4.412). Chip di proprietà e mode letti dal file, misure a vista (padding rosa «/», gap blu «\\»), scala 1 salvo gli atomi da icona.
+- Per rifare: si scrive in `tools/figma/anatomie/contenuti.mjs`, `node tools/figma/anatomie/componi.mjs <section> [nomi]` stampa lo script (< 49 kB); in una chiamata a parte lo stesso comando con `--misure` (misure e richiami sulla geometria assestata), poi `riallinea.js`, poi `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py`.
+- Commenti del pomeriggio: misure della tabella spostate di 54 (lette prima dell'assestamento, ora secondo passaggio su tutte e 92) e ✕ delle tabelle verdi invece che rosse (96 rilegate a `error-40`, 4.413).
+- Aperti: le cinque «Anatomia» dentro le guide ora sono doppioni (toglierle?); i 7 scoperti di Code Connect; il default con icona di `.atom-button` (4.408); i thread risolti da chiudere a mano.

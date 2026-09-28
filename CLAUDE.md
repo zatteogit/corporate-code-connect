@@ -30,7 +30,7 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   per leggere (file, nodi, variabili, immagini, commenti).
 - Non sono nel repo, e restano solo sul Mac: `knowledge/raw_data/` (documenti di progetto) e gli
   scatti `scratchpad/kit-render/` (si rigenerano con `scatta_pagine.mjs`).
-- Prossimo passo: `HANDOFF.md`, ultima voce (28/09: guide di famiglia, CODA 4.407-4.408). Aperto: il default con icona
+- Prossimo passo: `HANDOFF.md`, ultima voce (28/09: anatomie per componente, CODA 4.412). Aperto: il default con icona
   della main `.atom-button` (4.408); restano i residui nominati (4.57, 4.295, tabella a 575) e i thread da risolvere a mano.
 - **I commenti dell'utente arrivano mentre si lavora** (28/09: «ogni tanto ti metto commenti, quindi ogni tanto fai check»):
   `python3 tools/gate/commenti.py --aperti` a ogni passaggio di un lavoro lungo, non solo all'inizio.
@@ -1582,6 +1582,17 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   che governa una parte, comportamento per banda, dove il kit lo usa, decisioni; mai altezze, raggi, padding, esadecimali o
   nomi di stile. Ogni indicazione dichiara la fonte: «Dal kit HTML», «Raccomandazione», «Decisione del gg/mm». Varianti e
   proprietà si leggono dai componenti (`tools/figma/guide/`), non si ricopiano.
+- **Ogni componente ha la sua anatomia accanto al set, come su Poste.it** (decisione dell'utente, 28/09): la guida di famiglia
+  resta a sinistra, a destra una colonna di coppie `pair · <nome>` (anatomia + set). Nell'anatomia le **misure si vedono** (padding
+  rosa «/», gap blu «\\», richiesta dell'utente) ma i **testi** restano senza valori da inspect; i chip di proprietà e di mode si
+  **leggono dal file**, non si scrivono. L'istanza è a **scala 1** («che è sto coso gigante?»): 2× solo sotto i 48×48.
+- ⚠ **Un `VECTOR` con molti sottotracciati ha più `vectorPaths`**: scriverne uno solo (`vectorPaths = [{data}]` letto da
+  `vectorPaths[0]`) cancella gli altri senza errori, e il tratteggio del gap è diventato un segmento 2×2. Si legge e si trasforma
+  **tutto** l'array. E Figma riscrive il tracciato coi comandi staccati dai numeri (`M 6 0 L 0 6`): chi lo analizza non assume `M6`.
+- **La geometria di un'istanza appena ridimensionata non è quella che resterà**: nella stessa chiamata i testi non sono ancora
+  andati a capo alla larghezza nuova, e le misure dell'anatomia della tabella sono uscite 54 più in basso (due righe). Il rastrello
+  sui testi annidati non si può fare lì (riscrivere un testo rigenera il sottoalbero e lo script cade): quel che dipende dalla
+  geometria si legge **in una chiamata separata** (`tools/figma/anatomie/misure.js`).
 - **In primary e secondary l'icona non è obbligatoria e si mette solo se serve davvero** (decisione dell'utente, 28/09): la
   freccia che ripete «vai avanti» è sbagliata. Negli esempi e nelle composizioni nuove i bottoni con etichetta vanno senza icona
   salvo motivo. Il default della main `.atom-button` è ancora con icona: da decidere col censimento delle istanze (CODA 4.408).
@@ -1806,6 +1817,7 @@ editoriali di «Pagine di esempio» restano come sono.
 | `tools/figma/menu-prototipo.js`, `menu-piega.js`, `menu-transizioni.js`, `menu-page.js`, `cookie-banner.js` (in `use_figma`) | il prototipo del menu: voci di produzione negli slot, pagina sotto il menu alla piega, transizioni misurate, page «Menu», banner dei cookie (spento nel prototipo) |
 | `tools/figma/foundations-02-tipografia.js`, `tools/figma/tipografia-bande.js` (in `use_figma`) | rigenera la 02 dagli stili pubblici (colonne solo per uno stile responsive); piastra «Tipografia per breakpoint» accanto a intro e tab |
 | `tools/figma/foundations-anatomia.js` (in `use_figma`) | sezione «Anatomia» di una guida di componente (button, cards, fields, textarea, selection controls): istanze vere, richiami numerati, legenda che dice ruolo, classe e proprietà (niente valori da inspect); il modello è la sezione della guida del bottone, clonata prima di rifarla |
+| `node tools/figma/anatomie/componi.mjs <section>[,…] [nome,…]` | stampa lo script use_figma che costruisce (o rifà) le coppie anatomia + set per le section scelte da `tools/figma/anatomie/contenuti.mjs` (motore `costruisci.js`); il secondo argomento limita ai componenti nominati. Dopo, in una chiamata a parte, lo stesso comando con `--misure` (ridisegna misure e richiami sulla geometria assestata) e poi `tools/figma/anatomie/riallinea.js` rimette in colonna le coppie e controlla le sovrapposizioni. `doc-componenti.mjs` rifà i tre `.doc/anatomy-*` (solo se non hanno istanze) |
 | `node tools/figma/guide/componi.mjs <chiavi>` | stampa lo script use_figma che costruisce (o rifà) le guide di famiglia scelte da `tools/figma/guide/contenuti.mjs`, con i componenti `.doc/*`: guide a sinistra, componenti a destra |
 | `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py` | collaudo REST delle guide: sovrapposizioni nelle section, guide fuori colonna, nomi citati che non esistono, valori da inspect rimasti nei testi |
 | `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |
