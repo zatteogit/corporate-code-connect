@@ -232,26 +232,6 @@ export const SEZIONI = {
       ] },
   } },
 
-  intro: { section: '18442:86876', componenti: {
-    '.atom-intro-boxed-element': {
-      desc: 'L\'intro boxed del kit (`.concept-boxed`): titolo e foto affiancati, oppure solo i titoli su fondo grigio (`.module-intro` senza `.concept-boxed`).',
-      variant: { breakpoint: 'md' }, width: 834,
-      parts: [
-        root('`has-img` e `bg-color` vanno insieme: con la foto il fondo è quello di default, senza è l\'intro di soli titoli su fondo grigio. `breakpoint` cambia l\'impaginazione.'),
-        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
-        { title: 'Foto', find: 'img', text: 'La foto dell\'intro.' },
-      ] },
-    '.atom-intro-photo-element': {
-      desc: 'L\'intro fotografica (`.concept-photo`): la foto va a fondo da md, con il velo sotto il testo.',
-      variant: { breakpoint: 'md' }, width: 834,
-      props: { 'has-card-overlay': true },
-      parts: [
-        root('Fino a sm impila testo e foto; da md la foto va a fondo e `overlay` sceglie il velo.'),
-        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
-        { title: 'Card', find: '.atom-card-overlay', text: '`has-card-overlay` mette la card sulla foto.' },
-      ] },
-  } },
-
   // ───────────────────────────────────────────── Input
   fields: { section: '17941:16841', componenti: {
     'comp-input-field': {
@@ -400,8 +380,24 @@ export const SEZIONI = {
     'mod-header': { desc: 'L\'header di pagina: barra federata e header.', width: 1024, parts: [root('`state=Scroll` è la forma dopo lo scorrimento.'), { title: 'Barra federata', child: 0, text: '`comp-header-barra-federata`.' }, { title: 'Header', child: 1, text: '`comp-header-main`.' }] },
   } },
   'sez-intro': { section: '4347:180709', componenti: {
-    'mod-intro-boxed': { desc: 'La fascia dell\'intro boxed.', parts: [root('`mode=minimal` è l\'intro senza foto, di soli titoli su fondo grigio (`.module-intro` senza `.concept-boxed`).'), { title: 'Intro', child: 0, text: '`.atom-intro-boxed-element`.' }] },
-    'mod-intro-background': { desc: 'La fascia dell\'intro fotografica.', parts: [root('Foto a fondo col velo.'), { title: 'Intro', child: 0, text: '`.atom-intro-photo-element`.' }] },
+    'mod-intro-boxed': {
+      desc: 'L\'intro boxed del kit (`.module-intro.concept-boxed`): titolo e foto affiancati da lg, impilati sotto; `mode-minimal` senza foto da lg.',
+      variant: { breakpoint: 'md' }, width: 834,
+      parts: [
+        root('`has-img=false` è la `mode-minimal` del kit. `breakpoint` e `bg-color` li guidano le variabili di `Responsive`: il fondo `alt` da lg viene da sé.'),
+        { title: 'Briciole', find: '.atom-breadcrumbs', text: '`.atom-breadcrumbs`, accese da `has-breadcrumbs`.' },
+        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
+        { title: 'Foto', find: 'img', text: 'La foto dell\'intro.' },
+      ] },
+    'mod-intro-background': {
+      desc: 'L\'intro fotografica del kit (`.module-intro.concept-photo`): la foto va a fondo da md, col velo sotto il testo.',
+      variant: { breakpoint: 'md' }, width: 834,
+      props: { 'has-card-overlay': true },
+      parts: [
+        root('Fino a sm impila testo e foto; da md la foto va a fondo e `overlay` sceglie il velo (`data-pi-overlay`).'),
+        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
+        { title: 'Card', find: '.atom-card-overlay', text: '`has-card-overlay` mette la card sulla foto (`.rack-module`).' },
+      ] },
   } },
   'sez-nav': { section: '4292:29518', componenti: {
     'mod-nav-v': { desc: 'La navigazione verticale di una foglia.', parts: [root('Contiene `.atom-nav-v-element`.')] },

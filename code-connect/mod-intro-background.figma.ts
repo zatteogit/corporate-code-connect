@@ -1,38 +1,33 @@
-// url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-181549
+// url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4345-178879
 // source=html kit/dist/includes/object/module-intro-photo-01.html, nella section di dist/pages/index.shtml (vetrine: docs/includes/code/code-html-ui-module-intro-concept-photo*.html)
 // component=mod-intro-background
 //
 // `section.section-module.module-intro.concept-photo.module-overlay` con `data-pi-overlay`: il
 // titolo sta in `col-md-5 col-xxl-4`, la foto in `col-md-7 col-xxl-8`, il box del riconoscimento
-// in `.rack-module`. Il modulo Figma contiene solo `.atom-intro-photo-element`, che non ha un
-// template: si leggono le sue proprietà e si scrivono i pezzi del kit; titoli e CTA li scrive
-// `.atom-main-headings`.
+// in `.rack-module`. Dal 30/09 (CODA 4.433) è il modulo stesso: l'involucro che conteneva
+// `.atom-intro-photo-element` è stato tolto e l'elemento promosso a `mod-intro-background`. Titoli e CTA li
+// scrive `.atom-main-headings`.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
-// `overlay` del modulo ha solo `dark`. Il velo che si vede lo decide però l'`overlay` dell'elemento annidato:
-// nei telai di produzione metà delle istanze lo portano a `light`, che nel kit è `data-pi-overlay="light"
-// data-bs-theme="light"` (vetrina code-html-ui-module-intro-concept-photo-light.html:1); `dark` porta anche il
-// tema scuro e l'interruttore; `none` (sotto md, senza velo) resta il velo del modulo.
-const overlayModulo = instance.getEnum('overlay', {
+// `overlay`: `light` è `data-pi-overlay="light" data-bs-theme="light"` (vetrina …-concept-photo-light.html:1),
+// `gradient` è la vetrina …-case-gradient; `dark` porta anche il tema scuro e l'interruttore. `none` è la forma
+// sotto md, senza velo, che nel markup resta la `section` di serie (`dark`). `primary-accent` non ha un'àncora
+// sull'intro del kit: ripiega su `dark`.
+const overlay = instance.getEnum('overlay', {
+  none: 'data-pi-overlay="dark" data-pi-theme-switch="true" data-bs-theme="dark"',
   dark: 'data-pi-overlay="dark" data-pi-theme-switch="true" data-bs-theme="dark"',
+  light: 'data-pi-overlay="light" data-bs-theme="light"',
+  gradient: 'data-pi-overlay="gradient" data-pi-theme-switch="true" data-bs-theme="dark"',
+  'primary-accent': 'data-pi-overlay="dark" data-pi-theme-switch="true" data-bs-theme="dark"',
 })
-
-const el = instance.findInstance('.atom-intro-photo-element')
-let hasCardOverlay = false
-let isCarousel = false
+// `breakpoint` non si legge: il breakpoint lo fa il CSS.
+const hasCardOverlay = instance.getBoolean('has-card-overlay')
+const isCarousel = instance.getBoolean('is-carousel')
 let headingsCode: any = ''
-let overlay = overlayModulo
-// `breakpoint` dell'elemento non si legge: il breakpoint lo fa il CSS.
-if (el && el.type === 'INSTANCE') {
-  const velo = el.getPropertyValue('overlay')
-  if (velo === 'light') overlay = 'data-pi-overlay="light" data-bs-theme="light"'
-  hasCardOverlay = el.getBoolean('has-card-overlay')
-  isCarousel = el.getBoolean('is-carousel')
-  const headings = el.findInstance('.atom-main-headings')
-  if (headings && headings.type === 'INSTANCE') headingsCode = headings.executeTemplate().example
-}
+const headings = instance.findInstance('.atom-main-headings')
+if (headings && headings.type === 'INSTANCE') headingsCode = headings.executeTemplate().example
 
 // `.atom-card-overlay` (logo + testo + freccia) è il `.rack-module` del kit.
 const rackCode = hasCardOverlay
