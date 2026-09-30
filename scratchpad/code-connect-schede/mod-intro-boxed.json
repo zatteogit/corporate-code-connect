@@ -30,30 +30,21 @@
     "false",
     "true"
    ]
-  },
-  "bg-color": {
-   "type": "VARIANT",
-   "defaultValue": "default",
-   "variantOptions": [
-    "default",
-    "alt"
-   ]
   }
  },
  "description": "",
  "variants": [
-  "breakpoint=xs, has-img=true, bg-color=default",
-  "breakpoint=sm, has-img=true, bg-color=default",
-  "breakpoint=md, has-img=true, bg-color=default",
-  "breakpoint=lg, has-img=true, bg-color=default",
-  "breakpoint=lg, has-img=true, bg-color=alt",
-  "breakpoint=lg, has-img=false, bg-color=alt",
-  "breakpoint=xs, has-img=false, bg-color=alt",
-  "breakpoint=sm, has-img=false, bg-color=alt",
-  "breakpoint=md, has-img=false, bg-color=alt"
+  "breakpoint=xs, has-img=true",
+  "breakpoint=sm, has-img=true",
+  "breakpoint=md, has-img=true",
+  "breakpoint=lg, has-img=true",
+  "breakpoint=lg, has-img=false",
+  "breakpoint=xs, has-img=false",
+  "breakpoint=sm, has-img=false",
+  "breakpoint=md, has-img=false"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "breakpoint=xs, has-img=true, bg-color=default",
+  "name": "breakpoint=xs, has-img=true",
   "type": "COMPONENT",
   "children": [
    {

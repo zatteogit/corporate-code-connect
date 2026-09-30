@@ -3,8 +3,8 @@
 // component=.atom-breadcrumbs
 //
 // La briciola del kit: il primo livello porta la chevron indietro (SVG in linea, come nel
-// kit), i livelli II-IV sono `.atom-pill type=crumb` annidate nei frame `II`, `III`, `IV`,
-// ognuna col suo template (`li > a > span`). Se un livello è `crumb-trim` la lista prende
+// kit), i livelli II-IV sono `.atom-pill type=crumb` figlie dirette della briciola, chiamate `II`,
+// `III`, `IV` e accese dalle booleane `has-level-*`, ognuna col suo template (`li > a > span`). Se un livello è `crumb-trim` la lista prende
 // `breadcrumb-sm-trim-a`, come nella vetrina ui-paths e nei provini delle intro.
 import figma from 'figma'
 
@@ -15,9 +15,9 @@ const hasII = instance.getBoolean('has-level-II')
 const hasIII = instance.getBoolean('has-level-III')
 const hasIV = instance.getBoolean('has-level-IV')
 
-const lvII = instance.findInstance('.atom-pill', { path: ['II'] })
-const lvIII = instance.findInstance('.atom-pill', { path: ['III'] })
-const lvIV = instance.findInstance('.atom-pill', { path: ['IV'] })
+const lvII = instance.findInstance('II')
+const lvIII = instance.findInstance('III')
+const lvIV = instance.findInstance('IV')
 
 const accorciato = (lv: any, acceso: boolean) =>
   acceso && lv && lv.type === 'INSTANCE' && lv.getPropertyValue('type') === 'crumb-trim'

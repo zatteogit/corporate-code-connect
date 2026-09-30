@@ -344,7 +344,7 @@ export const SEZIONI = {
     '.atom-nav-tabs': { desc: 'La barra a tab del kit (`.nav-tabs`).', parts: [root('`breakpoint`: la barra cambia dimensione del testo con la banda, come il titolo dell\'intro.'), { title: 'Tab', child: 0, text: '`.atom-intestazione-tab-item`.' }] },
     '.atom-intestazione-tab-item': { desc: 'La singola tab.', variant: { state: 'active' }, parts: [root('`state` e `breakpoint`; la barra della tab attiva sta dentro la tab, non aggiunge altezza.'), { title: 'Etichetta', find: 'label', text: 'Il testo della tab.' }, { title: 'Indicatore', find: 'active-indicator', text: 'La barra della tab attiva.' }] },
     '.atom-list-toggle': { desc: 'La barra a pillole (`.nav-tabs.list-toggle`).', parts: [root('Le pillole sono in linea e centrate col testo, non col flex: lo stacco è il glifo spazio.'), { title: 'Pillola', child: 0, text: '`.atom-button`.' }] },
-    '.atom-breadcrumbs': { desc: 'La briciola del kit.', parts: [root('Fino a quattro livelli (`has-level-II`, `-III`, `-IV`).'), { title: 'Radice', find: 'root', text: 'Freccia e primo livello, in `Root`.' }, { title: 'Livello', find: 'II', text: '`.atom-pill type=crumb`, intero o accorciato (`crumb-trim`).' }] },
+    '.atom-breadcrumbs': { desc: 'La briciola del kit.', parts: [root('Fino a quattro livelli (`has-level-II`, `-III`, `-IV`).'), { title: 'Radice', find: 'root', text: 'Freccia e primo livello, in `Root`.' }, { title: 'Livello', find: 'II', text: '`.atom-pill type=crumb` (`II`, `III`, `IV`), intero o accorciato (`crumb-trim`), acceso dalla sua booleana.' }] },
   } },
 
   pager: { section: '17941:48349', componenti: {
@@ -384,7 +384,7 @@ export const SEZIONI = {
       desc: 'L\'intro boxed del kit (`.module-intro.concept-boxed`): titolo e foto affiancati da lg, impilati sotto; `mode-minimal` senza foto da lg.',
       variant: { breakpoint: 'md' }, width: 834,
       parts: [
-        root('`has-img=false` è la `mode-minimal` del kit. `breakpoint` e `bg-color` li guidano le variabili di `Responsive`: il fondo `alt` da lg viene da sé.'),
+        root('`has-img=false` è la `mode-minimal` del kit. `breakpoint` lo guida una variabile di `Responsive`; il fondo non è una proprietà: lo porta la variante, come nel kit lo porta `concept-boxed`.'),
         { title: 'Briciole', find: '.atom-breadcrumbs', text: '`.atom-breadcrumbs`, accese da `has-breadcrumbs`.' },
         { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
         { title: 'Foto', find: 'img', text: 'La foto dell\'intro.' },

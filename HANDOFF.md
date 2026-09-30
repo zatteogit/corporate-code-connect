@@ -3733,3 +3733,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Quota del connettore: a tetto ogni 2-3 chiamate; letture via REST, scritture accorpate. Gli SVG si caricano con
   `upload_assets` (POST multipart del file): niente SVG incollati negli script.
 - Intro senza matrioska (4.433): involucri staccati nei telai, atomi promossi a `mod-intro-boxed`/`mod-intro-background` in `sez-intro`, Code Connect sul modulo. Aperti: asse `bg-color` derivato, frame dei livelli delle briciole.
+- Asse `bg-color` tolto dall'intro boxed e frame `II`/`III`/`IV` tolti dalle briciole (4.434): override e misure identici in REST, Code Connect ripubblicato.

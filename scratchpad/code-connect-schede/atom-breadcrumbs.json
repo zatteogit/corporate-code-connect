@@ -55,59 +55,41 @@
    },
    {
     "name": "II",
-    "type": "FRAME",
+    "type": "INSTANCE",
+    "main": ".atom-pill / type=crumb",
+    "props": {
+     "label": "Livello",
+     "type": "crumb"
+    },
     "refs": {
      "visible": "has-level-II"
-    },
-    "children": [
-     {
-      "name": ".atom-pill",
-      "type": "INSTANCE",
-      "main": ".atom-pill / type=crumb",
-      "props": {
-       "label": "Livello",
-       "type": "crumb"
-      }
-     }
-    ]
+    }
    },
    {
     "name": "III",
-    "type": "FRAME",
+    "type": "INSTANCE",
+    "main": ".atom-pill / type=crumb",
+    "props": {
+     "label": "Livello",
+     "type": "crumb"
+    },
     "hidden": true,
     "refs": {
      "visible": "has-level-III"
-    },
-    "children": [
-     {
-      "name": ".atom-pill",
-      "type": "INSTANCE",
-      "main": ".atom-pill / type=crumb",
-      "props": {
-       "label": "Livello",
-       "type": "crumb"
-      }
-     }
-    ]
+    }
    },
    {
     "name": "IV",
-    "type": "FRAME",
+    "type": "INSTANCE",
+    "main": ".atom-pill / type=crumb",
+    "props": {
+     "label": "Livello",
+     "type": "crumb"
+    },
     "hidden": true,
     "refs": {
      "visible": "has-level-IV"
-    },
-    "children": [
-     {
-      "name": ".atom-pill",
-      "type": "INSTANCE",
-      "main": ".atom-pill / type=crumb",
-      "props": {
-       "label": "Livello",
-       "type": "crumb"
-      }
-     }
-    ]
+    }
    }
   ]
  }

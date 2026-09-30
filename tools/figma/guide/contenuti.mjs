@@ -286,7 +286,7 @@ export const GUIDE = [
         ]] },
         { type: 'buone', items: [
           'Il velo si sceglie con `overlay`, che sotto md vale solo `none`.',
-          'Nell\'intro boxed `breakpoint`, `bg-color` e, nella `mode-minimal`, `has-img` sono legati a variabili di `Responsive`: il modulo cambia forma con la tela, senza scegliere la variante a mano.',
+          'Nell\'intro boxed `breakpoint` e, nella `mode-minimal`, `has-img` sono legati a variabili di `Responsive`: il modulo cambia forma con la tela, senza scegliere la variante a mano. Il fondo non si sceglie: lo porta la variante (Decisione del 30/09).',
           'Il kit usa tre foto per banda (mobile, tablet, desktop): nei telai si mette quella della banda.',
         ] },
       ] },

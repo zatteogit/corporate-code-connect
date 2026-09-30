@@ -1616,6 +1616,11 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
 - **Togliere un livello di involucro senza perdere override: `detachInstance()` sull'involucro.** L'istanza annidata
   resta istanza, con override e legami a variabili intatti (verificato in REST su 253 intro, 30/09); poi la main
   interna si promuove al nome e al tier dell'involucro, e l'involucro si cancella a zero istanze.
+- **Spostare un nodo dentro la stessa main tiene il suo id, e con l'id gli override delle istanze.** Tolti i frame dei livelli
+  delle briciole portando le pillole un livello su (`insertChild`), le 245 briciole dei telai hanno tenuto testi e varianti:
+  il percorso d'override passa per le istanze, non per i frame. È il contrario di *sostituire* un nodo (v. le miniature
+  della gallery). Un asse di variante derivato si toglie allo stesso modo senza toccare le istanze: prima si svuota la
+  combinazione che resterebbe doppia, poi si rinominano le varianti (gli id non cambiano).
 
 ## Fatti misurati (non ri-derivare)
 

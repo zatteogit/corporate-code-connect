@@ -11,7 +11,8 @@ import figma from 'figma'
 
 const instance = figma.selectedInstance
 
-// `breakpoint` e `bg-color` non si leggono: il breakpoint lo fa il CSS e il fondo `alt` è quello di `concept-boxed`;
+// `breakpoint` non si legge: lo fa il CSS, e il fondo (grigio da lg con la foto e sempre nella `mode-minimal`) viene
+// dalla variante, non da un asse, come nel kit dove lo decide `concept-boxed`;
 // `is-carousel` non ha un corrispettivo nell'intro boxed del kit.
 const hasBreadcrumbs = instance.getBoolean('has-breadcrumbs')
 const hasImg = instance.getEnum('has-img', { true: true, false: false }) === true
