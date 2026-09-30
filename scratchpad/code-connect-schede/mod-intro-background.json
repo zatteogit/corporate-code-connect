@@ -1,36 +1,146 @@
 {
  "generata": "2026-09-30",
  "figmaName": "mod-intro-background",
- "nodeId": "4347:181549",
- "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-181549",
+ "nodeId": "4345:178879",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4345-178879",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
+  "is-carousel#4359:14": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-card-overlay#4419:62": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "breakpoint": {
+   "type": "VARIANT",
+   "defaultValue": "xs",
+   "variantOptions": [
+    "xs",
+    "lg",
+    "sm",
+    "md"
+   ]
+  },
   "overlay": {
    "type": "VARIANT",
-   "defaultValue": "dark",
+   "defaultValue": "none",
    "variantOptions": [
-    "dark"
+    "none",
+    "light",
+    "dark",
+    "primary-accent",
+    "gradient"
    ]
   }
  },
  "description": "",
  "variants": [
-  "overlay=dark"
+  "breakpoint=xs, overlay=none",
+  "breakpoint=lg, overlay=light",
+  "breakpoint=lg, overlay=dark",
+  "breakpoint=lg, overlay=primary-accent",
+  "breakpoint=lg, overlay=gradient",
+  "breakpoint=sm, overlay=none",
+  "breakpoint=md, overlay=dark"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "overlay=dark",
+  "name": "breakpoint=xs, overlay=none",
   "type": "COMPONENT",
   "children": [
    {
-    "name": ".atom-intro-photo-element",
-    "type": "INSTANCE",
-    "main": ".atom-intro-photo-element / breakpoint=lg, overlay=dark",
-    "props": {
-     "has-card-overlay": false,
-     "is-carousel": false,
-     "breakpoint": "lg",
-     "overlay": "dark"
-    }
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "intro",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "container",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-breadcrumbs",
+          "type": "INSTANCE",
+          "main": ".atom-breadcrumbs",
+          "props": {
+           "has-level-III": false,
+           "has-level-IV": false,
+           "has-level-II": true,
+           "Root": "LIVELLO"
+          },
+          "hidden": true
+         },
+         {
+          "name": ".atom-main-headings",
+          "type": "INSTANCE",
+          "main": ".atom-main-headings",
+          "props": {
+           "has-2nd-CTA": false,
+           "has-CTA": true,
+           "has-subtitle": true
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "row",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row",
+      "type": "FRAME",
+      "children": []
+     },
+     {
+      "name": "row",
+      "type": "FRAME",
+      "hidden": true,
+      "refs": {
+       "visible": "is-carousel"
+      },
+      "children": [
+       {
+        "name": "carousel-control",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-autoplay-control",
+          "type": "INSTANCE",
+          "main": ".atom-autoplay-control / action=pause",
+          "props": {
+           "action": "pause"
+          }
+         },
+         {
+          "name": ".atom-dots",
+          "type": "INSTANCE",
+          "main": ".atom-dots / active=1, of=6",
+          "props": {
+           "active": "1",
+           "of": "6"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": ".atom-card-overlay",
+      "type": "INSTANCE",
+      "main": ".atom-card-overlay",
+      "hidden": true,
+      "refs": {
+       "visible": "has-card-overlay"
+      }
+     }
+    ]
    }
   ]
  }

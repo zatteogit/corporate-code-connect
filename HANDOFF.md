@@ -3732,3 +3732,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - **Aperta**: la «matrioska» delle intro (4.432) — proposta fatta nel thread, attende il sì dell'utente.
 - Quota del connettore: a tetto ogni 2-3 chiamate; letture via REST, scritture accorpate. Gli SVG si caricano con
   `upload_assets` (POST multipart del file): niente SVG incollati negli script.
+- Intro senza matrioska (4.433): involucri staccati nei telai, atomi promossi a `mod-intro-boxed`/`mod-intro-background` in `sez-intro`, Code Connect sul modulo. Aperti: asse `bg-color` derivato, frame dei livelli delle briciole.

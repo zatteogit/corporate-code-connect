@@ -1,10 +1,10 @@
 {
- "quando": "2026-09-28T17:08:25",
+ "quando": "2026-09-30T17:28:43",
  "fileKey": "QWgXy1MfSjIrA8SHMT6Snk",
  "page_saltate": [
   "Pages"
  ],
- "vivi": 120,
+ "vivi": 146,
  "citati": 64,
  "scoperti_pubblici": [],
  "scoperti_privati": [
@@ -77,18 +77,6 @@
   {
    "id": "18456:6036",
    "name": ".atom-visual-multiple-element",
-   "type": "COMPONENT_SET",
-   "page": "Display"
-  },
-  {
-   "id": "4347:179983",
-   "name": ".atom-intro-boxed-element",
-   "type": "COMPONENT_SET",
-   "page": "Display"
-  },
-  {
-   "id": "4345:178879",
-   "name": ".atom-intro-photo-element",
    "type": "COMPONENT_SET",
    "page": "Display"
   },
@@ -239,6 +227,174 @@
   {
    "id": "17844:2152",
    "name": ".illustrazione/pilastri-sostenibilita",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97922",
+   "name": ".prod-icon/ico-carte-postepay",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97923",
+   "name": ".prod-icon/ico-dipendenti",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97924",
+   "name": ".prod-icon/ico-ebit",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97925",
+   "name": ".prod-icon/ico-effetto-pil",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97926",
+   "name": ".prod-icon/ico-identita-digitali",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97927",
+   "name": ".prod-icon/ico-occupati",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97928",
+   "name": ".prod-icon/ico-pacchi-recapitati",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97929",
+   "name": ".prod-icon/ico-reddito-lavoro",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97930",
+   "name": ".prod-icon/ico-ricavi-totali",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97931",
+   "name": ".prod-icon/ico-risultato-operativo",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97932",
+   "name": ".prod-icon/ico-uffici-postali",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97933",
+   "name": ".prod-icon/ico-utile-netto",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97934",
+   "name": ".prod-icon/ico80x80-atm-evoluto",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97935",
+   "name": ".prod-icon/ico80x80-colonnine-ricarica",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97936",
+   "name": ".prod-icon/ico80x80-fotovoltaico",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97937",
+   "name": ".prod-icon/ico80x80-impatto-pil",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97938",
+   "name": ".prod-icon/ico80x80-impatto-positivo",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97939",
+   "name": ".prod-icon/ico80x80-investimenti-polis",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97940",
+   "name": ".prod-icon/ico80x80-posti-lavoro",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97941",
+   "name": ".prod-icon/ico80x80-reddito-lavoro",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97942",
+   "name": ".prod-icon/ico80x80-riduzione-co2",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97943",
+   "name": ".prod-icon/ico80x80-sicurezza-stradale",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97944",
+   "name": ".prod-icon/ico80x80-spazi-coworking",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97945",
+   "name": ".prod-icon/ico80x80-spazi-verdi",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97946",
+   "name": ".prod-icon/ico80x80-totem-self",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97947",
+   "name": ".prod-icon/ico80x80-ufficio-postale",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97948",
+   "name": ".prod-icon/ico80x80-vetrine-digitali",
+   "type": "COMPONENT",
+   "page": "Image assets"
+  },
+  {
+   "id": "18897:97949",
+   "name": ".prod-icon/icona-persone-formazione",
    "type": "COMPONENT",
    "page": "Image assets"
   },

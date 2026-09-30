@@ -33,7 +33,7 @@ export const SEZIONI = {
       desc: 'Il blocco titolo delle intro: h1 della pagina, sottotitolo e fino a due bottoni.',
       width: 720,
       parts: [
-        root('Sta dentro le intro (`.atom-intro-boxed-element`, `.atom-intro-photo-element`); non si usa da solo nelle pagine.'),
+        root('Sta dentro le intro (`mod-intro-boxed`, `mod-intro-background`); non si usa da solo nelle pagine.'),
         { title: 'Titoli', path: ['headings'], text: 'Il titolo dell\'intro è, con la barra a tab, l\'unico testo del kit che cambia dimensione con la banda: lo porta lo stile di testo. Il sottotitolo si spegne con `has-subtitle`.' },
         { title: 'Bottoni', path: ['CTA'], text: '`has-CTA` e `has-2nd-CTA` accendono i due bottoni; a xs vanno a tutta riga come nel kit.' },
       ] },

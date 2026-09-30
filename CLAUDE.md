@@ -1611,6 +1611,12 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   gallery nei telai avevano le foto del kit per override; rimettendo le stesse foto nella main il risultato non cambia. Prima
   di sostituire, si legge in REST che cosa portano le istanze.
 
+- **Un'istanza si conta per `componentId`, non per nome.** Le fasce intro dei telai erano istanze di `mod-intro-*`
+  rinominate come la fascia («00 intro …»): il conteggio per nome diceva zero e l'ho scritto all'utente; erano 248.
+- **Togliere un livello di involucro senza perdere override: `detachInstance()` sull'involucro.** L'istanza annidata
+  resta istanza, con override e legami a variabili intatti (verificato in REST su 253 intro, 30/09); poi la main
+  interna si promuove al nome e al tier dell'involucro, e l'involucro si cancella a zero istanze.
+
 ## Fatti misurati (non ri-derivare)
 
 - **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
