@@ -1603,6 +1603,14 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   freccia che ripete «vai avanti» è sbagliata. Negli esempi e nelle composizioni nuove i bottoni con etichetta vanno senza icona
   salvo motivo. Dal 28/09 il default della main `.atom-button` è **senza** icona; le istanze che l'avevano la portano esplicita (CODA 4.415).
 
+- **Un SVG si porta in Figma con `upload_assets`, non incollandolo nello script**: lo script `use_figma` non ha `fetch`, e
+  incollare decine di KB di tracciati è lento e fragile. `upload_assets` con `count` e `currentPageId`, poi un POST
+  multipart del file a ogni URL: ogni SVG diventa un albero di vettori con l'id nella risposta (`placedOnNodeId`), da
+  trasformare in componente in una chiamata sola (30/09: 28 icone di produzione in `.prod-icon/*`).
+- **Sostituire i nodi di una main fa cadere gli override che le istanze avevano su quei nodi**: le miniature della
+  gallery nei telai avevano le foto del kit per override; rimettendo le stesse foto nella main il risultato non cambia. Prima
+  di sostituire, si legge in REST che cosa portano le istanze.
+
 ## Fatti misurati (non ri-derivare)
 
 - **Breakpoint Bootstrap 5**: xs <576 · sm 576 · md 768 · lg 992 · xl 1200 · xxl 1400.
