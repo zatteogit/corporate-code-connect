@@ -1,5 +1,5 @@
 {
- "generata": "2026-09-28",
+ "generata": "2026-09-30",
  "figmaName": "mod-gallery",
  "nodeId": "4362:186709",
  "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4362-186709",
@@ -145,70 +145,52 @@
         },
         "children": [
          {
-          "name": ".swiper-slide",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": ".ratio.ratio-16x9.rounded-3",
-            "type": "INSTANCE",
-            "main": ".atom-16_9img-placeholder"
-           }
-          ]
+          "name": ".atom-thumbnail",
+          "type": "INSTANCE",
+          "main": ".atom-thumbnail / state=active",
+          "props": {
+           "state": "active"
+          }
          },
          {
-          "name": ".swiper-slide",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": ".ratio.ratio-16x9.rounded-3",
-            "type": "INSTANCE",
-            "main": ".atom-16_9img-placeholder"
-           }
-          ]
+          "name": ".atom-thumbnail",
+          "type": "INSTANCE",
+          "main": ".atom-thumbnail / state=default",
+          "props": {
+           "state": "default"
+          }
          },
          {
-          "name": ".swiper-slide",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": ".ratio.ratio-16x9.rounded-3",
-            "type": "INSTANCE",
-            "main": ".atom-16_9img-placeholder"
-           }
-          ]
+          "name": ".atom-thumbnail",
+          "type": "INSTANCE",
+          "main": ".atom-thumbnail / state=default",
+          "props": {
+           "state": "default"
+          }
          },
          {
-          "name": ".swiper-slide",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": ".ratio.ratio-16x9.rounded-3",
-            "type": "INSTANCE",
-            "main": ".atom-16_9img-placeholder"
-           }
-          ]
+          "name": ".atom-thumbnail",
+          "type": "INSTANCE",
+          "main": ".atom-thumbnail / state=default",
+          "props": {
+           "state": "default"
+          }
          },
          {
-          "name": ".swiper-slide",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": ".ratio.ratio-16x9.rounded-3",
-            "type": "INSTANCE",
-            "main": ".atom-16_9img-placeholder"
-           }
-          ]
+          "name": ".atom-thumbnail",
+          "type": "INSTANCE",
+          "main": ".atom-thumbnail / state=default",
+          "props": {
+           "state": "default"
+          }
          },
          {
-          "name": ".swiper-slide",
-          "type": "FRAME",
-          "children": [
-           {
-            "name": ".ratio.ratio-16x9.rounded-3",
-            "type": "INSTANCE",
-            "main": ".atom-16_9img-placeholder"
-           }
-          ]
+          "name": ".atom-thumbnail",
+          "type": "INSTANCE",
+          "main": ".atom-thumbnail / state=default",
+          "props": {
+           "state": "default"
+          }
          }
         ]
        },

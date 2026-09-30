@@ -3721,3 +3721,14 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Code Connect ripubblicato (4.419): schede rigenerate, collaudo pulito, render vero verificato su bottone con e senza icona e su `x/atom-more`.
 - Pillola delle anatomie rinominata in «ANATOMY» sulle 92 coppie e nel motore (4.420).
 - Commento sulla rail dei filtri: la variante che deborda ora deborda davvero (4 pillole anno in più nello slot della main, 4.421).
+
+## 30/09 — giro sui commenti e giro generale (CODA 4.422-4.432)
+
+- 11 thread aperti, risposti tutti con «Claude: …» (la risoluzione resta a mano). Fatti: «intro piana» (testi), date dei
+  comunicati (39 a HUG), card-icon centrate a 414, 28 icone di produzione `.prod-icon/*` su 138 card-icon, widget foto
+  come il rail del kit, miniature della gallery = `.atom-thumbnail`, masonry con dieci foto, icona della ricerca (vince il
+  kit), campo di ricerca fuori tela a 414.
+- Giro generale: sbordi su tutti i telai (glossario @414 a 9999, tag dei comunicati con pillole assolute); collaudo guide 0.
+- **Aperta**: la «matrioska» delle intro (4.432) — proposta fatta nel thread, attende il sì dell'utente.
+- Quota del connettore: a tetto ogni 2-3 chiamate; letture via REST, scritture accorpate. Gli SVG si caricano con
+  `upload_assets` (POST multipart del file): niente SVG incollati negli script.
