@@ -3734,4 +3734,4 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
   `upload_assets` (POST multipart del file): niente SVG incollati negli script.
 - Intro senza matrioska (4.433): involucri staccati nei telai, atomi promossi a `mod-intro-boxed`/`mod-intro-background` in `sez-intro`, Code Connect sul modulo. Aperti: asse `bg-color` derivato, frame dei livelli delle briciole.
 - Asse `bg-color` tolto dall'intro boxed e frame `II`/`III`/`IV` tolti dalle briciole (4.434): override e misure identici in REST, Code Connect ripubblicato.
-- 01/10: chip delle anatomie con l'interruttore e il rombo-scambio di Figma, dalle icone che l'utente ha messo in `.Backup` (4.435).
+- 01/10: chip delle anatomie col rombo-scambio di Figma (dalle icone messe dall'utente in `.Backup`); la booleana resta l'occhio, decisione dell'utente (4.435).
