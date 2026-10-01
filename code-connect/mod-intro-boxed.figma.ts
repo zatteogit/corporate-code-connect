@@ -1,36 +1,29 @@
-// url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-181241
+// url=https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-179983
 // source=html kit/docs/includes/code/code-html-ui-module-intro-concept-boxed.html + dist/includes/object/module-intro-boxed-01.html (mode=minimal: module-intro-boxed-minimal-01.html in dist/pages/foglia-manager.shtml)
 // component=mod-intro-boxed
 //
-// `section.section-module.module-intro.concept-boxed`; `mode=minimal` aggiunge `mode-minimal`
-// e nel kit impila titolo e foto in due `col-12`, invece di `col-lg-4` + `col-lg-8`. In `minimal` la foto
-// (picsum 669, senza la sorgente da lg) c'è sempre nel markup: da lg la nasconde il CSS (`core.css:18907`),
-// quindi si scrive anche quando in Figma, da lg, non si vede. Il modulo
-// Figma contiene solo `.atom-intro-boxed-element`, che non ha un template: si leggono le sue
-// proprietà e si scrivono i pezzi del kit; briciole, titoli e CTA hanno template propri.
+// `section.section-module.module-intro.concept-boxed`; `mode-minimal` quando `has-img=false` (da lg il kit
+// nasconde la foto della minimal col CSS, `core.css:18907`, e in Figma la variante lg senza foto è la minimal; sotto
+// lg il kit impila titolo e foto in entrambe le forme). Dal 30/09 (CODA 4.433) è il modulo stesso: l'involucro che
+// conteneva `.atom-intro-boxed-element` è stato tolto e l'elemento promosso a `mod-intro-boxed`, per i tier
+// (`.atom-` ⊂ `mod-`) e per il kit, dove il modulo è la `section`. Briciole, titoli e CTA hanno template propri.
 import figma from 'figma'
 
 const instance = figma.selectedInstance
 
-const mode = instance.getEnum('mode', { default: '', minimal: ' mode-minimal' })
-const minimal = instance.getEnum('mode', { default: false, minimal: true })
-
-const el = instance.findInstance('.atom-intro-boxed-element')
-let hasBreadcrumbs = false
-let hasImg = true
-// `breakpoint`, `bg-color`, `is-carousel` e `has-abstract` dell'elemento non si leggono: il
-// breakpoint lo fa il CSS; il fondo `alt` è quello di `concept-boxed`; il carosello e l'abstract
-// sotto la foto non hanno un corrispettivo nell'intro boxed del kit.
+// `breakpoint` non si legge: lo fa il CSS, e il fondo (grigio da lg con la foto e sempre nella `mode-minimal`) viene
+// dalla variante, non da un asse, come nel kit dove lo decide `concept-boxed`;
+// `is-carousel` non ha un corrispettivo nell'intro boxed del kit.
+const hasBreadcrumbs = instance.getBoolean('has-breadcrumbs')
+const hasImg = instance.getEnum('has-img', { true: true, false: false }) === true
+const minimal = !hasImg
+const mode = minimal ? ' mode-minimal' : ''
 let crumbsCode: any = ''
 let headingsCode: any = ''
-if (el && el.type === 'INSTANCE') {
-  hasBreadcrumbs = el.getBoolean('has-breadcrumbs')
-  hasImg = el.getEnum('has-img', { true: true, false: false }) === true
-  const crumbs = el.findInstance('.atom-breadcrumbs')
-  if (crumbs && crumbs.type === 'INSTANCE') crumbsCode = crumbs.executeTemplate().example
-  const headings = el.findInstance('.atom-main-headings')
-  if (headings && headings.type === 'INSTANCE') headingsCode = headings.executeTemplate().example
-}
+const crumbs = instance.findInstance('.atom-breadcrumbs')
+if (crumbs && crumbs.type === 'INSTANCE') crumbsCode = crumbs.executeTemplate().example
+const headings = instance.findInstance('.atom-main-headings')
+if (headings && headings.type === 'INSTANCE') headingsCode = headings.executeTemplate().example
 
 const pictureMinimal = figma.code`
           <div class="img-module">
@@ -78,9 +71,9 @@ export default {
           </div>
         </div>${minimal ? figma.code`
         <div class="col-12">${pictureMinimal}
-        </div>` : hasImg ? figma.code`
+        </div>` : figma.code`
         <div class="col-lg-8">${picture}
-        </div>` : ''}
+        </div>`}
       </div>
     </div>
   </div>

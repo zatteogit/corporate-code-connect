@@ -5,7 +5,7 @@
 
 const DA_FARE = '«Dal kit HTML»: il sito fa così. «Raccomandazione»: è una scelta di progetto. «Decisione»: l\'ha presa il team, con la data.';
 const USO = 'Cosa cambia con la banda e dove il kit HTML usa questi componenti.';
-const DISPLAY = '17941:16838', NAV = '13194:219962', OVER = '18459:201', ACTION = '17941:16836', INPUT = '17941:16839';
+const CONTENT = '4292:29517', DISPLAY = '17941:16838', NAV = '13194:219962', OVER = '18459:201', ACTION = '17941:16836', INPUT = '17941:16839';
 
 export const PAGINE = { display: DISPLAY, navigation: NAV, overlays: OVER, action: ACTION, input: INPUT };
 
@@ -263,8 +263,8 @@ export const GUIDE = [
     ],
   },
   {
-    key: 'intro', page: DISPLAY, section: '18442:86876', name: 'guide · intro', title: 'Intro',
-    lead: 'La testata della pagina, il `.module-intro` del kit. `.atom-intro-boxed-element` è l\'intro con la foto accanto al testo (`concept-boxed`) o senza foto; `.atom-intro-photo-element` l\'intro con la foto a tutta larghezza (`concept-photo`). Le fasce intere sono `mod-intro-boxed` e `mod-intro-background` (Content sections).',
+    key: 'intro', page: CONTENT, section: '4347:180709', name: 'guide · intro', title: 'Intro', remove: ['18695:1922'],
+    lead: 'La testata della pagina, il `.module-intro` del kit. `mod-intro-boxed` è l\'intro con la foto accanto al testo (`concept-boxed`), o senza foto da lg (`mode-minimal`); `mod-intro-background` l\'intro con la foto a tutta larghezza (`concept-photo`). Sono moduli: contengono solo atomi (briciole, titoli, bottoni).',
     classi: '.module-intro · .concept-boxed · .concept-photo · .mode-minimal · .module-overlay · data-pi-overlay · data-pi-theme-switch · .module-heading',
     moduli: 'mod-intro-boxed, mod-intro-background',
     chapters: [
@@ -285,8 +285,8 @@ export const GUIDE = [
           'Dal kit HTML — In un carosello di intro non si mescolano pannelli chiari e scuri: tutto il carosello tiene lo stesso velo (vetrina Module).',
         ]] },
         { type: 'buone', items: [
-          'La banda si sceglie con `breakpoint` per telaio; il velo con `overlay`, che sotto md vale solo `none`.',
-          'Nell\'intro boxed `has-img` e `bg-color` vanno cambiati insieme: senza foto il fondo è `alt`.',
+          'Il velo si sceglie con `overlay`, che sotto md vale solo `none`.',
+          'Nell\'intro boxed `breakpoint` e, nella `mode-minimal`, `has-img` sono legati a variabili di `Responsive`: il modulo cambia forma con la tela, senza scegliere la variante a mano. Il fondo non si sceglie: lo porta la variante (Decisione del 30/09).',
           'Il kit usa tre foto per banda (mobile, tablet, desktop): nei telai si mette quella della banda.',
         ] },
       ] },

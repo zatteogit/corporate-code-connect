@@ -487,6 +487,9 @@ filtri, risultati (vuoti senza query). Il corpo è montato col JavaScript: vale 
 
 - **Ricerca**: lo stesso `input-search` con **bordo intero** e `rounded-5` del glossario, largo quanto una
   `col-lg-10` (in Figma `page/body-column/lg-10-offset-1`). Stesso residuo nominato. **pagina**.
+- **Icona del bottone di ricerca**: la produzione mette la lente `#025a-search-m` nel `btn-cta`; il kit, sullo stesso
+  `input-search` di `comunicati`, la freccia `#001b-arrow-forward-m`. Vince il kit: in Figma resta la freccia
+  (verificato il 30/09 su commento dell'utente). **componente**.
 - **Filtri**: pannello `bg-neutral-97 py-4` con cinque campi — `Area di ricerca` e `Ordina per` (select,
   `col-sm-6 col-xl-3`), `Tipologia` (select, `col-xl-2`), `Dal` e `Al` (date, `col-6 col-xl-2`) —: due per riga
   da sm a lg, una riga sola da xl. Il pannello del kit (`comunicati`) ne ha tre `col-md-4`. In Figma: colonne

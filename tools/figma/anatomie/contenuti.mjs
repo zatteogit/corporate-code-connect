@@ -33,7 +33,7 @@ export const SEZIONI = {
       desc: 'Il blocco titolo delle intro: h1 della pagina, sottotitolo e fino a due bottoni.',
       width: 720,
       parts: [
-        root('Sta dentro le intro (`.atom-intro-boxed-element`, `.atom-intro-photo-element`); non si usa da solo nelle pagine.'),
+        root('Sta dentro le intro (`mod-intro-boxed`, `mod-intro-background`); non si usa da solo nelle pagine.'),
         { title: 'Titoli', path: ['headings'], text: 'Il titolo dell\'intro è, con la barra a tab, l\'unico testo del kit che cambia dimensione con la banda: lo porta lo stile di testo. Il sottotitolo si spegne con `has-subtitle`.' },
         { title: 'Bottoni', path: ['CTA'], text: '`has-CTA` e `has-2nd-CTA` accendono i due bottoni; a xs vanno a tutta riga come nel kit.' },
       ] },
@@ -232,26 +232,6 @@ export const SEZIONI = {
       ] },
   } },
 
-  intro: { section: '18442:86876', componenti: {
-    '.atom-intro-boxed-element': {
-      desc: 'L\'intro boxed del kit (`.concept-boxed`): titolo e foto affiancati, o l\'intro piana senza foto.',
-      variant: { breakpoint: 'md' }, width: 834,
-      parts: [
-        root('`has-img` e `bg-color` vanno insieme: con la foto il fondo è quello di default, senza è l\'intro piana su fondo grigio. `breakpoint` cambia l\'impaginazione.'),
-        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
-        { title: 'Foto', find: 'img', text: 'La foto dell\'intro.' },
-      ] },
-    '.atom-intro-photo-element': {
-      desc: 'L\'intro fotografica (`.concept-photo`): la foto va a fondo da md, con il velo sotto il testo.',
-      variant: { breakpoint: 'md' }, width: 834,
-      props: { 'has-card-overlay': true },
-      parts: [
-        root('Fino a sm impila testo e foto; da md la foto va a fondo e `overlay` sceglie il velo.'),
-        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
-        { title: 'Card', find: '.atom-card-overlay', text: '`has-card-overlay` mette la card sulla foto.' },
-      ] },
-  } },
-
   // ───────────────────────────────────────────── Input
   fields: { section: '17941:16841', componenti: {
     'comp-input-field': {
@@ -364,7 +344,7 @@ export const SEZIONI = {
     '.atom-nav-tabs': { desc: 'La barra a tab del kit (`.nav-tabs`).', parts: [root('`breakpoint`: la barra cambia dimensione del testo con la banda, come il titolo dell\'intro.'), { title: 'Tab', child: 0, text: '`.atom-intestazione-tab-item`.' }] },
     '.atom-intestazione-tab-item': { desc: 'La singola tab.', variant: { state: 'active' }, parts: [root('`state` e `breakpoint`; la barra della tab attiva sta dentro la tab, non aggiunge altezza.'), { title: 'Etichetta', find: 'label', text: 'Il testo della tab.' }, { title: 'Indicatore', find: 'active-indicator', text: 'La barra della tab attiva.' }] },
     '.atom-list-toggle': { desc: 'La barra a pillole (`.nav-tabs.list-toggle`).', parts: [root('Le pillole sono in linea e centrate col testo, non col flex: lo stacco è il glifo spazio.'), { title: 'Pillola', child: 0, text: '`.atom-button`.' }] },
-    '.atom-breadcrumbs': { desc: 'La briciola del kit.', parts: [root('Fino a quattro livelli (`has-level-II`, `-III`, `-IV`).'), { title: 'Radice', find: 'root', text: 'Freccia e primo livello, in `Root`.' }, { title: 'Livello', find: 'II', text: '`.atom-pill type=crumb`, intero o accorciato (`crumb-trim`).' }] },
+    '.atom-breadcrumbs': { desc: 'La briciola del kit.', parts: [root('Fino a quattro livelli (`has-level-II`, `-III`, `-IV`).'), { title: 'Radice', find: 'root', text: 'Freccia e primo livello, in `Root`.' }, { title: 'Livello', find: 'II', text: '`.atom-pill type=crumb` (`II`, `III`, `IV`), intero o accorciato (`crumb-trim`), acceso dalla sua booleana.' }] },
   } },
 
   pager: { section: '17941:48349', componenti: {
@@ -400,15 +380,31 @@ export const SEZIONI = {
     'mod-header': { desc: 'L\'header di pagina: barra federata e header.', width: 1024, parts: [root('`state=Scroll` è la forma dopo lo scorrimento.'), { title: 'Barra federata', child: 0, text: '`comp-header-barra-federata`.' }, { title: 'Header', child: 1, text: '`comp-header-main`.' }] },
   } },
   'sez-intro': { section: '4347:180709', componenti: {
-    'mod-intro-boxed': { desc: 'La fascia dell\'intro boxed.', parts: [root('`mode=minimal` è l\'intro piana.'), { title: 'Intro', child: 0, text: '`.atom-intro-boxed-element`.' }] },
-    'mod-intro-background': { desc: 'La fascia dell\'intro fotografica.', parts: [root('Foto a fondo col velo.'), { title: 'Intro', child: 0, text: '`.atom-intro-photo-element`.' }] },
+    'mod-intro-boxed': {
+      desc: 'L\'intro boxed del kit (`.module-intro.concept-boxed`): titolo e foto affiancati da lg, impilati sotto; `mode-minimal` senza foto da lg.',
+      variant: { breakpoint: 'md' }, width: 834,
+      parts: [
+        root('`has-img=false` è la `mode-minimal` del kit. `breakpoint` lo guida una variabile di `Responsive`; il fondo non è una proprietà: lo porta la variante, come nel kit lo porta `concept-boxed`.'),
+        { title: 'Briciole', find: '.atom-breadcrumbs', text: '`.atom-breadcrumbs`, accese da `has-breadcrumbs`.' },
+        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
+        { title: 'Foto', find: 'img', text: 'La foto dell\'intro.' },
+      ] },
+    'mod-intro-background': {
+      desc: 'L\'intro fotografica del kit (`.module-intro.concept-photo`): la foto va a fondo da md, col velo sotto il testo.',
+      variant: { breakpoint: 'md' }, width: 834,
+      props: { 'has-card-overlay': true },
+      parts: [
+        root('Fino a sm impila testo e foto; da md la foto va a fondo e `overlay` sceglie il velo (`data-pi-overlay`).'),
+        { title: 'Titoli', find: '.atom-main-headings', text: '`.atom-main-headings`.' },
+        { title: 'Card', find: '.atom-card-overlay', text: '`has-card-overlay` mette la card sulla foto (`.rack-module`).' },
+      ] },
   } },
   'sez-nav': { section: '4292:29518', componenti: {
     'mod-nav-v': { desc: 'La navigazione verticale di una foglia.', parts: [root('Contiene `.atom-nav-v-element`.')] },
     'mod-widget-utility': { desc: 'Il riquadro di utilità (testo e due bottoni).', parts: [root('Testo a sinistra, bottoni a destra.'), { title: 'Testo', child: 0, text: 'Didascalia (`has-caption`) e testo (`has-p`).' }] },
   } },
   'sez-extra': { section: '4297:55297', componenti: {
-    'mod-widget-foto': { desc: 'La foto col nome del manager.', parts: [root('Foto 4:5 con il testo sopra.')] },
+    'mod-widget-foto': { desc: 'La foto col nome del manager.', parts: [root('Foto 4:5, poi nome in `.caption` e ruolo, sotto la foto come nel rail di `menu`.')] },
     'mod-contextual': { desc: 'La colonna contestuale di una foglia: condivisione, contatti e menu.', parts: [root('`breakpoint`: da lg in colonna a destra.'), { title: 'Condivisione', child: 0, text: '`has-share`.' }, { title: 'Contatti', child: 1, text: '`has-text`.' }, { title: 'Menu', child: 2, text: '`has-menu`.' }] },
   } },
   'sez-footer': { section: '4292:50268', componenti: {

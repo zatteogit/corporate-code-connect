@@ -1,40 +1,131 @@
 {
- "generata": "2026-09-28",
+ "generata": "2026-09-30",
  "figmaName": "mod-intro-boxed",
- "nodeId": "4347:181241",
- "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-181241",
+ "nodeId": "4347:179983",
+ "url": "https://www.figma.com/design/QWgXy1MfSjIrA8SHMT6Snk/UI-Library---Corporate?node-id=4347-179983",
  "type": "COMPONENT_SET",
  "componentPropertyDefinitions": {
-  "mode": {
+  "is-carousel#4409:12": {
+   "type": "BOOLEAN",
+   "defaultValue": false
+  },
+  "has-breadcrumbs#17453:0": {
+   "type": "BOOLEAN",
+   "defaultValue": true
+  },
+  "breakpoint": {
    "type": "VARIANT",
-   "defaultValue": "default",
+   "defaultValue": "xs",
    "variantOptions": [
-    "default",
-    "minimal"
+    "xs",
+    "sm",
+    "md",
+    "lg"
+   ]
+  },
+  "has-img": {
+   "type": "VARIANT",
+   "defaultValue": "true",
+   "variantOptions": [
+    "false",
+    "true"
    ]
   }
  },
  "description": "",
  "variants": [
-  "mode=default",
-  "mode=minimal"
+  "breakpoint=xs, has-img=true",
+  "breakpoint=sm, has-img=true",
+  "breakpoint=md, has-img=true",
+  "breakpoint=lg, has-img=true",
+  "breakpoint=lg, has-img=false",
+  "breakpoint=xs, has-img=false",
+  "breakpoint=sm, has-img=false",
+  "breakpoint=md, has-img=false"
  ],
  "layerTreeOfFirstVariant": {
-  "name": "mode=default",
+  "name": "breakpoint=xs, has-img=true",
   "type": "COMPONENT",
   "children": [
    {
-    "name": ".atom-intro-boxed-element",
-    "type": "INSTANCE",
-    "main": ".atom-intro-boxed-element / breakpoint=lg, has-img=true, bg-color=alt",
-    "props": {
-     "has-breadcrumbs": false,
-     "is-carousel": false,
-     "has-abstract": false,
-     "breakpoint": "lg",
-     "has-img": "true",
-     "bg-color": "alt"
-    }
+    "name": "wrap",
+    "type": "FRAME",
+    "children": [
+     {
+      "name": "row",
+      "type": "FRAME",
+      "hidden": true,
+      "children": [
+       {
+        "name": ".atom-breadcrumbs",
+        "type": "INSTANCE",
+        "main": ".atom-breadcrumbs",
+        "props": {
+         "has-level-III": true,
+         "has-level-IV": false,
+         "has-level-II": true,
+         "Root": "LIVELLO"
+        }
+       }
+      ]
+     },
+     {
+      "name": "row",
+      "type": "FRAME",
+      "children": [
+       {
+        "name": "col",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": ".atom-main-headings",
+          "type": "INSTANCE",
+          "main": ".atom-main-headings",
+          "props": {
+           "has-2nd-CTA": false,
+           "has-CTA": true,
+           "has-subtitle": true
+          }
+         },
+         {
+          "name": "carousel-control",
+          "type": "FRAME",
+          "hidden": true,
+          "refs": {
+           "visible": "is-carousel"
+          },
+          "children": [
+           {
+            "name": ".atom-dots",
+            "type": "INSTANCE",
+            "main": ".atom-dots / active=1, of=6",
+            "props": {
+             "active": "1",
+             "of": "6"
+            },
+            "hidden": true,
+            "refs": {
+             "visible": "is-carousel"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "name": "col",
+        "type": "FRAME",
+        "children": [
+         {
+          "name": "img",
+          "type": "FRAME",
+          "children": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
    }
   ]
  }

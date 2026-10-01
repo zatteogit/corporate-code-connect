@@ -3719,3 +3719,19 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Risposte dell'utente (28/09 sera): «Anatomia» tolte dalle guide; numeri delle misure fuori dalle bande sottili; Code Connect misto (4 asset privati, 2 template, scoperto solo `text-block-element`); censimento dell'icona del bottone fatto (4.415), la decisione è sua.
 - Sera: default dell'icona di `.atom-button` spento con le istanze fermate; la riparazione dei 406 bottoni annidati che l'avevano persa è verificata in REST sul file intero (0 persi su 5.312). `x/atom-more` tertiary. `text-block-element` reso privato invece che tolto (~150 istanze nelle intro): Code Connect a zero scoperti pubblici (4.415-4.417).
 - Code Connect ripubblicato (4.419): schede rigenerate, collaudo pulito, render vero verificato su bottone con e senza icona e su `x/atom-more`.
+- Pillola delle anatomie rinominata in «ANATOMY» sulle 92 coppie e nel motore (4.420).
+- Commento sulla rail dei filtri: la variante che deborda ora deborda davvero (4 pillole anno in più nello slot della main, 4.421).
+
+## 30/09 — giro sui commenti e giro generale (CODA 4.422-4.432)
+
+- 11 thread aperti, risposti tutti con «Claude: …» (la risoluzione resta a mano). Fatti: «intro piana» (testi), date dei
+  comunicati (39 a HUG), card-icon centrate a 414, 28 icone di produzione `.prod-icon/*` su 138 card-icon, widget foto
+  come il rail del kit, miniature della gallery = `.atom-thumbnail`, masonry con dieci foto, icona della ricerca (vince il
+  kit), campo di ricerca fuori tela a 414.
+- Giro generale: sbordi su tutti i telai (glossario @414 a 9999, tag dei comunicati con pillole assolute); collaudo guide 0.
+- **Aperta**: la «matrioska» delle intro (4.432) — proposta fatta nel thread, attende il sì dell'utente.
+- Quota del connettore: a tetto ogni 2-3 chiamate; letture via REST, scritture accorpate. Gli SVG si caricano con
+  `upload_assets` (POST multipart del file): niente SVG incollati negli script.
+- Intro senza matrioska (4.433): involucri staccati nei telai, atomi promossi a `mod-intro-boxed`/`mod-intro-background` in `sez-intro`, Code Connect sul modulo. Aperti: asse `bg-color` derivato, frame dei livelli delle briciole.
+- Asse `bg-color` tolto dall'intro boxed e frame `II`/`III`/`IV` tolti dalle briciole (4.434): override e misure identici in REST, Code Connect ripubblicato.
+- 01/10: chip delle anatomie col rombo-scambio di Figma (dalle icone messe dall'utente in `.Backup`); la booleana resta l'occhio, decisione dell'utente (4.435).
