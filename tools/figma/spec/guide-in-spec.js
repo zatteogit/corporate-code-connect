@@ -11,7 +11,7 @@
 // Ciò che non è un pezzo `.doc/*` si trascrive come testo semplice e si elenca in `sconosciuti`: va guardato.
 //
 // MODO 'anteprima': non scrive niente, restituisce il Markdown (troncato a 4 kB per guida) e gli sconosciuti.
-// MODO 'scrivi': crea una Spec per guida accanto alla section (a sinistra, 400 di stacco), di nome
+// MODO 'scrivi': crea una Spec per guida sopra la section (200 di stacco), di nome
 //   `spec · <famiglia>`. Ripetibile: se la Spec con quel titolo esiste già NON la riscrive (potrebbe avere commenti o
 //   ritocchi a mano) e la segnala. La guida vecchia resta dov'è: si toglie in un secondo giro, dopo il controllo.
 
@@ -146,7 +146,7 @@ for (const sid of SECTIONS) {
   if (!sec || sec.type !== 'SECTION') { esito.push({ section: sid, errore: 'non è una SECTION' }); continue; }
   let page = sec; while (page && page.type !== 'PAGE') page = page.parent;
   const guides = sec.children.filter(c => c.name.startsWith('guide · '));
-  let y = sec.y;
+  let dx = 0;
   for (const g of guides) {
     const out = [], ign = [], st = {};
     for (const c of g.children) await walk(c, out, ign, st);
@@ -157,17 +157,20 @@ for (const sid of SECTIONS) {
     const r = { section: sec.name, guida: g.id, titolo: title, caratteri: md.length, nSconosciuti: ign.length, sconosciuti: ign.slice(0, 15) };
     if (MODO === 'anteprima') { r.markdown = md.length > 4000 ? md.slice(0, 4000) + '\n…[troncato]' : md; esito.push(r); continue; }
     // scrivi
-    if (page !== figma.currentPage) await figma.setCurrentPageAsync(page);
-    const gia = figma.currentPage.findAllWithCriteria({ types: ['SPEC_BLOCK'] }).filter(n => n.specBlockType === 'DOCUMENT' && n.name === title);
+    if (page.id !== figma.currentPage.id) await figma.setCurrentPageAsync(page);
+    const gia = figma.currentPage.findAllWithCriteria({ types: ['SPEC_BLOCK'] }).filter(n => n.name === title);
     if (gia.length) { r.stato = 'esiste già, non riscritta'; r.spec = gia.map(n => n.id); esito.push(r); continue; }
     const { specNodeId } = await figma.spec.createOnCanvasAsync({ title, content: md });
     const spec = await figma.getNodeByIdAsync(specNodeId);
     if (!spec) throw new Error('Spec non risolta: ' + title);
-    spec.x = sec.x - spec.width - 400; spec.y = y; y += spec.height + 160;
+    // sopra la section, allineata a sinistra: le section di una page stanno in fila a 400 l'una dall'altra, quindi
+    // a sinistra la Spec cadrebbe dentro la section precedente
+    spec.x = sec.x + dx; spec.y = sec.y - spec.height - 200; dx += spec.width + 160;
     const back = await figma.spec.getContent({ specNodeId });
-    const prima = md.split('\n').find(l => l.length > 30 && !l.startsWith('![')) || md.slice(0, 30);
-    r.spec = specNodeId; r.stato = back.markdown.includes(prima.slice(0, 30)) ? 'creata' : 'creata, contenuto da ricontrollare';
+    // la rilettura perde qualche carattere di formattazione (2843 → 2835 su headings): si confronta l'inizio, non la lunghezza
+    r.spec = specNodeId; r.riletti = back.markdown.length;
+    r.stato = back.markdown.startsWith(md.slice(0, 40)) ? 'creata' : 'creata, contenuto da ricontrollare';
     esito.push(r);
   }
 }
-return { api: typeof figma.spec === 'object' ? Object.keys(figma.spec) : null, esito };
+return esito;
