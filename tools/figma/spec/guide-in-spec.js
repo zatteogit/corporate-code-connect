@@ -34,22 +34,49 @@ async function kindOf(n) {
 }
 // il Markdown non deve rompere la tabella né aprire elenchi per sbaglio
 const cell = s => String(s).replace(/\|/g, '\\|').replace(/\n+/g, '<br>');
-const para = s => String(s).replace(/\u2028/g, '  \n');
+const LS = String.fromCharCode(8232); // U+2028 scritto per codice: il trasporto di use_figma lo trasforma in un a capo
+const para = s => String(s).split(LS).join('  \n');
 // le righe che cominciano con «— » nei blocchi di testo sono un elenco
 function prosa(s) {
   const righe = para(s).split('\n');
   return righe.map(r => r.startsWith('— ') ? '- ' + r.slice(2) : r).join('\n');
 }
 
-async function immagine(slot) {
-  const vis = slot.children.filter(c => c.visible);
+async function immagine(slot, intero = false) {
+  const vis = intero ? [slot] : slot.children.filter(c => c.visible);
   if (!slot.visible || !vis.length) return '';
+  if (MODO === 'anteprima') return `![esempio](PNG di ${slot.id}, ${Math.round(slot.width)}×${Math.round(slot.height)})`;
   const bytes = await slot.exportAsync({ format: 'PNG', constraint: { type: 'SCALE', value: 1 } });
   return `![esempio](data:image/png;base64,${figma.base64Encode(bytes)})`;
 }
 
-async function walk(node, out, ign, depth = 0) {
-  if (!node.visible) return;
+// Le ex schede della Foundations sono testo crudo: la struttura la dicono gli stili `.documentation/*`.
+const STILE = {
+  '.documentation/.frame-title': 'h1', '.documentation/.section-heading': 'h2', '.documentation/.subheading': 'h3',
+  '.documentation/.table-strong': 'strong', '.documentation/.icon-glyph': 'callout', '.documentation/.do-label': 'dodont',
+};
+const SALTA = new Set(['_S', 'd0']); // la riga di stato e il filetto in testa alle schede
+async function stileDi(t) {
+  if (typeof t.textStyleId !== 'string' || !t.textStyleId) return '';
+  const x = await figma.getStyleByIdAsync(t.textStyleId);
+  return x ? x.name : '';
+}
+// un riquadro d'esempio: contiene istanze che non sono pezzi .doc e nessun titolo di capitolo
+async function esempio(node) {
+  if (!('findAllWithCriteria' in node)) return false;
+  const ist = node.findAllWithCriteria({ types: ['INSTANCE'] }).filter(i => i.visible);
+  let estranee = 0;
+  for (const i of ist) if (!(await kindOf(i))) { estranee++; break; }
+  if (!estranee) return false;
+  for (const t of node.findAllWithCriteria({ types: ['TEXT'] })) {
+    const r = STILE[await stileDi(t)];
+    if (r === 'h2' || r === 'h3' || r === 'dodont') return false;
+  }
+  return true;
+}
+
+async function walk(node, out, ign, st) {
+  if (!node.visible || SALTA.has(node.name)) return;
   const k = await kindOf(node);
   if (k === 'header') {
     const p = props(node);
@@ -91,11 +118,25 @@ async function walk(node, out, ign, depth = 0) {
     return;
   }
   if (node.type === 'TEXT') {
-    if (node.characters.trim()) { out.push(prosa(node.characters), ''); ign.push({ id: node.id, nome: node.name, testo: node.characters.slice(0, 60) }); }
+    const testo = node.characters.trim();
+    if (!testo) return;
+    const ruolo = STILE[await stileDi(node)];
+    if (ruolo === 'h1') { st.h1 = testo; return; }
+    if (ruolo === 'h2') { out.push(`## ${testo}`, ''); return; }
+    if (ruolo === 'h3') { out.push(`### ${testo}`, ''); return; }
+    if (ruolo === 'callout') { st.prossimo = 'callout'; return; }
+    if (ruolo === 'dodont') { st.prossimo = testo.includes('DON') ? 'dont' : 'do'; return; }
+    if (ruolo === 'strong') { out.push(`**${testo}**`, ''); return; }
+    if (st.prossimo === 'callout') out.push('> ' + prosa(testo).replace(/\n/g, '\n> '), '');
+    else if (st.prossimo === 'do') out.push('- ✅ **Da fare** — ' + para(testo), '');
+    else if (st.prossimo === 'dont') out.push('- ⛔ **Da evitare** — ' + para(testo), '');
+    else out.push(prosa(testo), '');
+    st.prossimo = null;
     return;
   }
+  if (node.type !== 'INSTANCE' && await esempio(node)) { out.push(await immagine(node, true), ''); return; }
   if (node.type === 'INSTANCE') { ign.push({ id: node.id, nome: node.name, tipo: 'istanza non .doc' }); return; }
-  if ('children' in node) for (const c of node.children) await walk(c, out, ign, depth + 1);
+  if ('children' in node) for (const c of node.children) await walk(c, out, ign, st);
 }
 
 const esito = [];
@@ -107,13 +148,13 @@ for (const sid of SECTIONS) {
   const guides = sec.children.filter(c => c.name.startsWith('guide · '));
   let y = sec.y;
   for (const g of guides) {
-    const out = [], ign = [];
-    for (const c of g.children) await walk(c, out, ign);
-    // l'H1 deve stare in testa (stile della skill): se la guida non lo ha, lo si mette dal nome
-    if (!out[0] || !out[0].startsWith('# ')) out.unshift('# ' + g.name.replace('guide · ', ''), '');
+    const out = [], ign = [], st = {};
+    for (const c of g.children) await walk(c, out, ign, st);
+    // l'H1 deve stare in testa (stile della skill): il titolo della scheda, o il nome della guida
+    if (!out[0] || !out[0].startsWith('# ')) out.unshift('# ' + (st.h1 || g.name.replace('guide · ', '')), '');
     const md = out.join('\n').replace(/\n{3,}/g, '\n\n').trim() + '\n';
     const title = 'spec · ' + g.name.replace('guide · ', '');
-    const r = { section: sec.name, guida: g.id, titolo: title, caratteri: md.length, sconosciuti: ign };
+    const r = { section: sec.name, guida: g.id, titolo: title, caratteri: md.length, nSconosciuti: ign.length, sconosciuti: ign.slice(0, 15) };
     if (MODO === 'anteprima') { r.markdown = md.length > 4000 ? md.slice(0, 4000) + '\n…[troncato]' : md; esito.push(r); continue; }
     // scrivi
     if (page !== figma.currentPage) await figma.setCurrentPageAsync(page);
@@ -129,4 +170,4 @@ for (const sid of SECTIONS) {
     esito.push(r);
   }
 }
-return esito;
+return { api: typeof figma.spec === 'object' ? Object.keys(figma.spec) : null, esito };
