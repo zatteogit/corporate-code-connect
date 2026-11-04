@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """Collaudo delle guide di famiglia (sola lettura, REST): FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py
 
+Dal 04/11 la guida di una famiglia è una Spec nativa (`spec · <famiglia>`, SPEC_BLOCK sopra la section, solo testo) più,
+dove servono, gli esempi grafici sulla tela (`examples · <famiglia>`, nella colonna di sinistra della section). La prosa
+della Spec la REST non la espone: si rilegge col plugin (`figma.spec.getContent`, v. tools/figma/spec/ibrido.js).
 Per ogni section delle page dei componenti (Action, Display, Input, Navigation, Overlays):
-  1. figli sovrapposti nella section, e guide che non stanno nella colonna di sinistra (x 160);
+  0. una Spec sopra la section (stessa fascia di x) e nessuna `guide · …` rimasta;
+  1. figli sovrapposti nella section, e frame d'esempi che non stanno nella colonna di sinistra (x 160);
   2. nomi citati nei testi delle guide e delle anatomie (`.atom-*`, `comp-*`, `mod-*`) che non esistono come
      componente o set (dal 28/09 i set stanno dentro `pair › block — <TIER>`, due livelli sotto la section);
   3. valori da inspect rimasti nei testi: esadecimali, misure in px, «alto N», «raggio N», nomi di stile
@@ -55,23 +59,29 @@ CITED = re.compile(r'(?<![\w/-])((?:\.atom|comp|mod)-[a-z0-9-]+)')
 
 rep = []
 for pid, pname in PAGES.items():
-    secs = doc[pid]['document'].get('children', [])
+    kids_page = doc[pid]['document'].get('children', [])
+    secs = [c for c in kids_page if c['type'] == 'SECTION']
+    specs = [c for c in kids_page if c['name'].startswith('spec · ')]
     for sec in secs:
         sb = sec['absoluteBoundingBox']
+        sopra = [p for p in specs if sb['x'] <= p['absoluteBoundingBox']['x'] < sb['x'] + sb['width'] and p['absoluteBoundingBox']['y'] < sb['y']]
+        if not sopra and not sec['name'].startswith('.'):
+            rep.append(f'{pname} › {sec["name"]}: nessuna Spec sopra la section')
         kids = [(c['name'], c['absoluteBoundingBox']) for c in sec.get('children', [])]
         for i, (a, ba) in enumerate(kids):
             for b, bb in kids[i + 1:]:
                 if ba['x'] < bb['x'] + bb['width'] and bb['x'] < ba['x'] + ba['width'] and ba['y'] < bb['y'] + bb['height'] and bb['y'] < ba['y'] + ba['height']:
                     rep.append(f'{pname} › {sec["name"]}: «{a}» e «{b}» si sovrappongono')
-        guides = [c for c in sec.get('children', []) if c['name'].startswith('guide · ')]
+        for c in sec.get('children', []):
+            if c['name'].startswith('guide · '):
+                rep.append(f'{pname} › {c["name"]}: guida vecchia ancora sulla tela (va portata in Spec, tools/figma/spec/ibrido.js)')
+        guides = [c for c in sec.get('children', []) if c['name'].startswith('examples · ')]
         # i blocchi di documentazione delle anatomie seguono la stessa regola dei testi (le misure a vista sono istanze)
         docs = [b for c in sec.get('children', []) if c['name'].startswith('pair · ')
                 for b in c.get('children', []) if b['name'].startswith('block — DOCUMENTATION')]
-        if not guides and not sec['name'].startswith('.'):
-            rep.append(f'{pname} › {sec["name"]}: nessuna guida')
         for g in guides:
             if round(g['absoluteBoundingBox']['x'] - sb['x']) != 160:
-                rep.append(f'{pname} › {g["name"]}: non sta nella colonna di sinistra')
+                rep.append(f'{pname} › {g["name"]}: gli esempi non stanno nella colonna di sinistra')
         if guides or docs:
             full = get(f'files/{FILE}/nodes?ids={",".join(g["id"] for g in guides + docs)}')['nodes']
             for gid, v in full.items():

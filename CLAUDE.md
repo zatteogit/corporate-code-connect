@@ -1574,6 +1574,15 @@ node tools/gate/scatta_pagine.mjs --solo-misure --pagine=index   # prova rapida 
   dell'Anatomia ho preso il primo `VECTOR` della riga della 07: era la freccia del bottone (0,025 px, nessun paint), e le
   linee sono uscite invisibili senza errori. Un nodo di riferimento (linea, pallino, separatore) si prende **per id**.
 - **Nomi in inglese** (il nome del componente è il selettore del kit); prosa in italiano.
+- **Dal 04/11 la guida di una famiglia è una Spec nativa di Figma più gli esempi sulla tela** (decisione dell'utente):
+  `spec · <famiglia>` (`SPEC_BLOCK`, Markdown, 200 sopra la section) porta **solo testo** — niente immagini, che
+  invecchiano quando cambia un componente — e dove serve un esempio grafico c'è un link «Esempi sulla tela: <capitolo> →»
+  al frame `examples · <famiglia>`, istanze vive nella colonna di sinistra della section. Gli esempi ce li hanno solo le
+  cinque ex schede (button, cards, fields, textarea, selection controls); le 17 guide di testo sono state tolte. La regola
+  sui testi qui sotto (niente valori da inspect, la fonte dichiarata) vale identica per la Spec. Il contenuto di una Spec
+  si scrive e si verifica con `figma.spec.*` (`getContent`): lo screenshot del plugin mostra solo l'icona, e la REST non
+  ne espone il testo. `\u2028` dentro una regex arriva a `use_figma` come un a capo e rompe lo script: si costruisce con
+  `String.fromCharCode(8232)`. ⚠ `getContent().title` vale «Document» per tutte: si indicizza per id.
 - **Le guide dei componenti stanno nella section del componente, non nella Foundations** (decisione dell'utente, 28/09),
   impaginate come su Poste.it: **spiegazioni a sinistra, componenti a destra**. Il titolo della guida è **in inglese**, col
   nome della section (Button, Cards, Fields…); i titoli dei capitoli sono **asciutti** (Utilizzo, Tipologie, Taglie,
@@ -1826,5 +1835,6 @@ editoriali di «Pagine di esempio» restano come sono.
 | `node tools/figma/anatomie/componi.mjs <section>[,…] [nome,…]` | stampa lo script use_figma che costruisce (o rifà) le coppie anatomia + set per le section scelte da `tools/figma/anatomie/contenuti.mjs` (motore `costruisci.js`); il secondo argomento limita ai componenti nominati. Dopo, in una chiamata a parte, lo stesso comando con `--misure` (ridisegna misure e richiami sulla geometria assestata) e poi `tools/figma/anatomie/riallinea.js` rimette in colonna le coppie e controlla le sovrapposizioni. `doc-componenti.mjs` rifà i tre `.doc/anatomy-*` (solo se non hanno istanze) |
 | `node tools/figma/guide/componi.mjs <chiavi>` | stampa lo script use_figma che costruisce (o rifà) le guide di famiglia scelte da `tools/figma/guide/contenuti.mjs`, con i componenti `.doc/*`: guide a sinistra, componenti a destra |
 | `node tools/figma/spec/componi.mjs anteprima\|scrivi <chiavi>` | stampa lo script use_figma che porta le guide di famiglia nelle Spec native di Figma (`SPEC_BLOCK`): Markdown letto dal frame della guida, esempi come immagini; `scrivi` non riscrive una Spec esistente e non toglie la guida vecchia |
-| `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py` | collaudo REST delle guide: sovrapposizioni nelle section, guide fuori colonna, nomi citati che non esistono, valori da inspect rimasti nei testi |
+| `node tools/figma/spec/ibrido.mjs <page> [parte] [--riflusso]` | stampa lo script use_figma che rende ibride le guide di una page: Spec riscritta solo testo con i link agli esempi, ex schede ridotte a `examples · <famiglia>`, guide di solo testo tolte, section compattate e (con `--riflusso`) rimesse in fila a 400 con le loro Spec. Una Spec con commenti non si riscrive |
+| `FIGMA_TOKEN=… python3 tools/figma/guide/collaudo.py` | collaudo REST delle guide: una Spec sopra ogni section, nessuna `guide · …` rimasta, sovrapposizioni nelle section, esempi fuori colonna, nomi citati che non esistono, valori da inspect rimasti nei testi |
 | `tools/figma/foundations-01-consumatori.js` (in `use_figma`) | rigenera dal file le pillole dei consumatori della scheda 01 · Colori (alias diretti da Theme, Component, Semantic, contati unici) |
