@@ -3719,3 +3719,10 @@ disposto come sul telefono, coi componenti Apple (rischio di licenza dichiarato 
 - Risposte dell'utente (28/09 sera): «Anatomia» tolte dalle guide; numeri delle misure fuori dalle bande sottili; Code Connect misto (4 asset privati, 2 template, scoperto solo `text-block-element`); censimento dell'icona del bottone fatto (4.415), la decisione è sua.
 - Sera: default dell'icona di `.atom-button` spento con le istanze fermate; la riparazione dei 406 bottoni annidati che l'avevano persa è verificata in REST sul file intero (0 persi su 5.312). `x/atom-more` tertiary. `text-block-element` reso privato invece che tolto (~150 istanze nelle intro): Code Connect a zero scoperti pubblici (4.415-4.417).
 - Code Connect ripubblicato (4.419): schede rigenerate, collaudo pulito, render vero verificato su bottone con e senza icona e su `x/atom-more`.
+
+## 04/11 — Guide di famiglia nelle Spec native di Figma (preparato, non eseguito)
+
+- Richiesta dell'utente: portare le guide (`guide · <famiglia>`, 22: 17 nuove + 5 ex schede della Foundations) nelle Spec di Figma (`SPEC_BLOCK`, Markdown GFM).
+- Pronto `tools/figma/spec/`: `componi.mjs anteprima|scrivi <chiavi>` stampa lo script use_figma (`guide-in-spec.js`). Il Markdown si legge dal frame della guida com'è sul file (i pezzi `.doc/*` riconosciuti per main), non da `contenuti.mjs`; gli esempi dentro le card do/don't diventano immagini PNG incorporate; ciò che non è `.doc/*` esce in `sconosciuti`.
+- `scrivi` crea `spec · <famiglia>` a sinistra della section, non riscrive una Spec già esistente, non tocca la guida vecchia.
+- Bloccato: in questa sessione il connettore Figma (use_figma, whoami) non è abilitato, e va confermato `specs_enabled` sul piano del file (skill figma-spec). Ordine: whoami → `anteprima` su una guida → controllo dell'utente → `scrivi` page per page → solo dopo, la rimozione delle guide vecchie e l'aggiornamento di `guide/collaudo.py` e di `impagina`.
